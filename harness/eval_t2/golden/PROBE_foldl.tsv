@@ -1,0 +1,10 @@
+PROBE	FOLDL (\a x. a * 10 + x) 0 []	0
+PROBE	FOLDL (\a x. a - x) 100 []	100
+PROBE	FOLDL (\a x. a * 10 + x) 0 [1]	1
+PROBE	FOLDL (\a x. a - x) 100 [1]	99
+PROBE	FOLDL (\a x. a * 10 + x) 0 [1; 2; 3]	123
+PROBE	FOLDL (\a x. a - x) 100 [1; 2; 3]	94
+PROBE	FOLDL (\a x. a * 10 + x) 0 [5; 0; 7; 2]	5072
+PROBE	FOLDL (\a x. a - x) 100 [5; 0; 7; 2]	86
+PROBE	FOLDL (\a x. a * 10 + x) 0 [9; 9; 9; 9; 9; 9]	999999
+PROBE	FOLDL (\a x. a - x) 100 [9; 9; 9; 9; 9; 9]	46

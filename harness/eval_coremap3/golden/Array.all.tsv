@@ -1,0 +1,302 @@
+Array.all	[]	(tbl [(pair 1 F) (pair 2 F)] F)	T
+Array.all	[]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] T)	T
+Array.all	[0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0]	(tbl [(pair 1 T) (pair 2 T)] T)	T
+Array.all	[1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[2]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[2]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[0 0]	(tbl [] F)	F
+Array.all	[0 0]	(tbl [(pair 1 T) (pair 2 F)] F)	F
+Array.all	[1 0]	(tbl [(pair 0 F) (pair 1 F)] T)	F
+Array.all	[1 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[2 0]	(tbl [] F)	F
+Array.all	[2 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 1]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T)] F)	F
+Array.all	[0 1]	(tbl [(pair 1 F)] F)	F
+Array.all	[1 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 1]	(tbl [(pair 1 T) (pair 2 F)] F)	F
+Array.all	[2 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T)] T)	F
+Array.all	[0 2]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[1 2]	(tbl [(pair 0 T) (pair 2 F)] F)	F
+Array.all	[1 2]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 2]	(tbl [(pair 1 F) (pair 2 T)] F)	T
+Array.all	[2 2]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[0 0 0]	(tbl [(pair 2 F)] F)	F
+Array.all	[0 0 0]	(tbl [(pair 0 F) (pair 2 F)] F)	F
+Array.all	[1 0 0]	(tbl [(pair 0 T) (pair 1 F)] T)	F
+Array.all	[1 0 0]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 0 0]	(tbl [(pair 0 F) (pair 1 T)] T)	F
+Array.all	[2 0 0]	(tbl [(pair 0 F) (pair 1 F)] T)	F
+Array.all	[0 1 0]	(tbl [(pair 0 F) (pair 2 T)] F)	F
+Array.all	[0 1 0]	(tbl [(pair 0 T) (pair 1 F)] T)	F
+Array.all	[1 1 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[1 1 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 1 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[2 1 0]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[0 2 0]	(tbl [(pair 0 F)] F)	F
+Array.all	[0 2 0]	(tbl [(pair 0 T) (pair 2 F)] T)	F
+Array.all	[1 2 0]	(tbl [(pair 1 T) (pair 2 T)] F)	F
+Array.all	[1 2 0]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 2 0]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[2 2 0]	(tbl [] F)	F
+Array.all	[0 0 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[0 0 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 0 1]	(tbl [(pair 0 T) (pair 1 F)] T)	F
+Array.all	[1 0 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 0 1]	(tbl [(pair 2 T)] F)	F
+Array.all	[2 0 1]	(tbl [(pair 1 F) (pair 2 T)] F)	F
+Array.all	[0 1 1]	(tbl [(pair 1 T) (pair 2 F)] F)	F
+Array.all	[0 1 1]	(tbl [(pair 0 T) (pair 1 F)] T)	F
+Array.all	[1 1 1]	(tbl [(pair 0 F) (pair 2 T)] F)	F
+Array.all	[1 1 1]	(tbl [(pair 1 F) (pair 2 T)] F)	F
+Array.all	[2 1 1]	(tbl [(pair 2 T)] T)	T
+Array.all	[2 1 1]	(tbl [(pair 0 F)] T)	T
+Array.all	[0 2 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 2 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[1 2 1]	(tbl [(pair 1 T) (pair 2 F)] F)	F
+Array.all	[1 2 1]	(tbl [(pair 0 F) (pair 1 T)] T)	T
+Array.all	[2 2 1]	(tbl [(pair 1 T) (pair 2 T)] T)	T
+Array.all	[2 2 1]	(tbl [(pair 0 T) (pair 1 F)] T)	F
+Array.all	[0 0 2]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[0 0 2]	(tbl [(pair 0 T) (pair 1 T)] T)	T
+Array.all	[1 0 2]	(tbl [(pair 0 F) (pair 2 F)] F)	F
+Array.all	[1 0 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[2 0 2]	(tbl [(pair 1 T)] F)	F
+Array.all	[2 0 2]	(tbl [(pair 0 T)] T)	T
+Array.all	[0 1 2]	(tbl [(pair 2 F)] F)	F
+Array.all	[0 1 2]	(tbl [(pair 0 F) (pair 2 T)] F)	F
+Array.all	[1 1 2]	(tbl [(pair 1 T) (pair 2 T)] F)	T
+Array.all	[1 1 2]	(tbl [(pair 0 F) (pair 1 F)] T)	F
+Array.all	[2 1 2]	(tbl [(pair 0 T)] T)	T
+Array.all	[2 1 2]	(tbl [(pair 0 T) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[0 2 2]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 2 2]	(tbl [(pair 0 T) (pair 1 F)] F)	F
+Array.all	[1 2 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] T)	F
+Array.all	[1 2 2]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 2 2]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T)] F)	T
+Array.all	[2 2 2]	(tbl [(pair 1 T) (pair 2 F)] F)	F
+Array.all	[0 0 0 0]	(tbl [(pair 1 F) (pair 2 T)] F)	F
+Array.all	[0 0 0 0]	(tbl [(pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 0 0 0]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] T)	F
+Array.all	[1 0 0 0]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 0 0 0]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 0 0 0]	(tbl [(pair 0 T) (pair 2 F)] F)	F
+Array.all	[0 1 0 0]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] T)	F
+Array.all	[0 1 0 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[1 1 0 0]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T)] F)	T
+Array.all	[1 1 0 0]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 1 0 0]	(tbl [(pair 0 T) (pair 2 T)] F)	F
+Array.all	[2 1 0 0]	(tbl [(pair 0 T) (pair 1 T)] T)	T
+Array.all	[0 2 0 0]	(tbl [(pair 0 T)] F)	F
+Array.all	[0 2 0 0]	(tbl [(pair 1 T) (pair 2 F)] F)	F
+Array.all	[1 2 0 0]	(tbl [(pair 1 F) (pair 2 T)] F)	F
+Array.all	[1 2 0 0]	(tbl [(pair 0 T) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[2 2 0 0]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] F)	T
+Array.all	[2 2 0 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[0 0 1 0]	(tbl [(pair 1 T) (pair 2 F)] F)	F
+Array.all	[0 0 1 0]	(tbl [] F)	F
+Array.all	[1 0 1 0]	(tbl [(pair 0 T) (pair 2 T)] F)	F
+Array.all	[1 0 1 0]	(tbl [(pair 2 F)] T)	T
+Array.all	[2 0 1 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 0 1 0]	(tbl [(pair 0 T) (pair 2 F)] F)	F
+Array.all	[0 1 1 0]	(tbl [(pair 1 F)] F)	F
+Array.all	[0 1 1 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[1 1 1 0]	(tbl [(pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 1 1 0]	(tbl [(pair 1 F) (pair 2 F)] T)	F
+Array.all	[2 1 1 0]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[2 1 1 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[0 2 1 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 2 1 0]	(tbl [(pair 0 F)] T)	F
+Array.all	[1 2 1 0]	(tbl [(pair 0 T) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[1 2 1 0]	(tbl [(pair 0 F)] F)	F
+Array.all	[2 2 1 0]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[2 2 1 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 0 2 0]	(tbl [(pair 0 T) (pair 1 T)] F)	F
+Array.all	[0 0 2 0]	(tbl [(pair 1 T) (pair 2 F)] F)	F
+Array.all	[1 0 2 0]	(tbl [(pair 0 T) (pair 1 F)] T)	F
+Array.all	[1 0 2 0]	(tbl [(pair 2 F)] T)	F
+Array.all	[2 0 2 0]	(tbl [(pair 0 T) (pair 1 T)] T)	T
+Array.all	[2 0 2 0]	(tbl [(pair 0 F)] T)	F
+Array.all	[0 1 2 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[0 1 2 0]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 1 2 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[1 1 2 0]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T)] F)	F
+Array.all	[2 1 2 0]	(tbl [] F)	F
+Array.all	[2 1 2 0]	(tbl [(pair 0 F) (pair 2 F)] T)	F
+Array.all	[0 2 2 0]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[0 2 2 0]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] T)	T
+Array.all	[1 2 2 0]	(tbl [(pair 1 F) (pair 2 T)] F)	F
+Array.all	[1 2 2 0]	(tbl [(pair 0 T) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[2 2 2 0]	(tbl [(pair 0 F) (pair 2 T)] F)	F
+Array.all	[2 2 2 0]	(tbl [(pair 1 T) (pair 2 F)] T)	F
+Array.all	[0 0 0 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 0 0 1]	(tbl [(pair 0 F) (pair 2 F)] F)	F
+Array.all	[1 0 0 1]	(tbl [(pair 0 F) (pair 1 T)] T)	F
+Array.all	[1 0 0 1]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T)] F)	T
+Array.all	[2 0 0 1]	(tbl [(pair 1 F)] F)	F
+Array.all	[2 0 0 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[0 1 0 1]	(tbl [(pair 2 T)] F)	F
+Array.all	[0 1 0 1]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] T)	F
+Array.all	[1 1 0 1]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[1 1 0 1]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[2 1 0 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[2 1 0 1]	(tbl [(pair 0 F)] F)	F
+Array.all	[0 2 0 1]	(tbl [(pair 1 T)] T)	T
+Array.all	[0 2 0 1]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T)] T)	T
+Array.all	[1 2 0 1]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T)] F)	T
+Array.all	[1 2 0 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[2 2 0 1]	(tbl [(pair 0 F) (pair 2 F)] F)	F
+Array.all	[2 2 0 1]	(tbl [(pair 0 F) (pair 1 F)] T)	F
+Array.all	[0 0 1 1]	(tbl [(pair 0 F) (pair 2 F)] T)	F
+Array.all	[0 0 1 1]	(tbl [(pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 0 1 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[1 0 1 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[2 0 1 1]	(tbl [] F)	F
+Array.all	[2 0 1 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] T)	F
+Array.all	[0 1 1 1]	(tbl [(pair 0 F) (pair 1 F)] T)	F
+Array.all	[0 1 1 1]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] T)	F
+Array.all	[1 1 1 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[1 1 1 1]	(tbl [(pair 1 F) (pair 2 F)] T)	F
+Array.all	[2 1 1 1]	(tbl [(pair 0 F) (pair 1 F)] T)	F
+Array.all	[2 1 1 1]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T)] T)	T
+Array.all	[0 2 1 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 2 1 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[1 2 1 1]	(tbl [(pair 0 F) (pair 2 F)] F)	F
+Array.all	[1 2 1 1]	(tbl [(pair 1 F)] F)	F
+Array.all	[2 2 1 1]	(tbl [(pair 0 F) (pair 1 T)] F)	F
+Array.all	[2 2 1 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[0 0 2 1]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[0 0 2 1]	(tbl [(pair 2 T)] F)	F
+Array.all	[1 0 2 1]	(tbl [(pair 1 T) (pair 2 F)] T)	F
+Array.all	[1 0 2 1]	(tbl [(pair 0 F) (pair 2 F)] F)	F
+Array.all	[2 0 2 1]	(tbl [(pair 0 T) (pair 1 T) (pair 2 F)] T)	F
+Array.all	[2 0 2 1]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T)] T)	F
+Array.all	[0 1 2 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] T)	F
+Array.all	[0 1 2 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[1 1 2 1]	(tbl [(pair 0 F)] T)	T
+Array.all	[1 1 2 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] T)	F
+Array.all	[2 1 2 1]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 1 2 1]	(tbl [(pair 0 T) (pair 2 F)] F)	F
+Array.all	[0 2 2 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 2 2 1]	(tbl [(pair 1 F) (pair 2 T)] F)	F
+Array.all	[1 2 2 1]	(tbl [(pair 1 F) (pair 2 T)] F)	F
+Array.all	[1 2 2 1]	(tbl [(pair 1 T) (pair 2 F)] F)	F
+Array.all	[2 2 2 1]	(tbl [(pair 0 F) (pair 2 T)] F)	F
+Array.all	[2 2 2 1]	(tbl [(pair 0 T) (pair 2 F)] T)	F
+Array.all	[0 0 0 2]	(tbl [(pair 1 F) (pair 2 T)] T)	T
+Array.all	[0 0 0 2]	(tbl [(pair 0 F) (pair 2 F)] T)	F
+Array.all	[1 0 0 2]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[1 0 0 2]	(tbl [(pair 0 F) (pair 2 F)] F)	F
+Array.all	[2 0 0 2]	(tbl [(pair 2 F)] T)	F
+Array.all	[2 0 0 2]	(tbl [(pair 1 F) (pair 2 F)] T)	F
+Array.all	[0 1 0 2]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[0 1 0 2]	(tbl [(pair 0 F) (pair 1 F)] T)	F
+Array.all	[1 1 0 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T)] F)	F
+Array.all	[1 1 0 2]	(tbl [(pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 1 0 2]	(tbl [(pair 0 T) (pair 1 F)] F)	F
+Array.all	[2 1 0 2]	(tbl [(pair 2 T)] T)	T
+Array.all	[0 2 0 2]	(tbl [(pair 0 F) (pair 2 F)] T)	F
+Array.all	[0 2 0 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[1 2 0 2]	(tbl [(pair 1 F) (pair 2 F)] T)	F
+Array.all	[1 2 0 2]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T)] T)	T
+Array.all	[2 2 0 2]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 2 0 2]	(tbl [(pair 1 F) (pair 2 F)] T)	F
+Array.all	[0 0 1 2]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 0 1 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] T)	F
+Array.all	[1 0 1 2]	(tbl [(pair 0 T) (pair 1 F)] F)	F
+Array.all	[1 0 1 2]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] F)	F
+Array.all	[2 0 1 2]	(tbl [(pair 1 T) (pair 2 T)] T)	T
+Array.all	[2 0 1 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[0 1 1 2]	(tbl [(pair 1 F) (pair 2 F)] T)	F
+Array.all	[0 1 1 2]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 1 1 2]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T)] T)	F
+Array.all	[1 1 1 2]	(tbl [(pair 1 T)] F)	F
+Array.all	[2 1 1 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[2 1 1 2]	(tbl [(pair 2 T)] F)	F
+Array.all	[0 2 1 2]	(tbl [(pair 0 F)] F)	F
+Array.all	[0 2 1 2]	(tbl [(pair 0 F) (pair 2 T)] F)	F
+Array.all	[1 2 1 2]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 2 1 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T)] F)	T
+Array.all	[2 2 1 2]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 2 1 2]	(tbl [(pair 0 T) (pair 2 F)] F)	F
+Array.all	[0 0 2 2]	(tbl [(pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 0 2 2]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[1 0 2 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[1 0 2 2]	(tbl [(pair 0 F) (pair 2 F)] F)	F
+Array.all	[2 0 2 2]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[2 0 2 2]	(tbl [(pair 2 F)] F)	F
+Array.all	[0 1 2 2]	(tbl [(pair 0 T) (pair 1 F) (pair 2 F)] T)	F
+Array.all	[0 1 2 2]	(tbl [(pair 2 T)] F)	F
+Array.all	[1 1 2 2]	(tbl [(pair 0 F) (pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 1 2 2]	(tbl [(pair 0 F) (pair 1 F)] F)	F
+Array.all	[2 1 2 2]	(tbl [(pair 1 F) (pair 2 F)] F)	F
+Array.all	[2 1 2 2]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T)] F)	T
+Array.all	[0 2 2 2]	(tbl [(pair 1 F) (pair 2 F)] F)	F
+Array.all	[0 2 2 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T)] T)	F
+Array.all	[1 2 2 2]	(tbl [(pair 1 F) (pair 2 F)] F)	F
+Array.all	[1 2 2 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T)] F)	T
+Array.all	[2 2 2 2]	(tbl [(pair 0 F) (pair 2 F)] F)	F
+Array.all	[2 2 2 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 F)] F)	F
+Array.all	[0 3 3 4 0]	(tbl [(pair 0 F) (pair 2 F) (pair 3 T)] T)	F
+Array.all	[2 4 2 2 3 2]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[1 4 1 2 1 1 3]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[2 2 0 0 0 1 4 0]	(tbl [(pair 0 T) (pair 1 T) (pair 3 F) (pair 4 T)] T)	T
+Array.all	[2 0 2 3 2 0 3 2 3]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[1 1 0 0 1 3 1 3 4 1]	(tbl [(pair 0 T) (pair 1 T) (pair 2 F) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[2 2 0 1 3 2 1 3 3 2 0]	(tbl [(pair 0 T) (pair 2 F) (pair 4 T)] T)	F
+Array.all	[0 4 0 4 3 4 0 4 2 2 0 0]	(tbl [(pair 1 T) (pair 2 F) (pair 3 F)] T)	F
+Array.all	[1 1 0 1 0]	(tbl [(pair 1 T) (pair 3 T)] T)	T
+Array.all	[2 3 0 1 0 2]	(tbl [(pair 1 F) (pair 3 T)] T)	F
+Array.all	[3 2 4 0 4 2 1]	(tbl [(pair 2 F) (pair 3 T) (pair 4 T)] F)	F
+Array.all	[0 1 4 3 4 0 0 0]	(tbl [(pair 0 T) (pair 3 F) (pair 4 T)] T)	F
+Array.all	[2 1 0 2 0 0 1 0 1]	(tbl [(pair 0 T) (pair 1 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[2 1 2 1 1 0 1 2 0 4]	(tbl [(pair 0 T) (pair 3 T) (pair 4 F)] T)	F
+Array.all	[2 2 1 4 2 4 2 4 3 4 4]	(tbl [(pair 0 T) (pair 3 T) (pair 4 F)] F)	F
+Array.all	[1 1 4 4 1 1 3 1 2 1 0 3]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[0 1 4 3 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T) (pair 3 T) (pair 4 T)] F)	F
+Array.all	[0 3 0 2 0 1]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T)] T)	T
+Array.all	[4 1 0 3 1 1 3]	(tbl [(pair 0 T) (pair 1 T) (pair 2 F) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[2 4 0 4 1 4 2 1]	(tbl [(pair 0 F) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	F
+Array.all	[1 4 3 1 1 4 4 3 0]	(tbl [(pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[2 2 3 0 2 2 1 1 0 0]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] F)	T
+Array.all	[1 4 1 2 0 4 1 3 1 2 3]	(tbl [(pair 1 F) (pair 2 T) (pair 3 T) (pair 4 F)] T)	F
+Array.all	[1 4 3 3 2 1 2 2 4 0 2 1]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 F)] T)	F
+Array.all	[0 4 1 2 3]	(tbl [(pair 2 F) (pair 3 F) (pair 4 T)] T)	F
+Array.all	[0 4 0 0 4 3]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 4 F)] T)	F
+Array.all	[1 3 4 4 1 4 2]	(tbl [] T)	T
+Array.all	[3 0 1 2 2 0 4 1]	(tbl [(pair 0 T) (pair 1 T) (pair 3 T) (pair 4 F)] F)	F
+Array.all	[2 0 2 1 3 4 0 3 4]	(tbl [(pair 0 T) (pair 2 T) (pair 3 T) (pair 4 T)] F)	F
+Array.all	[2 2 3 2 2 2 0 0 0 0]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 4 F)] T)	T
+Array.all	[4 0 2 2 2 0 4 2 1 4 1]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T) (pair 3 T) (pair 4 T)] T)	F
+Array.all	[2 4 4 0 2 0 4 2 1 1 2 1]	(tbl [(pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[2 4 0 0 2]	(tbl [(pair 0 T) (pair 1 T)] F)	F
+Array.all	[3 4 4 2 2 4]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T)] T)	T
+Array.all	[3 3 2 4 1 0 2]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T) (pair 3 T) (pair 4 T)] T)	F
+Array.all	[2 0 4 0 0 0 0 3]	(tbl [(pair 0 T) (pair 2 T) (pair 4 F)] F)	F
+Array.all	[2 0 2 3 3 1 3 0 2]	(tbl [(pair 0 T) (pair 2 F) (pair 3 T) (pair 4 F)] T)	F
+Array.all	[2 1 1 2 1 0 4 0 2 3]	(tbl [(pair 1 T) (pair 2 T) (pair 3 T)] T)	T
+Array.all	[1 4 1 4 1 3 2 2 1 0 2]	(tbl [(pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[4 2 4 0 4 4 1 3 3 0 3 0]	(tbl [(pair 0 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[3 0 2 4 3]	(tbl [(pair 0 T) (pair 2 T) (pair 3 T) (pair 4 T)] F)	T
+Array.all	[3 1 2 0 4 2]	(tbl [(pair 0 T) (pair 1 T) (pair 2 F) (pair 3 T) (pair 4 F)] T)	F
+Array.all	[1 1 4 0 0 1 0]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T)] T)	T
+Array.all	[1 0 2 1 1 2 1 3]	(tbl [(pair 0 T) (pair 2 T)] T)	T
+Array.all	[3 3 0 2 3 3 0 1 1]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 F)] T)	T
+Array.all	[2 4 1 4 0 2 4 0 0 4]	(tbl [(pair 0 T) (pair 1 T) (pair 3 F)] T)	T
+Array.all	[0 1 4 0 0 3 4 4 3 0 1]	(tbl [(pair 0 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[2 2 0 1 0 1 1 1 0 4 0 1]	(tbl [(pair 1 T) (pair 2 T)] T)	T
+Array.all	[4 0 1 2 3]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[1 0 3 1 2 4]	(tbl [(pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] F)	F
+Array.all	[1 0 2 3 1 3 1]	(tbl [(pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[0 3 1 1 3 2 1 3]	(tbl [(pair 1 T) (pair 2 T) (pair 3 T)] T)	T
+Array.all	[0 2 3 1 4 0 3 1 2]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 4 T)] F)	F
+Array.all	[0 2 3 3 4 4 1 3 2 1]	(tbl [(pair 0 F) (pair 1 T) (pair 3 T) (pair 4 T)] T)	F
+Array.all	[3 2 1 0 1 4 4 0 4 3 3]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[1 0 2 4 0 1 3 0 1 0 1 1]	(tbl [(pair 0 T) (pair 4 T)] T)	T
+Array.all	[4 1 1 3 2]	(tbl [(pair 1 T) (pair 2 T) (pair 3 T) (pair 4 T)] T)	T
+Array.all	[2 1 0 2 1 1]	(tbl [(pair 0 T) (pair 1 T) (pair 2 T) (pair 3 T)] T)	T
+Array.all	[4 0 3 1 3 2 2]	(tbl [(pair 0 T) (pair 1 F) (pair 2 T) (pair 3 T) (pair 4 T)] T)	F
+Array.all	[1 2 0 4 1 4 4 3]	(tbl [(pair 0 F) (pair 1 T) (pair 4 T)] T)	F

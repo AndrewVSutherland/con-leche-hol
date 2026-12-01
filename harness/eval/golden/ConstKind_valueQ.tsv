@@ -1,0 +1,5 @@
+(ConstKind_valueQ ConstKind_assumed)	none
+(ConstKind_valueQ (ConstKind_defn (Expr_const "Nat" [])))	(some (const "Nat" []))
+(ConstKind_valueQ (ConstKind_ctor "I" 1 2))	none
+(ConstKind_valueQ (ConstKind_recursor 1 2 3 4 []))	none
+(ConstKind_valueQ (ConstKind_induct 0 0 [] <| toIndBase := <| name := "U"; lparams := []; params := []; indices := []; sort := Level_zero; ctors := [<| name := "c"; fields := [Field_container; (Field_ordinary (Expr_const "Nat" []))]; idx := [] |>]; recName := "U.rec"; large := T; elim := "u" |>; nest := NONE |>))	none

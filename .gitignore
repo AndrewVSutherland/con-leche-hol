@@ -1,0 +1,8 @@
+.hol/
+*Theory.sml
+*Theory.sig
+*Theory.ui
+*Theory.uo
+*Theory.dat
+__pycache__/
+verify-logs-*/

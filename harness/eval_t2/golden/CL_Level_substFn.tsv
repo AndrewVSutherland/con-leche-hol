@@ -1,0 +1,162 @@
+CL_Level_substFn	(tbl [] 0)	[]	[]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [] 0)	[]	[]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 0)	[]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [] 0)	[]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [] 0)	[]	[zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 0)	[]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [] 0)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [] 0)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 0)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u")]	[]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u")]	[]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u")]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u")]	[zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u")]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 0)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [] 3)	[]	[]	(str anonymous "u")	3
+CL_Level_substFn	(tbl [] 3)	[]	[]	(str anonymous "v")	3
+CL_Level_substFn	(tbl [] 3)	[]	[]	(str anonymous "w")	3
+CL_Level_substFn	(tbl [] 3)	[]	[zero]	(str anonymous "u")	3
+CL_Level_substFn	(tbl [] 3)	[]	[zero]	(str anonymous "v")	3
+CL_Level_substFn	(tbl [] 3)	[]	[zero]	(str anonymous "w")	3
+CL_Level_substFn	(tbl [] 3)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	3
+CL_Level_substFn	(tbl [] 3)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	3
+CL_Level_substFn	(tbl [] 3)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u")]	[]	(str anonymous "u")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u")]	[]	(str anonymous "v")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u")]	[]	(str anonymous "w")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u")]	[zero]	(str anonymous "v")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u")]	[zero]	(str anonymous "w")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	4
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "u")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "v")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "w")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "v")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "w")	3
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	4
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [] 3)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	3
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[]	[]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[]	[]	(str anonymous "v")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[]	[]	(str anonymous "w")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[]	[zero]	(str anonymous "v")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[]	[zero]	(str anonymous "w")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u")]	[]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u")]	[]	(str anonymous "v")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u")]	[]	(str anonymous "w")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u")]	[zero]	(str anonymous "v")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u")]	[zero]	(str anonymous "w")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	2
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "v")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "w")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "v")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "w")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	2
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0)] 1)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[]	[]	(str anonymous "u")	2
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[]	[]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[]	[zero]	(str anonymous "u")	2
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[]	[zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	2
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u")]	[]	(str anonymous "u")	2
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u")]	[]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u")]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u")]	[zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u")]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "u")	2
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[]	[]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[]	[]	(str anonymous "v")	5
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[]	[zero]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[]	[zero]	(str anonymous "v")	5
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	5
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u")]	[]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u")]	[]	(str anonymous "v")	5
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u")]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u")]	[zero]	(str anonymous "v")	5
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u")]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	6
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	5
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "v")	5
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "v")	5
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	6
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[]	[]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[]	[]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[]	[zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u")]	[]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u")]	[]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u")]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u")]	[zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u")]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "u")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[zero]	(str anonymous "w")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "u")	1
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "v")	0
+CL_Level_substFn	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	[(str anonymous "u") (str anonymous "v")]	[(succ (param (str anonymous "v"))) zero]	(str anonymous "w")	0

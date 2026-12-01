@@ -1,0 +1,6 @@
+CL_PropWhen_isNever	never	T
+CL_PropWhen_isNever	(ifAllZero [])	F
+CL_PropWhen_isNever	(ifAllZero [(str anonymous "u")])	F
+CL_PropWhen_isNever	(ifAllZero [(str anonymous "u") (str anonymous "v")])	F
+CL_PropWhen_isNever	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	F
+CL_PropWhen_isNever	(ifAllZero [(str anonymous "w")])	F

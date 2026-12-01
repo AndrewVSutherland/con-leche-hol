@@ -1,0 +1,16 @@
+CL_PropWhen_bindZ_go	(pwtbl [] never)	[]	(ifAllZero [])
+CL_PropWhen_bindZ_go	(pwtbl [] never)	[(str anonymous "u")]	never
+CL_PropWhen_bindZ_go	(pwtbl [] never)	[(str anonymous "u") (str anonymous "v")]	never
+CL_PropWhen_bindZ_go	(pwtbl [] never)	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	never
+CL_PropWhen_bindZ_go	(pwtbl [] (ifAllZero [(str anonymous "u")]))	[]	(ifAllZero [])
+CL_PropWhen_bindZ_go	(pwtbl [] (ifAllZero [(str anonymous "u")]))	[(str anonymous "u")]	(ifAllZero [(str anonymous "u")])
+CL_PropWhen_bindZ_go	(pwtbl [] (ifAllZero [(str anonymous "u")]))	[(str anonymous "u") (str anonymous "v")]	(ifAllZero [(str anonymous "u") (str anonymous "u")])
+CL_PropWhen_bindZ_go	(pwtbl [] (ifAllZero [(str anonymous "u")]))	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(ifAllZero [(str anonymous "u") (str anonymous "u") (str anonymous "u")])
+CL_PropWhen_bindZ_go	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	[]	(ifAllZero [])
+CL_PropWhen_bindZ_go	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	[(str anonymous "u")]	never
+CL_PropWhen_bindZ_go	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	[(str anonymous "u") (str anonymous "v")]	never
+CL_PropWhen_bindZ_go	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	never
+CL_PropWhen_bindZ_go	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	[]	(ifAllZero [])
+CL_PropWhen_bindZ_go	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	[(str anonymous "u")]	(ifAllZero [(str anonymous "v")])
+CL_PropWhen_bindZ_go	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	[(str anonymous "u") (str anonymous "v")]	(ifAllZero [(str anonymous "v") (str anonymous "w") (str anonymous "u")])
+CL_PropWhen_bindZ_go	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	never

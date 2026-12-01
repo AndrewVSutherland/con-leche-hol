@@ -1,0 +1,2 @@
+CL_Bool_toString	T	"true"
+CL_Bool_toString	F	"false"

@@ -1,0 +1,26 @@
+(NestInfo_memberLevel @N0@)	(succ (param "u"))
+(NestInfo_memberLevel @N1@)	(param "w")
+(NestInfo_memberLevel @N2@)	zero
+(NestInfo_memberLevel @N3@)	zero
+(NestInfo_memberLevel @N4@)	(succ zero)
+(NestInfo_memberLevel @N5@)	zero
+(NestInfo_memberLevel @N6@)	(succ zero)
+(NestInfo_memberLevel @N7@)	zero
+(NestInfo_memberLevel @N8@)	(succ zero)
+(NestInfo_memberLevel @N9@)	(succ zero)
+(NestInfo_memberLevel @N10@)	(succ (param "u"))
+(NestInfo_memberLevel @N11@)	zero
+(NestInfo_memberLevel @N12@)	(succ (param "u"))
+(NestInfo_memberLevel @N13@)	(succ zero)
+(NestInfo_memberLevel @N14@)	zero
+(NestInfo_memberLevel @N15@)	(succ (param "u"))
+(NestInfo_memberLevel @N16@)	(succ (param "u"))
+(NestInfo_memberLevel @N17@)	zero
+(NestInfo_memberLevel @N18@)	(succ zero)
+(NestInfo_memberLevel @N19@)	(succ (param "u"))
+(NestInfo_memberLevel @N20@)	(succ (param "u"))
+(NestInfo_memberLevel @N21@)	(succ zero)
+(NestInfo_memberLevel @N22@)	(succ zero)
+(NestInfo_memberLevel @N23@)	(succ zero)
+(NestInfo_memberLevel @N24@)	(succ zero)
+(NestInfo_memberLevel @N25@)	(succ zero)

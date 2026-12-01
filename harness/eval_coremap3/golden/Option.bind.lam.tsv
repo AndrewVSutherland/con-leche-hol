@@ -1,0 +1,240 @@
+Option.bind.lam	none	(tbl [(pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 none)] (some 1))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 3 (some 0)) (pair 5 (some 4)) (pair 7 (some 3))] (some 1))	none
+Option.bind.lam	none	(tbl [(pair 1 none) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 2)) (pair 7 (some 1))] none)	none
+Option.bind.lam	none	(tbl [(pair 0 none) (pair 2 (some 1)) (pair 3 (some 4)) (pair 7 (some 3))] (some 1))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 4)) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 5))] (some 2))	none
+Option.bind.lam	none	(tbl [(pair 0 none) (pair 1 (some 5)) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	none	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 (some 3)) (pair 3 (some 3)) (pair 5 (some 0))] (some 3))	none
+Option.bind.lam	none	(tbl [(pair 3 none) (pair 5 (some 2))] (some 5))	none
+Option.bind.lam	none	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 3))] (some 3))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 3)) (pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 (some 2))] (some 1))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 (some 2)) (pair 5 (some 0)) (pair 7 (some 2))] none)	none
+Option.bind.lam	none	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 2)) (pair 3 none) (pair 5 (some 5)) (pair 7 none)] (some 0))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 1)) (pair 1 none) (pair 2 none) (pair 5 (some 1)) (pair 7 (some 1))] (some 0))	none
+Option.bind.lam	none	(tbl [(pair 1 (some 3)) (pair 2 (some 3)) (pair 3 (some 4)) (pair 7 (some 4))] (some 1))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 2 (some 0)) (pair 3 (some 1))] none)	none
+Option.bind.lam	none	(tbl [(pair 0 (some 0)) (pair 2 (some 0)) (pair 3 (some 1)) (pair 5 (some 3)) (pair 7 (some 0))] none)	none
+Option.bind.lam	none	(tbl [(pair 1 (some 4)) (pair 2 (some 2)) (pair 3 (some 3)) (pair 7 (some 1))] (some 5))	none
+Option.bind.lam	none	(tbl [(pair 0 none) (pair 1 (some 2)) (pair 2 (some 1)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	none	(tbl [(pair 1 (some 3)) (pair 2 (some 4)) (pair 5 (some 2)) (pair 7 none)] (some 3))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 none) (pair 3 (some 3)) (pair 7 (some 1))] (some 0))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 1)) (pair 1 (some 2)) (pair 2 (some 5)) (pair 3 none) (pair 5 (some 4)) (pair 7 (some 1))] (some 1))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 1)) (pair 2 (some 3)) (pair 3 (some 2)) (pair 5 (some 0))] (some 3))	none
+Option.bind.lam	none	(tbl [(pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 none)] (some 3))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 (some 4))] (some 0))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 none) (pair 3 (some 5)) (pair 5 (some 3))] (some 0))	none
+Option.bind.lam	none	(tbl [(pair 2 (some 0)) (pair 3 none) (pair 5 (some 2))] (some 2))	none
+Option.bind.lam	none	(tbl [(pair 1 none) (pair 2 none) (pair 3 (some 5))] (some 2))	none
+Option.bind.lam	none	(tbl [(pair 0 (some 3)) (pair 1 none) (pair 2 (some 0)) (pair 3 (some 0)) (pair 7 none)] (some 4))	none
+Option.bind.lam	none	(tbl [(pair 3 (some 1))] (some 1))	none
+Option.bind.lam	none	(tbl [(pair 0 none) (pair 1 (some 4)) (pair 2 (some 4)) (pair 3 (some 3)) (pair 5 none) (pair 7 none)] (some 1))	none
+Option.bind.lam	(some 0)	(tbl [(pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 none)] (some 1))	(some 1)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 3 (some 0)) (pair 5 (some 4)) (pair 7 (some 3))] (some 1))	(some 0)
+Option.bind.lam	(some 0)	(tbl [(pair 1 none) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 2)) (pair 7 (some 1))] none)	none
+Option.bind.lam	(some 0)	(tbl [(pair 0 none) (pair 2 (some 1)) (pair 3 (some 4)) (pair 7 (some 3))] (some 1))	none
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 4)) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 5))] (some 2))	(some 4)
+Option.bind.lam	(some 0)	(tbl [(pair 0 none) (pair 1 (some 5)) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 (some 3)) (pair 3 (some 3)) (pair 5 (some 0))] (some 3))	(some 0)
+Option.bind.lam	(some 0)	(tbl [(pair 3 none) (pair 5 (some 2))] (some 5))	(some 5)
+Option.bind.lam	(some 0)	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 3))] (some 3))	none
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 3)) (pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 (some 2))] (some 1))	(some 3)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 (some 2)) (pair 5 (some 0)) (pair 7 (some 2))] none)	(some 4)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 2)) (pair 3 none) (pair 5 (some 5)) (pair 7 none)] (some 0))	(some 4)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 1)) (pair 1 none) (pair 2 none) (pair 5 (some 1)) (pair 7 (some 1))] (some 0))	(some 1)
+Option.bind.lam	(some 0)	(tbl [(pair 1 (some 3)) (pair 2 (some 3)) (pair 3 (some 4)) (pair 7 (some 4))] (some 1))	(some 1)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 2 (some 0)) (pair 3 (some 1))] none)	(some 0)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 0)) (pair 2 (some 0)) (pair 3 (some 1)) (pair 5 (some 3)) (pair 7 (some 0))] none)	(some 0)
+Option.bind.lam	(some 0)	(tbl [(pair 1 (some 4)) (pair 2 (some 2)) (pair 3 (some 3)) (pair 7 (some 1))] (some 5))	(some 5)
+Option.bind.lam	(some 0)	(tbl [(pair 0 none) (pair 1 (some 2)) (pair 2 (some 1)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	(some 0)	(tbl [(pair 1 (some 3)) (pair 2 (some 4)) (pair 5 (some 2)) (pair 7 none)] (some 3))	(some 3)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 none) (pair 3 (some 3)) (pair 7 (some 1))] (some 0))	(some 0)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 1)) (pair 1 (some 2)) (pair 2 (some 5)) (pair 3 none) (pair 5 (some 4)) (pair 7 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 1)) (pair 2 (some 3)) (pair 3 (some 2)) (pair 5 (some 0))] (some 3))	(some 1)
+Option.bind.lam	(some 0)	(tbl [(pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 none)] (some 3))	(some 3)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 (some 4))] (some 0))	(some 4)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 none) (pair 3 (some 5)) (pair 5 (some 3))] (some 0))	(some 4)
+Option.bind.lam	(some 0)	(tbl [(pair 2 (some 0)) (pair 3 none) (pair 5 (some 2))] (some 2))	(some 2)
+Option.bind.lam	(some 0)	(tbl [(pair 1 none) (pair 2 none) (pair 3 (some 5))] (some 2))	(some 2)
+Option.bind.lam	(some 0)	(tbl [(pair 0 (some 3)) (pair 1 none) (pair 2 (some 0)) (pair 3 (some 0)) (pair 7 none)] (some 4))	(some 3)
+Option.bind.lam	(some 0)	(tbl [(pair 3 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 0)	(tbl [(pair 0 none) (pair 1 (some 4)) (pair 2 (some 4)) (pair 3 (some 3)) (pair 5 none) (pair 7 none)] (some 1))	none
+Option.bind.lam	(some 1)	(tbl [(pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 none)] (some 1))	none
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 3 (some 0)) (pair 5 (some 4)) (pair 7 (some 3))] (some 1))	(some 3)
+Option.bind.lam	(some 1)	(tbl [(pair 1 none) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 2)) (pair 7 (some 1))] none)	none
+Option.bind.lam	(some 1)	(tbl [(pair 0 none) (pair 2 (some 1)) (pair 3 (some 4)) (pair 7 (some 3))] (some 1))	(some 1)
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 4)) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 5))] (some 2))	(some 3)
+Option.bind.lam	(some 1)	(tbl [(pair 0 none) (pair 1 (some 5)) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	(some 5)
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 (some 3)) (pair 3 (some 3)) (pair 5 (some 0))] (some 3))	none
+Option.bind.lam	(some 1)	(tbl [(pair 3 none) (pair 5 (some 2))] (some 5))	(some 5)
+Option.bind.lam	(some 1)	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 3))] (some 3))	(some 3)
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 3)) (pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 (some 2))] (some 1))	(some 1)
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 (some 2)) (pair 5 (some 0)) (pair 7 (some 2))] none)	none
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 2)) (pair 3 none) (pair 5 (some 5)) (pair 7 none)] (some 0))	none
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 1)) (pair 1 none) (pair 2 none) (pair 5 (some 1)) (pair 7 (some 1))] (some 0))	none
+Option.bind.lam	(some 1)	(tbl [(pair 1 (some 3)) (pair 2 (some 3)) (pair 3 (some 4)) (pair 7 (some 4))] (some 1))	(some 3)
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 2 (some 0)) (pair 3 (some 1))] none)	(some 3)
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 0)) (pair 2 (some 0)) (pair 3 (some 1)) (pair 5 (some 3)) (pair 7 (some 0))] none)	none
+Option.bind.lam	(some 1)	(tbl [(pair 1 (some 4)) (pair 2 (some 2)) (pair 3 (some 3)) (pair 7 (some 1))] (some 5))	(some 4)
+Option.bind.lam	(some 1)	(tbl [(pair 0 none) (pair 1 (some 2)) (pair 2 (some 1)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	(some 2)
+Option.bind.lam	(some 1)	(tbl [(pair 1 (some 3)) (pair 2 (some 4)) (pair 5 (some 2)) (pair 7 none)] (some 3))	(some 3)
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 none) (pair 3 (some 3)) (pair 7 (some 1))] (some 0))	none
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 1)) (pair 1 (some 2)) (pair 2 (some 5)) (pair 3 none) (pair 5 (some 4)) (pair 7 (some 1))] (some 1))	(some 2)
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 1)) (pair 2 (some 3)) (pair 3 (some 2)) (pair 5 (some 0))] (some 3))	(some 3)
+Option.bind.lam	(some 1)	(tbl [(pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 none)] (some 3))	(some 1)
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 (some 4))] (some 0))	none
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 none) (pair 3 (some 5)) (pair 5 (some 3))] (some 0))	none
+Option.bind.lam	(some 1)	(tbl [(pair 2 (some 0)) (pair 3 none) (pair 5 (some 2))] (some 2))	(some 2)
+Option.bind.lam	(some 1)	(tbl [(pair 1 none) (pair 2 none) (pair 3 (some 5))] (some 2))	none
+Option.bind.lam	(some 1)	(tbl [(pair 0 (some 3)) (pair 1 none) (pair 2 (some 0)) (pair 3 (some 0)) (pair 7 none)] (some 4))	none
+Option.bind.lam	(some 1)	(tbl [(pair 3 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 1)	(tbl [(pair 0 none) (pair 1 (some 4)) (pair 2 (some 4)) (pair 3 (some 3)) (pair 5 none) (pair 7 none)] (some 1))	(some 4)
+Option.bind.lam	(some 2)	(tbl [(pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 none)] (some 1))	(some 5)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 3 (some 0)) (pair 5 (some 4)) (pair 7 (some 3))] (some 1))	(some 1)
+Option.bind.lam	(some 2)	(tbl [(pair 1 none) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 2)) (pair 7 (some 1))] none)	(some 0)
+Option.bind.lam	(some 2)	(tbl [(pair 0 none) (pair 2 (some 1)) (pair 3 (some 4)) (pair 7 (some 3))] (some 1))	(some 1)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 4)) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 5))] (some 2))	(some 2)
+Option.bind.lam	(some 2)	(tbl [(pair 0 none) (pair 1 (some 5)) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	(some 0)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 (some 3)) (pair 3 (some 3)) (pair 5 (some 0))] (some 3))	(some 3)
+Option.bind.lam	(some 2)	(tbl [(pair 3 none) (pair 5 (some 2))] (some 5))	(some 5)
+Option.bind.lam	(some 2)	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 3))] (some 3))	(some 3)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 3)) (pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 (some 2))] (some 1))	none
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 (some 2)) (pair 5 (some 0)) (pair 7 (some 2))] none)	(some 5)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 2)) (pair 3 none) (pair 5 (some 5)) (pair 7 none)] (some 0))	(some 2)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 1)) (pair 1 none) (pair 2 none) (pair 5 (some 1)) (pair 7 (some 1))] (some 0))	none
+Option.bind.lam	(some 2)	(tbl [(pair 1 (some 3)) (pair 2 (some 3)) (pair 3 (some 4)) (pair 7 (some 4))] (some 1))	(some 3)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 2 (some 0)) (pair 3 (some 1))] none)	(some 0)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 0)) (pair 2 (some 0)) (pair 3 (some 1)) (pair 5 (some 3)) (pair 7 (some 0))] none)	(some 0)
+Option.bind.lam	(some 2)	(tbl [(pair 1 (some 4)) (pair 2 (some 2)) (pair 3 (some 3)) (pair 7 (some 1))] (some 5))	(some 2)
+Option.bind.lam	(some 2)	(tbl [(pair 0 none) (pair 1 (some 2)) (pair 2 (some 1)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	(some 1)
+Option.bind.lam	(some 2)	(tbl [(pair 1 (some 3)) (pair 2 (some 4)) (pair 5 (some 2)) (pair 7 none)] (some 3))	(some 4)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 none) (pair 3 (some 3)) (pair 7 (some 1))] (some 0))	none
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 1)) (pair 1 (some 2)) (pair 2 (some 5)) (pair 3 none) (pair 5 (some 4)) (pair 7 (some 1))] (some 1))	(some 5)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 1)) (pair 2 (some 3)) (pair 3 (some 2)) (pair 5 (some 0))] (some 3))	(some 3)
+Option.bind.lam	(some 2)	(tbl [(pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 none)] (some 3))	none
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 (some 4))] (some 0))	(some 5)
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 none) (pair 3 (some 5)) (pair 5 (some 3))] (some 0))	none
+Option.bind.lam	(some 2)	(tbl [(pair 2 (some 0)) (pair 3 none) (pair 5 (some 2))] (some 2))	(some 0)
+Option.bind.lam	(some 2)	(tbl [(pair 1 none) (pair 2 none) (pair 3 (some 5))] (some 2))	none
+Option.bind.lam	(some 2)	(tbl [(pair 0 (some 3)) (pair 1 none) (pair 2 (some 0)) (pair 3 (some 0)) (pair 7 none)] (some 4))	(some 0)
+Option.bind.lam	(some 2)	(tbl [(pair 3 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 2)	(tbl [(pair 0 none) (pair 1 (some 4)) (pair 2 (some 4)) (pair 3 (some 3)) (pair 5 none) (pair 7 none)] (some 1))	(some 4)
+Option.bind.lam	(some 3)	(tbl [(pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 none)] (some 1))	none
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 3 (some 0)) (pair 5 (some 4)) (pair 7 (some 3))] (some 1))	(some 0)
+Option.bind.lam	(some 3)	(tbl [(pair 1 none) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 2)) (pair 7 (some 1))] none)	none
+Option.bind.lam	(some 3)	(tbl [(pair 0 none) (pair 2 (some 1)) (pair 3 (some 4)) (pair 7 (some 3))] (some 1))	(some 4)
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 4)) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 5))] (some 2))	(some 2)
+Option.bind.lam	(some 3)	(tbl [(pair 0 none) (pair 1 (some 5)) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 (some 3)) (pair 3 (some 3)) (pair 5 (some 0))] (some 3))	(some 3)
+Option.bind.lam	(some 3)	(tbl [(pair 3 none) (pair 5 (some 2))] (some 5))	none
+Option.bind.lam	(some 3)	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 3))] (some 3))	(some 3)
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 3)) (pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 (some 2))] (some 1))	none
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 (some 2)) (pair 5 (some 0)) (pair 7 (some 2))] none)	(some 2)
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 2)) (pair 3 none) (pair 5 (some 5)) (pair 7 none)] (some 0))	none
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 1)) (pair 1 none) (pair 2 none) (pair 5 (some 1)) (pair 7 (some 1))] (some 0))	(some 0)
+Option.bind.lam	(some 3)	(tbl [(pair 1 (some 3)) (pair 2 (some 3)) (pair 3 (some 4)) (pair 7 (some 4))] (some 1))	(some 4)
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 2 (some 0)) (pair 3 (some 1))] none)	(some 1)
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 0)) (pair 2 (some 0)) (pair 3 (some 1)) (pair 5 (some 3)) (pair 7 (some 0))] none)	(some 1)
+Option.bind.lam	(some 3)	(tbl [(pair 1 (some 4)) (pair 2 (some 2)) (pair 3 (some 3)) (pair 7 (some 1))] (some 5))	(some 3)
+Option.bind.lam	(some 3)	(tbl [(pair 0 none) (pair 1 (some 2)) (pair 2 (some 1)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	(some 3)	(tbl [(pair 1 (some 3)) (pair 2 (some 4)) (pair 5 (some 2)) (pair 7 none)] (some 3))	(some 3)
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 none) (pair 3 (some 3)) (pair 7 (some 1))] (some 0))	(some 3)
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 1)) (pair 1 (some 2)) (pair 2 (some 5)) (pair 3 none) (pair 5 (some 4)) (pair 7 (some 1))] (some 1))	none
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 1)) (pair 2 (some 3)) (pair 3 (some 2)) (pair 5 (some 0))] (some 3))	(some 2)
+Option.bind.lam	(some 3)	(tbl [(pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 none)] (some 3))	none
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 (some 4))] (some 0))	none
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 none) (pair 3 (some 5)) (pair 5 (some 3))] (some 0))	(some 5)
+Option.bind.lam	(some 3)	(tbl [(pair 2 (some 0)) (pair 3 none) (pair 5 (some 2))] (some 2))	none
+Option.bind.lam	(some 3)	(tbl [(pair 1 none) (pair 2 none) (pair 3 (some 5))] (some 2))	(some 5)
+Option.bind.lam	(some 3)	(tbl [(pair 0 (some 3)) (pair 1 none) (pair 2 (some 0)) (pair 3 (some 0)) (pair 7 none)] (some 4))	(some 0)
+Option.bind.lam	(some 3)	(tbl [(pair 3 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 3)	(tbl [(pair 0 none) (pair 1 (some 4)) (pair 2 (some 4)) (pair 3 (some 3)) (pair 5 none) (pair 7 none)] (some 1))	(some 3)
+Option.bind.lam	(some 5)	(tbl [(pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 none)] (some 1))	(some 1)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 3 (some 0)) (pair 5 (some 4)) (pair 7 (some 3))] (some 1))	(some 4)
+Option.bind.lam	(some 5)	(tbl [(pair 1 none) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 2)) (pair 7 (some 1))] none)	(some 2)
+Option.bind.lam	(some 5)	(tbl [(pair 0 none) (pair 2 (some 1)) (pair 3 (some 4)) (pair 7 (some 3))] (some 1))	(some 1)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 4)) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 5))] (some 2))	(some 4)
+Option.bind.lam	(some 5)	(tbl [(pair 0 none) (pair 1 (some 5)) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	(some 4)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 (some 3)) (pair 3 (some 3)) (pair 5 (some 0))] (some 3))	(some 0)
+Option.bind.lam	(some 5)	(tbl [(pair 3 none) (pair 5 (some 2))] (some 5))	(some 2)
+Option.bind.lam	(some 5)	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 3))] (some 3))	(some 4)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 3)) (pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 (some 2))] (some 1))	(some 1)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 (some 2)) (pair 5 (some 0)) (pair 7 (some 2))] none)	(some 0)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 2)) (pair 3 none) (pair 5 (some 5)) (pair 7 none)] (some 0))	(some 5)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 1)) (pair 1 none) (pair 2 none) (pair 5 (some 1)) (pair 7 (some 1))] (some 0))	(some 1)
+Option.bind.lam	(some 5)	(tbl [(pair 1 (some 3)) (pair 2 (some 3)) (pair 3 (some 4)) (pair 7 (some 4))] (some 1))	(some 1)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 2 (some 0)) (pair 3 (some 1))] none)	none
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 0)) (pair 2 (some 0)) (pair 3 (some 1)) (pair 5 (some 3)) (pair 7 (some 0))] none)	(some 3)
+Option.bind.lam	(some 5)	(tbl [(pair 1 (some 4)) (pair 2 (some 2)) (pair 3 (some 3)) (pair 7 (some 1))] (some 5))	(some 5)
+Option.bind.lam	(some 5)	(tbl [(pair 0 none) (pair 1 (some 2)) (pair 2 (some 1)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	(some 4)
+Option.bind.lam	(some 5)	(tbl [(pair 1 (some 3)) (pair 2 (some 4)) (pair 5 (some 2)) (pair 7 none)] (some 3))	(some 2)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 none) (pair 3 (some 3)) (pair 7 (some 1))] (some 0))	(some 0)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 1)) (pair 1 (some 2)) (pair 2 (some 5)) (pair 3 none) (pair 5 (some 4)) (pair 7 (some 1))] (some 1))	(some 4)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 1)) (pair 2 (some 3)) (pair 3 (some 2)) (pair 5 (some 0))] (some 3))	(some 0)
+Option.bind.lam	(some 5)	(tbl [(pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 none)] (some 3))	(some 3)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 (some 4))] (some 0))	(some 0)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 none) (pair 3 (some 5)) (pair 5 (some 3))] (some 0))	(some 3)
+Option.bind.lam	(some 5)	(tbl [(pair 2 (some 0)) (pair 3 none) (pair 5 (some 2))] (some 2))	(some 2)
+Option.bind.lam	(some 5)	(tbl [(pair 1 none) (pair 2 none) (pair 3 (some 5))] (some 2))	(some 2)
+Option.bind.lam	(some 5)	(tbl [(pair 0 (some 3)) (pair 1 none) (pair 2 (some 0)) (pair 3 (some 0)) (pair 7 none)] (some 4))	(some 4)
+Option.bind.lam	(some 5)	(tbl [(pair 3 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 5)	(tbl [(pair 0 none) (pair 1 (some 4)) (pair 2 (some 4)) (pair 3 (some 3)) (pair 5 none) (pair 7 none)] (some 1))	none
+Option.bind.lam	(some 7)	(tbl [(pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 none)] (some 1))	none
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 3 (some 0)) (pair 5 (some 4)) (pair 7 (some 3))] (some 1))	(some 3)
+Option.bind.lam	(some 7)	(tbl [(pair 1 none) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 2)) (pair 7 (some 1))] none)	(some 1)
+Option.bind.lam	(some 7)	(tbl [(pair 0 none) (pair 2 (some 1)) (pair 3 (some 4)) (pair 7 (some 3))] (some 1))	(some 3)
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 4)) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 5))] (some 2))	(some 5)
+Option.bind.lam	(some 7)	(tbl [(pair 0 none) (pair 1 (some 5)) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 (some 3)) (pair 3 (some 3)) (pair 5 (some 0))] (some 3))	(some 3)
+Option.bind.lam	(some 7)	(tbl [(pair 3 none) (pair 5 (some 2))] (some 5))	(some 5)
+Option.bind.lam	(some 7)	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 3))] (some 3))	(some 3)
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 3)) (pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 (some 2))] (some 1))	(some 2)
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 (some 2)) (pair 5 (some 0)) (pair 7 (some 2))] none)	(some 2)
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 2)) (pair 3 none) (pair 5 (some 5)) (pair 7 none)] (some 0))	none
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 1)) (pair 1 none) (pair 2 none) (pair 5 (some 1)) (pair 7 (some 1))] (some 0))	(some 1)
+Option.bind.lam	(some 7)	(tbl [(pair 1 (some 3)) (pair 2 (some 3)) (pair 3 (some 4)) (pair 7 (some 4))] (some 1))	(some 4)
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 2 (some 0)) (pair 3 (some 1))] none)	none
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 0)) (pair 2 (some 0)) (pair 3 (some 1)) (pair 5 (some 3)) (pair 7 (some 0))] none)	(some 0)
+Option.bind.lam	(some 7)	(tbl [(pair 1 (some 4)) (pair 2 (some 2)) (pair 3 (some 3)) (pair 7 (some 1))] (some 5))	(some 1)
+Option.bind.lam	(some 7)	(tbl [(pair 0 none) (pair 1 (some 2)) (pair 2 (some 1)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	(some 7)	(tbl [(pair 1 (some 3)) (pair 2 (some 4)) (pair 5 (some 2)) (pair 7 none)] (some 3))	none
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 none) (pair 3 (some 3)) (pair 7 (some 1))] (some 0))	(some 1)
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 1)) (pair 1 (some 2)) (pair 2 (some 5)) (pair 3 none) (pair 5 (some 4)) (pair 7 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 1)) (pair 2 (some 3)) (pair 3 (some 2)) (pair 5 (some 0))] (some 3))	(some 3)
+Option.bind.lam	(some 7)	(tbl [(pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 none)] (some 3))	none
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 (some 4))] (some 0))	(some 4)
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 none) (pair 3 (some 5)) (pair 5 (some 3))] (some 0))	(some 0)
+Option.bind.lam	(some 7)	(tbl [(pair 2 (some 0)) (pair 3 none) (pair 5 (some 2))] (some 2))	(some 2)
+Option.bind.lam	(some 7)	(tbl [(pair 1 none) (pair 2 none) (pair 3 (some 5))] (some 2))	(some 2)
+Option.bind.lam	(some 7)	(tbl [(pair 0 (some 3)) (pair 1 none) (pair 2 (some 0)) (pair 3 (some 0)) (pair 7 none)] (some 4))	none
+Option.bind.lam	(some 7)	(tbl [(pair 3 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 7)	(tbl [(pair 0 none) (pair 1 (some 4)) (pair 2 (some 4)) (pair 3 (some 3)) (pair 5 none) (pair 7 none)] (some 1))	none
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 none)] (some 1))	(some 1)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 3 (some 0)) (pair 5 (some 4)) (pair 7 (some 3))] (some 1))	(some 1)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 1 none) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 2)) (pair 7 (some 1))] none)	none
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 none) (pair 2 (some 1)) (pair 3 (some 4)) (pair 7 (some 3))] (some 1))	(some 1)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 4)) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 5))] (some 2))	(some 2)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 none) (pair 1 (some 5)) (pair 2 (some 0)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 (some 3)) (pair 3 (some 3)) (pair 5 (some 0))] (some 3))	(some 3)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 3 none) (pair 5 (some 2))] (some 5))	(some 5)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 5 (some 4)) (pair 7 (some 3))] (some 3))	(some 3)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 3)) (pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 (some 2))] (some 1))	(some 1)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 (some 2)) (pair 5 (some 0)) (pair 7 (some 2))] none)	none
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 2)) (pair 3 none) (pair 5 (some 5)) (pair 7 none)] (some 0))	(some 0)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 1)) (pair 1 none) (pair 2 none) (pair 5 (some 1)) (pair 7 (some 1))] (some 0))	(some 0)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 1 (some 3)) (pair 2 (some 3)) (pair 3 (some 4)) (pair 7 (some 4))] (some 1))	(some 1)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 0)) (pair 1 (some 3)) (pair 2 (some 0)) (pair 3 (some 1))] none)	none
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 0)) (pair 2 (some 0)) (pair 3 (some 1)) (pair 5 (some 3)) (pair 7 (some 0))] none)	none
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 1 (some 4)) (pair 2 (some 2)) (pair 3 (some 3)) (pair 7 (some 1))] (some 5))	(some 5)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 none) (pair 1 (some 2)) (pair 2 (some 1)) (pair 3 none) (pair 5 (some 4)) (pair 7 none)] none)	none
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 1 (some 3)) (pair 2 (some 4)) (pair 5 (some 2)) (pair 7 none)] (some 3))	(some 3)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 0)) (pair 1 none) (pair 2 none) (pair 3 (some 3)) (pair 7 (some 1))] (some 0))	(some 0)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 1)) (pair 1 (some 2)) (pair 2 (some 5)) (pair 3 none) (pair 5 (some 4)) (pair 7 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 1)) (pair 2 (some 3)) (pair 3 (some 2)) (pair 5 (some 0))] (some 3))	(some 3)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 1 (some 1)) (pair 2 none) (pair 3 none) (pair 7 none)] (some 3))	(some 3)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 5)) (pair 3 none) (pair 7 (some 4))] (some 0))	(some 0)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 none) (pair 3 (some 5)) (pair 5 (some 3))] (some 0))	(some 0)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 2 (some 0)) (pair 3 none) (pair 5 (some 2))] (some 2))	(some 2)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 1 none) (pair 2 none) (pair 3 (some 5))] (some 2))	(some 2)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 (some 3)) (pair 1 none) (pair 2 (some 0)) (pair 3 (some 0)) (pair 7 none)] (some 4))	(some 4)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 3 (some 1))] (some 1))	(some 1)
+Option.bind.lam	(some 18446744073709551616)	(tbl [(pair 0 none) (pair 1 (some 4)) (pair 2 (some 4)) (pair 3 (some 3)) (pair 5 none) (pair 7 none)] (some 1))	(some 1)

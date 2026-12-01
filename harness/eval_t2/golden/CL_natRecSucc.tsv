@@ -1,0 +1,1 @@
+CL_natRecSucc	(forallE @E262 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1)))))

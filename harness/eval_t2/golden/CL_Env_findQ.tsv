@@ -1,0 +1,420 @@
+CL_Env_findQ	@V0	anonymous	none
+CL_Env_findQ	@V0	(str anonymous "Nat")	(some (indInfo (rec (str anonymous "Nat") [] @E239) (rec F [(str anonymous "Nat")] 0 0 [(str (str anonymous "Nat") "zero") (str (str anonymous "Nat") "succ")] T)))
+CL_Env_findQ	@V0	(num (str anonymous "x") 3)	none
+CL_Env_findQ	@V0	(str (str anonymous "Eq") "refl")	(some (ctorInfo (rec (str (str anonymous "Eq") "refl") [(str anonymous "u_1")] @E244) 2 0 (str anonymous "Eq")))
+CL_Env_findQ	@V0	(str anonymous "List")	none
+CL_Env_findQ	@V0	(str (str (str anonymous "List") "brecOn") "go")	none
+CL_Env_findQ	@V0	(str anonymous "instLENat")	none
+CL_Env_findQ	@V0	(str (str anonymous "PropPair") "second")	(some (thmInfo (rec (str (str anonymous "PropPair") "second") [] @E228)))
+CL_Env_findQ	@V0	(str anonymous "rfl")	none
+CL_Env_findQ	@V0	(str (str anonymous "Even") "four")	none
+CL_Env_findQ	@V0	(str anonymous "Even")	none
+CL_Env_findQ	@V0	(str (str anonymous "PChain") "rec")	none
+CL_Env_findQ	@V0	(str anonymous "instMulNat")	none
+CL_Env_findQ	@V0	(str (str (str anonymous "Nat") "mul") "match_1")	none
+CL_Env_findQ	@V0	(str (str anonymous "OfNat") "ofNat")	none
+CL_Env_findQ	@V0	(str anonymous "pc_unit")	none
+CL_Env_findQ	@V0	(str anonymous "etaProof")	none
+CL_Env_findQ	@V0	(str anonymous "P")	none
+CL_Env_findQ	@V0	(str (str anonymous "PUnit") "rec")	none
+CL_Env_findQ	@V0	(str (str anonymous "List'") "append_cons")	none
+CL_Env_findQ	@V0	(str (str anonymous "And") "right")	none
+CL_Env_findQ	@V0	(str (str anonymous "Lam'") "elim_halt")	none
+CL_Env_findQ	@V0	(str (str anonymous "Lam'") "loop")	none
+CL_Env_findQ	@V0	(str (str anonymous "TL") "node")	none
+CL_Env_findQ	@V0	(str (str anonymous "Dec") "decide_true")	none
+CL_Env_findQ	@V0	(str (str anonymous "MyEq") "mp")	none
+CL_Env_findQ	@V0	(str (str anonymous "MyEq") "trans")	none
+CL_Env_findQ	@V1	(str anonymous "w")	none
+CL_Env_findQ	@V1	(str (str anonymous "A") "b")	none
+CL_Env_findQ	@V1	(str anonymous "")	none
+CL_Env_findQ	@V1	(str anonymous "PUnit")	none
+CL_Env_findQ	@V1	(str anonymous "PProd")	none
+CL_Env_findQ	@V1	(str (str anonymous "LE") "le")	none
+CL_Env_findQ	@V1	(str anonymous "getSecond")	none
+CL_Env_findQ	@V1	(str (str anonymous "And") "dfq_use")	(some (thmInfo (rec (str (str anonymous "And") "dfq_use") [] (app (app (app (const (str anonymous "Eq") [(succ zero)]) @E262) (const (str (str anonymous "And") "dfq_elim") [])) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))))))
+CL_Env_findQ	@V1	(str anonymous "instOfNatNat")	(some (defnInfo (rec (str anonymous "instOfNatNat") [] (forallE @E262 (app (app (const (str anonymous "OfNat") [zero]) @E262) @E95))) @E242 (regular 1)))
+CL_Env_findQ	@V1	(str (str anonymous "Even") "zero")	none
+CL_Env_findQ	@V1	(str (str anonymous "PChain") "p_mk")	none
+CL_Env_findQ	@V1	(str anonymous "t4")	none
+CL_Env_findQ	@V1	(str (str (str anonymous "Nat") "add") "match_1")	none
+CL_Env_findQ	@V1	(str anonymous "ax")	none
+CL_Env_findQ	@V1	(str anonymous "V")	none
+CL_Env_findQ	@V1	(str anonymous "W")	none
+CL_Env_findQ	@V1	(str (str anonymous "P") "mk")	none
+CL_Env_findQ	@V1	(str anonymous "t0")	none
+CL_Env_findQ	@V1	(str (str anonymous "List'") "append_nil")	none
+CL_Env_findQ	@V1	(str (str anonymous "And") "left")	none
+CL_Env_findQ	@V1	(str (str anonymous "Bool") "false")	(some (ctorInfo (rec (str (str anonymous "Bool") "false") [] @E251) 0 0 (str anonymous "Bool")))
+CL_Env_findQ	@V1	(str (str anonymous "Lam'") "elim")	none
+CL_Env_findQ	@V1	(str (str anonymous "TL") "rec")	none
+CL_Env_findQ	@V1	(str (str anonymous "Dec") "decide_false")	none
+CL_Env_findQ	@V1	(str (str anonymous "Dec") "isTrue")	none
+CL_Env_findQ	@V1	(str (str anonymous "MyEq") "cast")	none
+CL_Env_findQ	@V2	(str anonymous "v")	none
+CL_Env_findQ	@V2	(str (str anonymous "Nat") "rec")	(some (recInfo (rec (str (str anonymous "Nat") "rec") [(str anonymous "u")] @E270) 3 3 F [(rec (str (str anonymous "Nat") "zero") 0 plain @E247) (rec (str (str anonymous "Nat") "succ") 1 plain @E249)]))
+CL_Env_findQ	@V2	(str (num (str anonymous "A") 7) "m")	none
+CL_Env_findQ	@V2	(str (str anonymous "And") "intro")	(some (ctorInfo (rec (str (str anonymous "And") "intro") [] @E341) 2 2 (str anonymous "And")))
+CL_Env_findQ	@V2	(str (str anonymous "List") "below")	none
+CL_Env_findQ	@V2	(str (str anonymous "Mod") "mk")	none
+CL_Env_findQ	@V2	(str anonymous "getBoth")	none
+CL_Env_findQ	@V2	(str (str anonymous "PropPair") "intro")	none
+CL_Env_findQ	@V2	(str (str anonymous "And") "dfq")	none
+CL_Env_findQ	@V2	(str (str anonymous "Even") "plus2")	(some (ctorInfo (rec (str (str anonymous "Even") "plus2") [] (forallE @E262 (forallE (app (const (str anonymous "Even") []) @E95) (app (const (str anonymous "Even") []) (app (const (str (str anonymous "Nat") "succ") []) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))))) 0 2 (str anonymous "Even")))
+CL_Env_findQ	@V2	(str (str anonymous "PChain") "use")	none
+CL_Env_findQ	@V2	(str anonymous "PChain")	none
+CL_Env_findQ	@V2	(str (str anonymous "Nat") "add")	none
+CL_Env_findQ	@V2	(str (str anonymous "S") "y")	none
+CL_Env_findQ	@V2	(str (str anonymous "V") "v")	none
+CL_Env_findQ	@V2	(str (str anonymous "W") "mk")	none
+CL_Env_findQ	@V2	(str (str anonymous "P") "rec")	none
+CL_Env_findQ	@V2	(str anonymous "t1")	none
+CL_Env_findQ	@V2	(str (str anonymous "List'") "map")	none
+CL_Env_findQ	@V2	(str (str anonymous "List'") "length_cons")	none
+CL_Env_findQ	@V2	(str (str anonymous "Bool") "true")	(some (ctorInfo (rec (str (str anonymous "Bool") "true") [] @E251) 0 0 (str anonymous "Bool")))
+CL_Env_findQ	@V2	(str (str anonymous "Lam'") "elim_read")	none
+CL_Env_findQ	@V2	(str (str anonymous "TL") "rec_2")	none
+CL_Env_findQ	@V2	(str (str anonymous "RL") "rec")	none
+CL_Env_findQ	@V2	(str (str anonymous "Dec") "rec")	none
+CL_Env_findQ	@V2	(str (str anonymous "MyEq") "iota")	none
+CL_Env_findQ	@V3	(str anonymous "u")	none
+CL_Env_findQ	@V3	(str (str anonymous "Nat") "succ")	(some (ctorInfo (rec (str (str anonymous "Nat") "succ") [] @E370) 0 1 (str anonymous "Nat")))
+CL_Env_findQ	@V3	(num anonymous 0)	none
+CL_Env_findQ	@V3	(str anonymous "And")	(some (indInfo (rec (str anonymous "And") [] @E227) (rec T [(str anonymous "And")] 2 0 [(str (str anonymous "And") "intro")] F)))
+CL_Env_findQ	@V3	(str (str anonymous "List") "nil")	none
+CL_Env_findQ	@V3	(str anonymous "Mod")	none
+CL_Env_findQ	@V3	(str anonymous "Char")	none
+CL_Env_findQ	@V3	(str (str anonymous "PropPair") "rec")	none
+CL_Env_findQ	@V3	(str (str anonymous "And") "dfq_elim")	none
+CL_Env_findQ	@V3	(str (str anonymous "Even") "rec")	none
+CL_Env_findQ	@V3	(str (str anonymous "VecB") "headOfTwo_eq")	none
+CL_Env_findQ	@V3	(str (str anonymous "PChain") "mk")	(some (ctorInfo (rec (str (str anonymous "PChain") "mk") [] (forallE @E238 (forallE @E95 (forallE (app (const (str anonymous "PChain") []) (bvar 1)) (app (const (str anonymous "PChain") []) @E205))))) 1 2 (str anonymous "PChain")))
+CL_Env_findQ	@V3	(str (str anonymous "Nat") "mul")	none
+CL_Env_findQ	@V3	(str anonymous "t")	none
+CL_Env_findQ	@V3	(str (str anonymous "V") "rec")	none
+CL_Env_findQ	@V3	(str (str anonymous "W") "w")	none
+CL_Env_findQ	@V3	(str (str anonymous "P") "x")	none
+CL_Env_findQ	@V3	(str anonymous "tProp")	none
+CL_Env_findQ	@V3	(str (str anonymous "List'") "map_cons")	none
+CL_Env_findQ	@V3	(str (str anonymous "List'") "append")	none
+CL_Env_findQ	@V3	(str (str anonymous "Bool") "rec")	(some (recInfo (rec (str (str anonymous "Bool") "rec") [(str anonymous "u")] @E258) 3 3 F [(rec (str (str anonymous "Bool") "false") 0 plain (lam (forallE @E251 @E275) (lam (app @E95 (const (str (str anonymous "Bool") "false") [])) (lam (app (bvar 1) (const (str (str anonymous "Bool") "true") [])) (bvar 1))))) (rec (str (str anonymous "Bool") "true") 0 plain @E256)]))
+CL_Env_findQ	@V3	(str (str anonymous "Lam'") "elim_write")	none
+CL_Env_findQ	@V3	(str (str anonymous "TL") "rec_1")	none
+CL_Env_findQ	@V3	(str anonymous "TL")	none
+CL_Env_findQ	@V3	(str (str anonymous "Dec") "casesOn")	none
+CL_Env_findQ	@V3	(str (str anonymous "MyEq") "k_use")	none
+CL_Env_findQ	@V4	anonymous	none
+CL_Env_findQ	@V4	(str anonymous "Nat")	(some (indInfo (rec (str anonymous "Nat") [] @E239) (rec F [(str anonymous "Nat")] 0 0 [(str (str anonymous "Nat") "zero") (str (str anonymous "Nat") "succ")] T)))
+CL_Env_findQ	@V4	(num (str anonymous "x") 3)	none
+CL_Env_findQ	@V4	(str (str anonymous "Eq") "refl")	(some (ctorInfo (rec (str (str anonymous "Eq") "refl") [(str anonymous "u_1")] @E244) 2 0 (str anonymous "Eq")))
+CL_Env_findQ	@V4	(str anonymous "List")	none
+CL_Env_findQ	@V4	(str (str (str anonymous "List") "brecOn") "go")	none
+CL_Env_findQ	@V4	(str anonymous "instLENat")	none
+CL_Env_findQ	@V4	(str (str anonymous "PropPair") "second")	none
+CL_Env_findQ	@V4	(str anonymous "rfl")	none
+CL_Env_findQ	@V4	(str (str anonymous "Even") "four")	none
+CL_Env_findQ	@V4	(str anonymous "Even")	none
+CL_Env_findQ	@V4	(str (str anonymous "PChain") "rec")	none
+CL_Env_findQ	@V4	(str anonymous "instMulNat")	(some (defnInfo (rec (str anonymous "instMulNat") [] (app (const (str anonymous "Mul") [zero]) @E262)) (app (app (const (str (str anonymous "Mul") "mk") [zero]) @E262) (const (str (str anonymous "Nat") "mul") [])) (regular 3)))
+CL_Env_findQ	@V4	(str (str (str anonymous "Nat") "mul") "match_1")	(some (defnInfo (rec (str (str (str anonymous "Nat") "mul") "match_1") [(str anonymous "u_1")] (forallE (forallE @E262 (forallE @E262 (sort (param (str anonymous "u_1"))))) (forallE @E262 (forallE @E262 (forallE (forallE @E262 (app (app @E188 @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215)))) (forallE (forallE @E262 (forallE @E262 (app (app (bvar 5) (bvar 1)) (app (const (str (str anonymous "Nat") "succ") []) @E95)))) (app (app @E203 @E188) @E205))))))) (lam (forallE @E262 (forallE @E262 (sort (param (str anonymous "u_1"))))) (lam @E262 (lam @E262 (lam (forallE @E262 (app (app @E188 @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215)))) (lam (forallE @E262 (forallE @E262 (app (app (bvar 5) (bvar 1)) (app (const (str (str anonymous "Nat") "succ") []) @E95)))) (app (app (app (app (const (str (str anonymous "Nat") "casesOn") [(param (str anonymous "u_1"))]) (lam @E262 (app (app (bvar 5) @E203) @E95))) @E205) (app (bvar 1) @E188)) (lam @E262 (app (app (bvar 1) @E203) @E95)))))))) abbrev))
+CL_Env_findQ	@V4	(str (str anonymous "OfNat") "ofNat")	(some (defnInfo (rec (str (str anonymous "OfNat") "ofNat") [(str anonymous "u")] @E288) (lam (sort (succ (param (str anonymous "u")))) (lam @E262 (lam (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) (bvar 1)) @E95) (proj (str anonymous "OfNat") 0 @E95)))) abbrev))
+CL_Env_findQ	@V4	(str anonymous "pc_unit")	none
+CL_Env_findQ	@V4	(str anonymous "etaProof")	none
+CL_Env_findQ	@V4	(str anonymous "P")	none
+CL_Env_findQ	@V4	(str (str anonymous "PUnit") "rec")	(some (recInfo (rec (str (str anonymous "PUnit") "rec") [(str anonymous "u_1") (str anonymous "u")] @E326) 2 2 F [(rec (str (str anonymous "PUnit") "unit") 0 plain @E320)]))
+CL_Env_findQ	@V4	(str (str anonymous "List'") "append_cons")	none
+CL_Env_findQ	@V4	(str (str anonymous "And") "right")	none
+CL_Env_findQ	@V4	(str (str anonymous "Lam'") "elim_halt")	none
+CL_Env_findQ	@V4	(str (str anonymous "Lam'") "loop")	none
+CL_Env_findQ	@V4	(str (str anonymous "TL") "node")	none
+CL_Env_findQ	@V4	(str (str anonymous "Dec") "decide_true")	none
+CL_Env_findQ	@V4	(str (str anonymous "MyEq") "mp")	none
+CL_Env_findQ	@V4	(str (str anonymous "MyEq") "trans")	none
+CL_Env_findQ	@V5	(str anonymous "w")	none
+CL_Env_findQ	@V5	(str (str anonymous "A") "b")	none
+CL_Env_findQ	@V5	(str anonymous "")	none
+CL_Env_findQ	@V5	(str anonymous "PUnit")	none
+CL_Env_findQ	@V5	(str anonymous "PProd")	none
+CL_Env_findQ	@V5	(str (str anonymous "LE") "le")	none
+CL_Env_findQ	@V5	(str anonymous "getSecond")	none
+CL_Env_findQ	@V5	(str (str anonymous "And") "dfq_use")	none
+CL_Env_findQ	@V5	(str anonymous "instOfNatNat")	(some (defnInfo (rec (str anonymous "instOfNatNat") [] (forallE @E262 (app (app (const (str anonymous "OfNat") [zero]) @E262) @E95))) @E242 (regular 1)))
+CL_Env_findQ	@V5	(str (str anonymous "Even") "zero")	none
+CL_Env_findQ	@V5	(str (str anonymous "PChain") "p_mk")	none
+CL_Env_findQ	@V5	(str anonymous "t4")	none
+CL_Env_findQ	@V5	(str (str (str anonymous "Nat") "add") "match_1")	none
+CL_Env_findQ	@V5	(str anonymous "ax")	(some (axiomInfo (rec (str anonymous "ax") [] (const (str anonymous "S") []))))
+CL_Env_findQ	@V5	(str anonymous "V")	none
+CL_Env_findQ	@V5	(str anonymous "W")	none
+CL_Env_findQ	@V5	(str (str anonymous "P") "mk")	none
+CL_Env_findQ	@V5	(str anonymous "t0")	none
+CL_Env_findQ	@V5	(str (str anonymous "List'") "append_nil")	none
+CL_Env_findQ	@V5	(str (str anonymous "And") "left")	none
+CL_Env_findQ	@V5	(str (str anonymous "Bool") "false")	(some (ctorInfo (rec (str (str anonymous "Bool") "false") [] @E251) 0 0 (str anonymous "Bool")))
+CL_Env_findQ	@V5	(str (str anonymous "Lam'") "elim")	none
+CL_Env_findQ	@V5	(str (str anonymous "TL") "rec")	none
+CL_Env_findQ	@V5	(str (str anonymous "Dec") "decide_false")	none
+CL_Env_findQ	@V5	(str (str anonymous "Dec") "isTrue")	none
+CL_Env_findQ	@V5	(str (str anonymous "MyEq") "cast")	none
+CL_Env_findQ	@V6	(str anonymous "v")	none
+CL_Env_findQ	@V6	(str (str anonymous "Nat") "rec")	(some (recInfo (rec (str (str anonymous "Nat") "rec") [(str anonymous "u")] @E270) 3 3 F [(rec (str (str anonymous "Nat") "zero") 0 plain @E247) (rec (str (str anonymous "Nat") "succ") 1 plain @E249)]))
+CL_Env_findQ	@V6	(str (num (str anonymous "A") 7) "m")	none
+CL_Env_findQ	@V6	(str (str anonymous "And") "intro")	(some (ctorInfo (rec (str (str anonymous "And") "intro") [] @E341) 2 2 (str anonymous "And")))
+CL_Env_findQ	@V6	(str (str anonymous "List") "below")	none
+CL_Env_findQ	@V6	(str (str anonymous "Mod") "mk")	none
+CL_Env_findQ	@V6	(str anonymous "getBoth")	none
+CL_Env_findQ	@V6	(str (str anonymous "PropPair") "intro")	none
+CL_Env_findQ	@V6	(str (str anonymous "And") "dfq")	none
+CL_Env_findQ	@V6	(str (str anonymous "Even") "plus2")	none
+CL_Env_findQ	@V6	(str (str anonymous "PChain") "use")	none
+CL_Env_findQ	@V6	(str anonymous "PChain")	none
+CL_Env_findQ	@V6	(str (str anonymous "Nat") "add")	none
+CL_Env_findQ	@V6	(str (str anonymous "S") "y")	none
+CL_Env_findQ	@V6	(str (str anonymous "V") "v")	(some (ctorInfo (rec (str (str anonymous "V") "v") [] @E293) 0 0 (str anonymous "V")))
+CL_Env_findQ	@V6	(str (str anonymous "W") "mk")	none
+CL_Env_findQ	@V6	(str (str anonymous "P") "rec")	none
+CL_Env_findQ	@V6	(str anonymous "t1")	none
+CL_Env_findQ	@V6	(str (str anonymous "List'") "map")	none
+CL_Env_findQ	@V6	(str (str anonymous "List'") "length_cons")	none
+CL_Env_findQ	@V6	(str (str anonymous "Bool") "true")	(some (ctorInfo (rec (str (str anonymous "Bool") "true") [] @E251) 0 0 (str anonymous "Bool")))
+CL_Env_findQ	@V6	(str (str anonymous "Lam'") "elim_read")	none
+CL_Env_findQ	@V6	(str (str anonymous "TL") "rec_2")	none
+CL_Env_findQ	@V6	(str (str anonymous "RL") "rec")	none
+CL_Env_findQ	@V6	(str (str anonymous "Dec") "rec")	none
+CL_Env_findQ	@V6	(str (str anonymous "MyEq") "iota")	none
+CL_Env_findQ	@V7	(str anonymous "u")	none
+CL_Env_findQ	@V7	(str (str anonymous "Nat") "succ")	(some (ctorInfo (rec (str (str anonymous "Nat") "succ") [] @E370) 0 1 (str anonymous "Nat")))
+CL_Env_findQ	@V7	(num anonymous 0)	none
+CL_Env_findQ	@V7	(str anonymous "And")	(some (indInfo (rec (str anonymous "And") [] @E227) (rec T [(str anonymous "And")] 2 0 [(str (str anonymous "And") "intro")] F)))
+CL_Env_findQ	@V7	(str (str anonymous "List") "nil")	none
+CL_Env_findQ	@V7	(str anonymous "Mod")	none
+CL_Env_findQ	@V7	(str anonymous "Char")	none
+CL_Env_findQ	@V7	(str (str anonymous "PropPair") "rec")	none
+CL_Env_findQ	@V7	(str (str anonymous "And") "dfq_elim")	none
+CL_Env_findQ	@V7	(str (str anonymous "Even") "rec")	none
+CL_Env_findQ	@V7	(str (str anonymous "VecB") "headOfTwo_eq")	none
+CL_Env_findQ	@V7	(str (str anonymous "PChain") "mk")	none
+CL_Env_findQ	@V7	(str (str anonymous "Nat") "mul")	none
+CL_Env_findQ	@V7	(str anonymous "t")	none
+CL_Env_findQ	@V7	(str (str anonymous "V") "rec")	none
+CL_Env_findQ	@V7	(str (str anonymous "W") "w")	(some (defnInfo (rec (str (str anonymous "W") "w") [] (forallE (const (str anonymous "W") []) @E251)) (lam (const (str anonymous "W") []) (proj (str anonymous "W") 0 @E95)) abbrev))
+CL_Env_findQ	@V7	(str (str anonymous "P") "x")	none
+CL_Env_findQ	@V7	(str anonymous "tProp")	none
+CL_Env_findQ	@V7	(str (str anonymous "List'") "map_cons")	none
+CL_Env_findQ	@V7	(str (str anonymous "List'") "append")	none
+CL_Env_findQ	@V7	(str (str anonymous "Bool") "rec")	(some (recInfo (rec (str (str anonymous "Bool") "rec") [(str anonymous "u")] @E258) 3 3 F [(rec (str (str anonymous "Bool") "false") 0 plain (lam (forallE @E251 @E275) (lam (app @E95 (const (str (str anonymous "Bool") "false") [])) (lam (app (bvar 1) (const (str (str anonymous "Bool") "true") [])) (bvar 1))))) (rec (str (str anonymous "Bool") "true") 0 plain @E256)]))
+CL_Env_findQ	@V7	(str (str anonymous "Lam'") "elim_write")	none
+CL_Env_findQ	@V7	(str (str anonymous "TL") "rec_1")	none
+CL_Env_findQ	@V7	(str anonymous "TL")	none
+CL_Env_findQ	@V7	(str (str anonymous "Dec") "casesOn")	none
+CL_Env_findQ	@V7	(str (str anonymous "MyEq") "k_use")	none
+CL_Env_findQ	@V8	anonymous	none
+CL_Env_findQ	@V8	(str anonymous "Nat")	(some (indInfo (rec (str anonymous "Nat") [] @E239) (rec F [(str anonymous "Nat")] 0 0 [(str (str anonymous "Nat") "zero") (str (str anonymous "Nat") "succ")] T)))
+CL_Env_findQ	@V8	(num (str anonymous "x") 3)	none
+CL_Env_findQ	@V8	(str (str anonymous "Eq") "refl")	(some (ctorInfo (rec (str (str anonymous "Eq") "refl") [(str anonymous "u_1")] @E244) 2 0 (str anonymous "Eq")))
+CL_Env_findQ	@V8	(str anonymous "List")	none
+CL_Env_findQ	@V8	(str (str (str anonymous "List") "brecOn") "go")	none
+CL_Env_findQ	@V8	(str anonymous "instLENat")	none
+CL_Env_findQ	@V8	(str (str anonymous "PropPair") "second")	none
+CL_Env_findQ	@V8	(str anonymous "rfl")	(some (defnInfo (rec (str anonymous "rfl") [(str anonymous "u")] @E245) @E266 (regular 1)))
+CL_Env_findQ	@V8	(str (str anonymous "Even") "four")	none
+CL_Env_findQ	@V8	(str anonymous "Even")	none
+CL_Env_findQ	@V8	(str (str anonymous "PChain") "rec")	none
+CL_Env_findQ	@V8	(str anonymous "instMulNat")	none
+CL_Env_findQ	@V8	(str (str (str anonymous "Nat") "mul") "match_1")	none
+CL_Env_findQ	@V8	(str (str anonymous "OfNat") "ofNat")	none
+CL_Env_findQ	@V8	(str anonymous "pc_unit")	none
+CL_Env_findQ	@V8	(str anonymous "etaProof")	(some (thmInfo (rec (str anonymous "etaProof") [] @E315)))
+CL_Env_findQ	@V8	(str anonymous "P")	(some (indInfo (rec (str anonymous "P") [] @E310) (rec T [(str anonymous "P")] 1 0 [(str (str anonymous "P") "mk")] F)))
+CL_Env_findQ	@V8	(str (str anonymous "PUnit") "rec")	none
+CL_Env_findQ	@V8	(str (str anonymous "List'") "append_cons")	none
+CL_Env_findQ	@V8	(str (str anonymous "And") "right")	none
+CL_Env_findQ	@V8	(str (str anonymous "Lam'") "elim_halt")	none
+CL_Env_findQ	@V8	(str (str anonymous "Lam'") "loop")	none
+CL_Env_findQ	@V8	(str (str anonymous "TL") "node")	none
+CL_Env_findQ	@V8	(str (str anonymous "Dec") "decide_true")	none
+CL_Env_findQ	@V8	(str (str anonymous "MyEq") "mp")	none
+CL_Env_findQ	@V8	(str (str anonymous "MyEq") "trans")	none
+CL_Env_findQ	@V9	(str anonymous "w")	none
+CL_Env_findQ	@V9	(str (str anonymous "A") "b")	none
+CL_Env_findQ	@V9	(str anonymous "")	none
+CL_Env_findQ	@V9	(str anonymous "PUnit")	(some (indInfo (rec (str anonymous "PUnit") [(str anonymous "u")] @E275) (rec T [(str anonymous "PUnit")] 0 0 [(str (str anonymous "PUnit") "unit")] F)))
+CL_Env_findQ	@V9	(str anonymous "PProd")	none
+CL_Env_findQ	@V9	(str (str anonymous "LE") "le")	none
+CL_Env_findQ	@V9	(str anonymous "getSecond")	none
+CL_Env_findQ	@V9	(str (str anonymous "And") "dfq_use")	none
+CL_Env_findQ	@V9	(str anonymous "instOfNatNat")	none
+CL_Env_findQ	@V9	(str (str anonymous "Even") "zero")	none
+CL_Env_findQ	@V9	(str (str anonymous "PChain") "p_mk")	none
+CL_Env_findQ	@V9	(str anonymous "t4")	none
+CL_Env_findQ	@V9	(str (str (str anonymous "Nat") "add") "match_1")	none
+CL_Env_findQ	@V9	(str anonymous "ax")	none
+CL_Env_findQ	@V9	(str anonymous "V")	none
+CL_Env_findQ	@V9	(str anonymous "W")	none
+CL_Env_findQ	@V9	(str (str anonymous "P") "mk")	none
+CL_Env_findQ	@V9	(str anonymous "t0")	(some (thmInfo (rec (str anonymous "t0") [] @E322)))
+CL_Env_findQ	@V9	(str (str anonymous "List'") "append_nil")	none
+CL_Env_findQ	@V9	(str (str anonymous "And") "left")	none
+CL_Env_findQ	@V9	(str (str anonymous "Bool") "false")	(some (ctorInfo (rec (str (str anonymous "Bool") "false") [] @E251) 0 0 (str anonymous "Bool")))
+CL_Env_findQ	@V9	(str (str anonymous "Lam'") "elim")	none
+CL_Env_findQ	@V9	(str (str anonymous "TL") "rec")	none
+CL_Env_findQ	@V9	(str (str anonymous "Dec") "decide_false")	none
+CL_Env_findQ	@V9	(str (str anonymous "Dec") "isTrue")	none
+CL_Env_findQ	@V9	(str (str anonymous "MyEq") "cast")	none
+CL_Env_findQ	@V10	(str anonymous "v")	none
+CL_Env_findQ	@V10	(str (str anonymous "Nat") "rec")	(some (recInfo (rec (str (str anonymous "Nat") "rec") [(str anonymous "u")] @E270) 3 3 F [(rec (str (str anonymous "Nat") "zero") 0 plain @E247) (rec (str (str anonymous "Nat") "succ") 1 plain @E249)]))
+CL_Env_findQ	@V10	(str (num (str anonymous "A") 7) "m")	none
+CL_Env_findQ	@V10	(str (str anonymous "And") "intro")	(some (ctorInfo (rec (str (str anonymous "And") "intro") [] @E341) 2 2 (str anonymous "And")))
+CL_Env_findQ	@V10	(str (str anonymous "List") "below")	none
+CL_Env_findQ	@V10	(str (str anonymous "Mod") "mk")	none
+CL_Env_findQ	@V10	(str anonymous "getBoth")	none
+CL_Env_findQ	@V10	(str (str anonymous "PropPair") "intro")	none
+CL_Env_findQ	@V10	(str (str anonymous "And") "dfq")	none
+CL_Env_findQ	@V10	(str (str anonymous "Even") "plus2")	none
+CL_Env_findQ	@V10	(str (str anonymous "PChain") "use")	none
+CL_Env_findQ	@V10	(str anonymous "PChain")	none
+CL_Env_findQ	@V10	(str (str anonymous "Nat") "add")	none
+CL_Env_findQ	@V10	(str (str anonymous "S") "y")	none
+CL_Env_findQ	@V10	(str (str anonymous "V") "v")	none
+CL_Env_findQ	@V10	(str (str anonymous "W") "mk")	none
+CL_Env_findQ	@V10	(str (str anonymous "P") "rec")	none
+CL_Env_findQ	@V10	(str anonymous "t1")	none
+CL_Env_findQ	@V10	(str (str anonymous "List'") "map")	(some (defnInfo (rec (str (str anonymous "List'") "map") [(str anonymous "u") (str anonymous "v")] (forallE (sort (succ (param (str anonymous "u")))) (forallE (sort (succ (param (str anonymous "v")))) (forallE (forallE (bvar 1) (bvar 1)) (forallE (app (const (str anonymous "List'") [(param (str anonymous "u"))]) @E205) (app (const (str anonymous "List'") [(param (str anonymous "v"))]) @E205)))))) (lam (sort (succ (param (str anonymous "u")))) (lam (sort (succ (param (str anonymous "v")))) (lam (forallE (bvar 1) (bvar 1)) (lam (app (const (str anonymous "List'") [(param (str anonymous "u"))]) @E205) (app (app (app (app (app (const (str (str anonymous "List'") "rec") [(succ (param (str anonymous "v"))) (param (str anonymous "u"))]) @E188) (lam (app (const (str anonymous "List'") [(param (str anonymous "u"))]) @E188) (app (const (str anonymous "List'") [(param (str anonymous "v"))]) @E188))) (app (const (str (str anonymous "List'") "nil") [(param (str anonymous "v"))]) @E205)) (lam @E188 (lam (app (const (str anonymous "List'") [(param (str anonymous "u"))]) @E203) (lam (app (const (str anonymous "List'") [(param (str anonymous "v"))]) @E203) (app (app (app (const (str (str anonymous "List'") "cons") [(param (str anonymous "v"))]) (bvar 5)) (app @E203 @E205)) @E95))))) @E95))))) (regular 1)))
+CL_Env_findQ	@V10	(str (str anonymous "List'") "length_cons")	(some (thmInfo (rec (str (str anonymous "List'") "length_cons") [(str anonymous "u")] (forallE (sort (succ (param (str anonymous "u")))) (forallE @E95 (forallE (app (const (str anonymous "List'") [(param (str anonymous "u"))]) (bvar 1)) (app (app (app (const (str anonymous "Eq") [(succ zero)]) @E327) (app (app (const (str (str anonymous "List'") "length") [(param (str anonymous "u"))]) @E205) (app (app (app (const (str (str anonymous "List'") "cons") [(param (str anonymous "u"))]) @E205) (bvar 1)) @E95))) (app (const (str (str anonymous "Nat'") "succ") []) (app (app (const (str (str anonymous "List'") "length") [(param (str anonymous "u"))]) @E205) @E95)))))))))
+CL_Env_findQ	@V10	(str (str anonymous "Bool") "true")	(some (ctorInfo (rec (str (str anonymous "Bool") "true") [] @E251) 0 0 (str anonymous "Bool")))
+CL_Env_findQ	@V10	(str (str anonymous "Lam'") "elim_read")	none
+CL_Env_findQ	@V10	(str (str anonymous "TL") "rec_2")	none
+CL_Env_findQ	@V10	(str (str anonymous "RL") "rec")	none
+CL_Env_findQ	@V10	(str (str anonymous "Dec") "rec")	none
+CL_Env_findQ	@V10	(str (str anonymous "MyEq") "iota")	none
+CL_Env_findQ	@V11	(str anonymous "u")	none
+CL_Env_findQ	@V11	(str (str anonymous "Nat") "succ")	(some (ctorInfo (rec (str (str anonymous "Nat") "succ") [] @E370) 0 1 (str anonymous "Nat")))
+CL_Env_findQ	@V11	(num anonymous 0)	none
+CL_Env_findQ	@V11	(str anonymous "And")	(some (indInfo (rec (str anonymous "And") [] @E227) (rec T [(str anonymous "And")] 2 0 [(str (str anonymous "And") "intro")] F)))
+CL_Env_findQ	@V11	(str (str anonymous "List") "nil")	none
+CL_Env_findQ	@V11	(str anonymous "Mod")	none
+CL_Env_findQ	@V11	(str anonymous "Char")	none
+CL_Env_findQ	@V11	(str (str anonymous "PropPair") "rec")	none
+CL_Env_findQ	@V11	(str (str anonymous "And") "dfq_elim")	none
+CL_Env_findQ	@V11	(str (str anonymous "Even") "rec")	none
+CL_Env_findQ	@V11	(str (str anonymous "VecB") "headOfTwo_eq")	none
+CL_Env_findQ	@V11	(str (str anonymous "PChain") "mk")	none
+CL_Env_findQ	@V11	(str (str anonymous "Nat") "mul")	none
+CL_Env_findQ	@V11	(str anonymous "t")	none
+CL_Env_findQ	@V11	(str (str anonymous "V") "rec")	none
+CL_Env_findQ	@V11	(str (str anonymous "W") "w")	none
+CL_Env_findQ	@V11	(str (str anonymous "P") "x")	none
+CL_Env_findQ	@V11	(str anonymous "tProp")	none
+CL_Env_findQ	@V11	(str (str anonymous "List'") "map_cons")	none
+CL_Env_findQ	@V11	(str (str anonymous "List'") "append")	none
+CL_Env_findQ	@V11	(str (str anonymous "Bool") "rec")	(some (recInfo (rec (str (str anonymous "Bool") "rec") [(str anonymous "u")] @E258) 3 3 F [(rec (str (str anonymous "Bool") "false") 0 plain (lam (forallE @E251 @E275) (lam (app @E95 (const (str (str anonymous "Bool") "false") [])) (lam (app (bvar 1) (const (str (str anonymous "Bool") "true") [])) (bvar 1))))) (rec (str (str anonymous "Bool") "true") 0 plain @E256)]))
+CL_Env_findQ	@V11	(str (str anonymous "Lam'") "elim_write")	none
+CL_Env_findQ	@V11	(str (str anonymous "TL") "rec_1")	none
+CL_Env_findQ	@V11	(str anonymous "TL")	none
+CL_Env_findQ	@V11	(str (str anonymous "Dec") "casesOn")	none
+CL_Env_findQ	@V11	(str (str anonymous "MyEq") "k_use")	none
+CL_Env_findQ	@V12	anonymous	none
+CL_Env_findQ	@V12	(str anonymous "Nat")	(some (indInfo (rec (str anonymous "Nat") [] @E239) (rec F [(str anonymous "Nat")] 0 0 [(str (str anonymous "Nat") "zero") (str (str anonymous "Nat") "succ")] T)))
+CL_Env_findQ	@V12	(num (str anonymous "x") 3)	none
+CL_Env_findQ	@V12	(str (str anonymous "Eq") "refl")	(some (ctorInfo (rec (str (str anonymous "Eq") "refl") [(str anonymous "u_1")] @E244) 2 0 (str anonymous "Eq")))
+CL_Env_findQ	@V12	(str anonymous "List")	none
+CL_Env_findQ	@V12	(str (str (str anonymous "List") "brecOn") "go")	none
+CL_Env_findQ	@V12	(str anonymous "instLENat")	(some (defnInfo (rec (str anonymous "instLENat") [] (app (const (str anonymous "LE") [zero]) @E262)) (app (app (const (str (str anonymous "LE") "mk") [zero]) @E262) (const (str (str anonymous "Nat") "le") [])) (regular 1)))
+CL_Env_findQ	@V12	(str (str anonymous "PropPair") "second")	none
+CL_Env_findQ	@V12	(str anonymous "rfl")	(some (defnInfo (rec (str anonymous "rfl") [(str anonymous "u")] @E245) @E266 (regular 1)))
+CL_Env_findQ	@V12	(str (str anonymous "Even") "four")	none
+CL_Env_findQ	@V12	(str anonymous "Even")	none
+CL_Env_findQ	@V12	(str (str anonymous "PChain") "rec")	none
+CL_Env_findQ	@V12	(str anonymous "instMulNat")	none
+CL_Env_findQ	@V12	(str (str (str anonymous "Nat") "mul") "match_1")	none
+CL_Env_findQ	@V12	(str (str anonymous "OfNat") "ofNat")	(some (defnInfo (rec (str (str anonymous "OfNat") "ofNat") [(str anonymous "u")] @E288) (lam (sort (succ (param (str anonymous "u")))) (lam @E262 (lam (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) (bvar 1)) @E95) (proj (str anonymous "OfNat") 0 @E95)))) abbrev))
+CL_Env_findQ	@V12	(str anonymous "pc_unit")	none
+CL_Env_findQ	@V12	(str anonymous "etaProof")	none
+CL_Env_findQ	@V12	(str anonymous "P")	none
+CL_Env_findQ	@V12	(str (str anonymous "PUnit") "rec")	(some (recInfo (rec (str (str anonymous "PUnit") "rec") [(str anonymous "u_1") (str anonymous "u")] @E326) 2 2 F [(rec (str (str anonymous "PUnit") "unit") 0 plain @E320)]))
+CL_Env_findQ	@V12	(str (str anonymous "List'") "append_cons")	none
+CL_Env_findQ	@V12	(str (str anonymous "And") "right")	none
+CL_Env_findQ	@V12	(str (str anonymous "Lam'") "elim_halt")	(some (thmInfo (rec (str (str anonymous "Lam'") "elim_halt") [] (forallE (forallE (const (str anonymous "Lam'") []) @E239) (forallE (app @E95 (const (str (str anonymous "Lam'") "halt") [])) (forallE (forallE @E251 (forallE (const (str anonymous "Lam'") []) (forallE (app @E188 @E95) (app @E203 (app (app @E124 @E205) (bvar 1)))))) (forallE (forallE (forallE @E251 (const (str anonymous "Lam'") [])) (forallE (forallE @E251 (app @E203 (app (bvar 1) @E95))) (app @E203 (app (const (str (str anonymous "Lam'") "read") []) (bvar 1))))) (forallE (forallE @E251 @E125) (forallE (forallE (forallE @E262 (const (str anonymous "Lam'") [])) (forallE (const (str anonymous "Lam'") []) (forallE (forallE @E262 (app (bvar 7) (app @E205 @E95))) (forallE @E119 (app (bvar 8) (app (app (const (str (str anonymous "Lam'") "loop") []) @E188) @E205)))))) (app (app (app (const (str anonymous "Eq") [(succ zero)]) (app (bvar 5) (const (str (str anonymous "Lam'") "halt") []))) (app (app (app (app (app (app (app (const (str (str anonymous "Lam'") "elim") []) (bvar 5)) @E203) @E188) @E205) (bvar 1)) @E95) (const (str (str anonymous "Lam'") "halt") []))) @E203))))))))))
+CL_Env_findQ	@V12	(str (str anonymous "Lam'") "loop")	(some (ctorInfo (rec (str (str anonymous "Lam'") "loop") [] (forallE (forallE @E262 (const (str anonymous "Lam'") [])) (forallE (const (str anonymous "Lam'") []) (const (str anonymous "Lam'") [])))) 0 2 (str anonymous "Lam'")))
+CL_Env_findQ	@V12	(str (str anonymous "TL") "node")	none
+CL_Env_findQ	@V12	(str (str anonymous "Dec") "decide_true")	none
+CL_Env_findQ	@V12	(str (str anonymous "MyEq") "mp")	none
+CL_Env_findQ	@V12	(str (str anonymous "MyEq") "trans")	none
+CL_Env_findQ	@V13	(str anonymous "w")	none
+CL_Env_findQ	@V13	(str (str anonymous "A") "b")	none
+CL_Env_findQ	@V13	(str anonymous "")	none
+CL_Env_findQ	@V13	(str anonymous "PUnit")	none
+CL_Env_findQ	@V13	(str anonymous "PProd")	none
+CL_Env_findQ	@V13	(str (str anonymous "LE") "le")	none
+CL_Env_findQ	@V13	(str anonymous "getSecond")	none
+CL_Env_findQ	@V13	(str (str anonymous "And") "dfq_use")	none
+CL_Env_findQ	@V13	(str anonymous "instOfNatNat")	none
+CL_Env_findQ	@V13	(str (str anonymous "Even") "zero")	none
+CL_Env_findQ	@V13	(str (str anonymous "PChain") "p_mk")	none
+CL_Env_findQ	@V13	(str anonymous "t4")	none
+CL_Env_findQ	@V13	(str (str (str anonymous "Nat") "add") "match_1")	none
+CL_Env_findQ	@V13	(str anonymous "ax")	none
+CL_Env_findQ	@V13	(str anonymous "V")	none
+CL_Env_findQ	@V13	(str anonymous "W")	none
+CL_Env_findQ	@V13	(str (str anonymous "P") "mk")	none
+CL_Env_findQ	@V13	(str anonymous "t0")	none
+CL_Env_findQ	@V13	(str (str anonymous "List'") "append_nil")	none
+CL_Env_findQ	@V13	(str (str anonymous "And") "left")	none
+CL_Env_findQ	@V13	(str (str anonymous "Bool") "false")	(some (ctorInfo (rec (str (str anonymous "Bool") "false") [] @E251) 0 0 (str anonymous "Bool")))
+CL_Env_findQ	@V13	(str (str anonymous "Lam'") "elim")	none
+CL_Env_findQ	@V13	(str (str anonymous "TL") "rec")	(some (recInfo (rec (str (str anonymous "TL") "rec") [(str anonymous "u")] @E365) 7 7 F [(rec (str (str anonymous "TL") "node") 1 plain (lam (forallE (const (str anonymous "TL") []) @E275) (lam (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (const (str anonymous "TL") []))) @E275) (lam (forallE (app (const (str anonymous "RL") []) (const (str anonymous "TL") [])) @E275) (lam (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (const (str anonymous "TL") []))) (forallE (app @E205 @E95) (app @E203 (app (const (str (str anonymous "TL") "node") []) (bvar 1))))) (lam (app @E205 (app @E100 (app (const (str anonymous "RL") []) (const (str anonymous "TL") [])))) (lam (forallE (app (const (str anonymous "RL") []) (const (str anonymous "TL") [])) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (const (str anonymous "TL") []))) (forallE (app @E203 (bvar 1)) (forallE (app (bvar 6) (bvar 1)) (app (bvar 7) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) (const (str anonymous "TL") []))) @E188) @E205)))))) (lam (forallE (const (str anonymous "TL") []) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (const (str anonymous "TL") []))) (forallE @E119 (forallE @E119 (app (bvar 7) (app (app (app (const (str (str anonymous "RL") "node") []) (const (str anonymous "TL") [])) @E188) @E205)))))) (lam (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (const (str anonymous "TL") []))) (app (app @E203 @E95) (app (app (app (app (app (app (app (app (const (str (str anonymous "TL") "rec_1") [(param (str anonymous "u"))]) (bvar 7)) (bvar 6)) (bvar 5)) @E203) @E188) @E205) (bvar 1)) @E95)))))))))))]))
+CL_Env_findQ	@V13	(str (str anonymous "Dec") "decide_false")	none
+CL_Env_findQ	@V13	(str (str anonymous "Dec") "isTrue")	none
+CL_Env_findQ	@V13	(str (str anonymous "MyEq") "cast")	none
+CL_Env_findQ	@V14	(str anonymous "v")	none
+CL_Env_findQ	@V14	(str (str anonymous "Nat") "rec")	(some (recInfo (rec (str (str anonymous "Nat") "rec") [(str anonymous "u")] @E270) 3 3 F [(rec (str (str anonymous "Nat") "zero") 0 plain @E247) (rec (str (str anonymous "Nat") "succ") 1 plain @E249)]))
+CL_Env_findQ	@V14	(str (num (str anonymous "A") 7) "m")	none
+CL_Env_findQ	@V14	(str (str anonymous "And") "intro")	(some (ctorInfo (rec (str (str anonymous "And") "intro") [] @E341) 2 2 (str anonymous "And")))
+CL_Env_findQ	@V14	(str (str anonymous "List") "below")	none
+CL_Env_findQ	@V14	(str (str anonymous "Mod") "mk")	none
+CL_Env_findQ	@V14	(str anonymous "getBoth")	none
+CL_Env_findQ	@V14	(str (str anonymous "PropPair") "intro")	none
+CL_Env_findQ	@V14	(str (str anonymous "And") "dfq")	none
+CL_Env_findQ	@V14	(str (str anonymous "Even") "plus2")	none
+CL_Env_findQ	@V14	(str (str anonymous "PChain") "use")	none
+CL_Env_findQ	@V14	(str anonymous "PChain")	none
+CL_Env_findQ	@V14	(str (str anonymous "Nat") "add")	none
+CL_Env_findQ	@V14	(str (str anonymous "S") "y")	none
+CL_Env_findQ	@V14	(str (str anonymous "V") "v")	none
+CL_Env_findQ	@V14	(str (str anonymous "W") "mk")	none
+CL_Env_findQ	@V14	(str (str anonymous "P") "rec")	none
+CL_Env_findQ	@V14	(str anonymous "t1")	none
+CL_Env_findQ	@V14	(str (str anonymous "List'") "map")	none
+CL_Env_findQ	@V14	(str (str anonymous "List'") "length_cons")	none
+CL_Env_findQ	@V14	(str (str anonymous "Bool") "true")	(some (ctorInfo (rec (str (str anonymous "Bool") "true") [] @E251) 0 0 (str anonymous "Bool")))
+CL_Env_findQ	@V14	(str (str anonymous "Lam'") "elim_read")	none
+CL_Env_findQ	@V14	(str (str anonymous "TL") "rec_2")	none
+CL_Env_findQ	@V14	(str (str anonymous "RL") "rec")	none
+CL_Env_findQ	@V14	(str (str anonymous "Dec") "rec")	(some (recInfo (rec (str (str anonymous "Dec") "rec") [(str anonymous "u")] (forallE @E238 (forallE (forallE (app (const (str anonymous "Dec") []) @E95) @E275) (forallE (forallE (app (const (str anonymous "Not") []) (bvar 1)) (app (bvar 1) (app (app (const (str (str anonymous "Dec") "isFalse") []) @E205) @E95))) (forallE (forallE @E205 (app @E205 (app (app (const (str (str anonymous "Dec") "isTrue") []) @E188) @E95))) (forallE (app (const (str anonymous "Dec") []) @E188) (app @E188 @E95))))))) 4 4 F [(rec (str (str anonymous "Dec") "isFalse") 1 plain (lam @E238 (lam (forallE (app (const (str anonymous "Dec") []) @E95) @E275) (lam (forallE (app (const (str anonymous "Not") []) (bvar 1)) (app (bvar 1) (app (app (const (str (str anonymous "Dec") "isFalse") []) @E205) @E95))) (lam (forallE @E205 (app @E205 (app (app (const (str (str anonymous "Dec") "isTrue") []) @E188) @E95))) (lam (app (const (str anonymous "Not") []) @E188) (app @E205 @E95))))))) (rec (str (str anonymous "Dec") "isTrue") 1 plain (lam @E238 (lam (forallE (app (const (str anonymous "Dec") []) @E95) @E275) (lam (forallE (app (const (str anonymous "Not") []) (bvar 1)) (app (bvar 1) (app (app (const (str (str anonymous "Dec") "isFalse") []) @E205) @E95))) (lam (forallE @E205 (app @E205 (app (app (const (str (str anonymous "Dec") "isTrue") []) @E188) @E95))) (lam @E188 (app (bvar 1) @E95)))))))]))
+CL_Env_findQ	@V14	(str (str anonymous "MyEq") "iota")	none
+CL_Env_findQ	@V15	(str anonymous "u")	none
+CL_Env_findQ	@V15	(str (str anonymous "Nat") "succ")	(some (ctorInfo (rec (str (str anonymous "Nat") "succ") [] @E370) 0 1 (str anonymous "Nat")))
+CL_Env_findQ	@V15	(num anonymous 0)	none
+CL_Env_findQ	@V15	(str anonymous "And")	(some (indInfo (rec (str anonymous "And") [] @E227) (rec T [(str anonymous "And")] 2 0 [(str (str anonymous "And") "intro")] F)))
+CL_Env_findQ	@V15	(str (str anonymous "List") "nil")	none
+CL_Env_findQ	@V15	(str anonymous "Mod")	none
+CL_Env_findQ	@V15	(str anonymous "Char")	none
+CL_Env_findQ	@V15	(str (str anonymous "PropPair") "rec")	none
+CL_Env_findQ	@V15	(str (str anonymous "And") "dfq_elim")	none
+CL_Env_findQ	@V15	(str (str anonymous "Even") "rec")	none
+CL_Env_findQ	@V15	(str (str anonymous "VecB") "headOfTwo_eq")	none
+CL_Env_findQ	@V15	(str (str anonymous "PChain") "mk")	none
+CL_Env_findQ	@V15	(str (str anonymous "Nat") "mul")	none
+CL_Env_findQ	@V15	(str anonymous "t")	none
+CL_Env_findQ	@V15	(str (str anonymous "V") "rec")	none
+CL_Env_findQ	@V15	(str (str anonymous "W") "w")	none
+CL_Env_findQ	@V15	(str (str anonymous "P") "x")	none
+CL_Env_findQ	@V15	(str anonymous "tProp")	none
+CL_Env_findQ	@V15	(str (str anonymous "List'") "map_cons")	none
+CL_Env_findQ	@V15	(str (str anonymous "List'") "append")	none
+CL_Env_findQ	@V15	(str (str anonymous "Bool") "rec")	(some (recInfo (rec (str (str anonymous "Bool") "rec") [(str anonymous "u")] @E258) 3 3 F [(rec (str (str anonymous "Bool") "false") 0 plain (lam (forallE @E251 @E275) (lam (app @E95 (const (str (str anonymous "Bool") "false") [])) (lam (app (bvar 1) (const (str (str anonymous "Bool") "true") [])) (bvar 1))))) (rec (str (str anonymous "Bool") "true") 0 plain @E256)]))
+CL_Env_findQ	@V15	(str (str anonymous "Lam'") "elim_write")	none
+CL_Env_findQ	@V15	(str (str anonymous "TL") "rec_1")	none
+CL_Env_findQ	@V15	(str anonymous "TL")	none
+CL_Env_findQ	@V15	(str (str anonymous "Dec") "casesOn")	none
+CL_Env_findQ	@V15	(str (str anonymous "MyEq") "k_use")	(some (thmInfo (rec (str (str anonymous "MyEq") "k_use") [] (forallE @E262 (forallE (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E262) @E95) @E95) (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E262) (app (app (app (app (app (app (const (str (str anonymous "MyEq") "rec") [(succ zero) (succ zero)]) @E262) (bvar 1)) (lam @E262 (lam (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E262) @E205) @E95) @E262))) (const (str (str anonymous "Nat") "zero") [])) (bvar 1)) @E95)) (const (str (str anonymous "Nat") "zero") [])))))))

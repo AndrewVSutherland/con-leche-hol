@@ -1,0 +1,1045 @@
+ConLeche.Name	CLT_Kernel_Name	type CL_Name	T2 (frozen): Datatype
+ConLeche.Level	CLT_Kernel_Expr	type CL_Level	T2 (frozen): Datatype
+ConLeche.Literal	CLT_Kernel_Expr	type CL_Literal	T2 (frozen): Datatype
+ConLeche.Expr	CLT_Kernel_Expr	type CL_Expr	T2 (frozen): Datatype
+ConLeche.Name.decEq	CLT_Kernel_Name	-	T2 (frozen): erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqName	CLT_Kernel_Name	-	T2 (frozen): erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.Level.decEq	CLT_Kernel_Expr	-	T2 (frozen): erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqLevel	CLT_Kernel_Expr	-	T2 (frozen): erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.Literal.decEq	CLT_Kernel_Expr	-	T2 (frozen): erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqLiteral	CLT_Kernel_Expr	-	T2 (frozen): erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.Expr.decEq	CLT_Kernel_Expr	-	T2 (frozen): erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.Expr.instDecidableEq	CLT_Kernel_Expr	-	T2 (frozen): erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.Expr.beq	CLT_Kernel_Expr	CL_Expr_beq	T2 (frozen): Definition
+ConLeche.Expr.instBEq	CLT_Kernel_Expr	-	T2 (frozen): erased: instance `BEq`: its function is written at each use
+ConLeche.bvarOfData	CLT_Kernel_Expr	CL_bvarOfData	T2 (frozen): Definition
+ConLeche.fvarOfData	CLT_Kernel_Expr	CL_fvarOfData	T2 (frozen): Definition
+ConLeche.hash32	CLT_Kernel_Expr	CL_hash32	T2 (frozen): Definition
+ConLeche.hashOfData	CLT_Kernel_Expr	CL_hashOfData	T2 (frozen): Definition
+ConLeche.natBigHash	CLT_Kernel_NatHash	CL_natBigHash	T2 (frozen): uninterpreted constant
+ConLeche.natHashWordBound	CLT_Kernel_Expr	CL_natHashWordBound	T2 (frozen): Definition
+ConLeche.natHash	CLT_Kernel_Expr	CL_natHash	T2 (frozen): Definition
+ConLeche.Literal.hash	CLT_Kernel_Expr	CL_Literal_hash	T2 (frozen): Definition
+ConLeche.instHashableLiteral	CLT_Kernel_Expr	-	T2 (frozen): erased: instance `Hashable`: its function is written at each use
+ConLeche.Name.hashData	CLT_Kernel_Name	CL_Name_hashData	T2 (frozen): Definition
+ConLeche.instHashableName	CLT_Kernel_Name	-	T2 (frozen): erased: instance `Hashable`: its function is written at each use
+ConLeche.levelHasParam	CLT_Kernel_Expr	CL_levelHasParam	T2 (frozen): Definition
+ConLeche.Level.hashData	CLT_Kernel_Expr	CL_Level_hashData	T2 (frozen): Definition
+ConLeche.levelHash	CLT_Kernel_Expr	CL_levelHash	T2 (frozen): Definition
+ConLeche.levelsHash	CLT_Kernel_Expr	CL_levelsHash	T2 (frozen): Definition
+ConLeche.levelsHaveParam	CLT_Kernel_Expr	CL_levelsHaveParam	T2 (frozen): Definition
+ConLeche.lpOfData	CLT_Kernel_Expr	CL_lpOfData	T2 (frozen): Definition
+ConLeche.mixHash32	CLT_Kernel_MixHash	CL_mixHash32	T2 (frozen): Definition
+ConLeche.mix32	CLT_Kernel_Expr	CL_mix32	T2 (frozen): Definition
+ConLeche.packData	CLT_Kernel_Expr	CL_packData	T2 (frozen): Definition
+ConLeche.satPred	CLT_Kernel_Expr	CL_satPred	T2 (frozen): Definition
+ConLeche.satRange	CLT_Kernel_Expr	CL_satRange	T2 (frozen): Definition
+ConLeche.satSucc	CLT_Kernel_Expr	CL_satSucc	T2 (frozen): Definition
+ConLeche.Expr.data	CLT_Kernel_Expr	CL_Expr_data	T2 (frozen): Definition
+ConLeche.Expr.hash	CLT_Kernel_Expr	CL_Expr_hash	T2 (frozen): Definition
+ConLeche.instHashableExpr	CLT_Kernel_Expr	-	T2 (frozen): erased: instance `Hashable`: its function is written at each use
+ConLeche.Cached.ModeMemos	CLT3_Cached_StateC	type CL_Cached_ModeMemos	Datatype
+ConLeche.Level.beq	CLT_Kernel_Expr	CL_Level_beq	T2 (frozen): Definition
+ConLeche.instBEqLevel	CLT_Kernel_Expr	-	T2 (frozen): erased: instance `BEq`: its function is written at each use
+ConLeche.Name.beq	CLT_Kernel_Name	CL_Name_beq	T2 (frozen): Definition
+ConLeche.instBEqName	CLT_Kernel_Name	-	T2 (frozen): erased: instance `BEq`: its function is written at each use
+ConLeche.instHashableLevel	CLT3_Kernel_Expr	-	erased: instance `Hashable`: its function is written at each use
+ConLeche.Cached.CState	CLT3_Cached_StateC	type CL_Cached_CState	Datatype
+ConLeche.ConstantVal	CLT_Kernel_Env	type CL_ConstantVal	T2 (frozen): Datatype
+ConLeche.IndCaps	CLT_Kernel_Env	type CL_IndCaps	T2 (frozen): Datatype
+ConLeche.RecRuleFire	CLT_Kernel_Env	type CL_RecRuleFire	T2 (frozen): Datatype
+ConLeche.RecRule	CLT_Kernel_Env	type CL_RecRule	T2 (frozen): Datatype
+ConLeche.ReducibilityHint	CLT_Kernel_Env	type CL_ReducibilityHint	T2 (frozen): Datatype
+ConLeche.ConstantInfo	CLT_Kernel_Env	type CL_ConstantInfo	T2 (frozen): Datatype
+ConLeche.ProjTable	CLT_Kernel_Env	type CL_ProjTable	T2 (frozen): Datatype
+ConLeche.Env	CLT_Kernel_Env	type CL_Env	T2 (frozen): Datatype
+ConLeche.FBase	CLT3_Kernel_FEnv	type CL_FBase	Datatype
+ConLeche.ConstantInfo.toConstantVal	CLT_Kernel_Env	CL_ConstantInfo_toConstantVal	T2 (frozen): Definition
+ConLeche.ConstantInfo.name	CLT_Kernel_Env	CL_ConstantInfo_name	T2 (frozen): Definition
+ConLeche.FBase.find?	CLT3_Kernel_FEnv	CL_FBase_findQ	Definition
+ConLeche.lookupIn	CLT3_Kernel_FEnv	CL_lookupIn	Definition
+ConLeche.findIn	CLT3_Kernel_FEnv	CL_findIn	Definition
+ConLeche.natName	CLT_Kernel_Basis_Names	CL_natName	T2 (frozen): Definition
+ConLeche.natSuccName	CLT_Kernel_Basis_Names	CL_natSuccName	T2 (frozen): Definition
+ConLeche.natZeroName	CLT_Kernel_Basis_Names	CL_natZeroName	T2 (frozen): Definition
+ConLeche.natLitStoredBy	CLT3_Kernel_FEnv	CL_natLitStoredBy	Definition
+ConLeche.charName	CLT_Kernel_Basis_Names	CL_charName	T2 (frozen): Definition
+ConLeche.charOfNatName	CLT_Kernel_Basis_Names	CL_charOfNatName	T2 (frozen): Definition
+ConLeche.listName	CLT_Kernel_Basis_Names	CL_listName	T2 (frozen): Definition
+ConLeche.listConsName	CLT_Kernel_Basis_Names	CL_listConsName	T2 (frozen): Definition
+ConLeche.listNilName	CLT_Kernel_Basis_Names	CL_listNilName	T2 (frozen): Definition
+ConLeche.stringName	CLT_Kernel_Basis_Names	CL_stringName	T2 (frozen): Definition
+ConLeche.stringOfListName	CLT_Kernel_Basis_Names	CL_stringOfListName	T2 (frozen): Definition
+ConLeche.strLitStoredBy	CLT3_Kernel_FEnv	CL_strLitStoredBy	Definition
+ConLeche.FEnv	CLT3_Kernel_FEnv	type CL_FEnv	Datatype (proof fields dropped: natLit_eq, strLit_eq)
+ConLeche.Cached.Solution	CLT3_Cached_Justify	type CL_Cached_Solution	Datatype
+ConLeche.CheckError	CLT3_Kernel_Error	type CL_CheckError	Datatype
+ConLeche.CheckM	CLT3_Kernel_Error	-	erased: type abbreviation: unfolded at each use
+ConLeche.Cached.CheckCM	CLT3_Cached_StateC	-	erased: type abbreviation: unfolded at each use
+ConLeche.FEnv.find?	CLT3_Kernel_FEnv	CL_FEnv_findQ	Definition
+ConLeche.Cached.constsResolveFP	CLT3_Cached_StateC	CL_Cached_constsResolveFP	Definition
+ConLeche.Cached.constsResolveFC	CLT3_Cached_StateC	CL_Cached_constsResolveFC	Definition of the Lean-proved equation ConLeche.Cached.constsResolveFC.eq_erased
+ConLeche.Cached.memoEI	CLT3_Cached_CoreC	CL_Cached_memoEI	Definition
+ConLeche.Cached.NatBinOp	CLT3_Cached_StateC	type CL_Cached_NatBinOp	Datatype
+ConLeche.Cached.nameIsC	CLT3_Cached_StateC	CL_Cached_nameIsC	Definition
+ConLeche.natAddName	CLT_Kernel_CoreDefs	CL_natAddName	T2 (frozen): Definition
+ConLeche.natBeqName	CLT_Kernel_CoreDefs	CL_natBeqName	T2 (frozen): Definition
+ConLeche.natBleName	CLT_Kernel_CoreDefs	CL_natBleName	T2 (frozen): Definition
+ConLeche.natDivName	CLT_Kernel_CoreDefs	CL_natDivName	T2 (frozen): Definition
+ConLeche.natGcdName	CLT_Kernel_CoreDefs	CL_natGcdName	T2 (frozen): Definition
+ConLeche.natLandName	CLT_Kernel_CoreDefs	CL_natLandName	T2 (frozen): Definition
+ConLeche.natLorName	CLT_Kernel_CoreDefs	CL_natLorName	T2 (frozen): Definition
+ConLeche.natModName	CLT_Kernel_CoreDefs	CL_natModName	T2 (frozen): Definition
+ConLeche.natMulName	CLT_Kernel_CoreDefs	CL_natMulName	T2 (frozen): Definition
+ConLeche.natPowName	CLT_Kernel_CoreDefs	CL_natPowName	T2 (frozen): Definition
+ConLeche.natShiftLeftName	CLT_Kernel_CoreDefs	CL_natShiftLeftName	T2 (frozen): Definition
+ConLeche.natShiftRightName	CLT_Kernel_CoreDefs	CL_natShiftRightName	T2 (frozen): Definition
+ConLeche.natSubName	CLT_Kernel_CoreDefs	CL_natSubName	T2 (frozen): Definition
+ConLeche.natXorName	CLT_Kernel_CoreDefs	CL_natXorName	T2 (frozen): Definition
+ConLeche.Cached.NatBinOp.ofName?	CLT3_Cached_StateC	CL_Cached_NatBinOp_ofNameQ	Definition
+ConLeche.boolName	CLT_Kernel_CoreDefs	CL_boolName	T2 (frozen): Definition
+ConLeche.boolFalseName	CLT_Kernel_CoreDefs	CL_boolFalseName	T2 (frozen): Definition
+ConLeche.boolTrueName	CLT_Kernel_CoreDefs	CL_boolTrueName	T2 (frozen): Definition
+ConLeche.Cached.NatBinOp.result	CLT3_Cached_StateC	CL_Cached_NatBinOp_result	Definition
+ConLeche.Cached.maxNatSizeM	CLT3_Cached_StateC	CL_Cached_maxNatSizeM	Definition
+ConLeche.Cached.natNumeralTooBig	CLT3_Cached_StateC	CL_Cached_natNumeralTooBig	Definition
+ConLeche.Cached.natCountMax	CLT3_Cached_StateC	CL_Cached_natCountMax	Definition
+ConLeche.Cached.natCountTooBig	CLT3_Cached_StateC	CL_Cached_natCountTooBig	Definition
+ConLeche.Cached.natSizeBytes	CLT3_Cached_StateC	CL_Cached_natSizeBytes	Definition
+ConLeche.Cached.natOpRefusal	CLT3_Cached_StateC	CL_Cached_natOpRefusal	Definition
+ConLeche.Cached.natResultRefused	CLT3_Cached_StateC	CL_Cached_natResultRefused	Definition
+ConLeche.Cached.rawNatLitC?	CLT3_Cached_StateC	CL_Cached_rawNatLitCQ	Definition
+ConLeche.CheckMode	CLT3_Kernel_Env	type CL_CheckMode	Datatype
+ConLeche.Expr.hasLP	CLT3_Kernel_Expr	CL_Expr_hasLP	Definition
+ConLeche.Expr.mkApp	CLT3_Cached_ExprNodes	CL_Expr_mkApp	Definition
+ConLeche.Expr.mkConst	CLT3_Cached_ExprNodes	CL_Expr_mkConst	Definition
+ConLeche.Expr.mkFVar	CLT3_Cached_ExprNodes	CL_Expr_mkFVar	Definition
+ConLeche.Expr.mkForallE	CLT3_Cached_ExprNodes	CL_Expr_mkForallE	Definition
+ConLeche.Expr.mkLam	CLT3_Cached_ExprNodes	CL_Expr_mkLam	Definition
+ConLeche.Expr.mkLetE	CLT3_Cached_ExprNodes	CL_Expr_mkLetE	Definition
+ConLeche.Expr.mkProj	CLT3_Cached_ExprNodes	CL_Expr_mkProj	Definition
+ConLeche.Expr.mkSort	CLT3_Cached_ExprNodes	CL_Expr_mkSort	Definition
+ConLeche.Level.subst.go	CLT_Kernel_Level	CL_Level_subst_go	T2 (frozen): Definition
+ConLeche.Level.subst	CLT_Kernel_Level	CL_Level_subst	T2 (frozen): Definition
+ConLeche.Expr.instLevelParamsP	CLT3_Cached_ExprOpsC	CL_Expr_instLevelParamsP	Definition
+ConLeche.Expr.instLevelParams	CLT3_Cached_ExprOpsC	CL_Expr_instLevelParams	Definition of the Lean-proved equation ConLeche.Expr.instLevelParams.eq_erased
+ConLeche.Cached.instLevelParamsM	CLT3_Cached_StateC	CL_Cached_instLevelParamsM	Definition
+ConLeche.Cached.constValAtM	CLT3_Cached_StateC	CL_Cached_constValAtM	Definition
+ConLeche.Expr.mkAppN	CLT_Kernel_ExprOps	CL_Expr_mkAppN	T2 (frozen): Definition
+ConLeche.Cached.mkAppNM	CLT3_Cached_StateC	CL_Cached_mkAppNM	Definition
+ConLeche.Expr.getAppArgsAccC	CLT3_Cached_ExprOpsC	CL_Expr_getAppArgsAccC	Definition
+ConLeche.Expr.getAppArgsC	CLT3_Cached_ExprOpsC	CL_Expr_getAppArgsC	Definition
+ConLeche.Expr.getAppFn	CLT_Kernel_ExprOps	CL_Expr_getAppFn	T2 (frozen): Definition
+ConLeche.Cached.unfoldDefinitionI	CLT3_Cached_CoreC	CL_Cached_unfoldDefinitionI	Definition
+ConLeche.Cached.pushKey	CLT3_Cached_CoreC	CL_Cached_pushKey	Definition
+ConLeche.Cached.pushCheapKey	CLT3_Cached_CoreC	CL_Cached_pushCheapKey	Definition
+ConLeche.Cached.storeChain	CLT3_Cached_CoreC	CL_Cached_storeChain	Definition
+ConLeche.Cached.storeChainI	CLT3_Cached_CoreC	CL_Cached_storeChainI	Definition
+ConLeche.Cached.isStuckHeadC	CLT3_Cached_CoreC	CL_Cached_isStuckHeadC	Definition
+ConLeche.Cached.whnfCoreCheapSafeC	CLT3_Cached_CoreC	CL_Cached_whnfCoreCheapSafeC	Definition
+ConLeche.Cached.whnfCoreEasy	CLT3_Cached_CoreC	CL_Cached_whnfCoreEasy	Definition
+ConLeche.Cached.whnfCoreKeyC	CLT3_Cached_CoreC	CL_Cached_whnfCoreKeyC	Definition
+ConLeche.Cached.whnfCoreLookupI	CLT3_Cached_CoreC	CL_Cached_whnfCoreLookupI	Definition
+ConLeche.Cached.getAppArgsArrGo	CLT3_Cached_CoreC	CL_Cached_getAppArgsArrGo	Definition
+ConLeche.Cached.iotaNumArgs	CLT3_Cached_CoreC	CL_Cached_iotaNumArgs	Definition
+ConLeche.Cached.getAppArgsArr	CLT3_Cached_CoreC	CL_Cached_getAppArgsArr	Definition
+ConLeche.Expr.bvarBRaw	CLT_Kernel_Expr	CL_Expr_bvarBRaw	T2 (frozen): Definition
+ConLeche.Expr.bvarBoundGo	CLT_Kernel_ExprOps	CL_Expr_bvarBoundGo	T2 (frozen): Definition
+ConLeche.Expr.bvarBoundMemo	CLT_Kernel_ExprOps	CL_Expr_bvarBoundMemo	T2 (frozen): Definition
+ConLeche.Expr.bvarB	CLT_Kernel_ExprOps	CL_Expr_bvarB	T2 (frozen): Definition
+ConLeche.Expr.bvarPoolSize	CLT3_Kernel_Expr	CL_Expr_bvarPoolSize	Definition
+ConLeche.Expr.bvarPool	CLT3_Kernel_Expr	CL_Expr_bvarPool	Definition
+ConLeche.Expr.mkBvar	CLT3_Kernel_Expr	CL_Expr_mkBvar	Definition
+ConLeche.Expr.instantiate1P	CLT3_Cached_ExprOpsC	CL_Expr_instantiate1P	Definition
+ConLeche.Expr.instantiate1C	CLT3_Cached_ExprOpsC	CL_Expr_instantiate1C	Definition of the Lean-proved equation ConLeche.Expr.instantiate1C.eq_erased
+ConLeche.Cached.inst1M	CLT3_Cached_StateC	CL_Cached_inst1M	Definition
+ConLeche.Expr.peelPis	CLT_Kernel_PropRead	CL_Expr_peelPis	T2 (frozen): Definition
+ConLeche.teleArityOk	CLT3_Kernel_CoreDefs	CL_teleArityOk	Definition
+ConLeche.Cached.projCertF	CLT3_Cached_CoreC	CL_Cached_projCertF	Definition
+ConLeche.Cached.projCertAtF	CLT3_Cached_CoreC	CL_Cached_projCertAtF	Definition
+ConLeche.strLitToConstructor	CLT_Kernel_CoreDefs	CL_strLitToConstructor	T2 (frozen): Definition
+ConLeche.CheckMode.verifiedChecks	CLT3_Kernel_Env	CL_CheckMode_verifiedChecks	Definition
+ConLeche.FBase.findTable?	CLT3_Kernel_FEnv	CL_FBase_findTableQ	Definition
+ConLeche.FEnv.rawTable?	CLT3_Kernel_FEnv	CL_FEnv_rawTableQ	Definition
+ConLeche.FEnv.findTable?	CLT3_Kernel_FEnv	CL_FEnv_findTableQ	Definition
+ConLeche.ProjEntry	CLT_Kernel_Env	type CL_ProjEntry	T2 (frozen): Datatype
+ConLeche.instInhabitedExpr.default	CLT_Kernel_Expr	-	T2 (frozen): erased: auxiliary constant of the derived `Inhabited` instance, inlined
+ConLeche.instInhabitedExpr	CLT_Kernel_Expr	CL_instInhabitedExpr	T2 (frozen): Definition
+ConLeche.ProjTable.entry	CLT_Kernel_Env	CL_ProjTable_entry	T2 (frozen): Definition
+ConLeche.FEnv.findProj?	CLT3_Kernel_FEnv	CL_FEnv_findProjQ	Definition
+ConLeche.Cached.mkAppRange	CLT3_Cached_CoreC	CL_Cached_mkAppRange	Definition
+ConLeche.Expr.instantiateRevP	CLT3_Cached_ExprOpsC	CL_Expr_instantiateRevP	Definition
+ConLeche.Expr.instantiateRevRange	CLT3_Cached_ExprOpsC	CL_Expr_instantiateRevRange	Definition of the Lean-proved equation ConLeche.Expr.instantiateRevRange.eq_erased
+ConLeche.WhnfStep	CLT3_Kernel_Core	type CL_WhnfStep	Datatype
+ConLeche.Cached.betaPeelI	CLT3_Cached_CoreC	CL_Cached_betaPeelI	Definition
+ConLeche.Cached.MajorView	CLT3_Cached_CoreC	type CL_Cached_MajorView	Datatype
+ConLeche.Cached.certAtI	CLT3_Cached_CoreC	CL_Cached_certAtI	Definition
+ConLeche.Cached.constTyAtM	CLT3_Cached_StateC	CL_Cached_constTyAtM	Definition
+ConLeche.Cached.ctorHeadAgainstC	CLT3_Cached_CoreC	CL_Cached_ctorHeadAgainstC	Definition
+ConLeche.Expr.hasFvar	CLT_Kernel_ExprOps	CL_Expr_hasFvar	T2 (frozen): Definition
+ConLeche.Cached.ctorTargetC	CLT3_Cached_CoreC	CL_Cached_ctorTargetC	Definition
+ConLeche.Cached.ctorTargetForC	CLT3_Cached_CoreC	CL_Cached_ctorTargetForC	Definition
+ConLeche.Level.defaultFuel	CLT_Kernel_Level	CL_Level_defaultFuel	T2 (frozen): Definition
+ConLeche.Level.combining	CLT_Kernel_Level	CL_Level_combining	T2 (frozen): Definition
+ConLeche.Level.simplify	CLT_Kernel_Level	CL_Level_simplify	T2 (frozen): Definition
+ConLeche.Level.byCases	CLT_Kernel_Level	CL_Level_byCases	T2 (frozen): Definition (mutual)
+ConLeche.Level.imaxRules	CLT_Kernel_Level	CL_Level_imaxRules	T2 (frozen): Definition (mutual)
+ConLeche.Level.leqCore	CLT_Kernel_Level	CL_Level_leqCore	T2 (frozen): Definition (mutual)
+ConLeche.Level.rest	CLT_Kernel_Level	CL_Level_rest	T2 (frozen): Definition (mutual)
+ConLeche.Cached.isEquivLM	CLT3_Cached_StateC	CL_Cached_isEquivLM	Definition
+ConLeche.Cached.isEquivListLM	CLT3_Cached_StateC	CL_Cached_isEquivListLM	Definition
+ConLeche.Expr.instantiateRev	CLT3_Cached_ExprOpsC	CL_Expr_instantiateRev	Definition
+ConLeche.Cached.instListRevM	CLT3_Cached_StateC	CL_Cached_instListRevM	Definition
+ConLeche.Expr.binderPair?	CLT_Kernel_ExprOps	CL_Expr_binderPairQ	T2 (frozen): Definition
+ConLeche.bindersFuel	CLT3_Kernel_Core	CL_bindersFuel	Definition
+ConLeche.liftFueled	CLT3_Kernel_Core	CL_liftFueled	Definition
+ConLeche.DeltaStep	CLT3_Kernel_Core	type CL_DeltaStep	Datatype
+ConLeche.Cached.headHintC	CLT3_Cached_StateC	CL_Cached_headHintC	Definition
+ConLeche.Cached.sameConstHeadsC	CLT3_Cached_StateC	CL_Cached_sameConstHeadsC	Definition
+ConLeche.Expr.headIsProj	CLT3_Kernel_Core	CL_Expr_headIsProj	Definition
+ConLeche.Cached.unfoldableHeadC	CLT3_Cached_StateC	CL_Cached_unfoldableHeadC	Definition
+ConLeche.ReducibilityHint.lt	CLT3_Kernel_Env	CL_ReducibilityHint_lt	Definition
+ConLeche.ReducibilityHint.sameRegular	CLT3_Kernel_Env	CL_ReducibilityHint_sameRegular	Definition
+ConLeche.defeqLoopFuel	CLT3_Kernel_Core	CL_defeqLoopFuel	Definition
+ConLeche.Expr.ioNeutral	CLT_Kernel_CoreDefs	CL_Expr_ioNeutral	T2 (frozen): Definition
+ConLeche.Expr.getAppArgs	CLT_Kernel_ExprOps	CL_Expr_getAppArgs	T2 (frozen): Definition
+ConLeche.Cached.etaCtorPartialC	CLT3_Cached_StateC	CL_Cached_etaCtorPartialC	Definition
+ConLeche.Cached.etaCtorShapeC	CLT3_Cached_StateC	CL_Cached_etaCtorShapeC	Definition
+ConLeche.Cached.projNodesI	CLT3_Cached_CoreC	CL_Cached_projNodesI	Definition
+ConLeche.Cached.unitLikeShapeF	CLT3_Cached_CoreC	CL_Cached_unitLikeShapeF	Definition
+ConLeche.Expr.isForallE	CLT_Kernel_ExprOps	CL_Expr_isForallE	T2 (frozen): Definition
+ConLeche.unitLikeFuel	CLT3_Kernel_Core	CL_unitLikeFuel	Definition
+ConLeche.Expr.isLit	CLT3_Kernel_Core	CL_Expr_isLit	Definition
+ConLeche.Expr.isNatZero	CLT3_Kernel_Core	CL_Expr_isNatZero	Definition
+ConLeche.Expr.natPred?	CLT3_Kernel_Core	CL_Expr_natPredQ	Definition
+ConLeche.LazyRes	CLT3_Kernel_Core	type CL_LazyRes	Datatype
+ConLeche.PropWhen	CLT_Kernel_PropWhen	type CL_PropWhen	T2 (frozen): Datatype
+ConLeche.PropWhen.isProp	CLT_Kernel_PropRead	CL_PropWhen_isProp	T2 (frozen): Definition
+ConLeche.PropWhen.inter	CLT_Kernel_PropWhen	CL_PropWhen_inter	T2 (frozen): Definition
+ConLeche.Level.zeronessOf	CLT_Kernel_Level	CL_Level_zeronessOf	T2 (frozen): Definition
+ConLeche.PropWhen.bindZ.go	CLT_Kernel_PropWhen	CL_PropWhen_bindZ_go	T2 (frozen): Definition
+ConLeche.PropWhen.bindZ	CLT_Kernel_PropWhen	CL_PropWhen_bindZ	T2 (frozen): Definition
+ConLeche.Level.substPW	CLT_Kernel_Level	CL_Level_substPW	T2 (frozen): Definition
+ConLeche.PropWhen.isNever	CLT_Kernel_PropWhen	CL_PropWhen_isNever	T2 (frozen): Definition
+ConLeche.Expr.numArgs	CLT_Kernel_PropRead	CL_Expr_numArgs	T2 (frozen): Definition
+ConLeche.Expr.binderDom	CLT_Kernel_PropRead	CL_Expr_binderDom	T2 (frozen): Definition
+ConLeche.lamProj?	CLT_Kernel_PropRead	CL_lamProjQ	T2 (frozen): Definition
+ConLeche.unwrapIdDefs	CLT_Kernel_PropRead	CL_unwrapIdDefs	T2 (frozen): Definition
+ConLeche.peelPisW	CLT_Kernel_PropRead	CL_peelPisW	T2 (frozen): Definition
+ConLeche.residualPW	CLT_Kernel_PropRead	CL_residualPW	T2 (frozen): Definition
+ConLeche.headTypePW	CLT_Kernel_PropRead	CL_headTypePW	T2 (frozen): Definition
+ConLeche.typeSortPWGo	CLT_Kernel_PropRead	CL_typeSortPWGo	T2 (frozen): Definition
+ConLeche.typeSortPW	CLT_Kernel_PropRead	CL_typeSortPW	T2 (frozen): Definition
+ConLeche.headProofPW	CLT_Kernel_PropRead	CL_headProofPW	T2 (frozen): Definition
+ConLeche.proofPW	CLT_Kernel_PropRead	CL_proofPW	T2 (frozen): Definition
+ConLeche.isProofFast	CLT_Kernel_PropRead	CL_isProofFast	T2 (frozen): Definition
+ConLeche.notProofFast	CLT3_Kernel_PropRead	CL_notProofFast	Definition
+ConLeche.Cached.memoBI	CLT3_Cached_CoreC	CL_Cached_memoBI	Definition
+ConLeche.Expr.piResult	CLT_Kernel_ExprOps	CL_Expr_piResult	T2 (frozen): Definition
+ConLeche.formerResSort	CLT_Kernel_CoreDefs	CL_formerResSort	T2 (frozen): Definition
+ConLeche.formerZ	CLT_Kernel_CoreDefs	CL_formerZ	T2 (frozen): Definition
+ConLeche.formerNeverZero	CLT_Kernel_CoreDefs	CL_formerNeverZero	T2 (frozen): Definition
+ConLeche.ctorFamily	CLT_Kernel_CoreDefs	CL_ctorFamily	T2 (frozen): Definition
+ConLeche.Cached.instCCapC	CLT3_Cached_StateC	CL_Cached_instCCapC	Definition
+ConLeche.Expr.instantiateListP	CLT3_Cached_ExprOpsC	CL_Expr_instantiateListP	Definition
+ConLeche.Expr.instantiateListC	CLT3_Cached_ExprOpsC	CL_Expr_instantiateListC	Definition of the Lean-proved equation ConLeche.Expr.instantiateListC.eq_erased
+ConLeche.Cached.instListM	CLT3_Cached_StateC	CL_Cached_instListM	Definition
+ConLeche.Expr.piResidualAcc	CLT3_Cached_ExprOpsC	CL_Expr_piResidualAcc	Definition
+ConLeche.Expr.piResidual	CLT3_Cached_ExprOpsC	CL_Expr_piResidual	Definition
+ConLeche.Cached.piResidualM	CLT3_Cached_StateC	CL_Cached_piResidualM	Definition
+ConLeche.Cached.pushRange	CLT3_Cached_CoreC	CL_Cached_pushRange	Definition
+ConLeche.Cached.iotaVals	CLT3_Cached_CoreC	CL_Cached_iotaVals	Definition
+ConLeche.Expr.instSpineChainC	CLT3_Cached_ExprOpsC	CL_Expr_instSpineChainC	Definition
+ConLeche.Expr.instSpineC	CLT3_Cached_ExprOpsC	CL_Expr_instSpineC	Definition
+ConLeche.Cached.instSpineM	CLT3_Cached_StateC	CL_Cached_instSpineM	Definition
+ConLeche.Cached.pinArgsI	CLT3_Cached_CoreC	CL_Cached_pinArgsI	Definition
+ConLeche.Cached.MajorView.expr	CLT3_Cached_CoreC	CL_Cached_MajorView_expr	Definition
+ConLeche.Cached.MajorView.isCtor	CLT3_Cached_CoreC	CL_Cached_MajorView_isCtor	Definition
+ConLeche.natLitToConstructor	CLT_Kernel_CoreDefs	CL_natLitToConstructor	T2 (frozen): Definition
+ConLeche.Cached.litToCtorIfNatI	CLT3_Cached_CoreC	CL_Cached_litToCtorIfNatI	Definition
+ConLeche.Cached.ctorViewC	CLT3_Cached_CoreC	CL_Cached_ctorViewC	Definition
+ConLeche.Expr.fvarBRaw	CLT3_Kernel_Expr	CL_Expr_fvarBRaw	Definition
+ConLeche.Expr.fvarRangeGo	CLT3_Kernel_ExprOps	CL_Expr_fvarRangeGo	Definition
+ConLeche.Expr.fvarRangeMemo	CLT3_Kernel_ExprOps	CL_Expr_fvarRangeMemo	Definition
+ConLeche.Expr.fvarB	CLT3_Kernel_ExprOps	CL_Expr_fvarB	Definition
+ConLeche.Expr.fvarLeavesGoC	CLT3_Cached_ExprOpsC	CL_Expr_fvarLeavesGoC	Definition
+ConLeche.Expr.fvarLeavesC	CLT3_Cached_ExprOpsC	CL_Expr_fvarLeavesC	Definition
+ConLeche.Expr.leafMem	CLT3_Cached_ExprOpsC	CL_Expr_leafMem	Definition
+ConLeche.Expr.leavesSubP	CLT3_Cached_ExprOpsC	CL_Expr_leavesSubP	Definition
+ConLeche.Expr.leavesSubC	CLT3_Cached_ExprOpsC	CL_Expr_leavesSubC	Definition of the Lean-proved equation ConLeche.Expr.leavesSubC.eq_erased
+ConLeche.Expr.leafGuard	CLT3_Cached_ExprOpsC	CL_Expr_leafGuard	Definition
+ConLeche.Expr.looseBVarsBounded	CLT_Kernel_ExprOps	CL_Expr_looseBVarsBounded	T2 (frozen): Definition
+ConLeche.Expr.wscopedBP	CLT3_Cached_ExprOpsC	CL_Expr_wscopedBP	Definition
+ConLeche.Expr.wscopedBC	CLT3_Cached_ExprOpsC	CL_Expr_wscopedBC	Definition of the Lean-proved equation ConLeche.Expr.wscopedBC.eq_erased
+ConLeche.andName	CLT_Kernel_Basis_Names	CL_andName	T2 (frozen): Definition
+ConLeche.andRescueSlotsOf	CLT_Kernel_CoreDefs	CL_andRescueSlotsOf	T2 (frozen): Definition
+ConLeche.FEnv.andRescueSlotsF	CLT3_Kernel_FEnv	CL_FEnv_andRescueSlotsF	Definition
+ConLeche.andIntroName	CLT_Kernel_Basis_And	CL_andIntroName	T2 (frozen): Definition
+ConLeche.etaRescueTable?	CLT_Kernel_CoreDefs	CL_etaRescueTableQ	T2 (frozen): Definition
+ConLeche.Expr.isNatSuccApp	CLT_Kernel_CoreDefs	CL_Expr_isNatSuccApp	T2 (frozen): Definition
+ConLeche.Expr.isStrLit	CLT3_Kernel_Core	CL_Expr_isStrLit	Definition
+ConLeche.Expr.lamBody	CLT_Kernel_ExprOps	CL_Expr_lamBody	T2 (frozen): Definition
+ConLeche.Cached.ruleBodyAtM	CLT3_Cached_StateC	CL_Cached_ruleBodyAtM	Definition
+ConLeche.Cached.spineArg	CLT3_Cached_CoreC	CL_Cached_spineArg	Definition
+ConLeche.Cached.substLevelTreesM	CLT3_Cached_StateC	CL_Cached_substLevelTreesM	Definition
+ConLeche.iotaNoCert	CLT_Kernel_CoreDefs	CL_iotaNoCert	T2 (frozen): Definition
+ConLeche.recFireLevelCount	CLT_Kernel_CoreDefs	CL_recFireLevelCount	T2 (frozen): Definition
+ConLeche.Cached.whnfCoreStoresDone	CLT3_Cached_CoreC	CL_Cached_whnfCoreStoresDone	Definition
+ConLeche.whnfCoreLoopFuel	CLT3_Kernel_Core	CL_whnfCoreLoopFuel	Definition
+ConLeche.whnfLoopFuel	CLT3_Kernel_Core	CL_whnfLoopFuel	Definition
+ConLeche.Cached.whnfEasy	CLT3_Cached_CoreC	CL_Cached_whnfEasy	Definition
+ConLeche.Level.zeroWhereZero	CLT_Kernel_Level	CL_Level_zeroWhereZero	T2 (frozen): Definition
+ConLeche.openPisRawGoC	CLT3_Cached_ExprOpsC	CL_openPisRawGoC	Definition
+ConLeche.Expr.hasLooseBVarInP	CLT3_Cached_ExprOpsC	CL_Expr_hasLooseBVarInP	Definition
+ConLeche.Expr.hasLooseBVarInC	CLT3_Cached_ExprOpsC	CL_Expr_hasLooseBVarInC	Definition of the Lean-proved equation ConLeche.Expr.hasLooseBVarInC.eq_erased
+ConLeche.projGuardFastC	CLT3_Cached_ExprOpsC	CL_projGuardFastC	Definition
+ConLeche.Expr.hasLooseBVarB	CLT_Kernel_CoreDefs	CL_Expr_hasLooseBVarB	T2 (frozen): Definition
+ConLeche.Expr.hasLooseBVarBP	CLT3_Cached_ExprOpsC	CL_Expr_hasLooseBVarBP	Definition
+ConLeche.Expr.hasLooseBVarBC	CLT3_Cached_ExprOpsC	CL_Expr_hasLooseBVarBC	Definition of the Lean-proved equation ConLeche.Expr.hasLooseBVarBC.eq_erased
+ConLeche.projGuardRowsGoC	CLT3_Cached_ExprOpsC	CL_projGuardRowsGoC	Definition
+ConLeche.projGuardRowsC	CLT3_Cached_ExprOpsC	CL_projGuardRowsC	Definition
+ConLeche.Level.isAlwaysZero	CLT_Kernel_Level	CL_Level_isAlwaysZero	T2 (frozen): Definition
+ConLeche.Expr.abstractRangeP	CLT3_Cached_ExprOpsC	CL_Expr_abstractRangeP	Definition
+ConLeche.Expr.abstractRangeC	CLT3_Cached_ExprOpsC	CL_Expr_abstractRangeC	Definition of the Lean-proved equation ConLeche.Expr.abstractRangeC.eq_erased
+ConLeche.Cached.abstractRangeM	CLT3_Cached_StateC	CL_Cached_abstractRangeM	Definition
+ConLeche.Cached.inferLamsOutI	CLT3_Cached_CoreC	CL_Cached_inferLamsOutI	Definition
+ConLeche.Cached.inferPisOutI	CLT3_Cached_CoreC	CL_Cached_inferPisOutI	Definition
+ConLeche.Cached.CState.modeMemos	CLT3_Cached_StateC	CL_Cached_CState_modeMemos	Definition
+ConLeche.Cached.CState.enterEager	CLT3_Cached_StateC	CL_Cached_CState_enterEager	Definition
+ConLeche.Cached.CState.leaveEager	CLT3_Cached_StateC	CL_Cached_CState_leaveEager	Definition
+ConLeche.Cached.withEagerMemos	CLT3_Cached_StateC	CL_Cached_withEagerMemos	Definition
+ConLeche.eagerReduceName	CLT3_Kernel_CoreDefs	CL_eagerReduceName	Definition
+ConLeche.Expr.isEagerReduce	CLT3_Kernel_CoreDefs	CL_Expr_isEagerReduce	Definition
+ConLeche.Cached.peelFuel	CLT3_Cached_StateC	CL_Cached_peelFuel	Definition
+ConLeche.Cached.peelFuelM	CLT3_Cached_StateC	CL_Cached_peelFuelM	Definition
+ConLeche.Display.Acc	CLT3_Kernel_Name	type CL_Display_Acc	Datatype
+ConLeche.Display.maxLen	CLT3_Kernel_Name	CL_Display_maxLen	Definition
+ConLeche.Display.Acc.piece	CLT3_Kernel_Name	CL_Display_Acc_piece	Definition
+ConLeche.Display.Acc.chars	CLT3_Kernel_Name	CL_Display_Acc_chars	Definition
+ConLeche.Display.codeEscape	CLT3_Kernel_Name	CL_Display_codeEscape	Definition
+ConLeche.Display.unsafeChar	CLT3_Kernel_Name	CL_Display_unsafeChar	Definition
+ConLeche.Display.Acc.escaped	CLT3_Kernel_Name	CL_Display_Acc_escaped	Definition
+ConLeche.Display.idShaped	CLT3_Kernel_Name	CL_Display_idShaped	Definition
+ConLeche.Display.Acc.component	CLT3_Kernel_Name	CL_Display_Acc_component	Definition
+ConLeche.Display.Acc.finish	CLT3_Kernel_Name	CL_Display_Acc_finish	Definition
+ConLeche.Name.componentList	CLT3_Kernel_Name	CL_Name_componentList	Definition
+ConLeche.Name.render	CLT3_Kernel_Name	CL_Name_render	Definition
+ConLeche.Name.instToString	CLT3_Kernel_Name	-	erased: instance `ToString`: its function is written at each use
+ConLeche.ProjEntry.typeAtI	CLT3_Cached_ExprOpsC	CL_ProjEntry_typeAtI	Definition
+ConLeche.projIndexedStructLike	CLT3_Kernel_Core	CL_projIndexedStructLike	Definition
+ConLeche.projMissError	CLT3_Kernel_Core	CL_projMissError	Definition
+ConLeche.sorryAxName	CLT3_Kernel_Basis_Names	CL_sorryAxName	Definition
+ConLeche.unknownConstError	CLT3_Kernel_Core	CL_unknownConstError	Definition
+ConLeche.Expr.abstract1P	CLT3_Cached_ExprOpsC	CL_Expr_abstract1P	Definition
+ConLeche.Expr.abstract1C	CLT3_Cached_ExprOpsC	CL_Expr_abstract1C	Definition of the Lean-proved equation ConLeche.Expr.abstract1C.eq_erased
+ConLeche.Cached.abstract1M	CLT3_Cached_StateC	CL_Cached_abstract1M	Definition
+ConLeche.Cached.reduceNatI	CLT3_Cached_CoreC	CL_Cached_reduceNatI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.iotaCertsFullIAux	CLT3_Cached_CoreC	CL_Cached_iotaCertsFullIAux	derived equation (mutual block, stratified definition)
+ConLeche.Cached.iotaCertsFullI	CLT3_Cached_CoreC	CL_Cached_iotaCertsFullI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defEqListI	CLT3_Cached_CoreC	CL_Cached_defEqListI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.iotaIndexOkI	CLT3_Cached_CoreC	CL_Cached_iotaIndexOkI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqSpineI	CLT3_Cached_CoreC	CL_Cached_defeqSpineI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.proofIrrelI	CLT3_Cached_CoreC	CL_Cached_proofIrrelI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.propIrrelI	CLT3_Cached_CoreC	CL_Cached_propIrrelI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.structEtaCertWithI	CLT3_Cached_CoreC	CL_Cached_structEtaCertWithI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.structEtaFullI	CLT3_Cached_CoreC	CL_Cached_structEtaFullI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.structEtaExpandI	CLT3_Cached_CoreC	CL_Cached_structEtaExpandI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.structEtaCertI	CLT3_Cached_CoreC	CL_Cached_structEtaCertI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.isPropTypeI	CLT3_Cached_CoreC	CL_Cached_isPropTypeI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.unitLikeFieldsI	CLT3_Cached_CoreC	CL_Cached_unitLikeFieldsI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.unitLikeStructI	CLT3_Cached_CoreC	CL_Cached_unitLikeStructI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.unitLikeLoopI	CLT3_Cached_CoreC	CL_Cached_unitLikeLoopI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.structUnitCertI	CLT3_Cached_CoreC	CL_Cached_structUnitCertI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.etaCertI	CLT3_Cached_CoreC	CL_Cached_etaCertI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.stuckIrrelI	CLT3_Cached_CoreC	CL_Cached_stuckIrrelI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.formerSortLoopI	CLT3_Cached_CoreC	CL_Cached_formerSortLoopI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.formerNeverZeroI	CLT3_Cached_CoreC	CL_Cached_formerNeverZeroI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.familyNeverZeroI	CLT3_Cached_CoreC	CL_Cached_familyNeverZeroI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.iotaCase3I	CLT3_Cached_CoreC	CL_Cached_iotaCase3I	derived equation (mutual block, stratified definition)
+ConLeche.Cached.majorToCtorI	CLT3_Cached_CoreC	CL_Cached_majorToCtorI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.litMajorToCtorI	CLT3_Cached_CoreC	CL_Cached_litMajorToCtorI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.projLitToCtorI	CLT3_Cached_CoreC	CL_Cached_projLitToCtorI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.prepareMajorI	CLT3_Cached_CoreC	CL_Cached_prepareMajorI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.iotaRecI	CLT3_Cached_CoreC	CL_Cached_iotaRecI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.reduceProjCoreI	CLT3_Cached_CoreC	CL_Cached_reduceProjCoreI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.whnfAppI	CLT3_Cached_CoreC	CL_Cached_whnfAppI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.whnfStuckI	CLT3_Cached_CoreC	CL_Cached_whnfStuckI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.whnfCoreStepI	CLT3_Cached_CoreC	CL_Cached_whnfCoreStepI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.whnfCoreLoopI	CLT3_Cached_CoreC	CL_Cached_whnfCoreLoopI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.whnfCoreBodyI	CLT3_Cached_CoreC	CL_Cached_whnfCoreBodyI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqArgI	CLT3_Cached_CoreC	CL_Cached_defeqArgI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.inferSpineI	CLT3_Cached_CoreC	CL_Cached_inferSpineI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.inferSpineIOI	CLT3_Cached_CoreC	CL_Cached_inferSpineIOI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.whnfLoopI	CLT3_Cached_CoreC	CL_Cached_whnfLoopI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.whnfBodyI	CLT3_Cached_CoreC	CL_Cached_whnfBodyI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.ensureSortI	CLT3_Cached_CoreC	CL_Cached_ensureSortI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.checkGuardRowsI	CLT3_Cached_CoreC	CL_Cached_checkGuardRowsI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.projGuardSortI	CLT3_Cached_CoreC	CL_Cached_projGuardSortI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.checkProjRowsI	CLT3_Cached_CoreC	CL_Cached_checkProjRowsI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.checkProjGuardI	CLT3_Cached_CoreC	CL_Cached_checkProjGuardI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.inferLamsLeafI	CLT3_Cached_CoreC	CL_Cached_inferLamsLeafI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.inferLamsI	CLT3_Cached_CoreC	CL_Cached_inferLamsI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.inferPisLeafI	CLT3_Cached_CoreC	CL_Cached_inferPisLeafI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.inferPisI	CLT3_Cached_CoreC	CL_Cached_inferPisI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.inferBodyI	CLT3_Cached_CoreC	CL_Cached_inferBodyI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.inferBodyIOI	CLT3_Cached_CoreC	CL_Cached_inferBodyIOI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqBindersInnerI	CLT3_Cached_CoreC	CL_Cached_defeqBindersInnerI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqDomainI	CLT3_Cached_CoreC	CL_Cached_defeqDomainI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqBindersI	CLT3_Cached_CoreC	CL_Cached_defeqBindersI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.quickDefEqI	CLT3_Cached_CoreC	CL_Cached_quickDefEqI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqOffsetI	CLT3_Cached_CoreC	CL_Cached_defeqOffsetI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.tryUnfoldProjAppI	CLT3_Cached_CoreC	CL_Cached_tryUnfoldProjAppI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.deltaQuickI	CLT3_Cached_CoreC	CL_Cached_deltaQuickI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.lazyDeltaStepI	CLT3_Cached_CoreC	CL_Cached_lazyDeltaStepI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.lazyDeltaReductionI	CLT3_Cached_CoreC	CL_Cached_lazyDeltaReductionI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.lazyDeltaProjReductionI	CLT3_Cached_CoreC	CL_Cached_lazyDeltaProjReductionI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqProjPairI	CLT3_Cached_CoreC	CL_Cached_defeqProjPairI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqStuckI	CLT3_Cached_CoreC	CL_Cached_defeqStuckI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqLazyI	CLT3_Cached_CoreC	CL_Cached_defeqLazyI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqBodyI	CLT3_Cached_CoreC	CL_Cached_defeqBodyI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.whnfCoreI	CLT3_Cached_CoreC	CL_Cached_whnfCoreI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.whnfI	CLT3_Cached_CoreC	CL_Cached_whnfI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.inferI	CLT3_Cached_CoreC	CL_Cached_inferI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqI	CLT3_Cached_CoreC	CL_Cached_defeqI	derived equation (mutual block, stratified definition)
+ConLeche.Cached.defeqEI	CLT3_Cached_CoreC	CL_Cached_defeqEI	derived equation (mutual block, stratified definition)
+ConLeche.checkFuel	CLT3_Kernel_Core	CL_checkFuel	Definition
+ConLeche.Cached.opSIxC	CLT3_Cached_IndPass	CL_Cached_opSIxC	Definition
+ConLeche.Expr.hasStrLitGo	CLT3_Kernel_CheckerBase	CL_Expr_hasStrLitGo	uninterpreted constant
+ConLeche.Expr.mentionsAnyConstP	CLT3_Cached_ExprOpsC	CL_Expr_mentionsAnyConstP	Definition
+ConLeche.Expr.mentionsAnyConstC	CLT3_Cached_ExprOpsC	CL_Expr_mentionsAnyConstC	Definition of the Lean-proved equation ConLeche.Expr.mentionsAnyConstC.eq_erased
+ConLeche.Cached.unresolvedConstsErrorLC	CLT3_Cached_IndPass	CL_Cached_unresolvedConstsErrorLC	Definition
+ConLeche.Level.allParamsDefined	CLT_Kernel_Level	CL_Level_allParamsDefined	T2 (frozen): Definition
+ConLeche.Expr.allLevelParamsDefinedP	CLT3_Cached_ExprOpsC	CL_Expr_allLevelParamsDefinedP	Definition
+ConLeche.Expr.allLevelParamsDefinedC	CLT3_Cached_ExprOpsC	CL_Expr_allLevelParamsDefinedC	Definition of the Lean-proved equation ConLeche.Expr.allLevelParamsDefinedC.eq_erased
+ConLeche.Name.nodup	CLT3_Kernel_Level	CL_Name_nodup	Definition
+ConLeche.charOfNatTyOk	CLT_Kernel_CoreDefs	CL_charOfNatTyOk	T2 (frozen): Definition
+ConLeche.charTyOk	CLT_Kernel_CoreDefs	CL_charTyOk	T2 (frozen): Definition
+ConLeche.listConsTyOk	CLT_Kernel_CoreDefs	CL_listConsTyOk	T2 (frozen): Definition
+ConLeche.listNilTyOk	CLT_Kernel_CoreDefs	CL_listNilTyOk	T2 (frozen): Definition
+ConLeche.listTyOk	CLT_Kernel_CoreDefs	CL_listTyOk	T2 (frozen): Definition
+ConLeche.natIndOk	CLT_Kernel_CoreDefs	CL_natIndOk	T2 (frozen): Definition
+ConLeche.natSuccOk	CLT_Kernel_CoreDefs	CL_natSuccOk	T2 (frozen): Definition
+ConLeche.natZeroOk	CLT_Kernel_CoreDefs	CL_natZeroOk	T2 (frozen): Definition
+ConLeche.stringOfListTyOk	CLT_Kernel_CoreDefs	CL_stringOfListTyOk	T2 (frozen): Definition
+ConLeche.stringTyOk	CLT_Kernel_CoreDefs	CL_stringTyOk	T2 (frozen): Definition
+ConLeche.litShapeOk	CLT_Kernel_CoreDefs	CL_litShapeOk	T2 (frozen): Definition
+ConLeche.natDivModNames	CLT_Kernel_CoreDefs	CL_natDivModNames	T2 (frozen): Definition
+ConLeche.natPredName	CLT_Kernel_CoreDefs	CL_natPredName	T2 (frozen): Definition
+ConLeche.natOpNames	CLT3_Kernel_CoreDefs	CL_natOpNames	Definition
+ConLeche.natOpName	CLT3_Kernel_CoreDefs	CL_natOpName	Definition
+ConLeche.reduceBoolName	CLT3_Kernel_TrustAxioms	CL_reduceBoolName	Definition
+ConLeche.reduceNatName	CLT3_Kernel_TrustAxioms	CL_reduceNatName	Definition
+ConLeche.reduceOpNames	CLT3_Kernel_TrustAxioms	CL_reduceOpNames	Definition
+ConLeche.sorryAxNameAt	CLT3_Kernel_Basis_Names	CL_sorryAxNameAt	Definition
+ConLeche.Cached.checkConstantValC	CLT3_Cached_IndPass	CL_Cached_checkConstantValC	Definition
+ConLeche.Cached.checkDefnValCI	CLT3_Cached_ParsedC	CL_Cached_checkDefnValCI	Definition
+ConLeche.Expr.substConst0	CLT3_Kernel_CoreDefs	CL_Expr_substConst0	Definition
+ConLeche.Cached.divModCertGuardC	CLT3_Cached_ParsedC	CL_Cached_divModCertGuardC	Definition
+ConLeche.divModCertApplied	CLT3_Kernel_Checker	CL_divModCertApplied	Definition
+ConLeche.Cached.checkDivModCertsC	CLT3_Cached_ParsedC	CL_Cached_checkDivModCertsC	Definition
+ConLeche.typePinStoredF	CLT3_Kernel_DeclCheck	CL_typePinStoredF	Definition
+ConLeche.Cached.checkTypePinsC	CLT3_Cached_ParsedC	CL_Cached_checkTypePinsC	Definition
+ConLeche.NatOpPinSet	CLT3_Kernel_NatOpPinSet	type CL_NatOpPinSet	Datatype
+ConLeche.eqName	CLT_Kernel_Basis_Names	CL_eqName	T2 (frozen): Definition
+ConLeche.divModCertStmts	CLT3_Kernel_Checker	CL_divModCertStmts	Definition
+ConLeche.divModDeclPin	CLT3_Kernel_Checker	CL_divModDeclPin	Definition
+ConLeche.divModTypePins	CLT3_Kernel_Checker	CL_divModTypePins	Definition
+ConLeche.Cached.checkDivModPinAtC	CLT3_Cached_ParsedC	CL_Cached_checkDivModPinAtC	Definition
+ConLeche.Cached.divModPinGuardC	CLT3_Cached_ParsedC	CL_Cached_divModPinGuardC	Definition
+ConLeche.Expr.substConstAll	CLT3_Kernel_CoreDefs	CL_Expr_substConstAll	Definition
+ConLeche.Expr.substConstAllC	CLT3_Cached_ExprOpsC	CL_Expr_substConstAllC	Definition of the Lean-proved equation ConLeche.Expr.substConstAllC.eq_erased
+ConLeche.divModAttemptReason	CLT3_Kernel_Checker	CL_divModAttemptReason	Definition
+ConLeche.divModCertProofs	CLT3_Kernel_Checker	CL_divModCertProofs	Definition
+ConLeche.Cached.checkDivModPinLoopC	CLT3_Cached_ParsedC	CL_Cached_checkDivModPinLoopC	Definition
+ConLeche.natLitSupportedF	CLT3_Kernel_FEnv	CL_natLitSupportedF	Definition
+ConLeche.natOpDeps	CLT3_Kernel_CoreDefs	CL_natOpDeps	Definition
+ConLeche.natOpGuardF	CLT3_Kernel_FEnv	CL_natOpGuardF	Definition
+ConLeche.natOpCodF	CLT3_Kernel_DeclCheck	CL_natOpCodF	Definition
+ConLeche.natOpTyPinnedF	CLT3_Kernel_DeclCheck	CL_natOpTyPinnedF	Definition
+ConLeche.natOpStoredOkF	CLT3_Kernel_DeclCheck	CL_natOpStoredOkF	Definition
+ConLeche.divModEnvGuardF	CLT3_Kernel_DeclCheck	CL_divModEnvGuardF	Definition
+ConLeche.Cached.checkDivModPinC	CLT3_Cached_ParsedC	CL_Cached_checkDivModPinC	Definition
+ConLeche.MemberShape	CLT3_Kernel_Inductives_BlockShape	type CL_MemberShape	Datatype
+ConLeche.RecShape	CLT3_Kernel_Inductives_BlockShape	type CL_RecShape	Datatype
+ConLeche.BlockShape	CLT3_Kernel_Inductives_BlockShape	type CL_BlockShape	Datatype
+ConLeche.BlockShape.k	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_k	Definition
+ConLeche.Cached.Expr.dropVarsC	CLT3_Cached_CheckerC	CL_Cached_Expr_dropVarsC	Definition
+ConLeche.Expr.stripPis	CLT_Kernel_ExprOps	CL_Expr_stripPis	T2 (frozen): Definition
+ConLeche.Cached.recFireC	CLT3_Cached_CheckerC	CL_Cached_recFireC	Definition
+ConLeche.Cached.blockRecsC	CLT3_Cached_CheckerC	CL_Cached_blockRecsC	Definition
+ConLeche.Expr.liftLooseBVarsP	CLT3_Cached_ExprOpsC	CL_Expr_liftLooseBVarsP	Definition
+ConLeche.Expr.instantiateLiftP	CLT3_Cached_ExprOpsC	CL_Expr_instantiateLiftP	Definition
+ConLeche.Expr.instantiateLiftC	CLT3_Cached_ExprOpsC	CL_Expr_instantiateLiftC	Definition of the Lean-proved equation ConLeche.Expr.instantiateLiftC.eq_erased
+ConLeche.IotaParts	CLT3_Kernel_Inductives_IotaEq	type CL_IotaParts	Datatype
+ConLeche.RecRule.ctorLevels	CLT3_Kernel_Inductives_IotaRead	CL_RecRule_ctorLevels	Definition
+ConLeche.RecRule.iotaParams	CLT3_Kernel_Inductives_IotaRead	CL_RecRule_iotaParams	Definition
+ConLeche.Cached.iotaPartsAtC	CLT3_Cached_IotaReadC	CL_Cached_iotaPartsAtC	Definition
+ConLeche.Expr.liftLooseBVarsC	CLT3_Cached_ExprOpsC	CL_Expr_liftLooseBVarsC	Definition of the Lean-proved equation ConLeche.Expr.liftLooseBVarsC.eq_erased
+ConLeche.Expr.piTele	CLT3_Kernel_Inductives_IotaEq	CL_Expr_piTele	Definition
+ConLeche.motiveLevel?	CLT_Kernel_Inductives_IotaEq	CL_motiveLevelQ	T2 (frozen): Definition
+ConLeche.iotaFrame	CLT3_Kernel_Inductives_IotaEq	CL_iotaFrame	Definition
+ConLeche.minorsOf	CLT3_Kernel_Inductives_IotaEq	CL_minorsOf	Definition
+ConLeche.Cached.iotaPartsOfC	CLT3_Cached_IotaReadC	CL_Cached_iotaPartsOfC	Definition
+ConLeche.Level.leq	CLT_Kernel_Level	CL_Level_leq	T2 (frozen): Definition
+ConLeche.Level.isEquiv	CLT_Kernel_Level	CL_Level_isEquiv	T2 (frozen): Definition
+ConLeche.Level.isEquivList	CLT_Kernel_Level	CL_Level_isEquivList	T2 (frozen): Definition
+ConLeche.Expr.lvlEq	CLT3_Kernel_Inductives_IotaRead	CL_Expr_lvlEq	Definition
+ConLeche.annWitness	CLT3_Kernel_Inductives_IotaRead	CL_annWitness	Definition
+ConLeche.annIdentVal	CLT3_Kernel_Inductives_IotaRead	CL_annIdentVal	Definition
+ConLeche.annIdent	CLT3_Kernel_Inductives_IotaRead	CL_annIdent	Definition
+ConLeche.autoParamName	CLT3_Kernel_Inductives_IotaRead	CL_autoParamName	Definition
+ConLeche.optParamName	CLT3_Kernel_Inductives_IotaRead	CL_optParamName	Definition
+ConLeche.outParamName	CLT3_Kernel_Inductives_IotaRead	CL_outParamName	Definition
+ConLeche.semiOutParamName	CLT3_Kernel_Inductives_IotaRead	CL_semiOutParamName	Definition
+ConLeche.annEq	CLT3_Kernel_Inductives_IotaRead	CL_annEq	Definition
+ConLeche.listRel	CLT3_Kernel_Inductives_IotaRead	CL_listRel	Definition
+ConLeche.Cached.paramsAnnEqC	CLT3_Cached_IotaReadC	CL_Cached_paramsAnnEqC	Definition
+ConLeche.instDecidableEqRecRuleFire.decEq	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqRecRuleFire	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.Cached.iotaPartsRelC	CLT3_Cached_IotaReadC	CL_Cached_iotaPartsRelC	Definition
+ConLeche.Cached.ruleReadsBC	CLT3_Cached_IotaReadC	CL_Cached_ruleReadsBC	Definition
+ConLeche.Cached.recReadsOkC	CLT3_Cached_IotaReadC	CL_Cached_recReadsOkC	Definition
+ConLeche.Cached.blockReadsOkC	CLT3_Cached_IotaReadC	CL_Cached_blockReadsOkC	Definition
+ConLeche.ClassKey	CLT3_Kernel_Inductives_ClassRead	type CL_ClassKey	Datatype
+ConLeche.ClassSlot	CLT3_Kernel_Inductives_ClassRead	type CL_ClassSlot	Datatype
+ConLeche.ClassRead	CLT3_Kernel_Inductives_ClassRead	type CL_ClassRead	Datatype
+ConLeche.NestCtorNf	CLT3_Kernel_Inductives_Positivity	type CL_NestCtorNf	Datatype
+ConLeche.NestFieldKind	CLT3_Kernel_Inductives_Positivity	type CL_NestFieldKind	Datatype
+ConLeche.TargetMajor	CLT3_Kernel_Inductives_RecCheck	type CL_TargetMajor	Datatype
+ConLeche.BlockPass	CLT3_Kernel_Inductives_BlockTail	type CL_BlockPass	Datatype
+ConLeche.BlockShape.allCtors	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_allCtors	Definition
+ConLeche.BlockShape.memberNames	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_memberNames	Definition
+ConLeche.Expr.piDomsMentionAnyC	CLT3_Cached_ExprOpsC	CL_Expr_piDomsMentionAnyC	Definition
+ConLeche.Cached.blockIsRecC	CLT3_Cached_CheckerC	CL_Cached_blockIsRecC	Definition
+ConLeche.BlockShape.ctorGroups	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_ctorGroups	Definition
+ConLeche.blockCtors	CLT3_Kernel_Install	CL_blockCtors	Definition
+ConLeche.instInhabitedName.default	CLT3_Kernel_Name	-	erased: auxiliary constant of the derived `Inhabited` instance, inlined
+ConLeche.instInhabitedName	CLT3_Kernel_Name	CL_instInhabitedName	Definition
+ConLeche.instInhabitedConstantVal.default	CLT3_Kernel_Env	-	erased: auxiliary constant of the derived `Inhabited` instance, inlined
+ConLeche.instInhabitedConstantVal	CLT3_Kernel_Env	CL_instInhabitedConstantVal	Definition
+ConLeche.instInhabitedMemberShape.default	CLT3_Kernel_Inductives_BlockShape	-	erased: auxiliary constant of the derived `Inhabited` instance, inlined
+ConLeche.instInhabitedMemberShape	CLT3_Kernel_Inductives_BlockShape	CL_instInhabitedMemberShape	Definition
+ConLeche.blockCapsAt	CLT3_Kernel_Inductives_BlockInstall	CL_blockCapsAt	Definition
+ConLeche.blockFormers	CLT3_Kernel_Install	CL_blockFormers	Definition
+ConLeche.Cached.blockConstantsC	CLT3_Cached_CheckerC	CL_Cached_blockConstantsC	Definition
+ConLeche.BlockShape.lps	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_lps	Definition
+ConLeche.structProjArgP	CLT3_Kernel_Inductives_StructParts	CL_structProjArgP	Definition
+ConLeche.Cached.structProjBodiesGoC	CLT3_Cached_CheckerC	CL_Cached_structProjBodiesGoC	Definition
+ConLeche.structProjPs	CLT3_Kernel_Inductives_StructParts	CL_structProjPs	Definition
+ConLeche.Cached.structProjBodiesC	CLT3_Cached_CheckerC	CL_Cached_structProjBodiesC	Definition
+ConLeche.MemberShape.structCtor?	CLT3_Kernel_Inductives_BlockShape	CL_MemberShape_structCtorQ	Definition
+ConLeche.Cached.blockTablesC	CLT3_Cached_CheckerC	CL_Cached_blockTablesC	Definition
+ConLeche.BlockShape.formers	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_formers	Definition
+ConLeche.BlockShape.nIdxs	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_nIdxs	Definition
+ConLeche.NestCtx	CLT3_Kernel_Inductives_Positivity	type CL_NestCtx	Datatype
+ConLeche.BlockShape.nestCtx	CLT3_Kernel_Inductives_BlockInstall	CL_BlockShape_nestCtx	Definition
+ConLeche.Expr.instPisWithC	CLT3_Cached_ExprOpsC	CL_Expr_instPisWithC	Definition
+ConLeche.Cached.nestHolesC	CLT3_Cached_IndPositivity	CL_Cached_nestHolesC	Definition
+ConLeche.openPisAtFvarsGoC	CLT3_Cached_ExprOpsC	CL_openPisAtFvarsGoC	Definition
+ConLeche.openPisAtFvarsC	CLT3_Cached_ExprOpsC	CL_openPisAtFvarsC	Definition
+ConLeche.unwrapOr	CLT3_Kernel_CheckerBase	CL_unwrapOr	Definition
+ConLeche.Cached.blockNestCtxC	CLT3_Cached_IndPositivity	CL_Cached_blockNestCtxC	Definition
+ConLeche.Expr.replaceFVarsP	CLT3_Cached_ExprOpsC	CL_Expr_replaceFVarsP	Definition
+ConLeche.Expr.replaceFVarsC	CLT3_Cached_ExprOpsC	CL_Expr_replaceFVarsC	Definition of the Lean-proved equation ConLeche.Expr.replaceFVarsC.eq_erased
+ConLeche.Cached.targetCanonParamsC	CLT3_Cached_IndRec	CL_Cached_targetCanonParamsC	Definition
+ConLeche.Cached.classKeyCanonC	CLT3_Cached_IndBlock	CL_Cached_classKeyCanonC	Definition
+ConLeche.Cached.classKeyOfC	CLT3_Cached_IndBlock	CL_Cached_classKeyOfC	Definition
+ConLeche.Cached.whnfTelescopeC	CLT3_Cached_IndPositivity	CL_Cached_whnfTelescopeC	Definition
+ConLeche.Expr.closeTelescopeGoC	CLT3_Cached_ExprOpsC	CL_Expr_closeTelescopeGoC	Definition
+ConLeche.Expr.closeTelescopeC	CLT3_Cached_ExprOpsC	CL_Expr_closeTelescopeC	Definition
+ConLeche.Cached.reducedFormerC	CLT3_Cached_IndPositivity	CL_Cached_reducedFormerC	Definition
+ConLeche.formerDefHeaded	CLT3_Kernel_CoreDefs	CL_formerDefHeaded	Definition
+ConLeche.Cached.familyTelescopeC	CLT3_Cached_IndPositivity	CL_Cached_familyTelescopeC	Definition
+ConLeche.Expr.piBinders	CLT3_Kernel_Inductives_FieldTele	CL_Expr_piBinders	Definition
+ConLeche.Cached.targetOutsideInstC	CLT3_Cached_IndBlock	CL_Cached_targetOutsideInstC	Definition
+ConLeche.Expr.nestOccP	CLT3_Cached_ExprOpsC	CL_Expr_nestOccP	Definition
+ConLeche.Expr.nestOccC	CLT3_Cached_ExprOpsC	CL_Expr_nestOccC	Definition of the Lean-proved equation ConLeche.Expr.nestOccC.eq_erased
+ConLeche.quotName	CLT_Kernel_Basis_Names	CL_quotName	T2 (frozen): Definition
+ConLeche.nestCtorEntry	CLT3_Kernel_Inductives_Positivity	CL_nestCtorEntry	Definition
+ConLeche.nestContainer	CLT3_Kernel_Inductives_Positivity	CL_nestContainer	Definition
+ConLeche.targetCtorsOf	CLT3_Kernel_Inductives_RecCheck	CL_targetCtorsOf	Definition
+ConLeche.Cached.targetMajorOfC	CLT3_Cached_IndBlock	CL_Cached_targetMajorOfC	Definition
+ConLeche.Cached.checkSpineAtC	CLT3_Cached_IndPositivity	CL_Cached_checkSpineAtC	Definition
+ConLeche.Cached.familyKeyCheckC	CLT3_Cached_IndPositivity	CL_Cached_familyKeyCheckC	Definition
+ConLeche.Cached.targetPinTysC	CLT3_Cached_IndBlock	CL_Cached_targetPinTysC	Definition
+ConLeche.Cached.targetMajorPinsC	CLT3_Cached_IndBlock	CL_Cached_targetMajorPinsC	Definition
+ConLeche.Cached.classMajorsC	CLT3_Cached_IndBlock	CL_Cached_classMajorsC	Definition
+ConLeche.Expr.fvarTypeD	CLT3_Kernel_ExprOps	CL_Expr_fvarTypeD	Definition
+ConLeche.classOfMotiveVar	CLT3_Kernel_Inductives_ClassRead	CL_classOfMotiveVar	Definition
+ConLeche.Cached.classReadMinorC	CLT3_Cached_IndBlock	CL_Cached_classReadMinorC	Definition
+ConLeche.Cached.classReadSlotsC	CLT3_Cached_IndBlock	CL_Cached_classReadSlotsC	Definition
+ConLeche.Cached.classReadC	CLT3_Cached_IndBlock	CL_Cached_classReadC	Definition
+ConLeche.ClassRead.classes	CLT3_Kernel_Inductives_ClassRead	CL_ClassRead_classes	Definition
+ConLeche.classNPcOf	CLT3_Kernel_Inductives_GenRec	CL_classNPcOf	Definition
+ConLeche.Cached.checkBlockClassesC	CLT3_Cached_IndBlock	CL_Cached_checkBlockClassesC	Definition
+ConLeche.Cached.checkStructDomsAtC	CLT3_Cached_IndBlock	CL_Cached_checkStructDomsAtC	Definition
+ConLeche.Cached.checkStructFieldSortsC	CLT3_Cached_IndBlock	CL_Cached_checkStructFieldSortsC	Definition
+ConLeche.structPsAt	CLT3_Kernel_Inductives_StructParts	CL_structPsAt	Definition
+ConLeche.structCtorResidOk	CLT3_Kernel_Inductives_StructParts	CL_structCtorResidOk	Definition
+ConLeche.Cached.checkSumCtorC	CLT3_Cached_IndBlock	CL_Cached_checkSumCtorC	Definition
+ConLeche.Cached.checkSumCtorsC	CLT3_Cached_IndBlock	CL_Cached_checkSumCtorsC	Definition
+ConLeche.Cached.checkBlockCtorsC	CLT3_Cached_IndBlock	CL_Cached_checkBlockCtorsC	Definition
+ConLeche.BlockShape.withSort	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_withSort	Definition
+ConLeche.Cached.checkBlockDomsAtC	CLT3_Cached_IndBlock	CL_Cached_checkBlockDomsAtC	Definition
+ConLeche.Cached.checkBlockAgreeC	CLT3_Cached_IndBlock	CL_Cached_checkBlockAgreeC	Definition
+ConLeche.checkSumTele	CLT3_Kernel_Inductives_SumInstall	CL_checkSumTele	Definition
+ConLeche.Cached.checkBlockTeleC	CLT3_Cached_IndBlock	CL_Cached_checkBlockTeleC	Definition
+ConLeche.Cached.checkBlockTelesC	CLT3_Cached_IndBlock	CL_Cached_checkBlockTelesC	Definition
+ConLeche.litName	CLT3_Kernel_FEnv	CL_litName	Definition
+ConLeche.FEnv.push	CLT3_Kernel_FEnv	CL_FEnv_push	Definition
+ConLeche.Cached.consBlockIndsF	CLT3_Cached_IndBlock	CL_Cached_consBlockIndsF	Definition
+ConLeche.Cached.checkBlockIndsC	CLT3_Cached_IndBlock	CL_Cached_checkBlockIndsC	Definition
+ConLeche.BlockShape.memberCtors	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_memberCtors	Definition
+ConLeche.Cached.checkStructFieldSortsIC	CLT3_Cached_IndPositivity	CL_Cached_checkStructFieldSortsIC	Definition
+ConLeche.NestCtx.hiAt	CLT3_Kernel_Inductives_Positivity	CL_NestCtx_hiAt	Definition
+ConLeche.Cached.checkAbsCtorSortsC	CLT3_Cached_IndPositivity	CL_Cached_checkAbsCtorSortsC	Definition
+ConLeche.Cached.checkAbsCtorSortsAllC	CLT3_Cached_IndPositivity	CL_Cached_checkAbsCtorSortsAllC	Definition
+ConLeche.Expr.phApp?	CLT3_Kernel_Inductives_Positivity	CL_Expr_phAppQ	Definition
+ConLeche.Expr.appHoleAt?	CLT3_Cached_IndPositivity	CL_Expr_appHoleAtQ	Definition
+ConLeche.Expr.constHoleAt?	CLT3_Cached_IndPositivity	CL_Expr_constHoleAtQ	Definition
+ConLeche.Expr.replaceAppsP	CLT3_Cached_IndPositivity	CL_Expr_replaceAppsP	Definition
+ConLeche.Expr.replaceAppsC	CLT3_Cached_IndPositivity	CL_Expr_replaceAppsC	Definition of the Lean-proved equation ConLeche.Expr.replaceAppsC.eq_erased
+ConLeche.nestCanonSub	CLT3_Kernel_Inductives_Positivity	CL_nestCanonSub	Definition
+ConLeche.nestPhs	CLT3_Kernel_Inductives_Positivity	CL_nestPhs	Definition
+ConLeche.Cached.nestCanonCrestC	CLT3_Cached_IndPositivity	CL_Cached_nestCanonCrestC	Definition
+ConLeche.nestKeyMap	CLT3_Kernel_Inductives_Positivity	CL_nestKeyMap	Definition
+ConLeche.Cached.nestCrestC	CLT3_Cached_IndPositivity	CL_Cached_nestCrestC	Definition
+ConLeche.NestKey	CLT3_Kernel_Inductives_Positivity	type CL_NestKey	Datatype
+ConLeche.NestHole	CLT3_Kernel_Inductives_Positivity	type CL_NestHole	Datatype
+ConLeche.Cached.nestHoleImgC	CLT3_Cached_IndPositivity	CL_Cached_nestHoleImgC	Definition
+ConLeche.Cached.nestCtorNfC	CLT3_Cached_IndPositivity	CL_Cached_nestCtorNfC	Definition
+ConLeche.NestState	CLT3_Kernel_Inductives_Positivity	type CL_NestState	Datatype
+ConLeche.Cached.nestFieldsC	CLT3_Cached_IndPositivity	CL_Cached_nestFieldsC	Definition
+ConLeche.Cached.structUsedLaterC	CLT3_Cached_IndPositivity	CL_Cached_structUsedLaterC	Definition
+ConLeche.instDecidableEqNestFieldKind.decEq	CLT3_Kernel_Inductives_Positivity	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqNestFieldKind	CLT3_Kernel_Inductives_Positivity	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.nestResHead	CLT3_Kernel_Inductives_Positivity	CL_nestResHead	Definition
+ConLeche.Cached.nestCtorsC	CLT3_Cached_IndPositivity	CL_Cached_nestCtorsC	Definition
+ConLeche.Cached.familyKeyChecksC	CLT3_Cached_IndPositivity	CL_Cached_familyKeyChecksC	Definition
+ConLeche.nestNonValid	CLT3_Kernel_Inductives_Positivity	CL_nestNonValid	Definition
+ConLeche.nestGroupCtors	CLT3_Kernel_Inductives_Positivity	CL_nestGroupCtors	Definition
+ConLeche.Cached.nestFrameC	CLT3_Cached_IndPositivity	CL_Cached_nestFrameC	Definition
+ConLeche.Cached.nestInstTypeC	CLT3_Cached_IndPositivity	CL_Cached_nestInstTypeC	Definition
+ConLeche.Cached.nestGrowGroupC	CLT3_Cached_IndPositivity	CL_Cached_nestGrowGroupC	Definition
+ConLeche.instDecidableEqNestKey.decEq	CLT3_Kernel_Inductives_Positivity	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqNestKey	CLT3_Kernel_Inductives_Positivity	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.nestAcceptGroup	CLT3_Kernel_Inductives_Positivity	CL_nestAcceptGroup	Definition
+ConLeche.nestBlockOf	CLT3_Kernel_Inductives_Positivity	CL_nestBlockOf	Definition
+ConLeche.nestFrameMates	CLT3_Kernel_Inductives_Positivity	CL_nestFrameMates	Definition
+ConLeche.nestWalkStack	CLT3_Kernel_Inductives_Positivity	CL_nestWalkStack	Definition
+ConLeche.Cached.nestContNewC	CLT3_Cached_IndPositivity	CL_Cached_nestContNewC	Definition
+ConLeche.Cached.nestContKeyC	CLT3_Cached_IndPositivity	CL_Cached_nestContKeyC	Definition
+ConLeche.Cached.nestContC	CLT3_Cached_IndPositivity	CL_Cached_nestContC	Definition
+ConLeche.NestCtx.rootHoles	CLT3_Kernel_Inductives_Positivity	CL_NestCtx_rootHoles	Definition
+ConLeche.nestHoleAt	CLT3_Kernel_Inductives_Positivity	CL_nestHoleAt	Definition
+ConLeche.Cached.nestPosC	CLT3_Cached_IndPositivity	CL_Cached_nestPosC	Definition
+ConLeche.Expr.depthP	CLT3_Cached_ExprOpsC	CL_Expr_depthP	Definition
+ConLeche.Expr.depthC	CLT3_Cached_ExprOpsC	CL_Expr_depthC	Definition of the Lean-proved equation ConLeche.Expr.depthC.eq_erased
+ConLeche.fuelSlack	CLT3_Kernel_Inductives_Positivity	CL_fuelSlack	Definition
+ConLeche.Cached.whnfWalkFuelC	CLT3_Cached_IndPositivity	CL_Cached_whnfWalkFuelC	Definition
+ConLeche.Cached.nestRootC	CLT3_Cached_IndPositivity	CL_Cached_nestRootC	Definition
+ConLeche.Cached.nestRootCanonC	CLT3_Cached_IndPositivity	CL_Cached_nestRootCanonC	Definition
+ConLeche.Cached.piDomsOccC	CLT3_Cached_IndPositivity	CL_Cached_piDomsOccC	Definition
+ConLeche.Cached.nestUniformOkC	CLT3_Cached_IndPositivity	CL_Cached_nestUniformOkC	Definition
+ConLeche.Cached.nestUniformC	CLT3_Cached_IndPositivity	CL_Cached_nestUniformC	Definition
+ConLeche.Cached.checkBlockPositivityC	CLT3_Cached_IndPositivity	CL_Cached_checkBlockPositivityC	Definition
+ConLeche.Cached.nestSeedOfC	CLT3_Cached_IndPositivity	CL_Cached_nestSeedOfC	Definition
+ConLeche.Cached.classSeedsC	CLT3_Cached_IndPositivity	CL_Cached_classSeedsC	Definition
+ConLeche.Cached.CState.flushed	CLT3_Cached_StateC	CL_Cached_CState_flushed	Definition
+ConLeche.Cached.flushC	CLT3_Cached_StateC	CL_Cached_flushC	Definition
+ConLeche.Cached.nestSeedsC	CLT3_Cached_IndPositivity	CL_Cached_nestSeedsC	Definition
+ConLeche.nestOutKinds	CLT3_Kernel_Inductives_BlockInstall	CL_nestOutKinds	Definition
+ConLeche.Cached.checkBlockPassS	CLT3_Cached_CheckerC	CL_Cached_checkBlockPassS	Definition
+ConLeche.instInhabitedRecShape.default	CLT3_Kernel_Inductives_BlockShape	-	erased: auxiliary constant of the derived `Inhabited` instance, inlined
+ConLeche.instInhabitedRecShape	CLT3_Kernel_Inductives_BlockShape	CL_instInhabitedRecShape	Definition
+ConLeche.BlockShape.majorIdxAt	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_majorIdxAt	Definition
+ConLeche.BlockShape.rulePrefixAt	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_rulePrefixAt	Definition
+ConLeche.Expr.abstractPrefixC	CLT3_Cached_ExprOpsC	CL_Expr_abstractPrefixC	Definition
+ConLeche.Cached.auxRuleFireC	CLT3_Cached_IndTail	CL_Cached_auxRuleFireC	Definition
+ConLeche.sumRules	CLT3_Kernel_Inductives_SumInstall	CL_sumRules	Definition
+ConLeche.Cached.generatedRulesC	CLT3_Cached_IndTail	CL_Cached_generatedRulesC	Definition
+ConLeche.recKExpected	CLT3_Kernel_Inductives_RecCheck	CL_recKExpected	Definition
+ConLeche.Cached.blockRecInfosTC	CLT3_Cached_IndTail	CL_Cached_blockRecInfosTC	Definition
+ConLeche.Cached.checkBlockIdxSortsC	CLT3_Cached_IndBlock	CL_Cached_checkBlockIdxSortsC	Definition
+ConLeche.Cached.checkStructProjTableC	CLT3_Cached_IndTail	CL_Cached_checkStructProjTableC	Definition
+ConLeche.Cached.checkBlockTablesC	CLT3_Cached_IndTail	CL_Cached_checkBlockTablesC	Definition
+ConLeche.Cached.consSumCtorsF	CLT3_Cached_IndBlock	CL_Cached_consSumCtorsF	Definition
+ConLeche.Cached.consBlockCtorsF	CLT3_Cached_IndBlock	CL_Cached_consBlockCtorsF	Definition
+ConLeche.Cached.blockRecInfosBare	CLT3_Cached_IndRec	CL_Cached_blockRecInfosBare	Definition
+ConLeche.FEnv.ofParts	CLT3_Kernel_FEnv	CL_FEnv_ofParts	Definition
+ConLeche.FEnv.overlay	CLT3_Kernel_FEnv	CL_FEnv_overlay	Definition
+ConLeche.instInhabitedTargetMajor.default	CLT3_Kernel_Inductives_RecCheck	-	erased: auxiliary constant of the derived `Inhabited` instance, inlined
+ConLeche.instInhabitedTargetMajor	CLT3_Kernel_Inductives_RecCheck	CL_instInhabitedTargetMajor	Definition
+ConLeche.Cached.classFeROvl	CLT3_Cached_IndRec	CL_Cached_classFeROvl	Definition
+ConLeche.Cached.classFormerTyC	CLT3_Cached_IndRec	CL_Cached_classFormerTyC	Definition
+ConLeche.ClassField	CLT3_Kernel_Inductives_GenRec	type CL_ClassField	Datatype
+ConLeche.ClassCtor	CLT3_Kernel_Inductives_GenRec	type CL_ClassCtor	Datatype
+ConLeche.ClassGen	CLT3_Kernel_Inductives_GenRec	type CL_ClassGen	Datatype
+ConLeche.ClassGen.binder	CLT3_Kernel_Inductives_GenRec	CL_ClassGen_binder	Definition
+ConLeche.ClassGen.majorC	CLT3_Cached_IndRec	CL_ClassGen_majorC	Definition
+ConLeche.ClassGen.slotVar	CLT3_Kernel_Inductives_GenRec	CL_ClassGen_slotVar	Definition
+ConLeche.ClassRead.motiveSlot	CLT3_Kernel_Inductives_ClassRead	CL_ClassRead_motiveSlot	Definition
+ConLeche.ClassGen.motVar	CLT3_Kernel_Inductives_GenRec	CL_ClassGen_motVar	Definition
+ConLeche.Cached.classGenRecTyC	CLT3_Cached_IndRec	CL_Cached_classGenRecTyC	Definition
+ConLeche.Cached.classConstOkC	CLT3_Cached_IndRec	CL_Cached_classConstOkC	Definition
+ConLeche.Cached.classRecTyCheckC	CLT3_Cached_IndRec	CL_Cached_classRecTyCheckC	Definition
+ConLeche.Cached.classRecTyOkC	CLT3_Cached_IndRec	CL_Cached_classRecTyOkC	Definition
+ConLeche.Cached.classRecTysOkC	CLT3_Cached_IndRec	CL_Cached_classRecTysOkC	Definition
+ConLeche.ClassGen.ihPartsC	CLT3_Cached_IndRec	CL_ClassGen_ihPartsC	Definition
+ConLeche.Expr.closeLamsGoC	CLT3_Cached_ExprOpsC	CL_Expr_closeLamsGoC	Definition
+ConLeche.Expr.closeLamsC	CLT3_Cached_ExprOpsC	CL_Expr_closeLamsC	Definition
+ConLeche.Expr.targetPiDomsWithC	CLT3_Cached_ExprOpsC	CL_Expr_targetPiDomsWithC	Definition
+ConLeche.Cached.classGenRuleC	CLT3_Cached_IndRec	CL_Cached_classGenRuleC	Definition
+ConLeche.Expr.stripLams	CLT_Kernel_ExprOps	CL_Expr_stripLams	T2 (frozen): Definition
+ConLeche.Cached.classRuleCheckC	CLT3_Cached_IndRec	CL_Cached_classRuleCheckC	Definition
+ConLeche.Cached.classRulesOkC	CLT3_Cached_IndRec	CL_Cached_classRulesOkC	Definition
+ConLeche.Cached.classRecsRulesOkC	CLT3_Cached_IndRec	CL_Cached_classRecsRulesOkC	Definition
+ConLeche.Cached.classStreamRecsC	CLT3_Cached_IndRec	CL_Cached_classStreamRecsC	Definition
+ConLeche.Cached.eraseFVarTysC	CLT3_Cached_IndRec	CL_Cached_eraseFVarTysC	Definition
+ConLeche.Expr.targetAbsConst	CLT3_Cached_ExprOpsC	CL_Expr_targetAbsConst	Definition
+ConLeche.Expr.targetAbsP	CLT3_Cached_ExprOpsC	CL_Expr_targetAbsP	Definition
+ConLeche.Expr.targetAbsC	CLT3_Cached_ExprOpsC	CL_Expr_targetAbsC	Definition of the Lean-proved equation ConLeche.Expr.targetAbsC.eq_erased
+ConLeche.Cached.targetParamsDefEqC	CLT3_Cached_IndRec	CL_Cached_targetParamsDefEqC	Definition
+ConLeche.targetHoles	CLT3_Kernel_Inductives_RecCheck	CL_targetHoles	Definition
+ConLeche.Cached.targetClassMatchC	CLT3_Cached_IndRec	CL_Cached_targetClassMatchC	Definition
+ConLeche.Cached.targetK53C	CLT3_Cached_IndRec	CL_Cached_targetK53C	Definition
+ConLeche.Cached.classNodesAgreeC	CLT3_Cached_IndRec	CL_Cached_classNodesAgreeC	Definition
+ConLeche.classLeafAt	CLT3_Kernel_Inductives_GenRec	CL_classLeafAt	Definition
+ConLeche.Cached.classFieldsAgreeC	CLT3_Cached_IndRec	CL_Cached_classFieldsAgreeC	Definition
+ConLeche.Cached.classFieldsOfC	CLT3_Cached_IndRec	CL_Cached_classFieldsOfC	Definition
+ConLeche.Cached.targetCtorAtC	CLT3_Cached_IndRec	CL_Cached_targetCtorAtC	Definition
+ConLeche.classMinorSlot	CLT3_Kernel_Inductives_GenRec	CL_classMinorSlot	Definition
+ConLeche.Cached.classCtorOfC	CLT3_Cached_IndRec	CL_Cached_classCtorOfC	Definition
+ConLeche.Cached.classCtorsOfC	CLT3_Cached_IndRec	CL_Cached_classCtorsOfC	Definition
+ConLeche.Cached.classesCtorsC	CLT3_Cached_IndRec	CL_Cached_classesCtorsC	Definition
+ConLeche.Cached.targetMajorNfsC	CLT3_Cached_IndRec	CL_Cached_targetMajorNfsC	Definition
+ConLeche.Cached.classesNfsC	CLT3_Cached_IndRec	CL_Cached_classesNfsC	Definition
+ConLeche.ClassGen.minorTyC	CLT3_Cached_IndRec	CL_ClassGen_minorTyC	Definition
+ConLeche.classBinder	CLT3_Kernel_Inductives_GenRec	CL_classBinder	Definition
+ConLeche.ClassGen.motiveTyC	CLT3_Cached_IndRec	CL_ClassGen_motiveTyC	Definition
+ConLeche.instInhabitedClassKey.default	CLT3_Kernel_Inductives_ClassRead	-	erased: auxiliary constant of the derived `Inhabited` instance, inlined
+ConLeche.instInhabitedClassKey	CLT3_Kernel_Inductives_ClassRead	CL_instInhabitedClassKey	Definition
+ConLeche.instInhabitedClassSlot.default	CLT3_Kernel_Inductives_ClassRead	-	erased: auxiliary constant of the derived `Inhabited` instance, inlined
+ConLeche.instInhabitedClassSlot	CLT3_Kernel_Inductives_ClassRead	CL_instInhabitedClassSlot	Definition
+ConLeche.ClassGen.prefixBindersC	CLT3_Cached_IndRec	CL_ClassGen_prefixBindersC	Definition
+ConLeche.ClassSlot.isMinor	CLT3_Kernel_Inductives_GenRec	CL_ClassSlot_isMinor	Definition
+ConLeche.numCtorsOf	CLT3_Kernel_Inductives_BlockShape	CL_numCtorsOf	Definition
+ConLeche.BlockShape.numCtors	CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_numCtors	Definition
+ConLeche.Level.isNeverZero	CLT_Kernel_Level	CL_Level_isNeverZero	T2 (frozen): Definition
+ConLeche.blockLargeElimAllowed	CLT3_Kernel_Inductives_BlockRec	CL_blockLargeElimAllowed	Definition
+ConLeche.classRecOf	CLT3_Kernel_Inductives_GenRec	CL_classRecOf	Definition
+ConLeche.structElimLevel	CLT3_Kernel_Inductives_StructParts	CL_structElimLevel	Definition
+ConLeche.blockRecLpsOk	CLT3_Kernel_Inductives_BlockShape	CL_blockRecLpsOk	Definition
+ConLeche.blockRecNameSetOk	CLT3_Kernel_Inductives_BlockShape	CL_blockRecNameSetOk	Definition
+ConLeche.litGuardNames	CLT3_Kernel_CoreDefs	CL_litGuardNames	Definition
+ConLeche.reservedRecName	CLT3_Kernel_CoreDefs	CL_reservedRecName	Definition
+ConLeche.blockRecNamesUnreserved	CLT3_Kernel_Inductives_BlockShape	CL_blockRecNamesUnreserved	Definition
+ConLeche.blockSplitRecs	CLT3_Kernel_Inductives_BlockShape	CL_blockSplitRecs	Definition
+ConLeche.blockSplitCtors	CLT3_Kernel_Inductives_BlockShape	CL_blockSplitCtors	Definition
+ConLeche.blockSplit	CLT3_Kernel_Inductives_BlockShape	CL_blockSplit	Definition
+ConLeche.targetRecPins	CLT3_Kernel_Inductives_RecCheck	CL_targetRecPins	Definition
+ConLeche.Cached.genRecCheckC	CLT3_Cached_IndRec	CL_Cached_genRecCheckC	Definition
+ConLeche.Cached.generatedFireC	CLT3_Cached_IndTail	CL_Cached_generatedFireC	Definition
+ConLeche.Cached.streamNestedOkC	CLT3_Cached_IndTail	CL_Cached_streamNestedOkC	Definition
+ConLeche.Cached.recDomsAtC	CLT3_Cached_IndTail	CL_Cached_recDomsAtC	Definition
+ConLeche.Cached.recTyOpenedC	CLT3_Cached_IndTail	CL_Cached_recTyOpenedC	Definition
+ConLeche.Cached.recTyCheckC	CLT3_Cached_IndTail	CL_Cached_recTyCheckC	Definition
+ConLeche.Cached.ruleAgreeC	CLT3_Cached_IndTail	CL_Cached_ruleAgreeC	Definition
+ConLeche.ruleBinds	CLT3_Kernel_Inductives_RecCheck	CL_ruleBinds	Definition
+ConLeche.Cached.streamRulesCheckC	CLT3_Cached_IndTail	CL_Cached_streamRulesCheckC	Definition
+ConLeche.Cached.streamRecCompareC	CLT3_Cached_IndTail	CL_Cached_streamRecCompareC	Definition
+ConLeche.Cached.streamRulesShapeC	CLT3_Cached_IndTail	CL_Cached_streamRulesShapeC	Definition
+ConLeche.Cached.streamRecCheckC	CLT3_Cached_IndTail	CL_Cached_streamRecCheckC	Definition
+ConLeche.Cached.streamRecsCheckC	CLT3_Cached_IndTail	CL_Cached_streamRecsCheckC	Definition
+ConLeche.NestFieldKind.flat	CLT3_Kernel_Inductives_Positivity	CL_NestFieldKind_flat	Definition
+ConLeche.nestKindsFlat	CLT3_Kernel_Inductives_Positivity	CL_nestKindsFlat	Definition
+ConLeche.blockNestedBit	CLT3_Kernel_Inductives_RecCheck	CL_blockNestedBit	Definition
+ConLeche.streamKCheck	CLT3_Kernel_Inductives_StreamRecs	CL_streamKCheck	Definition
+ConLeche.Cached.checkBlockTailS	CLT3_Cached_CheckerC	CL_Cached_checkBlockTailS	Definition
+ConLeche.declinedAtDefinition	CLT3_Kernel_Inductives_BlockTail	CL_declinedAtDefinition	Definition
+ConLeche.Cached.reduceMemberS	CLT3_Cached_CheckerC	CL_Cached_reduceMemberS	Definition
+ConLeche.Cached.reduceMembersS	CLT3_Cached_CheckerC	CL_Cached_reduceMembersS	Definition
+ConLeche.FEnv.pushAll	CLT3_Kernel_FEnv	CL_FEnv_pushAll	Definition
+ConLeche.FEnv.pushTable	CLT3_Kernel_FEnv	CL_FEnv_pushTable	Definition
+ConLeche.FEnv.pushTables	CLT3_Kernel_FEnv	CL_FEnv_pushTables	Definition
+ConLeche.FEnv.pushDelta	CLT3_Kernel_FEnv	CL_FEnv_pushDelta	Definition
+ConLeche.Cached.checkBlockKS	CLT3_Cached_CheckerC	CL_Cached_checkBlockKS	Definition
+ConLeche.Expr.piSortTeleLen?	CLT3_Kernel_Env	CL_Expr_piSortTeleLenQ	Definition
+ConLeche.indParamsOk	CLT3_Kernel_Env	CL_indParamsOk	Definition
+ConLeche.memberIdxAt?	CLT3_Kernel_Inductives_Positivity	CL_memberIdxAtQ	Definition
+ConLeche.ctorMember?	CLT3_Kernel_Inductives_BlockShape	CL_ctorMemberQ	Definition
+ConLeche.blockGroups	CLT3_Kernel_Inductives_BlockShape	CL_blockGroups	Definition
+ConLeche.blockCounts.recCountsError	CLT3_Kernel_Inductives_BlockShape	CL_blockCounts_recCountsError	Definition
+ConLeche.blockCounts	CLT3_Kernel_Inductives_BlockShape	CL_blockCounts	Definition
+ConLeche.recTargetOf	CLT3_Kernel_Inductives_BlockShape	CL_recTargetOf	Definition
+ConLeche.blockMemberCounts	CLT3_Kernel_Inductives_BlockShape	CL_blockMemberCounts	Definition
+ConLeche.readBlock	CLT3_Kernel_Inductives_BlockShape	CL_readBlock	Definition
+ConLeche.Cached.checkIndDeclC	CLT3_Cached_ParsedC	CL_Cached_checkIndDeclC	Definition
+ConLeche.Cached.checkOpaqueValCI	CLT3_Cached_ParsedC	CL_Cached_checkOpaqueValCI	Definition
+ConLeche.QuotKind	CLT3_Kernel_Env	type CL_QuotKind	Datatype
+ConLeche.installBasisDeclF	CLT3_Kernel_DeclCheck	CL_installBasisDeclF	Definition
+ConLeche.Expr.instantiateLevelParams	CLT_Kernel_Level	CL_Expr_instantiateLevelParams	T2 (frozen): Definition
+ConLeche.ConstantVal.atLps	CLT_Kernel_Basis	CL_ConstantVal_atLps	T2 (frozen): Definition
+ConLeche.RecRuleFire.atLps	CLT_Kernel_Basis	CL_RecRuleFire_atLps	T2 (frozen): Definition
+ConLeche.ConstantInfo.atLps	CLT_Kernel_Basis	CL_ConstantInfo_atLps	T2 (frozen): Definition
+ConLeche.BasisKind	CLT3_Kernel_Env	type CL_BasisKind	Datatype
+ConLeche.BasisDSL.type1	CLT_Kernel_Basis_Builder	CL_BasisDSL_type1	T2 (frozen): Definition
+ConLeche.emptyName	CLT_Kernel_Basis_Names	CL_emptyName	T2 (frozen): Definition
+ConLeche.emptyA	CLT_Kernel_Basis_Empty	CL_emptyA	T2 (frozen): Definition
+ConLeche.BasisDSL.bv	CLT_Kernel_Basis_Builder	CL_BasisDSL_bv	T2 (frozen): Definition
+ConLeche.BasisDSL.cnst	CLT_Kernel_Basis_Builder	CL_BasisDSL_cnst	T2 (frozen): Definition
+ConLeche.BasisDSL.pi	CLT_Kernel_Basis_Builder	CL_BasisDSL_pi	T2 (frozen): Definition
+ConLeche.BasisDSL.srt	CLT_Kernel_Basis_Builder	CL_BasisDSL_srt	T2 (frozen): Definition
+ConLeche.BasisDSL.bn	CLT_Kernel_Basis_Builder	CL_BasisDSL_bn	T2 (frozen): Definition
+ConLeche.BasisDSL.uN	CLT_Kernel_Basis_Builder	CL_BasisDSL_uN	T2 (frozen): Definition
+ConLeche.BasisDSL.u	CLT_Kernel_Basis_Builder	CL_BasisDSL_u	T2 (frozen): Definition
+ConLeche.emptyRecA	CLT_Kernel_Basis_Empty	CL_emptyRecA	T2 (frozen): Definition
+ConLeche.emptyBasis	CLT3_Kernel_Basis_Empty	CL_emptyBasis	Definition
+ConLeche.BasisDSL.piI	CLT_Kernel_Basis_Builder	CL_BasisDSL_piI	T2 (frozen): Definition
+ConLeche.BasisDSL.prop	CLT_Kernel_Basis_Builder	CL_BasisDSL_prop	T2 (frozen): Definition
+ConLeche.eqA	CLT_Kernel_Basis_Eq	CL_eqA	T2 (frozen): Definition
+ConLeche.BasisDSL.ap2	CLT_Kernel_Basis_Builder	CL_BasisDSL_ap2	T2 (frozen): Definition
+ConLeche.BasisDSL.ap3	CLT_Kernel_Basis_Builder	CL_BasisDSL_ap3	T2 (frozen): Definition
+ConLeche.BasisDSL.lm	CLT_Kernel_Basis_Builder	CL_BasisDSL_lm	T2 (frozen): Definition
+ConLeche.BasisDSL.lmI	CLT_Kernel_Basis_Builder	CL_BasisDSL_lmI	T2 (frozen): Definition
+ConLeche.BasisDSL.rule	CLT_Kernel_Basis_Builder	CL_BasisDSL_rule	T2 (frozen): Definition
+ConLeche.BasisDSL.u1N	CLT_Kernel_Basis_Builder	CL_BasisDSL_u1N	T2 (frozen): Definition
+ConLeche.BasisDSL.u1	CLT_Kernel_Basis_Builder	CL_BasisDSL_u1	T2 (frozen): Definition
+ConLeche.eqRecMotive	CLT_Kernel_Basis_Eq	CL_eqRecMotive	T2 (frozen): Definition
+ConLeche.eqReflName	CLT_Kernel_Basis_Names	CL_eqReflName	T2 (frozen): Definition
+ConLeche.eqRecA	CLT_Kernel_Basis_Eq	CL_eqRecA	T2 (frozen): Definition
+ConLeche.eqReflA	CLT_Kernel_Basis_Eq	CL_eqReflA	T2 (frozen): Definition
+ConLeche.eqBasis	CLT3_Kernel_Basis_Eq	CL_eqBasis	Definition
+ConLeche.falseName	CLT_Kernel_Basis_Names	CL_falseName	T2 (frozen): Definition
+ConLeche.falseA	CLT_Kernel_Basis_False	CL_falseA	T2 (frozen): Definition
+ConLeche.falseRecA	CLT_Kernel_Basis_False	CL_falseRecA	T2 (frozen): Definition
+ConLeche.falseBasis	CLT3_Kernel_Basis_False	CL_falseBasis	Definition
+ConLeche.natA	CLT_Kernel_Basis_Nat	CL_natA	T2 (frozen): Definition
+ConLeche.BasisDSL.ap4	CLT_Kernel_Basis_Builder	CL_BasisDSL_ap4	T2 (frozen): Definition
+ConLeche.natT	CLT_Kernel_Basis_Nat	CL_natT	T2 (frozen): Definition
+ConLeche.natRecMotive	CLT_Kernel_Basis_Nat	CL_natRecMotive	T2 (frozen): Definition
+ConLeche.natRecSucc	CLT_Kernel_Basis_Nat	CL_natRecSucc	T2 (frozen): Definition
+ConLeche.natRecA	CLT_Kernel_Basis_Nat	CL_natRecA	T2 (frozen): Definition
+ConLeche.natSuccA	CLT_Kernel_Basis_Nat	CL_natSuccA	T2 (frozen): Definition
+ConLeche.natZeroA	CLT_Kernel_Basis_Nat	CL_natZeroA	T2 (frozen): Definition
+ConLeche.natBasis	CLT3_Kernel_Basis_Nat	CL_natBasis	Definition
+ConLeche.BasisDSL.piA	CLT_Kernel_Basis_Builder	CL_BasisDSL_piA	T2 (frozen): Definition
+ConLeche.quotRel	CLT_Kernel_Basis_Quot	CL_quotRel	T2 (frozen): Definition
+ConLeche.quotA	CLT_Kernel_Basis_Quot	CL_quotA	T2 (frozen): Definition
+ConLeche.BasisDSL.ruleAt	CLT_Kernel_Basis_Builder	CL_BasisDSL_ruleAt	T2 (frozen): Definition
+ConLeche.quotMkName	CLT_Kernel_Basis_Names	CL_quotMkName	T2 (frozen): Definition
+ConLeche.quotIndMk	CLT_Kernel_Basis_Quot	CL_quotIndMk	T2 (frozen): Definition
+ConLeche.quotIndMotive	CLT_Kernel_Basis_Quot	CL_quotIndMotive	T2 (frozen): Definition
+ConLeche.quotIndName	CLT_Kernel_Basis_Names	CL_quotIndName	T2 (frozen): Definition
+ConLeche.quotIndA	CLT_Kernel_Basis_Quot	CL_quotIndA	T2 (frozen): Definition
+ConLeche.BasisDSL.vN	CLT_Kernel_Basis_Builder	CL_BasisDSL_vN	T2 (frozen): Definition
+ConLeche.BasisDSL.v	CLT_Kernel_Basis_Builder	CL_BasisDSL_v	T2 (frozen): Definition
+ConLeche.quotLiftF	CLT_Kernel_Basis_Quot	CL_quotLiftF	T2 (frozen): Definition
+ConLeche.quotLiftH	CLT_Kernel_Basis_Quot	CL_quotLiftH	T2 (frozen): Definition
+ConLeche.quotLiftName	CLT_Kernel_Basis_Names	CL_quotLiftName	T2 (frozen): Definition
+ConLeche.quotLiftA	CLT_Kernel_Basis_Quot	CL_quotLiftA	T2 (frozen): Definition
+ConLeche.quotMkA	CLT_Kernel_Basis_Quot	CL_quotMkA	T2 (frozen): Definition
+ConLeche.quotSoundName	CLT_Kernel_Basis_Names	CL_quotSoundName	T2 (frozen): Definition
+ConLeche.quotSoundA	CLT_Kernel_Basis_Quot	CL_quotSoundA	T2 (frozen): Definition
+ConLeche.quotBasis	CLT3_Kernel_Basis_Quot	CL_quotBasis	Definition
+ConLeche.BasisKind.decls	CLT3_Kernel_Basis	CL_BasisKind_decls	Definition
+ConLeche.QuotKind.slot	CLT3_Kernel_Env	CL_QuotKind_slot	Definition
+ConLeche.quotPin	CLT3_Kernel_Basis	CL_quotPin	Definition
+ConLeche.quotAt	CLT3_Kernel_Basis	CL_quotAt	Definition
+ConLeche.ConstantVal.beqP	CLT3_Kernel_Canon	CL_ConstantVal_beqP	Definition
+ConLeche.quotPinHit	CLT3_Kernel_Basis	CL_quotPinHit	Definition
+ConLeche.quotPredsOk	CLT3_Kernel_Basis	CL_quotPredsOk	Definition
+ConLeche.Cached.checkQuotRecordC	CLT3_Cached_ParsedC	CL_Cached_checkQuotRecordC	Definition
+ConLeche.reduceBoolDeclPin	CLT3_Kernel_TrustPins	CL_reduceBoolDeclPin	Definition
+ConLeche.reduceNatDeclPin	CLT3_Kernel_TrustPins	CL_reduceNatDeclPin	Definition
+ConLeche.reduceDeclPin	CLT3_Kernel_TrustAxioms	CL_reduceDeclPin	Definition
+ConLeche.Cached.reducePinGuardC	CLT3_Cached_ParsedC	CL_Cached_reducePinGuardC	Definition
+ConLeche.reduceElemTy	CLT3_Kernel_TrustAxioms	CL_reduceElemTy	Definition
+ConLeche.reduceCertVar	CLT3_Kernel_TrustAxioms	CL_reduceCertVar	Definition
+ConLeche.ConstantVal.matchesPin	CLT3_Kernel_StdAxioms	CL_ConstantVal_matchesPin	Definition
+ConLeche.boolCvA	CLT3_Kernel_TrustAxioms	CL_boolCvA	Definition
+ConLeche.reduceElemOkF	CLT3_Kernel_DeclCheck	CL_reduceElemOkF	Definition
+ConLeche.reduceOpRaw	CLT3_Kernel_TrustAxioms	CL_reduceOpRaw	Definition
+ConLeche.reduceBoolCvA	CLT3_Kernel_TrustAxioms	CL_reduceBoolCvA	Definition
+ConLeche.reduceNatCvA	CLT3_Kernel_TrustAxioms	CL_reduceNatCvA	Definition
+ConLeche.reduceOpCvA	CLT3_Kernel_TrustAxioms	CL_reduceOpCvA	Definition
+ConLeche.reduceStoredOkF	CLT3_Kernel_DeclCheck	CL_reduceStoredOkF	Definition
+ConLeche.Cached.checkReducePinC	CLT3_Cached_ParsedC	CL_Cached_checkReducePinC	Definition
+ConLeche.Cached.checkThmValCI	CLT3_Cached_ParsedC	CL_Cached_checkThmValCI	Definition
+ConLeche.Cached.opB	CLT3_Cached_CheckerC	CL_Cached_opB	Definition
+ConLeche.Cached.opI	CLT3_Cached_CheckerC	CL_Cached_opI	Definition
+ConLeche.Cached.opS	CLT3_Cached_CheckerC	CL_Cached_opS	Definition
+ConLeche.Cached.opW	CLT3_Cached_CheckerC	CL_Cached_opW	Definition
+ConLeche.CheckerOps	CLT3_Kernel_CheckerBase	type CL_CheckerOps	Datatype
+ConLeche.Cached.sharedOpsC	CLT3_Cached_CheckerC	CL_Cached_sharedOpsC	Definition
+ConLeche.Declaration	CLT3_Kernel_Env	type CL_Declaration	Datatype
+ConLeche.certifyNatEqs	CLT3_Kernel_Checker	CL_certifyNatEqs	Definition
+ConLeche.choiceName	CLT3_Kernel_StdAxioms	CL_choiceName	Definition
+ConLeche.natOpEquations	CLT3_Kernel_CoreDefs	CL_natOpEquations	Definition
+ConLeche.nativeAxiomTactic?	CLT3_Kernel_TrustAxioms	CL_nativeAxiomTacticQ	Definition
+ConLeche.nonStdAxiomMsg	CLT3_Kernel_TrustAxioms	CL_nonStdAxiomMsg	Definition
+ConLeche.ofReduceNatName	CLT3_Kernel_TrustAxioms	CL_ofReduceNatName	Definition
+ConLeche.ofReduceOp	CLT3_Kernel_TrustAxioms	CL_ofReduceOp	Definition
+ConLeche.ofReduceBoolName	CLT3_Kernel_TrustAxioms	CL_ofReduceBoolName	Definition
+ConLeche.ofReduceRaw	CLT3_Kernel_TrustAxioms	CL_ofReduceRaw	Definition
+ConLeche.ofReduceBoolA	CLT3_Kernel_TrustAxioms	CL_ofReduceBoolA	Definition
+ConLeche.ofReduceNatA	CLT3_Kernel_TrustAxioms	CL_ofReduceNatA	Definition
+ConLeche.ofReducePinA	CLT3_Kernel_TrustAxioms	CL_ofReducePinA	Definition
+ConLeche.ofReduceAxOkF	CLT3_Kernel_DeclCheck	CL_ofReduceAxOkF	Definition
+ConLeche.propextName	CLT3_Kernel_StdAxioms	CL_propextName	Definition
+ConLeche.nonemptyName	CLT3_Kernel_StdAxioms	CL_nonemptyName	Definition
+ConLeche.choiceA	CLT3_Kernel_StdAxioms	CL_choiceA	Definition
+ConLeche.iffName	CLT3_Kernel_StdAxioms	CL_iffName	Definition
+ConLeche.iffA	CLT3_Kernel_StdAxioms	CL_iffA	Definition
+ConLeche.iffIntroName	CLT3_Kernel_StdAxioms	CL_iffIntroName	Definition
+ConLeche.iffIntroA	CLT3_Kernel_StdAxioms	CL_iffIntroA	Definition
+ConLeche.iffRecIntro	CLT3_Kernel_StdAxioms	CL_iffRecIntro	Definition
+ConLeche.iffRecName	CLT3_Kernel_StdAxioms	CL_iffRecName	Definition
+ConLeche.iffRecA	CLT3_Kernel_StdAxioms	CL_iffRecA	Definition
+ConLeche.nonemptyA	CLT3_Kernel_StdAxioms	CL_nonemptyA	Definition
+ConLeche.nonemptyIntroName	CLT3_Kernel_StdAxioms	CL_nonemptyIntroName	Definition
+ConLeche.nonemptyIntroA	CLT3_Kernel_StdAxioms	CL_nonemptyIntroA	Definition
+ConLeche.nonemptyRecName	CLT3_Kernel_StdAxioms	CL_nonemptyRecName	Definition
+ConLeche.nonemptyRecA	CLT3_Kernel_StdAxioms	CL_nonemptyRecA	Definition
+ConLeche.propextA	CLT3_Kernel_StdAxioms	CL_propextA	Definition
+ConLeche.stdAxiomOkF	CLT3_Kernel_DeclCheck	CL_stdAxiomOkF	Definition
+ConLeche.trustCompilerName	CLT3_Kernel_TrustAxioms	CL_trustCompilerName	Definition
+ConLeche.trueName	CLT3_Kernel_TrustAxioms	CL_trueName	Definition
+ConLeche.trueCvA	CLT3_Kernel_TrustAxioms	CL_trueCvA	Definition
+ConLeche.trueIntroName	CLT3_Kernel_TrustAxioms	CL_trueIntroName	Definition
+ConLeche.trueIntroCvA	CLT3_Kernel_TrustAxioms	CL_trueIntroCvA	Definition
+ConLeche.trustCompilerA	CLT3_Kernel_TrustAxioms	CL_trustCompilerA	Definition
+ConLeche.trustCompilerOkF	CLT3_Kernel_DeclCheck	CL_trustCompilerOkF	Definition
+ConLeche.Cached.checkDeclKindC	CLT3_Cached_ParsedC	CL_Cached_checkDeclKindC	Definition
+ConLeche.basisNameHit	CLT3_Kernel_Basis	CL_basisNameHit	Definition
+ConLeche.basisNamesError	CLT3_Kernel_Basis	CL_basisNamesError	Definition
+ConLeche.constNamed?	CLT3_Kernel_Basis	CL_constNamedQ	Definition
+ConLeche.pinLinkOk	CLT3_Kernel_Basis	CL_pinLinkOk	Definition
+ConLeche.blockLinksOk	CLT3_Kernel_Basis	CL_blockLinksOk	Definition
+ConLeche.listBeqBy	CLT3_Kernel_Canon	CL_listBeqBy	Definition
+ConLeche.RecRuleFire.beqP	CLT3_Kernel_Canon	CL_RecRuleFire_beqP	Definition
+ConLeche.RecRule.beqP	CLT3_Kernel_Canon	CL_RecRule_beqP	Definition
+ConLeche.instDecidableEqIndCaps.decEq	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqIndCaps	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqReducibilityHint.decEq	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqReducibilityHint	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.ConstantInfo.beqP	CLT3_Kernel_Canon	CL_ConstantInfo_beqP	Definition
+ConLeche.pinAgrees	CLT3_Kernel_Basis	CL_pinAgrees	Definition
+ConLeche.pinCopyOk	CLT3_Kernel_Basis	CL_pinCopyOk	Definition
+ConLeche.pinListOk	CLT3_Kernel_Basis	CL_pinListOk	Definition
+ConLeche.reservedBasisNames	CLT_Kernel_Basis_Names	CL_reservedBasisNames	T2 (frozen): Definition
+ConLeche.basisNamesOk	CLT3_Kernel_Basis	CL_basisNamesOk	Definition
+ConLeche.Cached.checkDeclC	CLT3_Cached_ParsedC	CL_Cached_checkDeclC	Definition
+ConLeche.Cached.checkDeclStepC	CLT3_Cached_ParsedC	CL_Cached_checkDeclStepC	Definition
+ConLeche.Cached.declCLabel	CLT3_Cached_ParsedC	CL_Cached_declCLabel	Definition
+ConLeche.Cached.builtinAxiomName	CLT3_Cached_Justify	CL_Cached_builtinAxiomName	Definition
+ConLeche.Cached.justifiable	CLT3_Cached_Justify	CL_Cached_justifiable	Definition
+ConLeche.Cached.NeedsSt	CLT3_Cached_Needs	-	erased: type abbreviation: unfolded at each use
+ConLeche.Cached.litNeeds	CLT3_Cached_Needs	CL_Cached_litNeeds	Definition
+ConLeche.Cached.needsGo	CLT3_Cached_Needs	CL_Cached_needsGo	Definition
+ConLeche.Cached.NeedsSt.expr	CLT3_Cached_Needs	CL_Cached_NeedsSt_expr	Definition
+ConLeche.Cached.NeedsSt.names	CLT3_Cached_Needs	CL_Cached_NeedsSt_names	Definition
+ConLeche.Cached.NeedsSt.rule	CLT3_Cached_Needs	CL_Cached_NeedsSt_rule	Definition
+ConLeche.reduceElemName	CLT3_Kernel_TrustAxioms	CL_reduceElemName	Definition
+ConLeche.pinFootprint	CLT3_Kernel_Install	CL_pinFootprint	Definition
+ConLeche.Cached.NeedsSt.const	CLT3_Cached_Needs	CL_Cached_NeedsSt_const	Definition
+ConLeche.Cached.NeedsSt.table	CLT3_Cached_Needs	CL_Cached_NeedsSt_table	Definition
+ConLeche.Cached.entryNeeds	CLT3_Cached_Justify	CL_Cached_entryNeeds	Definition
+ConLeche.Cached.levelsRenaming	CLT3_Cached_Justify	CL_Cached_levelsRenaming	Definition
+ConLeche.ConstantVal.atLpsC	CLT3_Cached_CheckerC	CL_ConstantVal_atLpsC	Definition
+ConLeche.ConstantInfo.atLpsC	CLT3_Cached_CheckerC	CL_ConstantInfo_atLpsC	Definition
+ConLeche.ConstantInfo.isStmtKind	CLT3_Kernel_Env	CL_ConstantInfo_isStmtKind	Definition
+ConLeche.Cached.copyB	CLT3_Cached_Justify	CL_Cached_copyB	Definition
+ConLeche.Cached.refinesB	CLT3_Cached_Justify	CL_Cached_refinesB	Definition
+ConLeche.ProjTable.beqP	CLT3_Cached_Justify	CL_ProjTable_beqP	Definition
+ConLeche.Cached.tableBeqP	CLT3_Cached_Justify	CL_Cached_tableBeqP	Definition
+ConLeche.Cached.coneGo	CLT3_Cached_Justify	CL_Cached_coneGo	Definition
+ConLeche.Cached.sameCvUpToLevels	CLT3_Cached_Justify	CL_Cached_sameCvUpToLevels	Definition
+ConLeche.Cached.justifyWhy	CLT3_Cached_Justify	CL_Cached_justifyWhy	Definition
+ConLeche.Cached.checkRecordC	CLT3_Cached_Justify	CL_Cached_checkRecordC	Definition
+ConLeche.andIntroRaw	CLT3_Kernel_Basis_And	CL_andIntroRaw	Definition
+ConLeche.andRaw	CLT3_Kernel_Basis_And	CL_andRaw	Definition
+ConLeche.andRecMinor	CLT3_Kernel_Basis_And	CL_andRecMinor	Definition
+ConLeche.andRecMotive	CLT3_Kernel_Basis_And	CL_andRecMotive	Definition
+ConLeche.andRecName	CLT3_Kernel_Basis_And	CL_andRecName	Definition
+ConLeche.andRecRaw	CLT3_Kernel_Basis_And	CL_andRecRaw	Definition
+ConLeche.andPin	CLT3_Kernel_Basis_And	CL_andPin	Definition
+ConLeche.andPinNames	CLT3_Kernel_Basis_And	CL_andPinNames	Definition
+ConLeche.canonLevel	CLT3_Kernel_Canon	CL_canonLevel	Definition
+ConLeche.canonExpr	CLT3_Kernel_Canon	CL_canonExpr	Definition
+ConLeche.canonNameMap	CLT3_Kernel_Canon	CL_canonNameMap	Definition
+ConLeche.ConstantVal.canon	CLT3_Kernel_Canon	CL_ConstantVal_canon	Definition
+ConLeche.ConstantInfo.canon	CLT3_Kernel_Canon	CL_ConstantInfo_canon	Definition
+ConLeche.instDecidableEqConstantVal.decEq	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqConstantVal	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqRecRule.decEq	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqRecRule	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqConstantInfo.decEq	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.instDecidableEqConstantInfo	CLT3_Kernel_Env	-	erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+ConLeche.canonEqList	CLT3_Kernel_Canon	CL_canonEqList	Definition
+ConLeche.andPinOk	CLT3_Kernel_Basis	CL_andPinOk	Definition
+ConLeche.Cached.declStep	CLT3_Cached_Decls	CL_Cached_declStep	Definition
+ConLeche.Cached.sideRecord	CLT3_Cached_Justify	CL_Cached_sideRecord	Definition
+ConLeche.Cached.sideRecords	CLT3_Cached_Justify	CL_Cached_sideRecords	Definition
+ConLeche.Cached.recordMates	CLT3_Cached_Justify	CL_Cached_recordMates	Definition
+ConLeche.mkIdxGo	CLT3_Kernel_FEnv	CL_mkIdxGo	Definition
+ConLeche.mkTblsGo	CLT3_Kernel_FEnv	CL_mkTblsGo	Definition
+ConLeche.mkFEnv	CLT3_Kernel_FEnv	CL_mkFEnv	Definition
+ConLeche.Cached.solutionOf	CLT3_Cached_Justify	CL_Cached_solutionOf	Definition
+ConLeche.Env.empty	CLT3_Kernel_Env	CL_Env_empty	Definition
+ConLeche.Cached.checkDeclsWith	CLT3_Cached_Decls	CL_Cached_checkDeclsWith	Definition
+ConLeche.Cached.checkDecls	CLT3_Cached_Decls	CL_Cached_checkDecls	Definition
+ConLeche.BVarIdx	CLT3_IsModel	-	erased: type abbreviation: unfolded at each use
+ConLeche.Level.eval	CLT_Kernel_Level	CL_Level_eval	T2 (frozen): Definition
+ConLeche.LevelParam	CLT3_IsModel	-	erased: type abbreviation: unfolded at each use
+ConLeche.Equinumerous	CLT_SetTheory_Core	CL_Equinumerous	T2 (frozen): Definition
+ConLeche.IsTGUniverse	CLT_SetTheory_Core	CL_IsTGUniverse	T2 (frozen): Definition
+ConLeche.SetTheory	CLT_SetTheory_Core	CL_SetTheory	T2 (frozen): record of operations + predicate of laws
+ConLeche.SetTheory.sing	CLT_SetTheory_Derive_Pair	CL_SetTheory_sing	T2 (frozen): Definition
+ConLeche.SetTheory.kpair	CLT_SetTheory_Derive_Pair	CL_SetTheory_kpair	T2 (frozen): Definition
+ConLeche.SetTheory.graph	CLT_SetTheory_Derive_Graphs	CL_SetTheory_graph	T2 (frozen): Definition
+ConLeche.SetTheory.empty	CLT_SetTheory_Derive_Empty	CL_SetTheory_empty	T2 (frozen): Definition
+ConLeche.SetTheory.ptTag	CLT_SetTheory_Derive_Pt	CL_SetTheory_ptTag	T2 (frozen): Definition
+ConLeche.SetTheory.pt	CLT_SetTheory_Derive_Pt	CL_SetTheory_pt	T2 (frozen): Definition
+ConLeche.SetModel.lamR	CLT_SetModel_Ops	CL_SetModel_lamR	T2 (frozen): Definition
+ConLeche.SetModel.ptN	CLT_SetModel_Ops	CL_SetModel_ptN	T2 (frozen): Definition
+ConLeche.SetModel.lamV	CLT_SetModel_Ops	CL_SetModel_lamV	T2 (frozen): Definition
+ConLeche.SetTheory.sep	CLT_SetTheory_Derive_Sep	CL_SetTheory_sep	T2 (frozen): Definition
+ConLeche.SetTheory.sigmaPairs	CLT_SetTheory_Derive_Graphs	CL_SetTheory_sigmaPairs	T2 (frozen): Definition
+ConLeche.SetTheory.piSet	CLT_SetTheory_Derive_Graphs	CL_SetTheory_piSet	T2 (frozen): Definition
+ConLeche.SetTheory.unitSet	CLT_SetTheory_Derive_Pt	CL_SetTheory_unitSet	T2 (frozen): Definition
+ConLeche.SetTheory.truthVal	CLT_SetTheory_Derive_Pt	CL_SetTheory_truthVal	T2 (frozen): Definition
+ConLeche.SetModel.piR	CLT_SetModel_Ops	CL_SetModel_piR	T2 (frozen): Definition
+ConLeche.SetTheory.univZero	CLT_SetTheory_Derive_Pt	CL_SetTheory_univZero	T2 (frozen): Definition
+ConLeche.SetModel.propN	CLT_SetModel_Ops	CL_SetModel_propN	T2 (frozen): Definition
+ConLeche.SetModel.piV	CLT_SetModel_Ops	CL_SetModel_piV	T2 (frozen): Definition
+ConLeche.SetTheory.app	CLT_SetTheory_Derive_Graphs	CL_SetTheory_app	T2 (frozen): Definition
+ConLeche.SetTheory.Strict	CLT_SetTheory_Derive_TypeU	CL_SetTheory_Strict	T2 (frozen): Definition
+ConLeche.SetTheory.IsTy	CLT_SetTheory_Derive_TypeU	CL_SetTheory_IsTy	T2 (frozen): Definition
+ConLeche.SetTheory.tg	CLT_SetTheory_Derive_Tg	CL_SetTheory_tg	T2 (frozen): Definition
+ConLeche.SetTheory.tyU	CLT_SetTheory_Derive_TypeU	CL_SetTheory_tyU	T2 (frozen): Definition
+ConLeche.SetTheory.univ	CLT_SetTheory_Derive_Univ	CL_SetTheory_univ	T2 (frozen): Definition
+ConLeche.SetTheory.sfst	CLT_SetTheory_Derive_Sigma	CL_SetTheory_sfst	T2 (frozen): Definition
+ConLeche.SetTheory.ssnd	CLT_SetTheory_Derive_Sigma	CL_SetTheory_ssnd	T2 (frozen): Definition
+ConLeche.field	CLT3_IsModel	CL_field	Definition
+ConLeche.natLitVal	CLT3_IsModel	CL_natLitVal	Definition
+ConLeche.push	CLT3_IsModel	CL_push	Definition
+ConLeche.strLitVal	CLT3_IsModel	CL_strLitVal	Definition
+ConLeche.Expr.eval	CLT3_IsModel	CL_Expr_eval	Definition
+ConLeche.Level.assign	CLT3_IsModel	CL_Level_assign	Definition
+ConLeche.Expr.liftLooseBVars	CLT_Kernel_ExprOps	CL_Expr_liftLooseBVars	T2 (frozen): Definition
+ConLeche.Expr.instantiateLift	CLT3_Kernel_ExprOps	CL_Expr_instantiateLift	Definition
+ConLeche.iotaEqMk	CLT3_Kernel_Inductives_IotaEq	CL_iotaEqMk	Definition
+ConLeche.Expr.instantiate1	CLT_Kernel_ExprOps	CL_Expr_instantiate1	T2 (frozen): Definition
+ConLeche.Expr.dropVars	CLT3_Kernel_ExprOps	CL_Expr_dropVars	Definition
+ConLeche.iotaPartsOf	CLT3_Kernel_Inductives_IotaEq	CL_iotaPartsOf	Definition
+ConLeche.iotaEqOf	CLT3_Kernel_Inductives_IotaEq	CL_iotaEqOf	Definition
+ConLeche.ρ₀	CLT3_IsModel	CL_rho0	Definition
+ConLeche.RuleHolds	CLT3_IsModel	CL_RuleHolds	Definition
+ConLeche.ModelOf	CLT3_IsModel	CL_ModelOf	Definition
+ConLeche.IsModel	CLT3_IsModel	CL_IsModel	Definition
+ConLeche.Expr.mentionsAnyConst	CLT3_Kernel_ExprOps	CL_Expr_mentionsAnyConst	Definition
+ConLeche.usesSorry	CLT3_Kernel_ExprOps	CL_usesSorry	Definition
+ConLeche.Declaration.constants	CLT3_IsModel	CL_Declaration_constants	Definition
+ConLeche.constantsOf	CLT3_IsModel	CL_constantsOf	Definition
+ConLeche.model_exists	TOP_STATEMENTS	CL_model_exists	statement

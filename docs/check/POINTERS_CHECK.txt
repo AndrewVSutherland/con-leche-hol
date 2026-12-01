@@ -1,0 +1,3 @@
+trusted closure: 176 declarations; with HOL text: 174; without HOL text (decidable equality): 2
+Lean core functions transcribed in the prelude: 3
+OK

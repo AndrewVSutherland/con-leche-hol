@@ -1,0 +1,6 @@
+ConLeche.model_exists
+ConLeche.IsModel.false_empty
+ConLeche.IsModel.eq_eqv
+ConLeche.IsModel.no_false_record
+ConLeche.IsModel.no_False_constant
+ConLeche.checkDecls_declaresFalse_of_constant

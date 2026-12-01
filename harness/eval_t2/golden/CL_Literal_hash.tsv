@@ -1,0 +1,7 @@
+CL_Literal_hash	(natVal 0)	0
+CL_Literal_hash	(natVal 5)	5
+CL_Literal_hash	(natVal 18446744073709551615)	18446744073709551615
+CL_Literal_hash	(natVal 18446744073709551616)	18217991133577325693
+CL_Literal_hash	(strVal "")	9877294847684254529
+CL_Literal_hash	(strVal "abc")	13471000911841882655
+CL_Literal_hash	(strVal (s 945 946))	3907104669493257941

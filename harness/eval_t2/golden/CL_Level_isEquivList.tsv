@@ -1,0 +1,7 @@
+CL_Level_isEquivList	[]	[]	(some T)
+CL_Level_isEquivList	[]	[zero]	(some F)
+CL_Level_isEquivList	[zero]	[zero]	(some T)
+CL_Level_isEquivList	[(succ zero)]	[(succ zero) zero]	(some F)
+CL_Level_isEquivList	[(param (str anonymous "u")) (max (param (str anonymous "u")) zero)]	[(param (str anonymous "u")) (param (str anonymous "u"))]	(some T)
+CL_Level_isEquivList	[(imax (param (str anonymous "u")) (param (str anonymous "v")))]	[(imax (param (str anonymous "u")) (param (str anonymous "v")))]	(some T)
+CL_Level_isEquivList	[zero (succ zero)]	[zero (succ (succ zero))]	(some F)

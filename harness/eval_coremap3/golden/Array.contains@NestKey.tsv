@@ -1,0 +1,540 @@
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] []) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] []) (rec (str anonymous "b") [] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] [])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] [])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] []) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 0)]) (rec (str anonymous "a") [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] [(bvar 1)]) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "b") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "b") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "b") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "b") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "b") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "b") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "b") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "b") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec anonymous [] []) (rec (str anonymous "b") [] []) (rec anonymous [] []) (rec (str anonymous "a") [zero] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "b") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [zero] []) (rec (str anonymous "a") [zero zero] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[]	(rec anonymous [] [])	F
+Array.contains@NestKey	[]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec anonymous [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec anonymous [] [])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [] [(bvar 0)]) (rec anonymous [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [] [(bvar 1)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] [(bvar 1)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] []) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] []) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "b") [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] []) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] []) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] []) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] []) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] []) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] []) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec anonymous [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero] []) (rec anonymous [] []) (rec (str anonymous "a") [] [(bvar 0)])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "b") [] [])]	(rec (str anonymous "b") [] [])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 0)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [] [(bvar 1)])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [zero zero] [(bvar 0)])	T
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "b") [] [])]	(rec anonymous [] [])	F
+Array.contains@NestKey	[(rec (str anonymous "a") [zero] [(bvar 0)]) (rec (str anonymous "a") [] []) (rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)]) (rec (str anonymous "a") [zero zero] [(bvar 0)]) (rec (str anonymous "b") [] [])]	(rec (str anonymous "a") [(succ zero)] [(bvar 0) (bvar 0)])	T

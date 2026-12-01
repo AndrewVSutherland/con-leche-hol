@@ -1,0 +1,23 @@
+
+# COMPOSED (hand-written, not generated; not single Lean theorems).  Lean concludes ConLeche.json_no_False
+# (ConLeche/Model/IsModelJson.lean:55-62) by applying IsModel.no_False_constant to model_exists and
+# checkDecls_declaresFalse_of_constant; the two statements below are that composition, stated for the checking function.
+#
+# No accepted stream that declares the prelude's `False` has a constant of type `False`
+# (model_exists + IsModel.no_False_constant).
+== CL_no_False_of_declaresFalse
+!L.
+  CL_SetTheory L ==>
+  (!pins maxNatSize ds.
+     CL_Except_isOk (CL_Cached_checkDecls CL_CheckMode_verified pins maxNatSize ds) ==>
+     CL_DeclaresFalse (\x. MEM x (CL_constantsOf ds)) ==>
+     (!c. MEM c (CL_constantsOf ds) ==> CL_ConstantInfo_type c = CL_Expr_const CL_falseName [] ==> F))
+
+# No accepted stream has a constant of type `False`
+# (the statement above + checkDecls_declaresFalse_of_constant).
+== CL_no_False
+!L.
+  CL_SetTheory L ==>
+  (!pins maxNatSize ds.
+     CL_Except_isOk (CL_Cached_checkDecls CL_CheckMode_verified pins maxNatSize ds) ==>
+     (!c. MEM c (CL_constantsOf ds) ==> CL_ConstantInfo_type c = CL_Expr_const CL_falseName [] ==> F))

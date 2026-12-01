@@ -1,0 +1,7 @@
+CL_Cached_natSizeBytes: 10 equal, 0 different
+CL_Display_codeEscape: 10 equal, 0 different
+CL_Name_render: 41 equal, 0 different
+CL_ReducibilityHint_lt: 25 equal, 0 different
+CL_nativeAxiomTacticQ: 41 equal, 0 different
+OPTION_MAP: 82 equal, 0 different
+EVAL_CHECK OK: 209 of 209 Lean values equal the HOL4 evaluation

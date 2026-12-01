@@ -1,0 +1,100 @@
+(valOf [] [] "u")	0
+(valOf [] [] "v")	0
+(valOf [] [] "w")	0
+(valOf [] [] "x")	0
+(valOf [] [0] "u")	0
+(valOf [] [0] "v")	0
+(valOf [] [0] "w")	0
+(valOf [] [0] "x")	0
+(valOf [] [1; 1] "u")	0
+(valOf [] [1; 1] "v")	0
+(valOf [] [1; 1] "w")	0
+(valOf [] [1; 1] "x")	0
+(valOf [] [1; 0; 2] "u")	0
+(valOf [] [1; 0; 2] "v")	0
+(valOf [] [1; 0; 2] "w")	0
+(valOf [] [1; 0; 2] "x")	0
+(valOf [] [1; 1] "u")	0
+(valOf [] [1; 1] "v")	0
+(valOf [] [1; 1] "w")	0
+(valOf [] [1; 1] "x")	0
+(valOf ["u"] [] "u")	0
+(valOf ["u"] [] "v")	0
+(valOf ["u"] [] "w")	0
+(valOf ["u"] [] "x")	0
+(valOf ["u"] [0] "u")	0
+(valOf ["u"] [0] "v")	0
+(valOf ["u"] [0] "w")	0
+(valOf ["u"] [0] "x")	0
+(valOf ["u"] [1; 1] "u")	1
+(valOf ["u"] [1; 1] "v")	0
+(valOf ["u"] [1; 1] "w")	0
+(valOf ["u"] [1; 1] "x")	0
+(valOf ["u"] [1; 0; 2] "u")	1
+(valOf ["u"] [1; 0; 2] "v")	0
+(valOf ["u"] [1; 0; 2] "w")	0
+(valOf ["u"] [1; 0; 2] "x")	0
+(valOf ["u"] [1; 1] "u")	1
+(valOf ["u"] [1; 1] "v")	0
+(valOf ["u"] [1; 1] "w")	0
+(valOf ["u"] [1; 1] "x")	0
+(valOf ["u"; "v"] [] "u")	0
+(valOf ["u"; "v"] [] "v")	0
+(valOf ["u"; "v"] [] "w")	0
+(valOf ["u"; "v"] [] "x")	0
+(valOf ["u"; "v"] [0] "u")	0
+(valOf ["u"; "v"] [0] "v")	0
+(valOf ["u"; "v"] [0] "w")	0
+(valOf ["u"; "v"] [0] "x")	0
+(valOf ["u"; "v"] [1; 1] "u")	1
+(valOf ["u"; "v"] [1; 1] "v")	1
+(valOf ["u"; "v"] [1; 1] "w")	0
+(valOf ["u"; "v"] [1; 1] "x")	0
+(valOf ["u"; "v"] [1; 0; 2] "u")	1
+(valOf ["u"; "v"] [1; 0; 2] "v")	0
+(valOf ["u"; "v"] [1; 0; 2] "w")	0
+(valOf ["u"; "v"] [1; 0; 2] "x")	0
+(valOf ["u"; "v"] [1; 1] "u")	1
+(valOf ["u"; "v"] [1; 1] "v")	1
+(valOf ["u"; "v"] [1; 1] "w")	0
+(valOf ["u"; "v"] [1; 1] "x")	0
+(valOf ["v"; "u"; "w"] [] "u")	0
+(valOf ["v"; "u"; "w"] [] "v")	0
+(valOf ["v"; "u"; "w"] [] "w")	0
+(valOf ["v"; "u"; "w"] [] "x")	0
+(valOf ["v"; "u"; "w"] [0] "u")	0
+(valOf ["v"; "u"; "w"] [0] "v")	0
+(valOf ["v"; "u"; "w"] [0] "w")	0
+(valOf ["v"; "u"; "w"] [0] "x")	0
+(valOf ["v"; "u"; "w"] [1; 1] "u")	1
+(valOf ["v"; "u"; "w"] [1; 1] "v")	1
+(valOf ["v"; "u"; "w"] [1; 1] "w")	0
+(valOf ["v"; "u"; "w"] [1; 1] "x")	0
+(valOf ["v"; "u"; "w"] [1; 0; 2] "u")	0
+(valOf ["v"; "u"; "w"] [1; 0; 2] "v")	1
+(valOf ["v"; "u"; "w"] [1; 0; 2] "w")	2
+(valOf ["v"; "u"; "w"] [1; 0; 2] "x")	0
+(valOf ["v"; "u"; "w"] [1; 1] "u")	1
+(valOf ["v"; "u"; "w"] [1; 1] "v")	1
+(valOf ["v"; "u"; "w"] [1; 1] "w")	0
+(valOf ["v"; "u"; "w"] [1; 1] "x")	0
+(valOf ["u"; "u"] [] "u")	0
+(valOf ["u"; "u"] [] "v")	0
+(valOf ["u"; "u"] [] "w")	0
+(valOf ["u"; "u"] [] "x")	0
+(valOf ["u"; "u"] [0] "u")	0
+(valOf ["u"; "u"] [0] "v")	0
+(valOf ["u"; "u"] [0] "w")	0
+(valOf ["u"; "u"] [0] "x")	0
+(valOf ["u"; "u"] [1; 1] "u")	1
+(valOf ["u"; "u"] [1; 1] "v")	0
+(valOf ["u"; "u"] [1; 1] "w")	0
+(valOf ["u"; "u"] [1; 1] "x")	0
+(valOf ["u"; "u"] [1; 0; 2] "u")	1
+(valOf ["u"; "u"] [1; 0; 2] "v")	0
+(valOf ["u"; "u"] [1; 0; 2] "w")	0
+(valOf ["u"; "u"] [1; 0; 2] "x")	0
+(valOf ["u"; "u"] [1; 1] "u")	1
+(valOf ["u"; "u"] [1; 1] "v")	0
+(valOf ["u"; "u"] [1; 1] "w")	0
+(valOf ["u"; "u"] [1; 1] "x")	0

@@ -1,0 +1,1 @@
+CL_quotIndMk	(forallE @E205 (app (bvar 1) (app (app (app (const (str (str anonymous "Quot") "mk") [(param (str anonymous "u"))]) @E188) @E205) @E95)))

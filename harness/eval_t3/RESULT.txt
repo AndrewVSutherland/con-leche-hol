@@ -1,0 +1,31 @@
+function                              #inputs  #mismatch      sec
+CL_Cached_constsResolveFC                 420          0    11.8s
+CL_EvalWrap_defeqEI                       678          0    25.9s
+CL_EvalWrap_defeqI                        678          0    26.8s
+CL_EvalWrap_ensureSortI                   348          0     6.1s
+CL_EvalWrap_inferI                        660          0    16.6s
+CL_EvalWrap_whnfCoreI                     660          0     5.4s
+CL_EvalWrap_whnfI                         348          0     6.0s
+CL_Expr_abstract1C                        420          0    66.8s
+CL_Expr_abstractRangeC                    420          0    58.8s
+CL_Expr_allLevelParamsDefinedC            420          0    69.8s
+CL_Expr_depthC                            389          0     1.7s
+CL_Expr_hasLooseBVarBC                    420          0    71.0s
+CL_Expr_hasLooseBVarInC                   420          0    58.2s
+CL_Expr_instantiate1C                     420          0    92.6s
+CL_Expr_instantiateLiftC                  420          0    83.5s
+CL_Expr_instantiateListC                  420          0    66.4s
+CL_Expr_instantiateRevRange               420          0    59.4s
+CL_Expr_instLevelParams                   420          0    72.8s
+CL_Expr_leavesSubC                        420          0    70.2s
+CL_Expr_liftLooseBVarsC                   420          0    91.5s
+CL_Expr_mentionsAnyConstC                 420          0     1.6s
+CL_Expr_nestOccC                          420          0     1.5s
+CL_Expr_replaceAppsC                      420          0     2.2s
+CL_Expr_replaceFVarsC                     420          0    65.9s
+CL_Expr_substConstAllC                    420          0     2.1s
+CL_Expr_targetAbsC                        420          0     2.1s
+CL_Expr_wscopedBC                         420          0    65.1s
+TOTAL                                   12161          0   (27 functions)
+TOTAL_E2E                                  16          0   (whole streams through CL_Cached_checkDecls)
+ALL EQUAL

@@ -1,0 +1,1290 @@
+CLT3_Prelude	CL_Bool_toString	:bool -> CL_Char list
+CLT3_Prelude	CL_Char_isAlpha	:CL_Char -> bool
+CLT3_Prelude	CL_Char_isAlphanum	:CL_Char -> bool
+CLT3_Prelude	CL_Char_toUpper	:CL_Char -> CL_Char
+CLT3_Prelude	CL_Except_CASE	:('a, 'b) CL_Except -> ('a -> 'c) -> ('b -> 'c) -> 'c
+CLT3_Prelude	CL_Except_bind	:('a, 'c) CL_Except -> ('c -> ('a, 'b) CL_Except) -> ('a, 'b) CL_Except
+CLT3_Prelude	CL_Except_error	:'a -> ('a, 'b) CL_Except
+CLT3_Prelude	CL_Except_isOk	:('a, 'b) CL_Except -> bool
+CLT3_Prelude	CL_Except_map	:('c -> 'b) -> ('a, 'c) CL_Except -> ('a, 'b) CL_Except
+CLT3_Prelude	CL_Except_ok	:'b -> ('a, 'b) CL_Except
+CLT3_Prelude	CL_Except_size	:('a -> num) -> ('b -> num) -> ('a, 'b) CL_Except -> num
+CLT3_Prelude	CL_HashMap_getD	:('b |-> 'a) -> 'b -> 'a -> 'a
+CLT3_Prelude	CL_Lean_isIdFirst	:CL_Char -> bool
+CLT3_Prelude	CL_Lean_isIdRest	:CL_Char -> bool
+CLT3_Prelude	CL_Lean_isLetterLike	:CL_Char -> bool
+CLT3_Prelude	CL_Lean_isSubScriptAlnum	:CL_Char -> bool
+CLT3_Prelude	CL_List_eraseDups	:'a list -> 'a list
+CLT3_Prelude	CL_List_eraseDups_loop	:'a list -> 'a list -> 'a list
+CLT3_Prelude	CL_List_filterMap	:('b -> 'a option) -> 'b list -> 'a list
+CLT3_Prelude	CL_List_filterMapM_opt	:('b -> 'a option option) -> 'b list -> 'a list option
+CLT3_Prelude	CL_List_findIdxQ	:('a -> bool) -> 'a list -> num option
+CLT3_Prelude	CL_List_findIdxQ_go	:('a -> bool) -> 'a list -> num -> num option
+CLT3_Prelude	CL_List_findSomeQ	:('b -> 'a option) -> 'b list -> 'a option
+CLT3_Prelude	CL_List_foldlM_exc	:('b -> 'c -> ('a, 'b) CL_Except) -> 'b -> 'c list -> ('a, 'b) CL_Except
+CLT3_Prelude	CL_List_forM_exc	:'b list -> ('b -> ('a, 'c) CL_Except) -> ('a, unit) CL_Except
+CLT3_Prelude	CL_List_getLastQ	:'a list -> 'a option
+CLT3_Prelude	CL_List_headD	:'a list -> 'a -> 'a
+CLT3_Prelude	CL_List_headQ	:'a list -> 'a option
+CLT3_Prelude	CL_List_mapM_opt	:('b -> 'a option) -> 'b list -> 'a list option
+CLT3_Prelude	CL_List_mapM_st	:('d -> 'a -> ('b, 'c # 'a) CL_Except) -> 'd list -> 'a -> ('b, 'c list # 'a) CL_Except
+CLT3_Prelude	CL_List_toString	:('a -> CL_Char list) -> 'a list -> CL_Char list
+CLT3_Prelude	CL_List_zipIdx	:'a list -> num -> ('a # num) list
+CLT3_Prelude	CL_Nat_digitChar	:num -> CL_Char
+CLT3_Prelude	CL_Nat_log2	:num -> num
+CLT3_Prelude	CL_Nat_repr	:num -> CL_Char list
+CLT3_Prelude	CL_Nat_toDigits	:num -> num -> CL_Char list
+CLT3_Prelude	CL_Nat_toDigitsCore	:num -> num -> num -> CL_Char list -> CL_Char list
+CLT3_Prelude	CL_StateT_bind	:('a -> ('b, 'd # 'e) CL_Except) -> ('d -> 'e -> ('b, 'c) CL_Except) -> 'a -> ('b, 'c) CL_Except
+CLT3_Prelude	CL_StateT_get	:'a -> ('b, 'a # 'a) CL_Except
+CLT3_Prelude	CL_StateT_modify	:('a -> 'c) -> 'a -> ('b, unit # 'c) CL_Except
+CLT3_Prelude	CL_StateT_modifyGet	:('a -> 'c) -> 'a -> ('b, 'c) CL_Except
+CLT3_Prelude	CL_StateT_pure	:'c -> 'a -> ('b, 'c # 'a) CL_Except
+CLT3_Prelude	CL_StateT_throw	:'b -> 'a -> ('b, 'c # 'a) CL_Except
+CLT3_Prelude	CL_String_intercalate	:CL_Char list -> CL_Char list list -> CL_Char list
+CLT3_Prelude	CL_String_intercalate_go	:CL_Char list -> CL_Char list -> CL_Char list list -> CL_Char list
+CLT3_Cached_ExprNodes	CL_Expr_mkApp	:CL_Expr -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprNodes	CL_Expr_mkConst	:CL_Name -> CL_Level list -> CL_Expr
+CLT3_Cached_ExprNodes	CL_Expr_mkFVar	:num -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprNodes	CL_Expr_mkForallE	:CL_Expr -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprNodes	CL_Expr_mkLam	:CL_Expr -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprNodes	CL_Expr_mkLetE	:CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprNodes	CL_Expr_mkProj	:CL_Name -> num -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprNodes	CL_Expr_mkSort	:CL_Level -> CL_Expr
+CLT3_Kernel_CoreDefs	CL_Expr_isEagerReduce	:CL_Expr -> bool
+CLT3_Kernel_CoreDefs	CL_Expr_substConst0	:CL_Name -> CL_Expr -> CL_Expr -> CL_Expr
+CLT3_Kernel_CoreDefs	CL_Expr_substConstAll	:CL_Name -> CL_Expr -> CL_Expr -> CL_Expr
+CLT3_Kernel_CoreDefs	CL_eagerReduceName	:CL_Name
+CLT3_Kernel_CoreDefs	CL_formerDefHeaded	:CL_ConstantVal -> bool
+CLT3_Kernel_CoreDefs	CL_litGuardNames	:CL_Name list
+CLT3_Kernel_CoreDefs	CL_natOpDeps	:CL_Name -> CL_Name list
+CLT3_Kernel_CoreDefs	CL_natOpEquations	:num -> CL_Name -> (CL_Expr # CL_Expr) list
+CLT3_Kernel_CoreDefs	CL_natOpName	:CL_Name -> bool
+CLT3_Kernel_CoreDefs	CL_natOpNames	:CL_Name list
+CLT3_Kernel_CoreDefs	CL_reservedRecName	:CL_Name -> bool
+CLT3_Kernel_CoreDefs	CL_teleArityOk	:CL_Expr -> CL_Expr list -> bool
+CLT3_Kernel_Expr	CL_Expr_bvarPool	:CL_Expr list
+CLT3_Kernel_Expr	CL_Expr_bvarPoolSize	:num
+CLT3_Kernel_Expr	CL_Expr_fvarBRaw	:CL_Expr -> num
+CLT3_Kernel_Expr	CL_Expr_hasLP	:CL_Expr -> bool
+CLT3_Kernel_Expr	CL_Expr_mkBvar	:num -> CL_Expr
+CLT3_Kernel_Basis_Names	CL_sorryAxName	:CL_Name
+CLT3_Kernel_Basis_Names	CL_sorryAxNameAt	:CL_Name -> bool
+CLT3_Kernel_ExprOps	CL_Expr_dropVars	:num -> CL_Expr -> CL_Expr
+CLT3_Kernel_ExprOps	CL_Expr_fvarB	:CL_Expr -> num
+CLT3_Kernel_ExprOps	CL_Expr_fvarRangeGo	:(CL_Expr |-> num) -> CL_Expr -> num # (CL_Expr |-> num)
+CLT3_Kernel_ExprOps	CL_Expr_fvarRangeGo_def_tupled_aux	:((CL_Expr |-> num) # CL_Expr -> (CL_Expr |-> num) # CL_Expr -> bool) -> (CL_Expr |-> num) # CL_Expr -> num # (CL_Expr |-> num)
+CLT3_Kernel_ExprOps	CL_Expr_fvarRangeMemo	:CL_Expr -> num
+CLT3_Kernel_ExprOps	CL_Expr_fvarTypeD	:CL_Expr -> CL_Expr
+CLT3_Kernel_ExprOps	CL_Expr_instantiateLift	:CL_Expr -> CL_Expr list -> num -> CL_Expr
+CLT3_Kernel_ExprOps	CL_Expr_mentionsAnyConst	:CL_Name list -> CL_Expr -> bool
+CLT3_Kernel_ExprOps	CL_usesSorry	:CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_abstract1C	:CL_Expr -> num -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_abstract1P	:num -> CL_Expr -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_abstractPrefixC	:num -> num -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_abstractRangeC	:CL_Expr -> num -> num -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_abstractRangeP	:num -> num -> CL_Expr -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_allLevelParamsDefinedC	:CL_Name list -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_allLevelParamsDefinedP	:CL_Name list -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_closeLamsC	:CL_Expr list -> num -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_closeLamsGoC	:num -> num -> CL_Expr list -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_closeTelescopeC	:CL_Expr list -> num -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_closeTelescopeGoC	:num -> num -> CL_Expr list -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_depthC	:CL_Expr -> num
+CLT3_Cached_ExprOpsC	CL_Expr_depthP	:CL_Expr -> num
+CLT3_Cached_ExprOpsC	CL_Expr_fvarLeavesC	:CL_Expr -> (num # CL_Expr) list
+CLT3_Cached_ExprOpsC	CL_Expr_fvarLeavesGoC	:(num # CL_Expr) list -> (CL_Expr |-> unit) -> CL_Expr -> (num # CL_Expr) list # (CL_Expr |-> unit)
+CLT3_Cached_ExprOpsC	CL_Expr_fvarLeavesGoC_def_tupled_aux	:((num # CL_Expr) list # (CL_Expr |-> unit) # CL_Expr -> (num # CL_Expr) list # (CL_Expr |-> unit) # CL_Expr -> bool) -> (num # CL_Expr) list # (CL_Expr |-> unit) # CL_Expr -> (num # CL_Expr) list # (CL_Expr |-> unit)
+CLT3_Cached_ExprOpsC	CL_Expr_getAppArgsAccC	:CL_Expr -> CL_Expr list -> CL_Expr list
+CLT3_Cached_ExprOpsC	CL_Expr_getAppArgsC	:CL_Expr -> CL_Expr list
+CLT3_Cached_ExprOpsC	CL_Expr_hasLooseBVarBC	:num -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_hasLooseBVarBP	:CL_Expr -> num -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_hasLooseBVarInC	:num -> num -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_hasLooseBVarInP	:num -> CL_Expr -> num -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_instLevelParams	:CL_Name list -> CL_Level list -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instLevelParamsP	:CL_Name list -> CL_Level list -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instPisWithC	:CL_Expr list -> CL_Expr -> CL_Expr option
+CLT3_Cached_ExprOpsC	CL_Expr_instSpineC	:CL_Expr list -> num -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instSpineChainC	:CL_Expr list -> num -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instantiate1C	:CL_Expr -> CL_Expr -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instantiate1P	:CL_Expr -> CL_Expr -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instantiateLiftC	:CL_Expr -> CL_Expr list -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instantiateLiftP	:CL_Expr list -> CL_Expr -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instantiateListC	:CL_Expr -> CL_Expr list -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instantiateListP	:CL_Expr list -> CL_Expr -> num -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instantiateRev	:CL_Expr -> CL_Expr list -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instantiateRevP	:CL_Expr list -> num -> CL_Expr -> num -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_instantiateRevRange	:CL_Expr -> CL_Expr list -> num -> num -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_leafGuard	:CL_Expr -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_leafMem	:(num # CL_Expr) list -> num -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_leavesSubC	:(num # CL_Expr) list -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_leavesSubP	:(num # CL_Expr) list -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_liftLooseBVarsC	:num -> CL_Expr -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_liftLooseBVarsP	:num -> CL_Expr -> num -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_mentionsAnyConstC	:CL_Name list -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_mentionsAnyConstP	:CL_Name list -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_nestOccC	:CL_Name list -> num -> num -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_nestOccP	:CL_Name list -> num -> num -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_piDomsMentionAnyC	:CL_Name list -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_piResidual	:CL_Expr -> CL_Expr list -> CL_Expr option
+CLT3_Cached_ExprOpsC	CL_Expr_piResidualAcc	:CL_Expr list -> CL_Expr -> CL_Expr list -> CL_Expr option
+CLT3_Cached_ExprOpsC	CL_Expr_replaceFVarsC	:(num -> CL_Expr option) -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_replaceFVarsP	:(num -> CL_Expr option) -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_substConstAllC	:CL_Name -> CL_Expr -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_targetAbsC	:CL_Name list -> CL_Level list -> CL_Expr list -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_targetAbsConst	:CL_Name list -> CL_Level list -> CL_Expr list -> CL_Name -> CL_Level list -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_targetAbsP	:CL_Name list -> CL_Level list -> CL_Expr list -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_Expr_targetPiDomsWithC	:CL_Expr list -> CL_Expr -> CL_Expr list option
+CLT3_Cached_ExprOpsC	CL_Expr_wscopedBC	:num -> CL_Expr -> bool
+CLT3_Cached_ExprOpsC	CL_Expr_wscopedBP	:CL_Expr -> num -> bool
+CLT3_Cached_ExprOpsC	CL_ProjEntry_typeAtI	:CL_ProjEntry -> CL_Level list -> CL_Expr list -> CL_Expr -> CL_Expr
+CLT3_Cached_ExprOpsC	CL_openPisAtFvarsC	:num -> CL_Expr -> num -> (CL_Expr list # CL_Expr) option
+CLT3_Cached_ExprOpsC	CL_openPisAtFvarsGoC	:CL_Expr list -> num -> CL_Expr -> num -> (CL_Expr list # CL_Expr) option
+CLT3_Cached_ExprOpsC	CL_openPisRawGoC	:CL_Expr list -> num -> CL_Expr -> num -> (CL_Expr list # CL_Expr list # CL_Expr) option
+CLT3_Cached_ExprOpsC	CL_projGuardFastC	:num -> num -> CL_Expr -> CL_Expr option
+CLT3_Cached_ExprOpsC	CL_projGuardRowsC	:num -> num -> CL_Expr -> (num # CL_Expr) list option
+CLT3_Cached_ExprOpsC	CL_projGuardRowsGoC	:num -> num -> CL_Expr -> (num # CL_Expr) list option
+CLT3_Kernel_Error	CL_CheckError_CASE	:CL_CheckError -> (CL_Char list -> 'a) -> (CL_Char list -> 'a) -> (CL_Char list -> 'a) -> 'a
+CLT3_Kernel_Error	CL_CheckError_internal	:CL_Char list -> CL_CheckError
+CLT3_Kernel_Error	CL_CheckError_invalid	:CL_Char list -> CL_CheckError
+CLT3_Kernel_Error	CL_CheckError_notImplemented	:CL_Char list -> CL_CheckError
+CLT3_Kernel_Error	CL_CheckError_size	:CL_CheckError -> num
+CLT3_Kernel_FEnv	CL_FBase_CASE	:CL_FBase -> ((CL_Name |-> num # CL_ConstantInfo) -> (CL_Name |-> num # CL_ProjTable) -> num -> num -> 'a) -> 'a
+CLT3_Kernel_FEnv	CL_FBase_findQ	:CL_FBase -> CL_Name -> CL_ConstantInfo option
+CLT3_Kernel_FEnv	CL_FBase_findTableQ	:CL_FBase -> CL_Name -> CL_ProjTable option
+CLT3_Kernel_FEnv	CL_FBase_size	:CL_FBase -> num
+CLT3_Kernel_FEnv	CL_FEnv_CASE	:CL_FEnv -> (CL_Env -> (CL_Name |-> CL_ConstantInfo) -> CL_FBase -> CL_ConstantInfo list -> (CL_Name |-> CL_ProjTable) -> bool -> bool -> 'a) -> 'a
+CLT3_Kernel_FEnv	CL_FEnv_andRescueSlotsF	:CL_FEnv -> CL_Name -> num -> bool
+CLT3_Kernel_FEnv	CL_FEnv_findProjQ	:CL_FEnv -> CL_Name -> num -> CL_ProjEntry option
+CLT3_Kernel_FEnv	CL_FEnv_findQ	:CL_FEnv -> CL_Name -> CL_ConstantInfo option
+CLT3_Kernel_FEnv	CL_FEnv_findTableQ	:CL_FEnv -> CL_Name -> CL_ProjTable option
+CLT3_Kernel_FEnv	CL_FEnv_ofParts	:CL_Env -> (CL_Name |-> CL_ConstantInfo) -> CL_FBase -> CL_ConstantInfo list -> (CL_Name |-> CL_ProjTable) -> CL_FEnv
+CLT3_Kernel_FEnv	CL_FEnv_overlay	:CL_FEnv -> CL_ConstantInfo list -> CL_FEnv
+CLT3_Kernel_FEnv	CL_FEnv_push	:CL_FEnv -> CL_ConstantInfo -> CL_FEnv
+CLT3_Kernel_FEnv	CL_FEnv_pushAll	:CL_ConstantInfo list -> CL_FEnv -> CL_FEnv
+CLT3_Kernel_FEnv	CL_FEnv_pushDelta	:CL_ConstantInfo list -> CL_ProjTable list -> CL_FEnv -> CL_FEnv
+CLT3_Kernel_FEnv	CL_FEnv_pushTable	:CL_FEnv -> CL_ProjTable -> CL_FEnv
+CLT3_Kernel_FEnv	CL_FEnv_pushTables	:CL_ProjTable list -> CL_FEnv -> CL_FEnv
+CLT3_Kernel_FEnv	CL_FEnv_rawTableQ	:CL_FEnv -> CL_Name -> CL_ProjTable option
+CLT3_Kernel_FEnv	CL_FEnv_size	:CL_FEnv -> num
+CLT3_Kernel_FEnv	CL_findIn	:(CL_Name |-> CL_ConstantInfo) -> CL_FBase -> CL_ConstantInfo list -> CL_Name -> CL_ConstantInfo option
+CLT3_Kernel_FEnv	CL_litName	:CL_Name -> bool
+CLT3_Kernel_FEnv	CL_lookupIn	:(CL_Name |-> CL_ConstantInfo) -> CL_FBase -> CL_Name -> CL_ConstantInfo option
+CLT3_Kernel_FEnv	CL_mkFEnv	:CL_Env -> CL_FEnv
+CLT3_Kernel_FEnv	CL_mkIdxGo	:CL_ConstantInfo list -> (CL_Name |-> CL_ConstantInfo)
+CLT3_Kernel_FEnv	CL_mkTblsGo	:CL_ProjTable list -> (CL_Name |-> CL_ProjTable)
+CLT3_Kernel_FEnv	CL_natLitStoredBy	:(CL_Name -> CL_ConstantInfo option) -> bool
+CLT3_Kernel_FEnv	CL_natLitSupportedF	:CL_FEnv -> bool
+CLT3_Kernel_FEnv	CL_natOpGuardF	:CL_FEnv -> CL_Name -> bool
+CLT3_Kernel_FEnv	CL_strLitStoredBy	:(CL_Name -> CL_ConstantInfo option) -> bool
+CLT3_Kernel_FEnv	recordtype.CL_FBase	:(CL_Name |-> num # CL_ConstantInfo) -> (CL_Name |-> num # CL_ProjTable) -> num -> num -> CL_FBase
+CLT3_Kernel_FEnv	recordtype.CL_FBase.seldef.below	:CL_FBase -> num
+CLT3_Kernel_FEnv	recordtype.CL_FBase.seldef.belowRec	:CL_FBase -> num
+CLT3_Kernel_FEnv	recordtype.CL_FBase.seldef.belowRec_fupd	:(num -> num) -> CL_FBase -> CL_FBase
+CLT3_Kernel_FEnv	recordtype.CL_FBase.seldef.below_fupd	:(num -> num) -> CL_FBase -> CL_FBase
+CLT3_Kernel_FEnv	recordtype.CL_FBase.seldef.idx	:CL_FBase -> (CL_Name |-> num # CL_ConstantInfo)
+CLT3_Kernel_FEnv	recordtype.CL_FBase.seldef.idx_fupd	:((CL_Name |-> num # CL_ConstantInfo) -> (CL_Name |-> num # CL_ConstantInfo)) -> CL_FBase -> CL_FBase
+CLT3_Kernel_FEnv	recordtype.CL_FBase.seldef.tbls	:CL_FBase -> (CL_Name |-> num # CL_ProjTable)
+CLT3_Kernel_FEnv	recordtype.CL_FBase.seldef.tbls_fupd	:((CL_Name |-> num # CL_ProjTable) -> (CL_Name |-> num # CL_ProjTable)) -> CL_FBase -> CL_FBase
+CLT3_Kernel_FEnv	recordtype.CL_FEnv	:CL_Env -> (CL_Name |-> CL_ConstantInfo) -> CL_FBase -> CL_ConstantInfo list -> (CL_Name |-> CL_ProjTable) -> bool -> bool -> CL_FEnv
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.base	:CL_FEnv -> CL_FBase
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.base_fupd	:(CL_FBase -> CL_FBase) -> CL_FEnv -> CL_FEnv
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.env	:CL_FEnv -> CL_Env
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.env_fupd	:(CL_Env -> CL_Env) -> CL_FEnv -> CL_FEnv
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.idx	:CL_FEnv -> (CL_Name |-> CL_ConstantInfo)
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.idx_fupd	:((CL_Name |-> CL_ConstantInfo) -> (CL_Name |-> CL_ConstantInfo)) -> CL_FEnv -> CL_FEnv
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.natLit	:CL_FEnv -> bool
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.natLit_fupd	:(bool -> bool) -> CL_FEnv -> CL_FEnv
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.ovl	:CL_FEnv -> CL_ConstantInfo list
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.ovl_fupd	:(CL_ConstantInfo list -> CL_ConstantInfo list) -> CL_FEnv -> CL_FEnv
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.strLit	:CL_FEnv -> bool
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.strLit_fupd	:(bool -> bool) -> CL_FEnv -> CL_FEnv
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.tbls	:CL_FEnv -> (CL_Name |-> CL_ProjTable)
+CLT3_Kernel_FEnv	recordtype.CL_FEnv.seldef.tbls_fupd	:((CL_Name |-> CL_ProjTable) -> (CL_Name |-> CL_ProjTable)) -> CL_FEnv -> CL_FEnv
+CLT3_Cached_StateC	CL_Cached_CState_CASE	:CL_Cached_CState -> ((CL_Name # CL_Level list |-> CL_Expr) -> (CL_Name # CL_Level list |-> CL_Expr) -> (CL_Name # CL_Name # CL_Level list |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr # CL_Expr |-> bool) -> (CL_Level |-> CL_Level) -> (CL_Level |-> bool) -> (CL_Level # CL_Level |-> bool) -> (CL_Expr # CL_Expr list # num |-> CL_Expr) -> CL_Cached_ModeMemos -> num -> 'a) -> 'a
+CLT3_Cached_StateC	CL_Cached_CState_enterEager	:bool -> CL_Cached_CState -> CL_Cached_ModeMemos option # CL_Cached_CState
+CLT3_Cached_StateC	CL_Cached_CState_flushed	:CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	CL_Cached_CState_leaveEager	:CL_Cached_CState -> CL_Cached_ModeMemos option -> CL_Cached_CState
+CLT3_Cached_StateC	CL_Cached_CState_modeMemos	:CL_Cached_CState -> CL_Cached_ModeMemos
+CLT3_Cached_StateC	CL_Cached_CState_size	:CL_Cached_CState -> num
+CLT3_Cached_StateC	CL_Cached_ModeMemos_CASE	:CL_Cached_ModeMemos -> ((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr # CL_Expr |-> bool) -> 'a) -> 'a
+CLT3_Cached_StateC	CL_Cached_ModeMemos_size	:CL_Cached_ModeMemos -> num
+CLT3_Cached_StateC	CL_Cached_NatBinOp2num	:CL_Cached_NatBinOp -> num
+CLT3_Cached_StateC	CL_Cached_NatBinOp_CASE	:CL_Cached_NatBinOp -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a
+CLT3_Cached_StateC	CL_Cached_NatBinOp_add	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_beq	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_ble	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_div	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_gcd	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_land	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_lor	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_mod	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_mul	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_ofNameQ	:CL_Name -> CL_Cached_NatBinOp option
+CLT3_Cached_StateC	CL_Cached_NatBinOp_pow	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_result	:CL_Cached_NatBinOp -> num -> num -> CL_Expr
+CLT3_Cached_StateC	CL_Cached_NatBinOp_shiftLeft	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_shiftRight	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_size	:CL_Cached_NatBinOp -> num
+CLT3_Cached_StateC	CL_Cached_NatBinOp_sub	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_NatBinOp_xor	:CL_Cached_NatBinOp
+CLT3_Cached_StateC	CL_Cached_abstract1M	:CL_Expr -> num -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_abstractRangeM	:CL_Expr -> num -> num -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_constTyAtM	:CL_FEnv -> CL_Name -> CL_Name -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_constValAtM	:CL_FEnv -> CL_Name -> CL_Name -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_constsResolveFC	:CL_FEnv -> CL_Expr -> bool
+CLT3_Cached_StateC	CL_Cached_constsResolveFP	:CL_FEnv -> CL_Expr -> bool
+CLT3_Cached_StateC	CL_Cached_etaCtorPartialC	:CL_FEnv -> CL_Expr -> num option
+CLT3_Cached_StateC	CL_Cached_etaCtorShapeC	:CL_FEnv -> CL_Expr -> bool
+CLT3_Cached_StateC	CL_Cached_flushC	:CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_headHintC	:CL_FEnv -> CL_Expr -> CL_ReducibilityHint
+CLT3_Cached_StateC	CL_Cached_inst1M	:CL_Expr -> CL_Expr -> num -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_instCCapC	:num
+CLT3_Cached_StateC	CL_Cached_instLevelParamsM	:CL_Name list -> CL_Level list -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_instListM	:CL_Expr -> CL_Expr list -> num -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_instListRevM	:CL_Expr -> CL_Expr list -> num -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_instSpineM	:CL_Expr list -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_isEquivLM	:CL_Level -> CL_Level -> CL_Cached_CState -> (CL_CheckError, bool option # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_isEquivListLM	:CL_Level list -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, bool option # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_maxNatSizeM	:CL_Cached_CState -> (CL_CheckError, num # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_mkAppNM	:CL_Expr -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_nameIsC	:CL_Name -> CL_Name -> bool
+CLT3_Cached_StateC	CL_Cached_natCountMax	:num
+CLT3_Cached_StateC	CL_Cached_natCountTooBig	:CL_Char list -> CL_CheckError
+CLT3_Cached_StateC	CL_Cached_natNumeralTooBig	:CL_CheckError
+CLT3_Cached_StateC	CL_Cached_natOpRefusal	:num -> CL_Cached_NatBinOp -> num -> num -> CL_CheckError option
+CLT3_Cached_StateC	CL_Cached_natResultRefused	:num -> CL_Cached_NatBinOp -> CL_Expr -> bool
+CLT3_Cached_StateC	CL_Cached_natSizeBytes	:num -> num
+CLT3_Cached_StateC	CL_Cached_peelFuel	:num
+CLT3_Cached_StateC	CL_Cached_peelFuelM	:CL_Cached_CState -> (CL_CheckError, num # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_piResidualM	:CL_Expr -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_rawNatLitCQ	:CL_Expr -> num option
+CLT3_Cached_StateC	CL_Cached_ruleBodyAtM	:CL_FEnv -> CL_Name -> CL_Name -> CL_Name -> CL_Name -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_sameConstHeadsC	:CL_Expr -> CL_Expr -> bool
+CLT3_Cached_StateC	CL_Cached_substLevelTreesM	:CL_Name list -> CL_Level list -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Level list # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	CL_Cached_unfoldableHeadC	:CL_FEnv -> CL_Expr -> bool
+CLT3_Cached_StateC	CL_Cached_withEagerMemos	:bool -> (CL_Cached_CState -> (CL_CheckError, 'alpha # CL_Cached_CState) CL_Except) -> CL_Cached_CState -> (CL_CheckError, 'alpha # CL_Cached_CState) CL_Except
+CLT3_Cached_StateC	num2CL_Cached_NatBinOp	:num -> CL_Cached_NatBinOp
+CLT3_Cached_StateC	recordtype.CL_Cached_CState	:(CL_Name # CL_Level list |-> CL_Expr) -> (CL_Name # CL_Level list |-> CL_Expr) -> (CL_Name # CL_Name # CL_Level list |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr # CL_Expr |-> bool) -> (CL_Level |-> CL_Level) -> (CL_Level |-> bool) -> (CL_Level # CL_Level |-> bool) -> (CL_Expr # CL_Expr list # num |-> CL_Expr) -> CL_Cached_ModeMemos -> num -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.constTyAt	:CL_Cached_CState -> (CL_Name # CL_Level list |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.constTyAt_fupd	:((CL_Name # CL_Level list |-> CL_Expr) -> (CL_Name # CL_Level list |-> CL_Expr)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.constValAt	:CL_Cached_CState -> (CL_Name # CL_Level list |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.constValAt_fupd	:((CL_Name # CL_Level list |-> CL_Expr) -> (CL_Name # CL_Level list |-> CL_Expr)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.defeqC	:CL_Cached_CState -> (CL_Expr # CL_Expr |-> bool)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.defeqC_fupd	:((CL_Expr # CL_Expr |-> bool) -> (CL_Expr # CL_Expr |-> bool)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.eagerMemos	:CL_Cached_CState -> CL_Cached_ModeMemos
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.eagerMemos_fupd	:(CL_Cached_ModeMemos -> CL_Cached_ModeMemos) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.eqvC	:CL_Cached_CState -> (CL_Level # CL_Level |-> bool)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.eqvC_fupd	:((CL_Level # CL_Level |-> bool) -> (CL_Level # CL_Level |-> bool)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.inferC	:CL_Cached_CState -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.inferC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.inferIOC	:CL_Cached_CState -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.inferIOC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.instC	:CL_Cached_CState -> (CL_Expr # CL_Expr list # num |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.instC_fupd	:((CL_Expr # CL_Expr list # num |-> CL_Expr) -> (CL_Expr # CL_Expr list # num |-> CL_Expr)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.lnzC	:CL_Cached_CState -> (CL_Level |-> bool)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.lnzC_fupd	:((CL_Level |-> bool) -> (CL_Level |-> bool)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.lsimpC	:CL_Cached_CState -> (CL_Level |-> CL_Level)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.lsimpC_fupd	:((CL_Level |-> CL_Level) -> (CL_Level |-> CL_Level)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.maxNatSize	:CL_Cached_CState -> num
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.maxNatSize_fupd	:(num -> num) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.ruleBodyAt	:CL_Cached_CState -> (CL_Name # CL_Name # CL_Level list |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.ruleBodyAt_fupd	:((CL_Name # CL_Name # CL_Level list |-> CL_Expr) -> (CL_Name # CL_Name # CL_Level list |-> CL_Expr)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.whnfC	:CL_Cached_CState -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.whnfC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.whnfCoreC	:CL_Cached_CState -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.whnfCoreC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.whnfCoreCheapC	:CL_Cached_CState -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_CState.seldef.whnfCoreCheapC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_CState -> CL_Cached_CState
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos	:(CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr) -> (CL_Expr # CL_Expr |-> bool) -> CL_Cached_ModeMemos
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.defeqC	:CL_Cached_ModeMemos -> (CL_Expr # CL_Expr |-> bool)
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.defeqC_fupd	:((CL_Expr # CL_Expr |-> bool) -> (CL_Expr # CL_Expr |-> bool)) -> CL_Cached_ModeMemos -> CL_Cached_ModeMemos
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.inferC	:CL_Cached_ModeMemos -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.inferC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_ModeMemos -> CL_Cached_ModeMemos
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.inferIOC	:CL_Cached_ModeMemos -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.inferIOC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_ModeMemos -> CL_Cached_ModeMemos
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.whnfC	:CL_Cached_ModeMemos -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.whnfC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_ModeMemos -> CL_Cached_ModeMemos
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.whnfCoreC	:CL_Cached_ModeMemos -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.whnfCoreC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_ModeMemos -> CL_Cached_ModeMemos
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.whnfCoreCheapC	:CL_Cached_ModeMemos -> (CL_Expr |-> CL_Expr)
+CLT3_Cached_StateC	recordtype.CL_Cached_ModeMemos.seldef.whnfCoreCheapC_fupd	:((CL_Expr |-> CL_Expr) -> (CL_Expr |-> CL_Expr)) -> CL_Cached_ModeMemos -> CL_Cached_ModeMemos
+CLT3_Kernel_Name	CL_Display_Acc_CASE	:CL_Display_Acc -> (CL_Char list -> num -> num -> bool -> 'a) -> 'a
+CLT3_Kernel_Name	CL_Display_Acc_chars	:CL_Display_Acc -> CL_Char list -> CL_Display_Acc
+CLT3_Kernel_Name	CL_Display_Acc_component	:CL_Display_Acc -> CL_Char list -> CL_Display_Acc
+CLT3_Kernel_Name	CL_Display_Acc_escaped	:CL_Display_Acc -> CL_Char -> CL_Char list -> CL_Display_Acc
+CLT3_Kernel_Name	CL_Display_Acc_finish	:CL_Display_Acc -> CL_Char list
+CLT3_Kernel_Name	CL_Display_Acc_piece	:CL_Display_Acc -> CL_Char list -> num -> CL_Display_Acc
+CLT3_Kernel_Name	CL_Display_Acc_size	:CL_Display_Acc -> num
+CLT3_Kernel_Name	CL_Display_codeEscape	:CL_Char -> CL_Char list
+CLT3_Kernel_Name	CL_Display_idShaped	:CL_Char list -> bool
+CLT3_Kernel_Name	CL_Display_maxLen	:num
+CLT3_Kernel_Name	CL_Display_unsafeChar	:CL_Char -> bool
+CLT3_Kernel_Name	CL_Name_componentList	:CL_Name -> (CL_Char list + num) list -> (CL_Char list + num) list
+CLT3_Kernel_Name	CL_Name_render	:CL_Name -> CL_Char list
+CLT3_Kernel_Name	CL_instInhabitedName	:CL_Name
+CLT3_Kernel_Name	recordtype.CL_Display_Acc	:CL_Char list -> num -> num -> bool -> CL_Display_Acc
+CLT3_Kernel_Name	recordtype.CL_Display_Acc.seldef.dropped	:CL_Display_Acc -> num
+CLT3_Kernel_Name	recordtype.CL_Display_Acc.seldef.dropped_fupd	:(num -> num) -> CL_Display_Acc -> CL_Display_Acc
+CLT3_Kernel_Name	recordtype.CL_Display_Acc.seldef.full	:CL_Display_Acc -> bool
+CLT3_Kernel_Name	recordtype.CL_Display_Acc.seldef.full_fupd	:(bool -> bool) -> CL_Display_Acc -> CL_Display_Acc
+CLT3_Kernel_Name	recordtype.CL_Display_Acc.seldef.len	:CL_Display_Acc -> num
+CLT3_Kernel_Name	recordtype.CL_Display_Acc.seldef.len_fupd	:(num -> num) -> CL_Display_Acc -> CL_Display_Acc
+CLT3_Kernel_Name	recordtype.CL_Display_Acc.seldef.out	:CL_Display_Acc -> CL_Char list
+CLT3_Kernel_Name	recordtype.CL_Display_Acc.seldef.out_fupd	:(CL_Char list -> CL_Char list) -> CL_Display_Acc -> CL_Display_Acc
+CLT3_Kernel_Core	CL_DeltaStep_CASE	:CL_DeltaStep -> (CL_Expr -> CL_Expr -> 'a) -> 'a -> 'a -> 'a -> 'a
+CLT3_Kernel_Core	CL_DeltaStep_cont	:CL_Expr -> CL_Expr -> CL_DeltaStep
+CLT3_Kernel_Core	CL_DeltaStep_diff	:CL_DeltaStep
+CLT3_Kernel_Core	CL_DeltaStep_eq	:CL_DeltaStep
+CLT3_Kernel_Core	CL_DeltaStep_size	:CL_DeltaStep -> num
+CLT3_Kernel_Core	CL_DeltaStep_unknown	:CL_DeltaStep
+CLT3_Kernel_Core	CL_Expr_headIsProj	:CL_Expr -> bool
+CLT3_Kernel_Core	CL_Expr_isLit	:CL_Expr -> bool
+CLT3_Kernel_Core	CL_Expr_isNatZero	:CL_Expr -> bool
+CLT3_Kernel_Core	CL_Expr_isStrLit	:CL_Expr -> bool
+CLT3_Kernel_Core	CL_Expr_natPredQ	:CL_Expr -> CL_Expr option
+CLT3_Kernel_Core	CL_LazyRes_CASE	:CL_LazyRes -> (bool -> 'a) -> (CL_Expr -> CL_Expr -> 'a) -> 'a
+CLT3_Kernel_Core	CL_LazyRes_size	:CL_LazyRes -> num
+CLT3_Kernel_Core	CL_LazyRes_unknown	:CL_Expr -> CL_Expr -> CL_LazyRes
+CLT3_Kernel_Core	CL_LazyRes_verdict	:bool -> CL_LazyRes
+CLT3_Kernel_Core	CL_WhnfStep_CASE	:CL_WhnfStep -> (CL_Expr -> 'a) -> (CL_Expr -> 'a) -> 'a
+CLT3_Kernel_Core	CL_WhnfStep_cont	:CL_Expr -> CL_WhnfStep
+CLT3_Kernel_Core	CL_WhnfStep_done	:CL_Expr -> CL_WhnfStep
+CLT3_Kernel_Core	CL_WhnfStep_size	:CL_WhnfStep -> num
+CLT3_Kernel_Core	CL_bindersFuel	:num
+CLT3_Kernel_Core	CL_checkFuel	:num
+CLT3_Kernel_Core	CL_defeqLoopFuel	:num
+CLT3_Kernel_Core	CL_liftFueled	:CL_Char list -> 'alpha option -> CL_Cached_CState -> (CL_CheckError, 'alpha # CL_Cached_CState) CL_Except
+CLT3_Kernel_Core	CL_projIndexedStructLike	:(CL_Name -> CL_ConstantInfo option) -> CL_Name -> CL_Name -> num -> num -> bool
+CLT3_Kernel_Core	CL_projMissError	:(CL_Name -> CL_ConstantInfo option) -> bool -> CL_Name -> CL_Name -> num -> num -> CL_CheckError
+CLT3_Kernel_Core	CL_unitLikeFuel	:num
+CLT3_Kernel_Core	CL_unknownConstError	:CL_Name -> CL_CheckError
+CLT3_Kernel_Core	CL_whnfCoreLoopFuel	:num
+CLT3_Kernel_Core	CL_whnfLoopFuel	:num
+CLT3_Kernel_Env	CL_BasisKind2num	:CL_BasisKind -> num
+CLT3_Kernel_Env	CL_BasisKind_CASE	:CL_BasisKind -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a
+CLT3_Kernel_Env	CL_BasisKind_emptyK	:CL_BasisKind
+CLT3_Kernel_Env	CL_BasisKind_eqK	:CL_BasisKind
+CLT3_Kernel_Env	CL_BasisKind_falseK	:CL_BasisKind
+CLT3_Kernel_Env	CL_BasisKind_natK	:CL_BasisKind
+CLT3_Kernel_Env	CL_BasisKind_quotK	:CL_BasisKind
+CLT3_Kernel_Env	CL_BasisKind_size	:CL_BasisKind -> num
+CLT3_Kernel_Env	CL_CheckMode2num	:CL_CheckMode -> num
+CLT3_Kernel_Env	CL_CheckMode_CASE	:CL_CheckMode -> 'a -> 'a -> 'a
+CLT3_Kernel_Env	CL_CheckMode_size	:CL_CheckMode -> num
+CLT3_Kernel_Env	CL_CheckMode_trusted	:CL_CheckMode
+CLT3_Kernel_Env	CL_CheckMode_verified	:CL_CheckMode
+CLT3_Kernel_Env	CL_CheckMode_verifiedChecks	:CL_CheckMode -> bool
+CLT3_Kernel_Env	CL_ConstantInfo_isStmtKind	:CL_ConstantInfo -> bool
+CLT3_Kernel_Env	CL_Declaration_CASE	:CL_Declaration -> (CL_ConstantVal -> 'a) -> (CL_ConstantVal -> CL_Expr -> CL_ReducibilityHint -> 'a) -> (CL_ConstantVal -> CL_Expr -> 'a) -> (CL_ConstantVal -> CL_Expr -> 'a) -> (CL_ConstantInfo list -> num -> 'a) -> (CL_QuotKind -> CL_ConstantVal -> 'a) -> 'a
+CLT3_Kernel_Env	CL_Declaration_axiomDecl	:CL_ConstantVal -> CL_Declaration
+CLT3_Kernel_Env	CL_Declaration_defnDecl	:CL_ConstantVal -> CL_Expr -> CL_ReducibilityHint -> CL_Declaration
+CLT3_Kernel_Env	CL_Declaration_indDecl	:CL_ConstantInfo list -> num -> CL_Declaration
+CLT3_Kernel_Env	CL_Declaration_opaqueDecl	:CL_ConstantVal -> CL_Expr -> CL_Declaration
+CLT3_Kernel_Env	CL_Declaration_quotDecl	:CL_QuotKind -> CL_ConstantVal -> CL_Declaration
+CLT3_Kernel_Env	CL_Declaration_size	:CL_Declaration -> num
+CLT3_Kernel_Env	CL_Declaration_thmDecl	:CL_ConstantVal -> CL_Expr -> CL_Declaration
+CLT3_Kernel_Env	CL_Env_empty	:CL_Env
+CLT3_Kernel_Env	CL_Expr_piSortTeleLenQ	:CL_Expr -> num option
+CLT3_Kernel_Env	CL_QuotKind2num	:CL_QuotKind -> num
+CLT3_Kernel_Env	CL_QuotKind_CASE	:CL_QuotKind -> 'a -> 'a -> 'a -> 'a -> 'a -> 'a
+CLT3_Kernel_Env	CL_QuotKind_ctor	:CL_QuotKind
+CLT3_Kernel_Env	CL_QuotKind_ind	:CL_QuotKind
+CLT3_Kernel_Env	CL_QuotKind_lift	:CL_QuotKind
+CLT3_Kernel_Env	CL_QuotKind_size	:CL_QuotKind -> num
+CLT3_Kernel_Env	CL_QuotKind_slot	:CL_QuotKind -> num
+CLT3_Kernel_Env	CL_QuotKind_sound	:CL_QuotKind
+CLT3_Kernel_Env	CL_QuotKind_type	:CL_QuotKind
+CLT3_Kernel_Env	CL_ReducibilityHint_lt	:CL_ReducibilityHint -> CL_ReducibilityHint -> bool
+CLT3_Kernel_Env	CL_ReducibilityHint_sameRegular	:CL_ReducibilityHint -> CL_ReducibilityHint -> bool
+CLT3_Kernel_Env	CL_indParamsOk	:num -> CL_ConstantInfo list -> bool
+CLT3_Kernel_Env	CL_instInhabitedConstantVal	:CL_ConstantVal
+CLT3_Kernel_Env	num2CL_BasisKind	:num -> CL_BasisKind
+CLT3_Kernel_Env	num2CL_CheckMode	:num -> CL_CheckMode
+CLT3_Kernel_Env	num2CL_QuotKind	:num -> CL_QuotKind
+CLT3_Kernel_PropRead	CL_notProofFast	:(CL_Name -> CL_ConstantInfo option) -> (CL_Name -> CL_ProjTable option) -> CL_Expr -> bool
+CLT3_Cached_CoreC	CL_Cached_Knot_CASE	:CL_Cached_Knot -> ((bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> (num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> (bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> (num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> (num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> 'a) -> 'a
+CLT3_Cached_CoreC	CL_Cached_Knot_size	:CL_Cached_Knot -> num
+CLT3_Cached_CoreC	CL_Cached_MajorView_CASE	:CL_Cached_MajorView -> (CL_Expr -> CL_Name -> CL_Level list -> CL_ConstantVal -> num -> num -> CL_Name -> 'a) -> (CL_Expr -> 'a) -> 'a
+CLT3_Cached_CoreC	CL_Cached_MajorView_ctor	:CL_Expr -> CL_Name -> CL_Level list -> CL_ConstantVal -> num -> num -> CL_Name -> CL_Cached_MajorView
+CLT3_Cached_CoreC	CL_Cached_MajorView_expr	:CL_Cached_MajorView -> CL_Expr
+CLT3_Cached_CoreC	CL_Cached_MajorView_isCtor	:CL_Cached_MajorView -> bool
+CLT3_Cached_CoreC	CL_Cached_MajorView_size	:CL_Cached_MajorView -> num
+CLT3_Cached_CoreC	CL_Cached_MajorView_stuck	:CL_Expr -> CL_Cached_MajorView
+CLT3_Cached_CoreC	CL_Cached_betaPeelI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> num -> CL_Expr list -> num -> CL_Cached_CState -> (CL_CheckError, CL_WhnfStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_certAtI	:CL_CheckMode -> (CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_checkGuardRowsI	:CL_CheckMode -> CL_FEnv -> bool -> num -> CL_Level -> (num # CL_Expr) list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_checkGuardRowsI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> CL_Level -> (num # CL_Expr) list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_checkProjGuardI	:CL_CheckMode -> CL_FEnv -> bool -> num -> CL_ProjEntry -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_checkProjGuardI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> CL_ProjEntry -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_checkProjRowsI	:CL_CheckMode -> CL_FEnv -> bool -> num -> CL_ProjEntry -> CL_Level list -> CL_Level -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_checkProjRowsI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> CL_ProjEntry -> CL_Level list -> CL_Level -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_ctorHeadAgainstC	:CL_FEnv -> CL_Name -> CL_Expr -> bool option
+CLT3_Cached_CoreC	CL_Cached_ctorTargetC	:CL_FEnv -> CL_Expr -> CL_Name option
+CLT3_Cached_CoreC	CL_Cached_ctorTargetForC	:CL_FEnv -> bool -> CL_Expr -> CL_Expr -> CL_Name option
+CLT3_Cached_CoreC	CL_Cached_ctorViewC	:CL_FEnv -> CL_Expr -> CL_Cached_MajorView
+CLT3_Cached_CoreC	CL_Cached_defEqListI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defEqListI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqArgI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqArgI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqBindersI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> num -> CL_Expr list -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqBindersI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> bool -> num -> num -> CL_Expr list -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqBindersInnerI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqBindersInnerI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> bool -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqBodyI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqBodyI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqDomainI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr list -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqDomainI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr list -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqEI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqLazyI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqLazyI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqOffsetI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqOffsetI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqProjPairI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqProjPairI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqSpineI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqSpineI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqStuckI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_defeqStuckI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_deltaQuickI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_DeltaStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_deltaQuickI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_DeltaStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_ensureSortI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_ensureSortI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_etaCertI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_etaCertI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_familyNeverZeroI	:CL_CheckMode -> CL_FEnv -> bool -> num -> CL_ConstantVal -> CL_IndCaps -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_familyNeverZeroI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> CL_ConstantVal -> CL_IndCaps -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_formerNeverZeroI	:CL_CheckMode -> CL_FEnv -> bool -> num -> CL_ConstantVal -> CL_IndCaps -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_formerNeverZeroI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> CL_ConstantVal -> CL_IndCaps -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_formerSortLoopI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_formerSortLoopI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_getAppArgsArr	:CL_Expr -> CL_Expr list
+CLT3_Cached_CoreC	CL_Cached_getAppArgsArrGo	:CL_Expr -> num -> CL_Expr list -> CL_Expr list
+CLT3_Cached_CoreC	CL_Cached_inferBodyI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferBodyIOI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferBodyIOI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferBodyI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferLamsI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> num -> CL_Expr -> num -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferLamsI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> bool -> num -> num -> CL_Expr -> num -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferLamsLeafI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> num -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferLamsLeafI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> bool -> num -> CL_Expr -> num -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferLamsOutI	:num -> CL_Expr list -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferPisI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> num -> CL_Expr -> num -> CL_Expr list -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferPisI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> bool -> num -> num -> CL_Expr -> num -> CL_Expr list -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferPisLeafI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> num -> CL_Expr list -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferPisLeafI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> bool -> num -> CL_Expr -> num -> CL_Expr list -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferPisOutI	:CL_Level list -> CL_Level -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferSpineI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferSpineIOI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferSpineIOI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_inferSpineI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> bool -> num -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaCase3I	:CL_CheckMode -> CL_FEnv -> bool -> num -> (CL_Name -> CL_ConstantInfo option) -> bool -> CL_Name -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaCase3I_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> (CL_Name -> CL_ConstantInfo option) -> bool -> CL_Name -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaCertsFullI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaCertsFullIAux	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaCertsFullIAux_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaCertsFullI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaIndexOkI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> num -> num -> num -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaIndexOkI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> 'c -> 'c -> num -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaNumArgs	:CL_Expr -> num -> num
+CLT3_Cached_CoreC	CL_Cached_iotaRecI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Name -> CL_Level list -> CL_ConstantVal -> num -> num -> bool -> CL_RecRule list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaRecI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Name -> CL_Level list -> CL_ConstantVal -> num -> num -> bool -> CL_RecRule list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_iotaVals	:CL_Expr list -> num -> CL_Expr list -> num -> CL_Expr list
+CLT3_Cached_CoreC	CL_Cached_isPropTypeI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_isPropTypeI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_isStuckHeadC	:CL_Expr -> bool
+CLT3_Cached_CoreC	CL_Cached_knot	:CL_CheckMode -> CL_FEnv -> num -> bool -> CL_Cached_Knot
+CLT3_Cached_CoreC	CL_Cached_lazyDeltaProjReductionI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Name -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_lazyDeltaProjReductionI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Name -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_lazyDeltaReductionI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_LazyRes # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_lazyDeltaReductionI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_LazyRes # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_lazyDeltaStepI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_DeltaStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_lazyDeltaStepI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_DeltaStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_litMajorToCtorI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_litMajorToCtorI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_litToCtorIfNatI	:CL_FEnv -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_majorToCtorI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Name -> bool -> CL_RecRule list -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Cached_MajorView # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_majorToCtorI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> 'b -> bool -> CL_RecRule list -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Cached_MajorView # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_memoBI	:(num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_memoEI	:(CL_Cached_CState -> (CL_Expr |-> CL_Expr)) -> (CL_Cached_CState -> (CL_Expr |-> CL_Expr) -> CL_Cached_CState) -> (num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_mkAppRange	:CL_Expr -> CL_Expr list -> num -> num -> CL_Expr
+CLT3_Cached_CoreC	CL_Cached_pinArgsI	:CL_Name list -> CL_Level list -> CL_Expr list -> num -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_Expr list # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_prepareMajorI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Name -> bool -> CL_RecRule list -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Cached_MajorView # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_prepareMajorI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> 'b -> bool -> CL_RecRule list -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Cached_MajorView # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_projCertAtF	:CL_FEnv -> bool -> CL_Name -> CL_Expr list -> bool
+CLT3_Cached_CoreC	CL_Cached_projCertF	:CL_FEnv -> CL_Name -> CL_Expr list -> bool
+CLT3_Cached_CoreC	CL_Cached_projGuardSortI	:CL_CheckMode -> CL_FEnv -> bool -> num -> CL_ConstantVal -> CL_IndCaps -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Level option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_projGuardSortI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> CL_ConstantVal -> CL_IndCaps -> CL_Level list -> CL_Cached_CState -> (CL_CheckError, CL_Level option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_projLitToCtorI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_projLitToCtorI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_projNodesI	:CL_Name -> CL_Expr -> num list -> CL_Cached_CState -> (CL_CheckError, CL_Expr list # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_proofIrrelI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_proofIrrelI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_propIrrelI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_propIrrelI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_pushCheapKey	:bool -> bool -> CL_Expr -> CL_Expr list -> CL_Expr list
+CLT3_Cached_CoreC	CL_Cached_pushKey	:bool -> CL_Expr -> CL_Expr list -> CL_Expr list
+CLT3_Cached_CoreC	CL_Cached_pushRange	:CL_Expr list -> CL_Expr list -> num -> num -> CL_Expr list
+CLT3_Cached_CoreC	CL_Cached_quickDefEqI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_quickDefEqI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_reduceNatI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_reduceNatI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_reduceProjCoreI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Name -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_reduceProjCoreI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Name -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_spineArg	:CL_Expr list -> num -> CL_Expr
+CLT3_Cached_CoreC	CL_Cached_storeChain	:CL_Cached_CState -> CL_Expr list -> CL_Expr list -> CL_Expr -> CL_Cached_CState
+CLT3_Cached_CoreC	CL_Cached_storeChainI	:bool -> CL_Expr list -> CL_Expr list -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structEtaCertI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structEtaCertI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structEtaCertWithI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structEtaCertWithI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structEtaExpandI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> num -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structEtaExpandI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> num -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structEtaFullI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structEtaFullI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structUnitCertI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_structUnitCertI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_stuckIrrelI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_stuckIrrelI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_tryUnfoldProjAppI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_tryUnfoldProjAppI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_unfoldDefinitionI	:CL_FEnv -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_unitLikeFieldsI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_unitLikeFieldsI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_unitLikeFieldsI_open_def_UNION	:(bool -> CL_Cached_Knot) # 'a # CL_FEnv # bool # 'b # num # num # num # CL_Expr + (bool -> CL_Cached_Knot) # 'a # CL_FEnv # bool # 'b # num # num # CL_Expr + (bool -> CL_Cached_Knot) # 'a # CL_FEnv # bool # 'b # num # num # CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_unitLikeLoopI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_unitLikeLoopI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_unitLikeShapeF	:CL_FEnv -> CL_Expr -> (CL_Expr # num) option
+CLT3_Cached_CoreC	CL_Cached_unitLikeStructI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_unitLikeStructI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfAppI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr list -> num -> CL_Cached_CState -> (CL_CheckError, CL_WhnfStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfAppI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr list -> num -> CL_Cached_CState -> (CL_CheckError, CL_WhnfStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfBodyI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfBodyI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfCoreBodyI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfCoreBodyI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfCoreCheapSafeC	:CL_Expr -> CL_Expr -> bool
+CLT3_Cached_CoreC	CL_Cached_whnfCoreEasy	:CL_Expr -> bool
+CLT3_Cached_CoreC	CL_Cached_whnfCoreI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfCoreKeyC	:CL_Expr -> CL_Expr -> bool
+CLT3_Cached_CoreC	CL_Cached_whnfCoreLookupI	:bool -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr option # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfCoreLoopI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> num -> CL_Expr list -> CL_Expr list -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfCoreLoopI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> num -> CL_Expr list -> CL_Expr list -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfCoreStepI	:CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_WhnfStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfCoreStepI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> num -> bool -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_WhnfStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfCoreStoresDone	:bool -> CL_Expr -> CL_Expr -> bool
+CLT3_Cached_CoreC	CL_Cached_whnfEasy	:CL_Expr -> bool
+CLT3_Cached_CoreC	CL_Cached_whnfI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfLoopI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfLoopI_open	:(bool -> CL_Cached_Knot) -> 'a -> CL_FEnv -> bool -> 'b -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfStuckI	:CL_CheckMode -> CL_FEnv -> bool -> num -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_WhnfStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	CL_Cached_whnfStuckI_open	:(bool -> CL_Cached_Knot) -> CL_CheckMode -> CL_FEnv -> bool -> 'a -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_WhnfStep # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot	:(bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> (num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> (bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> (num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> (num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> CL_Cached_Knot
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.defeq	:CL_Cached_Knot -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.defeqE	:CL_Cached_Knot -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.defeqE_fupd	:((num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> CL_Cached_Knot -> CL_Cached_Knot
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.defeq_fupd	:((num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> CL_Cached_Knot -> CL_Cached_Knot
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.infer	:CL_Cached_Knot -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.infer_fupd	:((bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> CL_Cached_Knot -> CL_Cached_Knot
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.whnf	:CL_Cached_Knot -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.whnfCore	:CL_Cached_Knot -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.whnfCore_fupd	:((bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> bool -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> CL_Cached_Knot -> CL_Cached_Knot
+CLT3_Cached_CoreC	recordtype.CL_Cached_Knot.seldef.whnf_fupd	:((num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> CL_Cached_Knot -> CL_Cached_Knot
+CLT3_Kernel_CheckerBase	CL_CheckerOps_CASE	:CL_CheckerOps -> ((CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> (CL_Env -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> (CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except) -> (CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> 'a) -> 'a
+CLT3_Kernel_CheckerBase	CL_CheckerOps_size	:CL_CheckerOps -> num
+CLT3_Kernel_CheckerBase	CL_Expr_hasStrLitGo	:(CL_Expr |-> unit) -> CL_Expr -> bool # (CL_Expr |-> unit)
+CLT3_Kernel_CheckerBase	CL_unwrapOr	:'alpha option -> CL_CheckError -> CL_Cached_CState -> (CL_CheckError, 'alpha # CL_Cached_CState) CL_Except
+CLT3_Kernel_CheckerBase	recordtype.CL_CheckerOps	:(CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> (CL_Env -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> (CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except) -> (CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> CL_CheckerOps
+CLT3_Kernel_CheckerBase	recordtype.CL_CheckerOps.seldef.ensureSort	:CL_CheckerOps -> CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except
+CLT3_Kernel_CheckerBase	recordtype.CL_CheckerOps.seldef.ensureSort_fupd	:((CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except) -> CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except) -> CL_CheckerOps -> CL_CheckerOps
+CLT3_Kernel_CheckerBase	recordtype.CL_CheckerOps.seldef.inferType	:CL_CheckerOps -> CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Kernel_CheckerBase	recordtype.CL_CheckerOps.seldef.inferType_fupd	:((CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> CL_CheckerOps -> CL_CheckerOps
+CLT3_Kernel_CheckerBase	recordtype.CL_CheckerOps.seldef.isDefEq	:CL_CheckerOps -> CL_Env -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Kernel_CheckerBase	recordtype.CL_CheckerOps.seldef.isDefEq_fupd	:((CL_Env -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> CL_Env -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except) -> CL_CheckerOps -> CL_CheckerOps
+CLT3_Kernel_CheckerBase	recordtype.CL_CheckerOps.seldef.whnf	:CL_CheckerOps -> CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Kernel_CheckerBase	recordtype.CL_CheckerOps.seldef.whnf_fupd	:((CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> CL_Env -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except) -> CL_CheckerOps -> CL_CheckerOps
+CLT3_Kernel_Level	CL_Name_nodup	:CL_Name list -> bool
+CLT3_Kernel_TrustPins	CL_reduceBoolDeclPin	:CL_Expr
+CLT3_Kernel_TrustPins	CL_reduceNatDeclPin	:CL_Expr
+CLT3_Kernel_TrustAxioms	CL_boolCvA	:CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_nativeAxiomTacticQ	:CL_Name -> CL_Char list option
+CLT3_Kernel_TrustAxioms	CL_nonStdAxiomMsg	:CL_Name -> CL_Char list
+CLT3_Kernel_TrustAxioms	CL_ofReduceBoolA	:CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_ofReduceBoolName	:CL_Name
+CLT3_Kernel_TrustAxioms	CL_ofReduceNatA	:CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_ofReduceNatName	:CL_Name
+CLT3_Kernel_TrustAxioms	CL_ofReduceOp	:CL_Name -> CL_Name
+CLT3_Kernel_TrustAxioms	CL_ofReducePinA	:CL_Name -> CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_ofReduceRaw	:CL_Name -> CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_reduceBoolCvA	:CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_reduceBoolName	:CL_Name
+CLT3_Kernel_TrustAxioms	CL_reduceCertVar	:CL_Name -> CL_Expr
+CLT3_Kernel_TrustAxioms	CL_reduceDeclPin	:CL_Name -> CL_Expr
+CLT3_Kernel_TrustAxioms	CL_reduceElemName	:CL_Name -> CL_Name
+CLT3_Kernel_TrustAxioms	CL_reduceElemTy	:CL_Name -> CL_Expr
+CLT3_Kernel_TrustAxioms	CL_reduceNatCvA	:CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_reduceNatName	:CL_Name
+CLT3_Kernel_TrustAxioms	CL_reduceOpCvA	:CL_Name -> CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_reduceOpNames	:CL_Name list
+CLT3_Kernel_TrustAxioms	CL_reduceOpRaw	:CL_Name -> CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_trueCvA	:CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_trueIntroCvA	:CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_trueIntroName	:CL_Name
+CLT3_Kernel_TrustAxioms	CL_trueName	:CL_Name
+CLT3_Kernel_TrustAxioms	CL_trustCompilerA	:CL_ConstantVal
+CLT3_Kernel_TrustAxioms	CL_trustCompilerName	:CL_Name
+CLT3_Cached_IndPass	CL_Cached_checkConstantValC	:CL_CheckMode -> CL_FEnv -> CL_ConstantVal -> bool -> bool -> bool -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPass	CL_Cached_opSIxC	:CL_CheckMode -> CL_FEnv -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPass	CL_Cached_unresolvedConstsErrorLC	:bool -> CL_Char list -> CL_Expr -> CL_CheckError
+CLT3_Kernel_Inductives_FieldTele	CL_Expr_piBinders	:CL_Expr -> CL_Expr list # CL_Expr
+CLT3_Kernel_Inductives_Positivity	CL_Expr_phAppQ	:num -> CL_Expr -> num -> (CL_Name # CL_Level list) option
+CLT3_Kernel_Inductives_Positivity	CL_NestCtorNf_CASE	:CL_NestCtorNf -> (CL_Name -> CL_Level list -> CL_Expr list -> CL_Expr -> 'a) -> 'a
+CLT3_Kernel_Inductives_Positivity	CL_NestCtorNf_size	:CL_NestCtorNf -> num
+CLT3_Kernel_Inductives_Positivity	CL_NestCtx_CASE	:CL_NestCtx -> (CL_Name list -> CL_Name list -> num -> num list -> CL_Expr list -> CL_Level -> (CL_Name -> CL_ConstantInfo option) -> CL_ConstantVal list -> 'a) -> 'a
+CLT3_Kernel_Inductives_Positivity	CL_NestCtx_hiAt	:CL_NestCtx -> num -> num
+CLT3_Kernel_Inductives_Positivity	CL_NestCtx_rootHoles	:CL_NestCtx -> CL_NestHole list
+CLT3_Kernel_Inductives_Positivity	CL_NestCtx_size	:CL_NestCtx -> num
+CLT3_Kernel_Inductives_Positivity	CL_NestFieldKind_CASE	:CL_NestFieldKind -> 'a -> (num -> 'a) -> (num -> 'a) -> 'a -> (bool -> 'a) -> 'a
+CLT3_Kernel_Inductives_Positivity	CL_NestFieldKind_flat	:CL_NestFieldKind -> bool
+CLT3_Kernel_Inductives_Positivity	CL_NestFieldKind_inProgress	:CL_NestFieldKind
+CLT3_Kernel_Inductives_Positivity	CL_NestFieldKind_nested	:bool -> CL_NestFieldKind
+CLT3_Kernel_Inductives_Positivity	CL_NestFieldKind_ordinary	:CL_NestFieldKind
+CLT3_Kernel_Inductives_Positivity	CL_NestFieldKind_recursive	:num -> CL_NestFieldKind
+CLT3_Kernel_Inductives_Positivity	CL_NestFieldKind_reflexive	:num -> CL_NestFieldKind
+CLT3_Kernel_Inductives_Positivity	CL_NestFieldKind_size	:CL_NestFieldKind -> num
+CLT3_Kernel_Inductives_Positivity	CL_NestHole_CASE	:CL_NestHole -> (CL_NestKey -> num -> num -> 'a) -> 'a
+CLT3_Kernel_Inductives_Positivity	CL_NestHole_size	:CL_NestHole -> num
+CLT3_Kernel_Inductives_Positivity	CL_NestKey_CASE	:CL_NestKey -> (CL_Name -> CL_Level list -> CL_Expr list -> 'a) -> 'a
+CLT3_Kernel_Inductives_Positivity	CL_NestKey_size	:CL_NestKey -> num
+CLT3_Kernel_Inductives_Positivity	CL_NestState_CASE	:CL_NestState -> (CL_NestKey list -> CL_NestKey list -> CL_NestCtorNf list -> 'a) -> 'a
+CLT3_Kernel_Inductives_Positivity	CL_NestState_size	:CL_NestState -> num
+CLT3_Kernel_Inductives_Positivity	CL_fuelSlack	:num
+CLT3_Kernel_Inductives_Positivity	CL_memberIdxAtQ	:CL_Name list -> CL_Level list -> CL_Expr -> num option
+CLT3_Kernel_Inductives_Positivity	CL_nestAcceptGroup	:CL_Level list -> CL_Expr list -> (CL_Name # CL_Expr) list -> CL_NestKey list -> CL_NestKey list
+CLT3_Kernel_Inductives_Positivity	CL_nestBlockOf	:CL_NestCtx -> CL_Name -> CL_Name list
+CLT3_Kernel_Inductives_Positivity	CL_nestCanonSub	:CL_Name list -> CL_Level list -> num -> CL_Name -> CL_Level list -> CL_Expr option
+CLT3_Kernel_Inductives_Positivity	CL_nestContainer	:CL_NestCtx -> CL_Name -> (num # (CL_ConstantVal # num) list) option
+CLT3_Kernel_Inductives_Positivity	CL_nestCtorEntry	:CL_Name -> CL_ConstantInfo -> (CL_ConstantVal # num # num) option
+CLT3_Kernel_Inductives_Positivity	CL_nestFrameMates	:CL_NestCtx -> CL_Name -> CL_Name list
+CLT3_Kernel_Inductives_Positivity	CL_nestGroupCtors	:CL_NestCtx -> num -> CL_Name list -> CL_Cached_CState -> (CL_CheckError, (CL_ConstantVal # num) list # CL_Cached_CState) CL_Except
+CLT3_Kernel_Inductives_Positivity	CL_nestHoleAt	:CL_NestCtx -> CL_NestHole list -> num -> CL_NestHole option
+CLT3_Kernel_Inductives_Positivity	CL_nestKeyMap	:CL_Expr list -> CL_Expr list -> num -> CL_Expr option
+CLT3_Kernel_Inductives_Positivity	CL_nestKindsFlat	:CL_NestFieldKind list list list -> bool
+CLT3_Kernel_Inductives_Positivity	CL_nestNonValid	:CL_CheckError
+CLT3_Kernel_Inductives_Positivity	CL_nestPhs	:num -> CL_Expr list
+CLT3_Kernel_Inductives_Positivity	CL_nestResHead	:CL_Expr -> bool
+CLT3_Kernel_Inductives_Positivity	CL_nestWalkStack	:CL_NestCtx -> CL_NestHole list -> CL_Expr list -> CL_NestHole list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtorNf	:CL_Name -> CL_Level list -> CL_Expr list -> CL_Expr -> CL_NestCtorNf
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtorNf.seldef.ctor	:CL_NestCtorNf -> CL_Name
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtorNf.seldef.ctor_fupd	:(CL_Name -> CL_Name) -> CL_NestCtorNf -> CL_NestCtorNf
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtorNf.seldef.ds	:CL_NestCtorNf -> CL_Expr list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtorNf.seldef.ds_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NestCtorNf -> CL_NestCtorNf
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtorNf.seldef.lvls	:CL_NestCtorNf -> CL_Level list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtorNf.seldef.lvls_fupd	:(CL_Level list -> CL_Level list) -> CL_NestCtorNf -> CL_NestCtorNf
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtorNf.seldef.ty	:CL_NestCtorNf -> CL_Expr
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtorNf.seldef.ty_fupd	:(CL_Expr -> CL_Expr) -> CL_NestCtorNf -> CL_NestCtorNf
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx	:CL_Name list -> CL_Name list -> num -> num list -> CL_Expr list -> CL_Level -> (CL_Name -> CL_ConstantInfo option) -> CL_ConstantVal list -> CL_NestCtx
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.findQ	:CL_NestCtx -> CL_Name -> CL_ConstantInfo option
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.findQ_fupd	:((CL_Name -> CL_ConstantInfo option) -> CL_Name -> CL_ConstantInfo option) -> CL_NestCtx -> CL_NestCtx
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.formers	:CL_NestCtx -> CL_ConstantVal list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.formers_fupd	:(CL_ConstantVal list -> CL_ConstantVal list) -> CL_NestCtx -> CL_NestCtx
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.lps	:CL_NestCtx -> CL_Name list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.lps_fupd	:(CL_Name list -> CL_Name list) -> CL_NestCtx -> CL_NestCtx
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.nIdxs	:CL_NestCtx -> num list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.nIdxs_fupd	:(num list -> num list) -> CL_NestCtx -> CL_NestCtx
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.nP	:CL_NestCtx -> num
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.nP_fupd	:(num -> num) -> CL_NestCtx -> CL_NestCtx
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.names	:CL_NestCtx -> CL_Name list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.names_fupd	:(CL_Name list -> CL_Name list) -> CL_NestCtx -> CL_NestCtx
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.params	:CL_NestCtx -> CL_Expr list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.params_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NestCtx -> CL_NestCtx
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.sort	:CL_NestCtx -> CL_Level
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestCtx.seldef.sort_fupd	:(CL_Level -> CL_Level) -> CL_NestCtx -> CL_NestCtx
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestHole	:CL_NestKey -> num -> num -> CL_NestHole
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestHole.seldef.base	:CL_NestHole -> num
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestHole.seldef.base_fupd	:(num -> num) -> CL_NestHole -> CL_NestHole
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestHole.seldef.key	:CL_NestHole -> CL_NestKey
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestHole.seldef.key_fupd	:(CL_NestKey -> CL_NestKey) -> CL_NestHole -> CL_NestHole
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestHole.seldef.nIdx	:CL_NestHole -> num
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestHole.seldef.nIdx_fupd	:(num -> num) -> CL_NestHole -> CL_NestHole
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestKey	:CL_Name -> CL_Level list -> CL_Expr list -> CL_NestKey
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestKey.seldef.cname	:CL_NestKey -> CL_Name
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestKey.seldef.cname_fupd	:(CL_Name -> CL_Name) -> CL_NestKey -> CL_NestKey
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestKey.seldef.ds	:CL_NestKey -> CL_Expr list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestKey.seldef.ds_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NestKey -> CL_NestKey
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestKey.seldef.lvls	:CL_NestKey -> CL_Level list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestKey.seldef.lvls_fupd	:(CL_Level list -> CL_Level list) -> CL_NestKey -> CL_NestKey
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestState	:CL_NestKey list -> CL_NestKey list -> CL_NestCtorNf list -> CL_NestState
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestState.seldef.active	:CL_NestState -> CL_NestKey list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestState.seldef.active_fupd	:(CL_NestKey list -> CL_NestKey list) -> CL_NestState -> CL_NestState
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestState.seldef.ctorNfs	:CL_NestState -> CL_NestCtorNf list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestState.seldef.ctorNfs_fupd	:(CL_NestCtorNf list -> CL_NestCtorNf list) -> CL_NestState -> CL_NestState
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestState.seldef.keys	:CL_NestState -> CL_NestKey list
+CLT3_Kernel_Inductives_Positivity	recordtype.CL_NestState.seldef.keys_fupd	:(CL_NestKey list -> CL_NestKey list) -> CL_NestState -> CL_NestState
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_CASE	:CL_BlockShape -> (CL_MemberShape list -> CL_RecShape list -> num -> CL_Name -> CL_Level -> bool -> bool -> 'a) -> 'a
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_allCtors	:CL_BlockShape -> (CL_ConstantVal # num) list
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_ctorGroups	:CL_BlockShape -> (CL_Name # (CL_ConstantVal # num) list) list
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_formers	:CL_BlockShape -> CL_ConstantVal list
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_k	:CL_BlockShape -> num
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_lps	:CL_BlockShape -> CL_Name list
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_majorIdxAt	:CL_BlockShape -> num -> num
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_memberCtors	:CL_BlockShape -> (CL_ConstantVal # num) list list
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_memberNames	:CL_BlockShape -> CL_Name list
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_nIdxs	:CL_BlockShape -> num list
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_numCtors	:CL_BlockShape -> num
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_rulePrefixAt	:CL_BlockShape -> num -> num
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_size	:CL_BlockShape -> num
+CLT3_Kernel_Inductives_BlockShape	CL_BlockShape_withSort	:CL_BlockShape -> CL_Level -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockShape	CL_MemberShape_CASE	:CL_MemberShape -> (CL_ConstantVal -> CL_ConstantVal -> num -> (CL_ConstantVal # num) list -> 'a) -> 'a
+CLT3_Kernel_Inductives_BlockShape	CL_MemberShape_size	:CL_MemberShape -> num
+CLT3_Kernel_Inductives_BlockShape	CL_MemberShape_structCtorQ	:CL_MemberShape -> (CL_ConstantVal # num) option
+CLT3_Kernel_Inductives_BlockShape	CL_RecShape_CASE	:CL_RecShape -> (CL_ConstantVal -> num -> num -> num -> CL_RecRule list -> bool -> 'a) -> 'a
+CLT3_Kernel_Inductives_BlockShape	CL_RecShape_size	:CL_RecShape -> num
+CLT3_Kernel_Inductives_BlockShape	CL_blockCounts	:num -> num -> num -> num -> CL_ConstantVal -> (CL_Name # num # num) option -> (CL_CheckError, num # num) CL_Except
+CLT3_Kernel_Inductives_BlockShape	CL_blockCounts_recCountsError	:CL_Name -> CL_Name -> num -> num -> num -> CL_CheckError
+CLT3_Kernel_Inductives_BlockShape	CL_blockGroups	:CL_Name list -> CL_Name list -> num -> num -> (CL_ConstantVal # num) list -> (CL_ConstantVal # num) list list
+CLT3_Kernel_Inductives_BlockShape	CL_blockMemberCounts	:num -> num -> num -> CL_Name list -> (CL_ConstantVal # num # num # bool # CL_RecRule list) list -> num -> CL_ConstantVal list -> (CL_CheckError, num list) CL_Except
+CLT3_Kernel_Inductives_BlockShape	CL_blockRecLpsOk	:CL_BlockShape -> bool
+CLT3_Kernel_Inductives_BlockShape	CL_blockRecNameSetOk	:CL_BlockShape -> bool
+CLT3_Kernel_Inductives_BlockShape	CL_blockRecNamesUnreserved	:CL_BlockShape -> bool
+CLT3_Kernel_Inductives_BlockShape	CL_blockSplit	:CL_ConstantInfo list -> (CL_ConstantVal list # (CL_ConstantVal # num # num) list # (CL_ConstantVal # num # num # bool # CL_RecRule list) list) option
+CLT3_Kernel_Inductives_BlockShape	CL_blockSplitCtors	:CL_ConstantInfo list -> ((CL_ConstantVal # num # num) list # (CL_ConstantVal # num # num # bool # CL_RecRule list) list) option
+CLT3_Kernel_Inductives_BlockShape	CL_blockSplitRecs	:CL_ConstantInfo list -> (CL_ConstantVal # num # num # bool # CL_RecRule list) list option
+CLT3_Kernel_Inductives_BlockShape	CL_ctorMemberQ	:CL_Name list -> CL_Name list -> num -> CL_ConstantVal # num -> num option
+CLT3_Kernel_Inductives_BlockShape	CL_instInhabitedMemberShape	:CL_MemberShape
+CLT3_Kernel_Inductives_BlockShape	CL_instInhabitedRecShape	:CL_RecShape
+CLT3_Kernel_Inductives_BlockShape	CL_numCtorsOf	:CL_MemberShape list -> num
+CLT3_Kernel_Inductives_BlockShape	CL_readBlock	:num -> CL_ConstantInfo list -> (CL_CheckError, CL_BlockShape) CL_Except
+CLT3_Kernel_Inductives_BlockShape	CL_recTargetOf	:CL_Name list -> num -> CL_Expr -> num
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape	:CL_MemberShape list -> CL_RecShape list -> num -> CL_Name -> CL_Level -> bool -> bool -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.elim	:CL_BlockShape -> CL_Name
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.elim_fupd	:(CL_Name -> CL_Name) -> CL_BlockShape -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.isProp	:CL_BlockShape -> bool
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.isProp_fupd	:(bool -> bool) -> CL_BlockShape -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.large	:CL_BlockShape -> bool
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.large_fupd	:(bool -> bool) -> CL_BlockShape -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.members	:CL_BlockShape -> CL_MemberShape list
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.members_fupd	:(CL_MemberShape list -> CL_MemberShape list) -> CL_BlockShape -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.nP	:CL_BlockShape -> num
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.nP_fupd	:(num -> num) -> CL_BlockShape -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.recs	:CL_BlockShape -> CL_RecShape list
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.recs_fupd	:(CL_RecShape list -> CL_RecShape list) -> CL_BlockShape -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.resSort	:CL_BlockShape -> CL_Level
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_BlockShape.seldef.resSort_fupd	:(CL_Level -> CL_Level) -> CL_BlockShape -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_MemberShape	:CL_ConstantVal -> CL_ConstantVal -> num -> (CL_ConstantVal # num) list -> CL_MemberShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_MemberShape.seldef.ctors	:CL_MemberShape -> (CL_ConstantVal # num) list
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_MemberShape.seldef.ctors_fupd	:((CL_ConstantVal # num) list -> (CL_ConstantVal # num) list) -> CL_MemberShape -> CL_MemberShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_MemberShape.seldef.cvT	:CL_MemberShape -> CL_ConstantVal
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_MemberShape.seldef.cvT_fupd	:(CL_ConstantVal -> CL_ConstantVal) -> CL_MemberShape -> CL_MemberShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_MemberShape.seldef.declared	:CL_MemberShape -> CL_ConstantVal
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_MemberShape.seldef.declared_fupd	:(CL_ConstantVal -> CL_ConstantVal) -> CL_MemberShape -> CL_MemberShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_MemberShape.seldef.nIdx	:CL_MemberShape -> num
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_MemberShape.seldef.nIdx_fupd	:(num -> num) -> CL_MemberShape -> CL_MemberShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape	:CL_ConstantVal -> num -> num -> num -> CL_RecRule list -> bool -> CL_RecShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.cvR	:CL_RecShape -> CL_ConstantVal
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.cvR_fupd	:(CL_ConstantVal -> CL_ConstantVal) -> CL_RecShape -> CL_RecShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.isK	:CL_RecShape -> bool
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.isK_fupd	:(bool -> bool) -> CL_RecShape -> CL_RecShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.mI	:CL_RecShape -> num
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.mI_fupd	:(num -> num) -> CL_RecShape -> CL_RecShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.rP	:CL_RecShape -> num
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.rP_fupd	:(num -> num) -> CL_RecShape -> CL_RecShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.rules	:CL_RecShape -> CL_RecRule list
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.rules_fupd	:(CL_RecRule list -> CL_RecRule list) -> CL_RecShape -> CL_RecShape
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.tgt	:CL_RecShape -> num
+CLT3_Kernel_Inductives_BlockShape	recordtype.CL_RecShape.seldef.tgt_fupd	:(num -> num) -> CL_RecShape -> CL_RecShape
+CLT3_Kernel_Inductives_BlockInstall	CL_BlockShape_nestCtx	:CL_BlockShape -> CL_Expr list -> (CL_Name -> CL_ConstantInfo option) -> CL_NestCtx
+CLT3_Kernel_Inductives_BlockInstall	CL_blockCapsAt	:CL_BlockShape -> num -> bool -> CL_IndCaps
+CLT3_Kernel_Inductives_BlockInstall	CL_nestOutKinds	:(CL_NestFieldKind list # CL_Expr) list list -> CL_NestFieldKind list list list
+CLT3_Kernel_Inductives_RecCheck	CL_TargetMajor_CASE	:CL_TargetMajor -> (CL_Name -> CL_Level list -> CL_Expr list -> num -> num -> (CL_ConstantVal # num) list -> num option -> CL_NestCtorNf list -> CL_Expr list -> 'a) -> 'a
+CLT3_Kernel_Inductives_RecCheck	CL_TargetMajor_size	:CL_TargetMajor -> num
+CLT3_Kernel_Inductives_RecCheck	CL_blockNestedBit	:CL_BlockShape -> CL_NestFieldKind list list list -> bool
+CLT3_Kernel_Inductives_RecCheck	CL_instInhabitedTargetMajor	:CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	CL_recKExpected	:CL_BlockShape -> CL_TargetMajor -> bool
+CLT3_Kernel_Inductives_RecCheck	CL_ruleBinds	:CL_Name -> num -> CL_RecRule -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Kernel_Inductives_RecCheck	CL_targetCtorsOf	:CL_FEnv -> CL_Name -> (num # (CL_ConstantVal # num) list) option
+CLT3_Kernel_Inductives_RecCheck	CL_targetHoles	:CL_Expr list -> num -> CL_Expr list
+CLT3_Kernel_Inductives_RecCheck	CL_targetRecPins	:CL_BlockShape -> CL_ConstantInfo list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor	:CL_Name -> CL_Level list -> CL_Expr list -> num -> num -> (CL_ConstantVal # num) list -> num option -> CL_NestCtorNf list -> CL_Expr list -> CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.ctors	:CL_TargetMajor -> (CL_ConstantVal # num) list
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.ctors_fupd	:((CL_ConstantVal # num) list -> (CL_ConstantVal # num) list) -> CL_TargetMajor -> CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.ds	:CL_TargetMajor -> CL_Expr list
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.ds_fupd	:(CL_Expr list -> CL_Expr list) -> CL_TargetMajor -> CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.ind	:CL_TargetMajor -> CL_Name
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.ind_fupd	:(CL_Name -> CL_Name) -> CL_TargetMajor -> CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.lvls	:CL_TargetMajor -> CL_Level list
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.lvls_fupd	:(CL_Level list -> CL_Level list) -> CL_TargetMajor -> CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.member	:CL_TargetMajor -> num option
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.member_fupd	:(num option -> num option) -> CL_TargetMajor -> CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.nIdx	:CL_TargetMajor -> num
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.nIdx_fupd	:(num -> num) -> CL_TargetMajor -> CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.nPc	:CL_TargetMajor -> num
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.nPc_fupd	:(num -> num) -> CL_TargetMajor -> CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.nfs	:CL_TargetMajor -> CL_NestCtorNf list
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.nfs_fupd	:(CL_NestCtorNf list -> CL_NestCtorNf list) -> CL_TargetMajor -> CL_TargetMajor
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.pfvs	:CL_TargetMajor -> CL_Expr list
+CLT3_Kernel_Inductives_RecCheck	recordtype.CL_TargetMajor.seldef.pfvs_fupd	:(CL_Expr list -> CL_Expr list) -> CL_TargetMajor -> CL_TargetMajor
+CLT3_Cached_IndPositivity	CL_Cached_blockNestCtxC	:CL_BlockShape -> (CL_Name -> CL_ConstantInfo option) -> CL_Cached_CState -> (CL_CheckError, (CL_NestCtx # CL_Expr list) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_checkAbsCtorSortsAllC	:CL_CheckMode -> CL_FEnv -> CL_NestCtx -> (CL_ConstantVal # num) list list -> (CL_NestFieldKind list # CL_Expr) list list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_checkAbsCtorSortsC	:CL_CheckMode -> CL_FEnv -> CL_NestCtx -> (CL_ConstantVal # num) list -> (CL_NestFieldKind list # CL_Expr) list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_checkBlockPositivityC	:CL_CheckMode -> CL_FEnv -> (CL_Name -> CL_ConstantInfo option) -> CL_BlockShape -> CL_Cached_CState -> (CL_CheckError, ((CL_NestFieldKind list # CL_Expr) list list # CL_NestState) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_checkSpineAtC	:CL_CheckMode -> CL_FEnv -> num -> CL_Expr -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_checkStructFieldSortsIC	:CL_CheckMode -> CL_FEnv -> bool -> bool -> CL_Level -> num -> CL_Expr list -> CL_Expr list -> num -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_classSeedsC	:CL_NestCtx -> CL_Expr list -> CL_TargetMajor list -> (CL_NestKey # num) list
+CLT3_Cached_IndPositivity	CL_Cached_familyKeyCheckC	:CL_CheckMode -> CL_FEnv -> (CL_Name -> CL_ConstantInfo option) -> num -> CL_Name -> CL_Level list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_familyKeyChecksC	:CL_CheckMode -> CL_FEnv -> (CL_Name -> CL_ConstantInfo option) -> num -> CL_Level list -> CL_Expr list -> CL_Name list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_familyTelescopeC	:CL_CheckMode -> CL_FEnv -> CL_ConstantVal -> CL_IndCaps -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestCanonCrestC	:CL_Name list -> CL_Level list -> num -> CL_Expr -> CL_Expr option
+CLT3_Cached_IndPositivity	CL_Cached_nestContC	:CL_CheckMode -> CL_NestCtx -> CL_FEnv -> (CL_NestHole list -> num -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_Expr # CL_NestState) # CL_Cached_CState) CL_Except) -> CL_NestHole list -> num -> CL_Name -> CL_Level list -> CL_Expr list -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_NestState) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestContKeyC	:CL_CheckMode -> CL_NestCtx -> CL_FEnv -> (CL_NestHole list -> num -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_Expr # CL_NestState) # CL_Cached_CState) CL_Except) -> CL_NestHole list -> num -> CL_Name -> CL_Level list -> CL_Expr list -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_NestState) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestContNewC	:CL_CheckMode -> CL_NestCtx -> CL_FEnv -> (CL_NestHole list -> num -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_Expr # CL_NestState) # CL_Cached_CState) CL_Except) -> CL_NestHole list -> num -> CL_Name -> CL_Level list -> CL_Expr list -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_NestState) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestCrestC	:CL_Name list -> CL_Level list -> CL_Expr list -> CL_Expr list -> CL_Expr -> CL_Expr option
+CLT3_Cached_IndPositivity	CL_Cached_nestCtorNfC	:CL_NestCtx -> CL_NestHole list -> CL_Level list -> CL_Expr list -> CL_ConstantVal -> CL_Expr -> CL_NestCtorNf
+CLT3_Cached_IndPositivity	CL_Cached_nestCtorsC	:CL_CheckMode -> CL_NestCtx -> CL_FEnv -> (CL_Expr -> num) -> (num -> CL_NestHole list -> num -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_Expr # CL_NestState) # CL_Cached_CState) CL_Except) -> CL_NestHole list -> num -> CL_Level list -> CL_Expr list -> CL_Name list -> CL_Expr list -> (CL_ConstantVal # num) list -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, ((CL_NestFieldKind list # CL_Expr) list # CL_NestState) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestFieldsC	:(CL_NestHole list -> num -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_Expr # CL_NestState) # CL_Cached_CState) CL_Except) -> CL_NestHole list -> num -> CL_CheckError -> num -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind list # CL_Expr list # CL_Expr # CL_NestState) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestFrameC	:CL_CheckMode -> CL_NestCtx -> CL_FEnv -> (CL_NestHole list -> num -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_Expr # CL_NestState) # CL_Cached_CState) CL_Except) -> CL_NestHole list -> num -> CL_Level list -> CL_Expr list -> num -> (CL_Name # CL_Expr) list -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, CL_NestState # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestGrowGroupC	:CL_CheckMode -> CL_NestCtx -> CL_FEnv -> num -> CL_Level list -> CL_Expr list -> CL_Name list -> (CL_Name # CL_Expr) list -> CL_Cached_CState -> (CL_CheckError, (CL_Name # CL_Expr) list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestHoleImgC	:CL_NestCtx -> CL_NestHole list -> num -> CL_Expr option
+CLT3_Cached_IndPositivity	CL_Cached_nestHolesC	:CL_NestCtx -> CL_Expr list option
+CLT3_Cached_IndPositivity	CL_Cached_nestInstTypeC	:CL_CheckMode -> CL_NestCtx -> CL_FEnv -> num -> CL_NestKey -> CL_Cached_CState -> (CL_CheckError, (num # CL_Expr) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestPosC	:CL_CheckMode -> CL_FEnv -> CL_NestCtx -> num -> CL_NestHole list -> num -> num -> CL_Expr -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, (CL_NestFieldKind # CL_Expr # CL_NestState) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestRootC	:CL_CheckMode -> CL_FEnv -> CL_NestCtx -> CL_Expr list -> (CL_ConstantVal # num) list list -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, ((CL_NestFieldKind list # CL_Expr) list list # CL_NestState) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestRootCanonC	:CL_NestCtx -> CL_ConstantVal -> CL_Expr option
+CLT3_Cached_IndPositivity	CL_Cached_nestSeedOfC	:CL_NestCtx -> CL_Expr list -> CL_Name -> CL_Level list -> CL_Expr list -> num -> CL_NestKey # num
+CLT3_Cached_IndPositivity	CL_Cached_nestSeedsC	:CL_CheckMode -> CL_FEnv -> CL_NestCtx -> (CL_NestKey # num) list -> CL_NestState -> CL_Cached_CState -> (CL_CheckError, CL_NestState # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestUniformC	:CL_NestCtx -> (CL_ConstantVal # num) list list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_nestUniformOkC	:CL_NestCtx -> CL_ConstantVal -> bool
+CLT3_Cached_IndPositivity	CL_Cached_piDomsOccC	:CL_Name list -> num -> num -> num -> CL_Expr -> bool
+CLT3_Cached_IndPositivity	CL_Cached_reducedFormerC	:CL_CheckMode -> CL_FEnv -> CL_ConstantVal -> num -> CL_Cached_CState -> (CL_CheckError, CL_ConstantVal # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_structUsedLaterC	:CL_Expr -> num -> num -> bool
+CLT3_Cached_IndPositivity	CL_Cached_whnfTelescopeC	:CL_CheckMode -> CL_FEnv -> num -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, (CL_Expr list # CL_Level) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndPositivity	CL_Cached_whnfWalkFuelC	:CL_Expr -> num
+CLT3_Cached_IndPositivity	CL_Expr_appHoleAtQ	:(CL_Name -> CL_Level list -> CL_Expr option) -> num -> num -> CL_Expr -> CL_Expr -> CL_Expr option
+CLT3_Cached_IndPositivity	CL_Expr_constHoleAtQ	:(CL_Name -> CL_Level list -> CL_Expr option) -> num -> CL_Name -> CL_Level list -> CL_Expr option
+CLT3_Cached_IndPositivity	CL_Expr_replaceAppsC	:(CL_Name -> CL_Level list -> CL_Expr option) -> num -> num -> CL_Expr -> CL_Expr
+CLT3_Cached_IndPositivity	CL_Expr_replaceAppsP	:(CL_Name -> CL_Level list -> CL_Expr option) -> num -> num -> CL_Expr -> CL_Expr
+CLT3_Kernel_Inductives_BlockRec	CL_blockLargeElimAllowed	:CL_BlockShape -> bool -> bool
+CLT3_Kernel_Inductives_ClassRead	CL_ClassKey_CASE	:CL_ClassKey -> (CL_Name -> CL_Level list -> CL_Expr list -> 'a) -> 'a
+CLT3_Kernel_Inductives_ClassRead	CL_ClassKey_size	:CL_ClassKey -> num
+CLT3_Kernel_Inductives_ClassRead	CL_ClassRead_CASE	:CL_ClassRead -> (CL_ClassSlot list -> num list -> 'a) -> 'a
+CLT3_Kernel_Inductives_ClassRead	CL_ClassRead_classes	:CL_ClassRead -> CL_ClassKey list
+CLT3_Kernel_Inductives_ClassRead	CL_ClassRead_motiveSlot	:CL_ClassRead -> num -> num option
+CLT3_Kernel_Inductives_ClassRead	CL_ClassRead_size	:CL_ClassRead -> num
+CLT3_Kernel_Inductives_ClassRead	CL_ClassSlot_CASE	:CL_ClassSlot -> (CL_ClassKey -> 'a) -> (num -> CL_Name -> (num # num) list -> 'a) -> 'a
+CLT3_Kernel_Inductives_ClassRead	CL_ClassSlot_minor	:num -> CL_Name -> (num # num) list -> CL_ClassSlot
+CLT3_Kernel_Inductives_ClassRead	CL_ClassSlot_motive	:CL_ClassKey -> CL_ClassSlot
+CLT3_Kernel_Inductives_ClassRead	CL_ClassSlot_size	:CL_ClassSlot -> num
+CLT3_Kernel_Inductives_ClassRead	CL_classOfMotiveVar	:num -> num list -> num -> num option
+CLT3_Kernel_Inductives_ClassRead	CL_instInhabitedClassKey	:CL_ClassKey
+CLT3_Kernel_Inductives_ClassRead	CL_instInhabitedClassSlot	:CL_ClassSlot
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassKey	:CL_Name -> CL_Level list -> CL_Expr list -> CL_ClassKey
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassKey.seldef.ds	:CL_ClassKey -> CL_Expr list
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassKey.seldef.ds_fupd	:(CL_Expr list -> CL_Expr list) -> CL_ClassKey -> CL_ClassKey
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassKey.seldef.ind	:CL_ClassKey -> CL_Name
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassKey.seldef.ind_fupd	:(CL_Name -> CL_Name) -> CL_ClassKey -> CL_ClassKey
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassKey.seldef.lvls	:CL_ClassKey -> CL_Level list
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassKey.seldef.lvls_fupd	:(CL_Level list -> CL_Level list) -> CL_ClassKey -> CL_ClassKey
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassRead	:CL_ClassSlot list -> num list -> CL_ClassRead
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassRead.seldef.recCls	:CL_ClassRead -> num list
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassRead.seldef.recCls_fupd	:(num list -> num list) -> CL_ClassRead -> CL_ClassRead
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassRead.seldef.slots	:CL_ClassRead -> CL_ClassSlot list
+CLT3_Kernel_Inductives_ClassRead	recordtype.CL_ClassRead.seldef.slots_fupd	:(CL_ClassSlot list -> CL_ClassSlot list) -> CL_ClassRead -> CL_ClassRead
+CLT3_Kernel_Inductives_GenRec	CL_ClassCtor_CASE	:CL_ClassCtor -> (CL_ConstantVal -> num -> CL_ClassField list -> CL_Expr -> CL_Expr -> 'a) -> 'a
+CLT3_Kernel_Inductives_GenRec	CL_ClassCtor_size	:CL_ClassCtor -> num
+CLT3_Kernel_Inductives_GenRec	CL_ClassField_CASE	:CL_ClassField -> 'a -> (num -> num -> 'a) -> 'a
+CLT3_Kernel_Inductives_GenRec	CL_ClassField_ordinary	:CL_ClassField
+CLT3_Kernel_Inductives_GenRec	CL_ClassField_recursive	:num -> num -> CL_ClassField
+CLT3_Kernel_Inductives_GenRec	CL_ClassField_size	:CL_ClassField -> num
+CLT3_Kernel_Inductives_GenRec	CL_ClassGen_CASE	:CL_ClassGen -> (num -> CL_Expr list -> CL_TargetMajor list -> CL_Expr list -> CL_ClassSlot list -> CL_ClassCtor list list -> CL_Level -> CL_Expr list -> 'a) -> 'a
+CLT3_Kernel_Inductives_GenRec	CL_ClassGen_binder	:CL_ClassGen -> CL_Expr -> CL_Expr
+CLT3_Kernel_Inductives_GenRec	CL_ClassGen_motVar	:CL_ClassGen -> num -> CL_Expr
+CLT3_Kernel_Inductives_GenRec	CL_ClassGen_size	:CL_ClassGen -> num
+CLT3_Kernel_Inductives_GenRec	CL_ClassGen_slotVar	:CL_ClassGen -> num -> CL_Expr
+CLT3_Kernel_Inductives_GenRec	CL_ClassSlot_isMinor	:CL_ClassSlot -> bool
+CLT3_Kernel_Inductives_GenRec	CL_classBinder	:CL_Expr -> CL_Expr
+CLT3_Kernel_Inductives_GenRec	CL_classLeafAt	:CL_TargetMajor -> CL_Expr -> bool
+CLT3_Kernel_Inductives_GenRec	CL_classMinorSlot	:CL_ClassRead -> num -> CL_Name -> CL_Cached_CState -> (CL_CheckError, (num # (num # num) list) # CL_Cached_CState) CL_Except
+CLT3_Kernel_Inductives_GenRec	CL_classNPcOf	:CL_BlockShape -> CL_FEnv -> CL_Name -> num
+CLT3_Kernel_Inductives_GenRec	CL_classRecOf	:num list -> CL_ConstantVal list -> num -> CL_Name option
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor	:CL_ConstantVal -> num -> CL_ClassField list -> CL_Expr -> CL_Expr -> CL_ClassCtor
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.cv	:CL_ClassCtor -> CL_ConstantVal
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.cv_fupd	:(CL_ConstantVal -> CL_ConstantVal) -> CL_ClassCtor -> CL_ClassCtor
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.kinds	:CL_ClassCtor -> CL_ClassField list
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.kinds_fupd	:(CL_ClassField list -> CL_ClassField list) -> CL_ClassCtor -> CL_ClassCtor
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.nF	:CL_ClassCtor -> num
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.nF_fupd	:(num -> num) -> CL_ClassCtor -> CL_ClassCtor
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.tyD	:CL_ClassCtor -> CL_Expr
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.tyD_fupd	:(CL_Expr -> CL_Expr) -> CL_ClassCtor -> CL_ClassCtor
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.tyN	:CL_ClassCtor -> CL_Expr
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassCtor.seldef.tyN_fupd	:(CL_Expr -> CL_Expr) -> CL_ClassCtor -> CL_ClassCtor
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen	:num -> CL_Expr list -> CL_TargetMajor list -> CL_Expr list -> CL_ClassSlot list -> CL_ClassCtor list list -> CL_Level -> CL_Expr list -> CL_ClassGen
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.cls	:CL_ClassGen -> CL_TargetMajor list
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.cls_fupd	:(CL_TargetMajor list -> CL_TargetMajor list) -> CL_ClassGen -> CL_ClassGen
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.ctors	:CL_ClassGen -> CL_ClassCtor list list
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.ctors_fupd	:(CL_ClassCtor list list -> CL_ClassCtor list list) -> CL_ClassGen -> CL_ClassGen
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.elim	:CL_ClassGen -> CL_Level
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.elim_fupd	:(CL_Level -> CL_Level) -> CL_ClassGen -> CL_ClassGen
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.formerTys	:CL_ClassGen -> CL_Expr list
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.formerTys_fupd	:(CL_Expr list -> CL_Expr list) -> CL_ClassGen -> CL_ClassGen
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.nP	:CL_ClassGen -> num
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.nP_fupd	:(num -> num) -> CL_ClassGen -> CL_ClassGen
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.params	:CL_ClassGen -> CL_Expr list
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.params_fupd	:(CL_Expr list -> CL_Expr list) -> CL_ClassGen -> CL_ClassGen
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.pre	:CL_ClassGen -> CL_Expr list
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.pre_fupd	:(CL_Expr list -> CL_Expr list) -> CL_ClassGen -> CL_ClassGen
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.slots	:CL_ClassGen -> CL_ClassSlot list
+CLT3_Kernel_Inductives_GenRec	recordtype.CL_ClassGen.seldef.slots_fupd	:(CL_ClassSlot list -> CL_ClassSlot list) -> CL_ClassGen -> CL_ClassGen
+CLT3_Kernel_Inductives_StructParts	CL_structCtorResidOk	:CL_Name -> CL_Name list -> num -> num -> num -> CL_Expr -> bool
+CLT3_Kernel_Inductives_StructParts	CL_structElimLevel	:CL_Name -> bool -> CL_Level
+CLT3_Kernel_Inductives_StructParts	CL_structProjArgP	:CL_Name -> num -> CL_Expr
+CLT3_Kernel_Inductives_StructParts	CL_structProjPs	:num -> CL_Expr list
+CLT3_Kernel_Inductives_StructParts	CL_structPsAt	:num -> num -> CL_Expr list
+CLT3_Cached_IndRec	CL_Cached_blockRecInfosBare	:CL_BlockShape -> num -> (CL_ConstantVal # num) list -> CL_ConstantInfo list
+CLT3_Cached_IndRec	CL_Cached_classConstOkC	:CL_CheckMode -> CL_FEnv -> CL_ConstantVal -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classCtorOfC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_ClassRead -> CL_TargetMajor list -> num -> CL_ConstantVal # num -> CL_Cached_CState -> (CL_CheckError, CL_ClassCtor # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classCtorsOfC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_ClassRead -> CL_TargetMajor list -> num -> (CL_ConstantVal # num) list -> CL_Cached_CState -> (CL_CheckError, CL_ClassCtor list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classFeROvl	:CL_BlockShape -> CL_TargetMajor list -> CL_ConstantVal list -> num list -> CL_FEnv -> CL_FEnv
+CLT3_Cached_IndRec	CL_Cached_classFieldsAgreeC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_TargetMajor list -> CL_Expr list -> CL_Name -> CL_NestCtorNf list -> num -> CL_ClassField list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classFieldsOfC	:CL_BlockShape -> CL_Name -> (num # num) list -> num -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, CL_ClassField list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classFormerTyC	:CL_CheckMode -> CL_FEnv -> CL_ConstantVal list -> CL_TargetMajor -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classGenRecTyC	:CL_ClassGen -> num -> CL_Expr option
+CLT3_Cached_IndRec	CL_Cached_classGenRuleC	:CL_ClassGen -> (num -> CL_Name option) -> CL_Level list -> num -> CL_ClassCtor -> CL_Expr option
+CLT3_Cached_IndRec	CL_Cached_classNodesAgreeC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_TargetMajor -> CL_Expr list -> CL_Expr -> CL_Expr list -> num -> CL_Name -> CL_NestCtorNf list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classRecTyCheckC	:CL_CheckMode -> CL_FEnv -> CL_ConstantVal -> CL_ConstantVal -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classRecTyOkC	:CL_CheckMode -> CL_FEnv -> CL_ClassGen -> num -> CL_RecShape -> CL_ConstantVal -> num -> CL_Cached_CState -> (CL_CheckError, CL_ConstantVal # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classRecTysOkC	:CL_CheckMode -> CL_FEnv -> CL_ClassGen -> num -> CL_RecShape list -> CL_ConstantVal list -> num list -> CL_Cached_CState -> (CL_CheckError, CL_ConstantVal list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classRecsRulesOkC	:CL_CheckMode -> CL_FEnv -> CL_FEnv -> CL_ClassGen -> (num -> CL_Name option) -> CL_ConstantVal list -> num list -> CL_Cached_CState -> (CL_CheckError, (CL_ConstantVal # CL_TargetMajor # CL_Expr list) list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classRuleCheckC	:CL_CheckMode -> CL_FEnv -> CL_FEnv -> CL_ConstantVal -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classRulesOkC	:CL_CheckMode -> CL_FEnv -> CL_FEnv -> CL_ClassGen -> (num -> CL_Name option) -> CL_ConstantVal -> num -> CL_ClassCtor list -> CL_Cached_CState -> (CL_CheckError, CL_Expr list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classStreamRecsC	:CL_CheckMode -> CL_FEnv -> CL_RecShape list -> CL_Cached_CState -> (CL_CheckError, CL_ConstantVal list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classesCtorsC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_ClassRead -> CL_TargetMajor list -> num -> CL_TargetMajor list -> CL_Cached_CState -> (CL_CheckError, CL_ClassCtor list list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_classesNfsC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_NestCtorNf list -> CL_TargetMajor list -> CL_Cached_CState -> (CL_CheckError, CL_TargetMajor list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_eraseFVarTysC	:CL_Expr -> CL_Expr
+CLT3_Cached_IndRec	CL_Cached_genRecCheckC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> bool -> CL_Expr list -> CL_NestCtorNf list -> CL_ClassRead -> CL_TargetMajor list -> CL_ConstantInfo list -> CL_Cached_CState -> (CL_CheckError, (CL_ConstantVal # CL_TargetMajor # CL_Expr list) list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_targetCanonParamsC	:CL_Expr list -> CL_Expr -> CL_Expr
+CLT3_Cached_IndRec	CL_Cached_targetClassMatchC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_Expr list -> CL_Level list -> CL_Expr list -> CL_Level list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_targetCtorAtC	:CL_TargetMajor -> CL_ConstantVal -> CL_Expr
+CLT3_Cached_IndRec	CL_Cached_targetK53C	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_TargetMajor -> CL_Expr list -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_targetMajorNfsC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_Expr list -> CL_Level list -> CL_Expr list -> (CL_ConstantVal # num) list -> CL_NestCtorNf list -> CL_Cached_CState -> (CL_CheckError, CL_NestCtorNf list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_Cached_targetParamsDefEqC	:CL_CheckMode -> CL_FEnv -> num -> CL_Name list -> CL_Level list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_IndRec	CL_ClassGen_ihPartsC	:CL_ClassGen -> num -> num -> CL_Expr -> num -> (CL_Expr list # CL_Expr list) option
+CLT3_Cached_IndRec	CL_ClassGen_majorC	:CL_ClassGen -> num -> num -> (CL_Expr list # CL_Expr) option
+CLT3_Cached_IndRec	CL_ClassGen_minorTyC	:CL_ClassGen -> num -> CL_ClassCtor -> num -> CL_Expr option
+CLT3_Cached_IndRec	CL_ClassGen_motiveTyC	:CL_ClassGen -> num -> num -> CL_Expr option
+CLT3_Cached_IndRec	CL_ClassGen_prefixBindersC	:CL_ClassGen -> CL_Expr list option
+CLT3_Kernel_Inductives_SumInstall	CL_checkSumTele	:num -> CL_ConstantVal -> CL_Cached_CState -> (CL_CheckError, (CL_ConstantVal # CL_Level) # CL_Cached_CState) CL_Except
+CLT3_Kernel_Inductives_SumInstall	CL_sumRules	:(CL_ConstantVal # num) list -> CL_Expr list -> CL_RecRule list
+CLT3_Cached_IndBlock	CL_Cached_checkBlockAgreeC	:CL_CheckMode -> CL_FEnv -> num -> CL_ConstantVal -> CL_Level -> (CL_ConstantVal # CL_Level) list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkBlockClassesC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, (CL_ClassRead # CL_TargetMajor list) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkBlockCtorsC	:CL_CheckMode -> CL_FEnv -> CL_FEnv -> CL_BlockShape -> CL_MemberShape list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkBlockDomsAtC	:CL_CheckMode -> CL_FEnv -> num -> CL_Expr list -> CL_Expr list -> num -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkBlockIdxSortsC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_MemberShape list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkBlockIndsC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> bool -> CL_Cached_CState -> (CL_CheckError, (CL_FEnv # CL_BlockShape) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkBlockTeleC	:CL_CheckMode -> CL_FEnv -> num -> CL_MemberShape -> CL_Cached_CState -> (CL_CheckError, (CL_ConstantVal # CL_Level) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkBlockTelesC	:CL_CheckMode -> CL_FEnv -> num -> CL_MemberShape list -> CL_Cached_CState -> (CL_CheckError, (CL_ConstantVal # CL_Level) list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkStructDomsAtC	:CL_CheckMode -> CL_FEnv -> num -> CL_Expr list -> CL_Expr list -> num -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkStructFieldSortsC	:CL_CheckMode -> CL_FEnv -> bool -> bool -> CL_Level -> num -> CL_Expr list -> CL_Expr list -> num -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkSumCtorC	:CL_CheckMode -> CL_FEnv -> CL_FEnv -> CL_Name -> CL_Name list -> num -> num -> CL_Level -> bool -> bool -> CL_ConstantVal -> num -> CL_ConstantVal -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_checkSumCtorsC	:CL_CheckMode -> CL_FEnv -> CL_FEnv -> CL_Name -> CL_Name list -> num -> num -> CL_Level -> bool -> bool -> CL_ConstantVal -> (CL_ConstantVal # num) list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_classKeyCanonC	:CL_Expr list -> CL_ClassKey -> CL_ClassKey
+CLT3_Cached_IndBlock	CL_Cached_classKeyOfC	:num -> CL_Expr list -> CL_ClassKey -> CL_Cached_CState -> (CL_CheckError, CL_ClassKey # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_classMajorsC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_ClassKey list -> CL_Cached_CState -> (CL_CheckError, CL_TargetMajor list # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_classReadC	:num -> (CL_Name -> num) -> CL_RecShape list -> CL_ClassRead option
+CLT3_Cached_IndBlock	CL_Cached_classReadMinorC	:num -> num list -> num -> CL_Expr -> CL_ClassSlot option
+CLT3_Cached_IndBlock	CL_Cached_classReadSlotsC	:(CL_Name -> num) -> num -> num -> num list -> num -> CL_Expr -> CL_ClassSlot list option
+CLT3_Cached_IndBlock	CL_Cached_consBlockCtorsF	:num -> (CL_Name # (CL_ConstantVal # num) list) list -> CL_FEnv -> CL_FEnv
+CLT3_Cached_IndBlock	CL_Cached_consBlockIndsF	:CL_BlockShape -> bool -> CL_ConstantVal list -> num -> CL_FEnv -> CL_FEnv
+CLT3_Cached_IndBlock	CL_Cached_consSumCtorsF	:num -> CL_Name -> (CL_ConstantVal # num) list -> CL_FEnv -> CL_FEnv
+CLT3_Cached_IndBlock	CL_Cached_targetMajorOfC	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> CL_Expr list -> CL_Expr list -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_TargetMajor # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_targetMajorPinsC	:CL_CheckMode -> CL_FEnv -> num -> CL_TargetMajor -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_targetOutsideInstC	:CL_CheckMode -> CL_FEnv -> CL_Name -> CL_Level list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, (num # CL_Level) # CL_Cached_CState) CL_Except
+CLT3_Cached_IndBlock	CL_Cached_targetPinTysC	:CL_CheckMode -> CL_FEnv -> num -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_auxRuleFireC	:CL_TargetMajor -> num -> CL_RecRuleFire
+CLT3_Cached_IndTail	CL_Cached_blockRecInfosTC	:CL_BlockShape -> num -> (CL_ConstantVal # CL_TargetMajor # CL_Expr list) list -> CL_ConstantInfo list
+CLT3_Cached_IndTail	CL_Cached_checkBlockTablesC	:CL_FEnv -> CL_ProjTable list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_checkStructProjTableC	:CL_ProjTable -> CL_FEnv -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_generatedFireC	:CL_TargetMajor -> num -> CL_RecRuleFire
+CLT3_Cached_IndTail	CL_Cached_generatedRulesC	:num -> CL_TargetMajor -> CL_Expr list -> CL_RecRule list
+CLT3_Cached_IndTail	CL_Cached_recDomsAtC	:CL_CheckMode -> CL_FEnv -> CL_Name -> CL_Expr list -> CL_Expr list -> num -> num -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_recTyCheckC	:CL_CheckMode -> CL_FEnv -> CL_Name -> CL_Name list -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_recTyOpenedC	:CL_CheckMode -> CL_FEnv -> CL_Name -> num -> (CL_Expr list # CL_Expr) option -> (CL_Expr list # CL_Expr) option -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_ruleAgreeC	:CL_CheckMode -> CL_FEnv -> CL_Name -> CL_Name -> CL_Name list -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_streamNestedOkC	:CL_Expr -> num -> num -> CL_RecRuleFire -> bool
+CLT3_Cached_IndTail	CL_Cached_streamRecCheckC	:CL_CheckMode -> CL_FEnv -> CL_RecShape -> CL_ConstantVal # CL_TargetMajor # CL_Expr list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_streamRecCompareC	:CL_CheckMode -> CL_FEnv -> CL_RecShape -> CL_ConstantVal # CL_TargetMajor # CL_Expr list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_streamRecsCheckC	:CL_CheckMode -> CL_FEnv -> CL_RecShape list -> (CL_ConstantVal # CL_TargetMajor # CL_Expr list) list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_streamRulesCheckC	:CL_CheckMode -> CL_FEnv -> CL_Name -> CL_Name list -> num -> CL_RecRule list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_IndTail	CL_Cached_streamRulesShapeC	:CL_Name -> CL_RecRule list -> (CL_ConstantVal # num) list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Kernel_Inductives_BlockTail	CL_BlockPass_CASE	:'E CL_BlockPass -> ('E -> CL_BlockShape -> CL_NestFieldKind list list list -> CL_Expr list -> CL_ClassRead -> CL_TargetMajor list -> CL_NestCtorNf list -> 'a) -> 'a
+CLT3_Kernel_Inductives_BlockTail	CL_BlockPass_size	:('E -> num) -> 'E CL_BlockPass -> num
+CLT3_Kernel_Inductives_BlockTail	CL_declinedAtDefinition	:CL_Name list
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass	:'E -> CL_BlockShape -> CL_NestFieldKind list list list -> CL_Expr list -> CL_ClassRead -> CL_TargetMajor list -> CL_NestCtorNf list -> 'E CL_BlockPass
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.cls	:'E CL_BlockPass -> CL_TargetMajor list
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.cls_fupd	:(CL_TargetMajor list -> CL_TargetMajor list) -> 'E CL_BlockPass -> 'E CL_BlockPass
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.env1	:'E CL_BlockPass -> 'E
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.env1_fupd	:('E -> 'E0) -> 'E CL_BlockPass -> 'E0 CL_BlockPass
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.kinds	:'E CL_BlockPass -> CL_NestFieldKind list list list
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.kinds_fupd	:(CL_NestFieldKind list list list -> CL_NestFieldKind list list list) -> 'E CL_BlockPass -> 'E CL_BlockPass
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.p	:'E CL_BlockPass -> CL_BlockShape
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.p_fupd	:(CL_BlockShape -> CL_BlockShape) -> 'E CL_BlockPass -> 'E CL_BlockPass
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.params	:'E CL_BlockPass -> CL_Expr list
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.params_fupd	:(CL_Expr list -> CL_Expr list) -> 'E CL_BlockPass -> 'E CL_BlockPass
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.rd	:'E CL_BlockPass -> CL_ClassRead
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.rd_fupd	:(CL_ClassRead -> CL_ClassRead) -> 'E CL_BlockPass -> 'E CL_BlockPass
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.tbl	:'E CL_BlockPass -> CL_NestCtorNf list
+CLT3_Kernel_Inductives_BlockTail	recordtype.CL_BlockPass.seldef.tbl_fupd	:(CL_NestCtorNf list -> CL_NestCtorNf list) -> 'E CL_BlockPass -> 'E CL_BlockPass
+CLT3_Kernel_Inductives_StreamRecs	CL_streamKCheck	:CL_BlockShape -> CL_RecShape list -> (CL_ConstantVal # CL_TargetMajor # CL_Expr list) list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Kernel_Install	CL_blockCtors	:CL_BlockShape -> CL_ConstantInfo list
+CLT3_Kernel_Install	CL_blockFormers	:CL_BlockShape -> bool -> CL_ConstantInfo list
+CLT3_Kernel_Install	CL_pinFootprint	:CL_Name -> CL_Name list
+CLT3_Cached_CheckerC	CL_Cached_Expr_dropVarsC	:num -> CL_Expr -> CL_Expr
+CLT3_Cached_CheckerC	CL_Cached_blockConstantsC	:CL_BlockShape -> CL_ConstantInfo list
+CLT3_Cached_CheckerC	CL_Cached_blockIsRecC	:CL_BlockShape -> bool
+CLT3_Cached_CheckerC	CL_Cached_blockRecsC	:CL_BlockShape -> CL_RecShape list -> CL_ConstantInfo list
+CLT3_Cached_CheckerC	CL_Cached_blockTablesC	:CL_BlockShape -> CL_MemberShape list -> CL_ProjTable list option
+CLT3_Cached_CheckerC	CL_Cached_checkBlockKS	:CL_CheckMode -> CL_FEnv -> CL_ConstantInfo list -> CL_BlockShape -> CL_Cached_CState -> (CL_CheckError, CL_FEnv # CL_Cached_CState) CL_Except
+CLT3_Cached_CheckerC	CL_Cached_checkBlockPassS	:CL_CheckMode -> CL_FEnv -> CL_BlockShape -> bool -> CL_Cached_CState -> (CL_CheckError, CL_FEnv CL_BlockPass # CL_Cached_CState) CL_Except
+CLT3_Cached_CheckerC	CL_Cached_checkBlockTailS	:CL_CheckMode -> CL_ConstantInfo list -> CL_FEnv CL_BlockPass -> CL_ProjTable list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_CheckerC	CL_Cached_opB	:CL_CheckMode -> CL_FEnv -> num -> CL_Expr -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_CheckerC	CL_Cached_opI	:CL_CheckMode -> CL_FEnv -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CheckerC	CL_Cached_opS	:CL_CheckMode -> CL_FEnv -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Level # CL_Cached_CState) CL_Except
+CLT3_Cached_CheckerC	CL_Cached_opW	:CL_CheckMode -> CL_FEnv -> num -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_Expr # CL_Cached_CState) CL_Except
+CLT3_Cached_CheckerC	CL_Cached_recFireC	:CL_BlockShape -> CL_RecShape -> CL_RecRuleFire
+CLT3_Cached_CheckerC	CL_Cached_reduceMemberS	:CL_CheckMode -> CL_FEnv -> CL_MemberShape -> num -> CL_Cached_CState -> (CL_CheckError, CL_MemberShape # CL_Cached_CState) CL_Except
+CLT3_Cached_CheckerC	CL_Cached_reduceMembersS	:CL_CheckMode -> CL_FEnv -> num -> CL_MemberShape list -> CL_Cached_CState -> (CL_CheckError, CL_MemberShape list # CL_Cached_CState) CL_Except
+CLT3_Cached_CheckerC	CL_Cached_sharedOpsC	:CL_CheckMode -> CL_FEnv -> CL_CheckerOps
+CLT3_Cached_CheckerC	CL_Cached_structProjBodiesC	:CL_Name -> num -> num -> CL_Expr -> CL_Expr list option
+CLT3_Cached_CheckerC	CL_Cached_structProjBodiesGoC	:CL_Name -> CL_Expr list -> num -> num -> CL_Expr -> CL_Expr list option
+CLT3_Cached_CheckerC	CL_ConstantInfo_atLpsC	:CL_ConstantInfo -> CL_Name list -> CL_ConstantInfo
+CLT3_Cached_CheckerC	CL_ConstantVal_atLpsC	:CL_ConstantVal -> CL_Name list -> CL_ConstantVal
+CLT3_Cached_Needs	CL_Cached_NeedsSt_const	:(CL_Expr |-> unit) # CL_Name list -> CL_ConstantInfo -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs	CL_Cached_NeedsSt_expr	:(CL_Expr |-> unit) # CL_Name list -> CL_Expr -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs	CL_Cached_NeedsSt_names	:(CL_Expr |-> unit) # CL_Name list -> CL_Name list -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs	CL_Cached_NeedsSt_rule	:(CL_Expr |-> unit) # CL_Name list -> CL_RecRule -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs	CL_Cached_NeedsSt_table	:(CL_Expr |-> unit) # CL_Name list -> CL_ProjTable -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs	CL_Cached_litNeeds	:CL_Literal -> CL_Name list
+CLT3_Cached_Needs	CL_Cached_needsGo	:(CL_Expr |-> unit) -> CL_Name list -> CL_Expr -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs	CL_Cached_needsGo_def_tupled_aux	:((CL_Expr |-> unit) # CL_Name list # CL_Expr -> (CL_Expr |-> unit) # CL_Name list # CL_Expr -> bool) -> (CL_Expr |-> unit) # CL_Name list # CL_Expr -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Kernel_Inductives_IotaEq	CL_Expr_piTele	:CL_Expr -> num # CL_Expr
+CLT3_Kernel_Inductives_IotaEq	CL_IotaParts_CASE	:CL_IotaParts -> (CL_Expr list -> CL_Expr list -> CL_Level list -> CL_Expr list -> 'a) -> 'a
+CLT3_Kernel_Inductives_IotaEq	CL_IotaParts_size	:CL_IotaParts -> num
+CLT3_Kernel_Inductives_IotaEq	CL_iotaEqMk	:CL_ConstantVal -> num -> num -> CL_Expr list -> CL_Expr -> CL_Level -> CL_RecRule -> CL_IotaParts -> CL_Expr
+CLT3_Kernel_Inductives_IotaEq	CL_iotaEqOf	:CL_ConstantVal -> num -> num -> num -> CL_RecRule -> CL_Expr option
+CLT3_Kernel_Inductives_IotaEq	CL_iotaFrame	:CL_ConstantVal -> num -> num -> (CL_Expr list # CL_Expr list # CL_Expr # CL_Level) option
+CLT3_Kernel_Inductives_IotaEq	CL_iotaPartsOf	:CL_ConstantVal -> num -> num -> num -> CL_RecRule -> CL_IotaParts option
+CLT3_Kernel_Inductives_IotaEq	CL_minorsOf	:CL_Expr list -> num -> num list
+CLT3_Kernel_Inductives_IotaEq	recordtype.CL_IotaParts	:CL_Expr list -> CL_Expr list -> CL_Level list -> CL_Expr list -> CL_IotaParts
+CLT3_Kernel_Inductives_IotaEq	recordtype.CL_IotaParts.seldef.fieldDoms	:CL_IotaParts -> CL_Expr list
+CLT3_Kernel_Inductives_IotaEq	recordtype.CL_IotaParts.seldef.fieldDoms_fupd	:(CL_Expr list -> CL_Expr list) -> CL_IotaParts -> CL_IotaParts
+CLT3_Kernel_Inductives_IotaEq	recordtype.CL_IotaParts.seldef.idx	:CL_IotaParts -> CL_Expr list
+CLT3_Kernel_Inductives_IotaEq	recordtype.CL_IotaParts.seldef.idx_fupd	:(CL_Expr list -> CL_Expr list) -> CL_IotaParts -> CL_IotaParts
+CLT3_Kernel_Inductives_IotaEq	recordtype.CL_IotaParts.seldef.params	:CL_IotaParts -> CL_Expr list
+CLT3_Kernel_Inductives_IotaEq	recordtype.CL_IotaParts.seldef.params_fupd	:(CL_Expr list -> CL_Expr list) -> CL_IotaParts -> CL_IotaParts
+CLT3_Kernel_Inductives_IotaEq	recordtype.CL_IotaParts.seldef.us	:CL_IotaParts -> CL_Level list
+CLT3_Kernel_Inductives_IotaEq	recordtype.CL_IotaParts.seldef.us_fupd	:(CL_Level list -> CL_Level list) -> CL_IotaParts -> CL_IotaParts
+CLT3_Kernel_Inductives_IotaRead	CL_Expr_lvlEq	:CL_Expr -> CL_Expr -> bool
+CLT3_Kernel_Inductives_IotaRead	CL_RecRule_ctorLevels	:CL_RecRule -> CL_Name list -> CL_Level list
+CLT3_Kernel_Inductives_IotaRead	CL_RecRule_iotaParams	:CL_RecRule -> num -> num -> CL_Expr list
+CLT3_Kernel_Inductives_IotaRead	CL_annEq	:(CL_Name -> CL_ConstantInfo option) -> CL_Expr -> CL_Expr -> bool
+CLT3_Kernel_Inductives_IotaRead	CL_annIdent	:(CL_Name -> CL_ConstantInfo option) -> CL_Name -> num -> bool
+CLT3_Kernel_Inductives_IotaRead	CL_annIdentVal	:(CL_Name -> CL_ConstantInfo option) -> CL_Name list -> num -> CL_Expr -> bool
+CLT3_Kernel_Inductives_IotaRead	CL_annWitness	:(CL_Name -> CL_ConstantInfo option) -> CL_Expr -> bool
+CLT3_Kernel_Inductives_IotaRead	CL_autoParamName	:CL_Name
+CLT3_Kernel_Inductives_IotaRead	CL_listRel	:('a -> 'b -> bool) -> 'a list -> 'b list -> bool
+CLT3_Kernel_Inductives_IotaRead	CL_optParamName	:CL_Name
+CLT3_Kernel_Inductives_IotaRead	CL_outParamName	:CL_Name
+CLT3_Kernel_Inductives_IotaRead	CL_semiOutParamName	:CL_Name
+CLT3_Cached_IotaReadC	CL_Cached_blockReadsOkC	:(CL_Name -> CL_ConstantInfo option) -> CL_BlockShape -> (CL_CheckError, unit) CL_Except
+CLT3_Cached_IotaReadC	CL_Cached_iotaPartsAtC	:CL_ConstantVal -> num -> num -> num -> CL_RecRule -> CL_IotaParts option
+CLT3_Cached_IotaReadC	CL_Cached_iotaPartsOfC	:CL_ConstantVal -> num -> num -> num -> CL_RecRule -> CL_IotaParts option
+CLT3_Cached_IotaReadC	CL_Cached_iotaPartsRelC	:(CL_Name -> CL_ConstantInfo option) -> CL_ConstantVal -> num -> CL_ConstantVal -> CL_RecRule -> CL_IotaParts -> CL_IotaParts -> bool
+CLT3_Cached_IotaReadC	CL_Cached_paramsAnnEqC	:(CL_Name -> CL_ConstantInfo option) -> CL_ConstantVal -> num -> CL_ConstantVal -> CL_RecRule -> bool
+CLT3_Cached_IotaReadC	CL_Cached_recReadsOkC	:(CL_Name -> CL_ConstantInfo option) -> CL_ConstantInfo -> (CL_CheckError, unit) CL_Except
+CLT3_Cached_IotaReadC	CL_Cached_ruleReadsBC	:(CL_Name -> CL_ConstantInfo option) -> CL_ConstantVal -> num -> num -> num -> CL_RecRule -> bool
+CLT3_Kernel_Basis_And	CL_andIntroRaw	:CL_ConstantInfo
+CLT3_Kernel_Basis_And	CL_andPin	:CL_ConstantInfo list
+CLT3_Kernel_Basis_And	CL_andPinNames	:CL_Name list
+CLT3_Kernel_Basis_And	CL_andRaw	:CL_ConstantInfo
+CLT3_Kernel_Basis_And	CL_andRecMinor	:CL_Expr
+CLT3_Kernel_Basis_And	CL_andRecMotive	:CL_Expr
+CLT3_Kernel_Basis_And	CL_andRecName	:CL_Name
+CLT3_Kernel_Basis_And	CL_andRecRaw	:CL_ConstantInfo
+CLT3_Kernel_Basis_Empty	CL_emptyBasis	:CL_ConstantInfo list
+CLT3_Kernel_Basis_Eq	CL_eqBasis	:CL_ConstantInfo list
+CLT3_Kernel_Basis_False	CL_falseBasis	:CL_ConstantInfo list
+CLT3_Kernel_Basis_Nat	CL_natBasis	:CL_ConstantInfo list
+CLT3_Kernel_Basis_Quot	CL_quotBasis	:CL_ConstantInfo list
+CLT3_Kernel_Canon	CL_ConstantInfo_beqP	:CL_ConstantInfo -> CL_ConstantInfo -> bool
+CLT3_Kernel_Canon	CL_ConstantInfo_canon	:CL_ConstantInfo -> CL_ConstantInfo
+CLT3_Kernel_Canon	CL_ConstantVal_beqP	:CL_ConstantVal -> CL_ConstantVal -> bool
+CLT3_Kernel_Canon	CL_ConstantVal_canon	:CL_ConstantVal -> CL_ConstantVal
+CLT3_Kernel_Canon	CL_RecRuleFire_beqP	:CL_RecRuleFire -> CL_RecRuleFire -> bool
+CLT3_Kernel_Canon	CL_RecRule_beqP	:CL_RecRule -> CL_RecRule -> bool
+CLT3_Kernel_Canon	CL_canonEqList	:CL_ConstantInfo list -> CL_ConstantInfo list -> bool
+CLT3_Kernel_Canon	CL_canonExpr	:(CL_Name -> CL_Name) -> CL_Expr -> CL_Expr
+CLT3_Kernel_Canon	CL_canonLevel	:(CL_Name -> CL_Name) -> CL_Level -> CL_Level
+CLT3_Kernel_Canon	CL_canonNameMap	:CL_Name list -> CL_Name -> CL_Name
+CLT3_Kernel_Canon	CL_listBeqBy	:('alpha -> 'alpha -> bool) -> 'alpha list -> 'alpha list -> bool
+CLT3_Kernel_Basis	CL_BasisKind_decls	:CL_BasisKind -> CL_ConstantInfo list
+CLT3_Kernel_Basis	CL_andPinOk	:CL_Declaration -> bool
+CLT3_Kernel_Basis	CL_basisNameHit	:CL_ConstantInfo list -> CL_BasisKind option
+CLT3_Kernel_Basis	CL_basisNamesError	:CL_Declaration -> CL_CheckError
+CLT3_Kernel_Basis	CL_basisNamesOk	:CL_Declaration -> bool
+CLT3_Kernel_Basis	CL_blockLinksOk	:CL_ConstantInfo list -> CL_ConstantInfo list -> bool
+CLT3_Kernel_Basis	CL_constNamedQ	:CL_ConstantInfo list -> CL_Name -> CL_ConstantInfo option
+CLT3_Kernel_Basis	CL_pinAgrees	:CL_ConstantInfo -> CL_ConstantInfo -> bool
+CLT3_Kernel_Basis	CL_pinCopyOk	:CL_ConstantInfo -> CL_ConstantInfo -> bool
+CLT3_Kernel_Basis	CL_pinLinkOk	:CL_Name list -> CL_Name list -> CL_Name list -> CL_Name list -> bool
+CLT3_Kernel_Basis	CL_pinListOk	:CL_ConstantInfo list -> CL_ConstantInfo list -> bool
+CLT3_Kernel_Basis	CL_quotAt	:CL_QuotKind -> CL_ConstantVal -> CL_ConstantInfo
+CLT3_Kernel_Basis	CL_quotPin	:CL_QuotKind -> CL_ConstantInfo
+CLT3_Kernel_Basis	CL_quotPinHit	:CL_QuotKind -> CL_ConstantVal -> bool
+CLT3_Kernel_Basis	CL_quotPredsOk	:(CL_Name -> CL_ConstantInfo option) -> CL_QuotKind -> bool
+CLT3_Kernel_NatOpPinSet	CL_NatOpPinSet_CASE	:CL_NatOpPinSet -> (CL_Char list -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> 'a) -> 'a
+CLT3_Kernel_NatOpPinSet	CL_NatOpPinSet_size	:CL_NatOpPinSet -> num
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet	:CL_Char list -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> CL_Expr list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.divPin	:CL_NatOpPinSet -> CL_Expr
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.divPin_fupd	:(CL_Expr -> CL_Expr) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.divProofs	:CL_NatOpPinSet -> CL_Expr list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.divProofs_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.divTypePins	:CL_NatOpPinSet -> (CL_Name # CL_Expr) list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.divTypePins_fupd	:((CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.gcdPin	:CL_NatOpPinSet -> CL_Expr
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.gcdPin_fupd	:(CL_Expr -> CL_Expr) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.gcdProofs	:CL_NatOpPinSet -> CL_Expr list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.gcdProofs_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.gcdTypePins	:CL_NatOpPinSet -> (CL_Name # CL_Expr) list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.gcdTypePins_fupd	:((CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.landPin	:CL_NatOpPinSet -> CL_Expr
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.landPin_fupd	:(CL_Expr -> CL_Expr) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.landProofs	:CL_NatOpPinSet -> CL_Expr list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.landProofs_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.landTypePins	:CL_NatOpPinSet -> (CL_Name # CL_Expr) list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.landTypePins_fupd	:((CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.lorPin	:CL_NatOpPinSet -> CL_Expr
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.lorPin_fupd	:(CL_Expr -> CL_Expr) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.lorProofs	:CL_NatOpPinSet -> CL_Expr list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.lorProofs_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.lorTypePins	:CL_NatOpPinSet -> (CL_Name # CL_Expr) list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.lorTypePins_fupd	:((CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.modPin	:CL_NatOpPinSet -> CL_Expr
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.modPin_fupd	:(CL_Expr -> CL_Expr) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.modProofs	:CL_NatOpPinSet -> CL_Expr list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.modProofs_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.modTypePins	:CL_NatOpPinSet -> (CL_Name # CL_Expr) list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.modTypePins_fupd	:((CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftLeftPin	:CL_NatOpPinSet -> CL_Expr
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftLeftPin_fupd	:(CL_Expr -> CL_Expr) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftLeftProofs	:CL_NatOpPinSet -> CL_Expr list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftLeftProofs_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftLeftTypePins	:CL_NatOpPinSet -> (CL_Name # CL_Expr) list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftLeftTypePins_fupd	:((CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftRightPin	:CL_NatOpPinSet -> CL_Expr
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftRightPin_fupd	:(CL_Expr -> CL_Expr) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftRightProofs	:CL_NatOpPinSet -> CL_Expr list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftRightProofs_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftRightTypePins	:CL_NatOpPinSet -> (CL_Name # CL_Expr) list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.shiftRightTypePins_fupd	:((CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.toolchain	:CL_NatOpPinSet -> CL_Char list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.toolchain_fupd	:(CL_Char list -> CL_Char list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.xorPin	:CL_NatOpPinSet -> CL_Expr
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.xorPin_fupd	:(CL_Expr -> CL_Expr) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.xorProofs	:CL_NatOpPinSet -> CL_Expr list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.xorProofs_fupd	:(CL_Expr list -> CL_Expr list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.xorTypePins	:CL_NatOpPinSet -> (CL_Name # CL_Expr) list
+CLT3_Kernel_NatOpPinSet	recordtype.CL_NatOpPinSet.seldef.xorTypePins_fupd	:((CL_Name # CL_Expr) list -> (CL_Name # CL_Expr) list) -> CL_NatOpPinSet -> CL_NatOpPinSet
+CLT3_Kernel_Checker	CL_certifyNatEqs	:CL_CheckerOps -> CL_Env -> (CL_Expr # CL_Expr) list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Kernel_Checker	CL_divModAttemptReason	:CL_NatOpPinSet -> CL_Char list
+CLT3_Kernel_Checker	CL_divModCertApplied	:CL_Expr -> CL_Expr list -> CL_Expr
+CLT3_Kernel_Checker	CL_divModCertProofs	:CL_NatOpPinSet -> CL_Name -> CL_Expr list
+CLT3_Kernel_Checker	CL_divModCertStmts	:CL_Name -> (CL_Expr list # CL_Expr) list
+CLT3_Kernel_Checker	CL_divModDeclPin	:CL_NatOpPinSet -> CL_Name -> CL_Expr
+CLT3_Kernel_Checker	CL_divModTypePins	:CL_NatOpPinSet -> CL_Name -> (CL_Name # CL_Expr) list
+CLT3_Kernel_StdAxioms	CL_ConstantVal_matchesPin	:CL_ConstantVal -> CL_ConstantVal -> bool
+CLT3_Kernel_StdAxioms	CL_choiceA	:CL_ConstantVal
+CLT3_Kernel_StdAxioms	CL_choiceName	:CL_Name
+CLT3_Kernel_StdAxioms	CL_iffA	:CL_ConstantInfo
+CLT3_Kernel_StdAxioms	CL_iffIntroA	:CL_ConstantInfo
+CLT3_Kernel_StdAxioms	CL_iffIntroName	:CL_Name
+CLT3_Kernel_StdAxioms	CL_iffName	:CL_Name
+CLT3_Kernel_StdAxioms	CL_iffRecA	:CL_ConstantInfo
+CLT3_Kernel_StdAxioms	CL_iffRecIntro	:CL_Expr
+CLT3_Kernel_StdAxioms	CL_iffRecName	:CL_Name
+CLT3_Kernel_StdAxioms	CL_nonemptyA	:CL_ConstantInfo
+CLT3_Kernel_StdAxioms	CL_nonemptyIntroA	:CL_ConstantInfo
+CLT3_Kernel_StdAxioms	CL_nonemptyIntroName	:CL_Name
+CLT3_Kernel_StdAxioms	CL_nonemptyName	:CL_Name
+CLT3_Kernel_StdAxioms	CL_nonemptyRecA	:CL_ConstantInfo
+CLT3_Kernel_StdAxioms	CL_nonemptyRecName	:CL_Name
+CLT3_Kernel_StdAxioms	CL_propextA	:CL_ConstantVal
+CLT3_Kernel_StdAxioms	CL_propextName	:CL_Name
+CLT3_Kernel_DeclCheck	CL_divModEnvGuardF	:CL_FEnv -> CL_Name -> bool
+CLT3_Kernel_DeclCheck	CL_installBasisDeclF	:CL_FEnv -> CL_ConstantInfo -> CL_Cached_CState -> (CL_CheckError, CL_FEnv # CL_Cached_CState) CL_Except
+CLT3_Kernel_DeclCheck	CL_natOpCodF	:CL_FEnv -> CL_Name -> CL_Expr -> bool
+CLT3_Kernel_DeclCheck	CL_natOpStoredOkF	:CL_FEnv -> CL_Name -> bool
+CLT3_Kernel_DeclCheck	CL_natOpTyPinnedF	:CL_FEnv -> CL_Name -> CL_Expr -> bool
+CLT3_Kernel_DeclCheck	CL_ofReduceAxOkF	:CL_FEnv -> CL_ConstantVal -> bool
+CLT3_Kernel_DeclCheck	CL_reduceElemOkF	:CL_FEnv -> CL_Name -> bool
+CLT3_Kernel_DeclCheck	CL_reduceStoredOkF	:CL_FEnv -> CL_Name -> bool
+CLT3_Kernel_DeclCheck	CL_stdAxiomOkF	:CL_FEnv -> CL_ConstantVal -> bool
+CLT3_Kernel_DeclCheck	CL_trustCompilerOkF	:CL_FEnv -> CL_ConstantVal -> bool
+CLT3_Kernel_DeclCheck	CL_typePinStoredF	:CL_FEnv -> CL_Name -> CL_Expr
+CLT3_Cached_ParsedC	CL_Cached_checkDeclC	:CL_CheckMode -> CL_NatOpPinSet list -> CL_FEnv -> CL_Declaration -> CL_Cached_CState -> (CL_CheckError, CL_FEnv # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkDeclKindC	:CL_CheckMode -> CL_NatOpPinSet list -> CL_FEnv -> CL_Declaration -> CL_Cached_CState -> (CL_CheckError, CL_FEnv # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkDeclStepC	:CL_CheckMode -> CL_NatOpPinSet list -> CL_FEnv -> CL_Declaration -> CL_Cached_CState -> (CL_CheckError, CL_FEnv # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkDefnValCI	:CL_CheckMode -> CL_FEnv -> CL_ConstantVal -> CL_Expr -> CL_ReducibilityHint -> CL_Cached_CState -> (CL_CheckError, CL_ConstantInfo # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkDivModCertsC	:CL_CheckMode -> CL_FEnv -> CL_Name -> CL_Expr -> (CL_Expr list # CL_Expr) list -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkDivModPinAtC	:CL_CheckMode -> CL_FEnv -> CL_Name -> CL_Expr -> CL_NatOpPinSet -> CL_Expr list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkDivModPinC	:CL_CheckMode -> CL_NatOpPinSet list -> CL_FEnv -> CL_FEnv -> CL_Name -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkDivModPinLoopC	:CL_CheckMode -> CL_FEnv -> CL_Name -> CL_Expr -> CL_NatOpPinSet list -> CL_Char list list -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkIndDeclC	:CL_CheckMode -> CL_FEnv -> CL_ConstantInfo list -> num -> CL_Cached_CState -> (CL_CheckError, CL_FEnv # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkOpaqueValCI	:CL_CheckMode -> CL_FEnv -> CL_ConstantVal -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_ConstantInfo # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkQuotRecordC	:CL_FEnv -> CL_QuotKind -> CL_ConstantVal -> CL_Cached_CState -> (CL_CheckError, CL_FEnv # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkReducePinC	:CL_CheckMode -> CL_FEnv -> CL_FEnv -> CL_Name -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, unit # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkThmValCI	:CL_CheckMode -> CL_FEnv -> CL_ConstantVal -> CL_Expr -> CL_Cached_CState -> (CL_CheckError, CL_ConstantInfo # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_checkTypePinsC	:CL_CheckMode -> CL_FEnv -> (CL_Name # CL_Expr) list -> CL_Cached_CState -> (CL_CheckError, bool # CL_Cached_CState) CL_Except
+CLT3_Cached_ParsedC	CL_Cached_declCLabel	:CL_Declaration -> CL_Char list
+CLT3_Cached_ParsedC	CL_Cached_divModCertGuardC	:CL_FEnv -> CL_Name -> CL_Expr -> CL_Expr list -> CL_Expr -> CL_Expr -> bool
+CLT3_Cached_ParsedC	CL_Cached_divModPinGuardC	:CL_NatOpPinSet -> CL_FEnv -> CL_Name -> bool
+CLT3_Cached_ParsedC	CL_Cached_reducePinGuardC	:CL_FEnv -> CL_Name -> bool
+CLT3_Cached_Justify	CL_Cached_Solution_CASE	:CL_Cached_Solution -> (CL_FEnv -> (CL_Name |-> CL_Name list) -> 'a) -> 'a
+CLT3_Cached_Justify	CL_Cached_Solution_size	:CL_Cached_Solution -> num
+CLT3_Cached_Justify	CL_Cached_builtinAxiomName	:CL_Name -> bool
+CLT3_Cached_Justify	CL_Cached_checkRecordC	:CL_CheckMode -> CL_NatOpPinSet list -> CL_Cached_Solution option -> CL_FEnv -> CL_Declaration -> CL_Cached_CState -> (CL_CheckError, CL_FEnv # CL_Cached_CState) CL_Except
+CLT3_Cached_Justify	CL_Cached_coneGo	:CL_Cached_Solution -> (CL_Name -> CL_ConstantInfo option) -> (CL_Name -> CL_ProjTable option) -> num -> (CL_Name |-> unit) -> CL_Name list -> CL_Name option
+CLT3_Cached_Justify	CL_Cached_copyB	:CL_ConstantInfo -> CL_ConstantInfo -> bool
+CLT3_Cached_Justify	CL_Cached_entryNeeds	:(CL_Name |-> CL_Name list) -> (CL_Name -> CL_ProjTable option) -> CL_ConstantInfo -> CL_Name list
+CLT3_Cached_Justify	CL_Cached_justifiable	:CL_Declaration -> CL_ConstantVal option
+CLT3_Cached_Justify	CL_Cached_justifyWhy	:CL_Cached_Solution -> CL_FEnv -> CL_ConstantVal -> CL_Char list option
+CLT3_Cached_Justify	CL_Cached_levelsRenaming	:CL_Name list -> CL_Name list -> bool
+CLT3_Cached_Justify	CL_Cached_recordMates	:CL_Declaration list -> (CL_Name |-> CL_Name list)
+CLT3_Cached_Justify	CL_Cached_refinesB	:CL_ConstantInfo -> CL_ConstantInfo -> bool
+CLT3_Cached_Justify	CL_Cached_sameCvUpToLevels	:CL_ConstantVal -> CL_ConstantVal -> bool
+CLT3_Cached_Justify	CL_Cached_sideRecord	:CL_Declaration -> CL_Declaration
+CLT3_Cached_Justify	CL_Cached_sideRecords	:CL_Env option -> CL_Declaration list -> CL_Declaration list
+CLT3_Cached_Justify	CL_Cached_solutionOf	:CL_Env option -> CL_Declaration list -> CL_Cached_Solution option
+CLT3_Cached_Justify	CL_Cached_tableBeqP	:CL_ProjTable option -> CL_ProjTable option -> bool
+CLT3_Cached_Justify	CL_ProjTable_beqP	:CL_ProjTable -> CL_ProjTable -> bool
+CLT3_Cached_Justify	recordtype.CL_Cached_Solution	:CL_FEnv -> (CL_Name |-> CL_Name list) -> CL_Cached_Solution
+CLT3_Cached_Justify	recordtype.CL_Cached_Solution.seldef.idx	:CL_Cached_Solution -> CL_FEnv
+CLT3_Cached_Justify	recordtype.CL_Cached_Solution.seldef.idx_fupd	:(CL_FEnv -> CL_FEnv) -> CL_Cached_Solution -> CL_Cached_Solution
+CLT3_Cached_Justify	recordtype.CL_Cached_Solution.seldef.mates	:CL_Cached_Solution -> (CL_Name |-> CL_Name list)
+CLT3_Cached_Justify	recordtype.CL_Cached_Solution.seldef.mates_fupd	:((CL_Name |-> CL_Name list) -> (CL_Name |-> CL_Name list)) -> CL_Cached_Solution -> CL_Cached_Solution
+CLT3_Cached_Decls	CL_Cached_checkDecls	:CL_CheckMode -> CL_NatOpPinSet list -> num -> CL_Declaration list -> (CL_CheckError # num, CL_Env) CL_Except
+CLT3_Cached_Decls	CL_Cached_checkDeclsWith	:CL_CheckMode -> CL_NatOpPinSet list -> num -> CL_Declaration list -> CL_Env option -> (CL_CheckError # num, CL_Env) CL_Except
+CLT3_Cached_Decls	CL_Cached_declStep	:CL_CheckMode -> CL_NatOpPinSet list -> num -> CL_Cached_Solution option -> num # CL_FEnv -> CL_Declaration -> (CL_CheckError # num, num # CL_FEnv) CL_Except
+CLT3_IsModel	CL_Declaration_constants	:CL_Declaration -> CL_ConstantInfo list
+CLT3_IsModel	CL_Expr_eval	:'a CL_SetTheory_ops -> (CL_Name -> num list -> 'a) -> (CL_Name -> num) -> (num -> 'a) -> CL_Expr -> 'a
+CLT3_IsModel	CL_Expr_eval_def_tupled_aux	:('a CL_SetTheory_ops # (CL_Name -> num list -> 'a) # (CL_Name -> num) # (num -> 'a) # CL_Expr -> 'a CL_SetTheory_ops # (CL_Name -> num list -> 'a) # (CL_Name -> num) # (num -> 'a) # CL_Expr -> bool) -> 'a CL_SetTheory_ops # (CL_Name -> num list -> 'a) # (CL_Name -> num) # (num -> 'a) # CL_Expr -> 'a
+CLT3_IsModel	CL_IsModel	:'a CL_SetTheory_ops -> (CL_Name -> num list -> 'a) -> (CL_ConstantInfo -> bool) -> bool
+CLT3_IsModel	CL_Level_assign	:CL_Name list -> num list -> CL_Name -> num
+CLT3_IsModel	CL_ModelOf	:'a CL_SetTheory_ops -> (CL_Name -> num list -> 'a) -> CL_ConstantInfo -> bool
+CLT3_IsModel	CL_RuleHolds	:'a CL_SetTheory_ops -> (CL_Name -> num list -> 'a) -> (CL_Name -> num) -> CL_ConstantVal -> num -> num -> num -> CL_RecRule -> bool
+CLT3_IsModel	CL_constantsOf	:CL_Declaration list -> CL_ConstantInfo list
+CLT3_IsModel	CL_field	:'a CL_SetTheory_ops -> num -> 'a -> 'a
+CLT3_IsModel	CL_natLitVal	:'V CL_SetTheory_ops -> (CL_Name -> num list -> 'V) -> num -> 'V
+CLT3_IsModel	CL_push	:'a -> (num -> 'a) -> num -> 'a
+CLT3_IsModel	CL_rho0	:'V CL_SetTheory_ops -> num -> 'V
+CLT3_IsModel	CL_strLitVal	:'a CL_SetTheory_ops -> (CL_Name -> num list -> 'a) -> CL_Char list -> 'a

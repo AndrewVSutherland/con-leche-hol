@@ -1,0 +1,523 @@
+CLT_Kernel_Env	CL_ReducibilityHint_opaque	CL_ReducibilityHint
+CLT_Kernel_Env	CL_ReducibilityHint_abbrev	CL_ReducibilityHint
+CLT_Kernel_Env	CL_ReducibilityHint_regular	num -> CL_ReducibilityHint
+CLT_Kernel_Expr	CL_Literal_natVal	num -> CL_Literal
+CLT_Kernel_Expr	CL_Literal_strVal	CL_Char list -> CL_Literal
+CLT_Kernel_Expr	CL_natHashWordBound	num
+CLT_Kernel_Expr	CL_satRange	num
+CLT_Kernel_Expr	CL_packData	word64 -> word64 -> word64 -> bool -> word64
+CLT_Kernel_Expr	CL_hashOfData	word64 -> word64
+CLT_Kernel_Expr	CL_bvarOfData	word64 -> word64
+CLT_Kernel_Expr	CL_fvarOfData	word64 -> word64
+CLT_Kernel_Expr	CL_lpOfData	word64 -> bool
+CLT_Kernel_Expr	CL_hash32	word64 -> word64
+CLT_Kernel_Expr	CL_satSucc	num -> word64
+CLT_Kernel_Expr	CL_satPred	word64 -> word64
+CLT_Kernel_Level	CL_Level_defaultFuel	num
+CLT_Kernel_MixHash	CL_mixHash32	word32 -> word32 -> word32
+CLT_Kernel_Expr	CL_mix32	word64 -> word64 -> word64
+CLT_Kernel_Name	CL_Name_anonymous	CL_Name
+CLT_Kernel_Name	CL_Name_str	CL_Name -> CL_Char list -> CL_Name
+CLT_Kernel_Name	CL_Name_num	CL_Name -> num -> CL_Name
+CLT_Kernel_Basis_Builder	CL_BasisDSL_bn	CL_Char list -> CL_Name
+CLT_Kernel_Basis_Builder	CL_BasisDSL_uN	CL_Name
+CLT_Kernel_Basis_Builder	CL_BasisDSL_vN	CL_Name
+CLT_Kernel_Basis_Builder	CL_BasisDSL_u1N	CL_Name
+CLT_Kernel_Basis_Names	CL_eqName	CL_Name
+CLT_Kernel_Basis_Names	CL_eqReflName	CL_Name
+CLT_Kernel_Basis_Names	CL_natName	CL_Name
+CLT_Kernel_Basis_Names	CL_natZeroName	CL_Name
+CLT_Kernel_Basis_Names	CL_natSuccName	CL_Name
+CLT_Kernel_Basis_Names	CL_emptyName	CL_Name
+CLT_Kernel_Basis_Names	CL_falseName	CL_Name
+CLT_Kernel_Basis_Names	CL_quotName	CL_Name
+CLT_Kernel_Basis_Names	CL_quotMkName	CL_Name
+CLT_Kernel_Basis_Names	CL_quotLiftName	CL_Name
+CLT_Kernel_Basis_Names	CL_quotIndName	CL_Name
+CLT_Kernel_Basis_Names	CL_quotSoundName	CL_Name
+CLT_Kernel_Basis_Names	CL_stringName	CL_Name
+CLT_Kernel_Basis_Names	CL_stringOfListName	CL_Name
+CLT_Kernel_Basis_Names	CL_listName	CL_Name
+CLT_Kernel_Basis_Names	CL_listNilName	CL_Name
+CLT_Kernel_Basis_Names	CL_listConsName	CL_Name
+CLT_Kernel_Basis_Names	CL_charName	CL_Name
+CLT_Kernel_Basis_Names	CL_andName	CL_Name
+CLT_Kernel_Basis_And	CL_andIntroName	CL_Name
+CLT_Kernel_Basis_Names	CL_charOfNatName	CL_Name
+CLT_Kernel_Basis_Names	CL_reservedBasisNames	(CL_Name) list
+CLT_Kernel_CoreDefs	CL_natPredName	CL_Name
+CLT_Kernel_CoreDefs	CL_natAddName	CL_Name
+CLT_Kernel_CoreDefs	CL_natSubName	CL_Name
+CLT_Kernel_CoreDefs	CL_natMulName	CL_Name
+CLT_Kernel_CoreDefs	CL_natPowName	CL_Name
+CLT_Kernel_CoreDefs	CL_natBeqName	CL_Name
+CLT_Kernel_CoreDefs	CL_natBleName	CL_Name
+CLT_Kernel_CoreDefs	CL_natDivName	CL_Name
+CLT_Kernel_CoreDefs	CL_natModName	CL_Name
+CLT_Kernel_CoreDefs	CL_natGcdName	CL_Name
+CLT_Kernel_CoreDefs	CL_natLandName	CL_Name
+CLT_Kernel_CoreDefs	CL_natLorName	CL_Name
+CLT_Kernel_CoreDefs	CL_natXorName	CL_Name
+CLT_Kernel_CoreDefs	CL_natShiftLeftName	CL_Name
+CLT_Kernel_CoreDefs	CL_natShiftRightName	CL_Name
+CLT_Kernel_CoreDefs	CL_boolName	CL_Name
+CLT_Kernel_CoreDefs	CL_boolTrueName	CL_Name
+CLT_Kernel_CoreDefs	CL_boolFalseName	CL_Name
+CLT_Kernel_CoreDefs	CL_natDivModNames	(CL_Name) list
+CLT_Kernel_Expr	CL_Level_zero	CL_Level
+CLT_Kernel_Expr	CL_Level_succ	CL_Level -> CL_Level
+CLT_Kernel_Expr	CL_Level_max	CL_Level -> CL_Level -> CL_Level
+CLT_Kernel_Expr	CL_Level_imax	CL_Level -> CL_Level -> CL_Level
+CLT_Kernel_Expr	CL_Level_param	CL_Name -> CL_Level
+CLT_Kernel_Basis_Builder	CL_BasisDSL_u	CL_Level
+CLT_Kernel_Basis_Builder	CL_BasisDSL_v	CL_Level
+CLT_Kernel_Basis_Builder	CL_BasisDSL_u1	CL_Level
+CLT_Kernel_Expr	CL_levelHasParam	CL_Level -> bool
+CLT_Kernel_Expr	CL_levelsHaveParam	(CL_Level) list -> bool
+CLT_Kernel_Expr	CL_Expr_bvar	num -> CL_Expr
+CLT_Kernel_Expr	CL_Expr_fvar	num -> CL_Expr -> CL_Expr
+CLT_Kernel_Expr	CL_Expr_sort	CL_Level -> CL_Expr
+CLT_Kernel_Expr	CL_Expr_const	CL_Name -> (CL_Level) list -> CL_Expr
+CLT_Kernel_Expr	CL_Expr_app	CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Expr	CL_Expr_lam	CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Expr	CL_Expr_forallE	CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Expr	CL_Expr_letE	CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Expr	CL_Expr_lit	CL_Literal -> CL_Expr
+CLT_Kernel_Expr	CL_Expr_proj	CL_Name -> num -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_bv	num -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_srt	CL_Level -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_prop	CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_type1	CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_cnst	CL_Name -> (CL_Level) list -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_pi	CL_Char list -> CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_piI	CL_Char list -> CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_piA	CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_lm	CL_Char list -> CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_lmI	CL_Char list -> CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_ap2	CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_ap3	CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis_Builder	CL_BasisDSL_ap4	CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis_Eq	CL_eqRecMotive	CL_Expr
+CLT_Kernel_Basis_Nat	CL_natT	CL_Expr
+CLT_Kernel_Basis_Nat	CL_natRecMotive	CL_Expr
+CLT_Kernel_Basis_Nat	CL_natRecSucc	CL_Expr
+CLT_Kernel_Basis_Quot	CL_quotRel	CL_Expr
+CLT_Kernel_Basis_Quot	CL_quotLiftF	CL_Expr
+CLT_Kernel_Basis_Quot	CL_quotLiftH	CL_Expr
+CLT_Kernel_Basis_Quot	CL_quotIndMotive	CL_Expr
+CLT_Kernel_Basis_Quot	CL_quotIndMk	CL_Expr
+CLT_Kernel_CoreDefs	CL_natLitToConstructor	num -> CL_Expr
+CLT_Kernel_CoreDefs	CL_strLitToConstructor	CL_Char list -> CL_Expr
+CLT_Kernel_CoreDefs	CL_etaProjs	CL_Name -> CL_Expr -> num -> (CL_Expr) list
+CLT_Kernel_CoreDefs	CL_etaFabArgsE	CL_Name -> (CL_Expr) list -> CL_Expr -> num -> (CL_Expr) list
+CLT_Kernel_Env	CL_RecRuleFire_plain	CL_RecRuleFire
+CLT_Kernel_Env	CL_RecRuleFire_nested	(CL_Level) list -> (CL_Expr) list -> CL_RecRuleFire
+CLT_Kernel_Env	CL_RecRuleFire_levels	(CL_Level) list -> CL_RecRuleFire
+CLT_Kernel_Basis_Builder	CL_BasisDSL_rule	CL_Name -> num -> CL_Expr -> CL_RecRule
+CLT_Kernel_Basis_Builder	CL_BasisDSL_ruleAt	CL_Name -> num -> (CL_Level) list -> CL_Expr -> CL_RecRule
+CLT_Kernel_Env	CL_ConstantInfo_axiomInfo	CL_ConstantVal -> CL_ConstantInfo
+CLT_Kernel_Env	CL_ConstantInfo_defnInfo	CL_ConstantVal -> CL_Expr -> CL_ReducibilityHint -> CL_ConstantInfo
+CLT_Kernel_Env	CL_ConstantInfo_thmInfo	CL_ConstantVal -> CL_ConstantInfo
+CLT_Kernel_Env	CL_ConstantInfo_indInfo	CL_ConstantVal -> CL_IndCaps -> CL_ConstantInfo
+CLT_Kernel_Env	CL_ConstantInfo_ctorInfo	CL_ConstantVal -> num -> num -> CL_Name -> CL_ConstantInfo
+CLT_Kernel_Env	CL_ConstantInfo_recInfo	CL_ConstantVal -> num -> num -> bool -> (CL_RecRule) list -> CL_ConstantInfo
+CLT_Kernel_Basis_Empty	CL_emptyA	CL_ConstantInfo
+CLT_Kernel_Basis_Empty	CL_emptyRecA	CL_ConstantInfo
+CLT_Kernel_Basis_Eq	CL_eqA	CL_ConstantInfo
+CLT_Kernel_Basis_Eq	CL_eqReflA	CL_ConstantInfo
+CLT_Kernel_Basis_Eq	CL_eqRecA	CL_ConstantInfo
+CLT_Kernel_Basis_False	CL_falseA	CL_ConstantInfo
+CLT_Kernel_Basis_False	CL_falseRecA	CL_ConstantInfo
+CLT_Kernel_Basis_Nat	CL_natA	CL_ConstantInfo
+CLT_Kernel_Basis_Nat	CL_natZeroA	CL_ConstantInfo
+CLT_Kernel_Basis_Nat	CL_natSuccA	CL_ConstantInfo
+CLT_Kernel_Basis_Nat	CL_natRecA	CL_ConstantInfo
+CLT_Kernel_Basis_Quot	CL_quotA	CL_ConstantInfo
+CLT_Kernel_Basis_Quot	CL_quotMkA	CL_ConstantInfo
+CLT_Kernel_Basis_Quot	CL_quotLiftA	CL_ConstantInfo
+CLT_Kernel_Basis_Quot	CL_quotIndA	CL_ConstantInfo
+CLT_Kernel_Basis_Quot	CL_quotSoundA	CL_ConstantInfo
+CLT_Kernel_Env	CL_ConstantInfo_toConstantVal	CL_ConstantInfo -> CL_ConstantVal
+CLT_Kernel_Env	CL_ConstantInfo_name	CL_ConstantInfo -> CL_Name
+CLT_Kernel_Expr	CL_instInhabitedExpr	CL_Expr
+CLT_Kernel_Env	CL_ProjTable_entry	CL_ProjTable -> num -> CL_ProjEntry
+CLT_Kernel_ExprOps	CL_Expr_instantiate1	CL_Expr -> CL_Expr -> num -> CL_Expr
+CLT_Kernel_ExprOps	CL_Expr_looseBVarsBounded	num -> CL_Expr -> bool
+CLT_Kernel_ExprOps	CL_Expr_hasFvar	CL_Expr -> bool
+CLT_Kernel_ExprOps	CL_Expr_instantiateList	CL_Expr -> (CL_Expr) list -> num -> CL_Expr
+CLT_Kernel_ExprOps	CL_Expr_liftLooseBVars	num -> num -> CL_Expr -> CL_Expr
+CLT_Kernel_ExprOps	CL_Expr_sizeB	CL_Expr -> num
+CLT_Kernel_ExprOps	CL_Expr_abstract1	CL_Expr -> num -> num -> CL_Expr
+CLT_Kernel_ExprOps	CL_Expr_sizeF	CL_Expr -> num
+CLT_Kernel_ExprOps	CL_Expr_fvarLeaves	CL_Expr -> ((num # CL_Expr)) list
+CLT_Kernel_ExprOps	CL_Expr_wscopedB	num -> CL_Expr -> bool
+CLT_Kernel_ExprOps	CL_Expr_isForallE	CL_Expr -> bool
+CLT_Kernel_ExprOps	CL_Expr_binderPairQ	bool -> CL_Expr -> CL_Expr -> ((CL_Expr # (CL_Expr # (CL_Expr # CL_Expr)))) option
+CLT_Kernel_ExprOps	CL_Expr_getAppFn	CL_Expr -> CL_Expr
+CLT_Kernel_CoreDefs	CL_Expr_ioNeutral	CL_Expr -> bool
+CLT_Kernel_ExprOps	CL_Expr_getAppArgs	CL_Expr -> (CL_Expr) list
+CLT_Kernel_ExprOps	CL_Expr_mkAppN	CL_Expr -> (CL_Expr) list -> CL_Expr
+CLT_Kernel_ExprOps	CL_Expr_lamBody	num -> CL_Expr -> CL_Expr
+CLT_Kernel_ExprOps	CL_Expr_stripLams	num -> CL_Expr -> (((CL_Expr) list # CL_Expr)) option
+CLT_Kernel_ExprOps	CL_Expr_stripPis	num -> CL_Expr -> (((CL_Expr) list # CL_Expr)) option
+CLT_Kernel_ExprOps	CL_Expr_piResult	CL_Expr -> CL_Expr
+CLT_Kernel_CoreDefs	CL_formerResSort	CL_Expr -> (CL_Level) option
+CLT_Kernel_ExprOps	CL_Expr_instSpine	(CL_Expr) list -> num -> CL_Expr -> CL_Expr
+CLT_Kernel_Inductives_IotaEq	CL_motiveLevelQ	(CL_Expr) list -> num -> CL_Expr -> (CL_Level) option
+CLT_Kernel_Level	CL_Level_isNeverZero	CL_Level -> bool
+CLT_Kernel_Level	CL_Level_combining	CL_Level -> CL_Level -> CL_Level
+CLT_Kernel_Name	CL_Name_hashData	CL_Name -> word64
+CLT_Kernel_Expr	CL_Level_hashData	CL_Level -> word64
+CLT_Kernel_Expr	CL_levelHash	CL_Level -> word64
+CLT_Kernel_Expr	CL_levelsHash	(CL_Level) list -> word64
+CLT_Kernel_CoreDefs	CL_natOpResult	CL_Name -> num -> num -> (CL_Expr) option
+CLT_Kernel_Expr	CL_Level_beq	CL_Level -> CL_Level -> bool
+CLT_Kernel_Expr	CL_Expr_beq	CL_Expr -> CL_Expr -> bool
+CLT_Kernel_CoreDefs	CL_stringTyOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_CoreDefs	CL_charTyOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_Level	CL_Level_subst_go	(CL_Name) list -> (CL_Level) list -> CL_Name -> CL_Level
+CLT_Kernel_Level	CL_Level_subst	(CL_Name) list -> (CL_Level) list -> CL_Level -> CL_Level
+CLT_Kernel_Basis	CL_RecRuleFire_atLps	(CL_Name) list -> (CL_Level) list -> CL_RecRuleFire -> CL_RecRuleFire
+CLT_Kernel_Level	CL_Level_simplify	CL_Level -> CL_Level
+CLT_Kernel_Level	CL_Level_leqCore	num -> CL_Level -> CL_Level -> int -> (bool) option
+CLT_Kernel_Level	CL_Level_rest	num -> CL_Level -> CL_Level -> int -> (bool) option
+CLT_Kernel_Level	CL_Level_imaxRules	num -> CL_Level -> CL_Level -> int -> (bool) option
+CLT_Kernel_Level	CL_Level_byCases	num -> CL_Name -> CL_Level -> CL_Level -> int -> (bool) option
+CLT_Kernel_Level	CL_Level_leq	CL_Level -> CL_Level -> (bool) option
+CLT_Kernel_Level	CL_Level_isEquiv	CL_Level -> CL_Level -> (bool) option
+CLT_Kernel_Level	CL_Level_isEquivList	(CL_Level) list -> (CL_Level) list -> (bool) option
+CLT_Kernel_Level	CL_Expr_instantiateLevelParams	(CL_Name) list -> (CL_Level) list -> CL_Expr -> CL_Expr
+CLT_Kernel_Basis	CL_ConstantVal_atLps	CL_ConstantVal -> (CL_Name) list -> CL_ConstantVal
+CLT_Kernel_Basis	CL_ConstantInfo_atLps	CL_ConstantInfo -> (CL_Name) list -> CL_ConstantInfo
+CLT_Kernel_CoreDefs	CL_recFireComparands	CL_RecRule -> num -> (CL_Name) list -> (CL_Level) list -> (CL_Name) list -> (CL_Expr) list -> num -> ((CL_Level) list # (CL_Expr) list)
+CLT_Kernel_CoreDefs	CL_RecRule_iotaReduct	CL_RecRule -> (CL_Name) list -> (CL_Level) list -> num -> (CL_Expr) list -> CL_Expr
+CLT_Kernel_CoreDefs	CL_recFireLevelCount	CL_RecRule -> (CL_Name) list -> num
+CLT_Kernel_CoreDefs	CL_ProjEntry_typeAt	CL_ProjEntry -> (CL_Level) list -> (CL_Expr) list -> CL_Expr -> CL_Expr
+CLT_Kernel_Level	CL_Level_eval	(CL_Name -> num) -> CL_Level -> num
+CLT_Kernel_Name	CL_Name_beq	CL_Name -> CL_Name -> bool
+CLT_Kernel_CoreDefs	CL_Expr_isNatSuccApp	CL_Expr -> bool
+CLT_Kernel_CoreDefs	CL_andRescueSlotsOf	(CL_Name -> (num -> (CL_ProjEntry) option)) -> CL_Name -> num -> bool
+CLT_Kernel_Env	CL_Env_findQ	CL_Env -> CL_Name -> (CL_ConstantInfo) option
+CLT_Kernel_CoreDefs	CL_isCtorApp	CL_Env -> CL_Expr -> bool
+CLT_Kernel_CoreDefs	CL_ctorFamily	(CL_Name -> (CL_ConstantInfo) option) -> CL_Name -> ((CL_ConstantVal # CL_IndCaps)) option
+CLT_Kernel_CoreDefs	CL_unfoldDefinition	CL_Env -> CL_Expr -> (CL_Expr) option
+CLT_Kernel_CoreDefs	CL_natIndOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_CoreDefs	CL_natZeroOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_CoreDefs	CL_natSuccOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_CoreDefs	CL_natLitSupported	CL_Env -> bool
+CLT_Kernel_CoreDefs	CL_natLitStored	CL_Env -> bool
+CLT_Kernel_CoreDefs	CL_Expr_constsResolve	CL_Env -> CL_Expr -> bool
+CLT_Kernel_CoreDefs	CL_litToCtorIfNat	CL_Env -> CL_Expr -> CL_Expr
+CLT_Kernel_CoreDefs	CL_rawNatLitQ	CL_Expr -> (num) option
+CLT_Kernel_CoreDefs	CL_listTyOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_CoreDefs	CL_listNilTyOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_CoreDefs	CL_listConsTyOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_CoreDefs	CL_charOfNatTyOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_CoreDefs	CL_stringOfListTyOk	(CL_ConstantInfo) option -> bool
+CLT_Kernel_CoreDefs	CL_strLitSupported	CL_Env -> bool
+CLT_Kernel_CoreDefs	CL_strLitStored	CL_Env -> bool
+CLT_Kernel_CoreDefs	CL_litShapeOk	CL_ConstantInfo -> bool
+CLT_Kernel_CoreDefs	CL_piResidual	CL_Expr -> (CL_Expr) list -> (CL_Expr) option
+CLT_Kernel_CoreDefs	CL_openPisAtFvars	num -> CL_Expr -> num -> (((CL_Expr) list # CL_Expr)) option
+CLT_Kernel_CoreDefs	CL_iotaNoCert	(CL_Name -> (CL_ConstantInfo) option) -> bool -> CL_Name -> num -> bool
+CLT_Kernel_Env	CL_Env_findTableQ	CL_Env -> CL_Name -> (CL_ProjTable) option
+CLT_Kernel_CoreDefs	CL_etaCtorPartial	CL_Env -> CL_Expr -> (num) option
+CLT_Kernel_CoreDefs	CL_etaRescueTableQ	(CL_ProjTable) option -> CL_Name -> CL_ConstantVal -> CL_ConstantVal -> CL_IndCaps -> (CL_ProjTable) option
+CLT_Kernel_Env	CL_Env_findProjQ	CL_Env -> CL_Name -> num -> (CL_ProjEntry) option
+CLT_Kernel_CoreDefs	CL_andRescueSlots	CL_Env -> CL_Name -> num -> bool
+CLT_Kernel_Level	CL_Level_allParamsDefined	(CL_Name) list -> CL_Level -> bool
+CLT_Kernel_Level	CL_Expr_allLevelParamsDefined	(CL_Name) list -> CL_Expr -> bool
+CLT_Kernel_NatHash	CL_natBigHash	num -> word64
+CLT_Kernel_Expr	CL_natHash	num -> word64
+CLT_Kernel_Expr	CL_Literal_hash	CL_Literal -> word64
+CLT_Kernel_Expr	CL_Expr_data	CL_Expr -> word64
+CLT_Kernel_Expr	CL_Expr_hash	CL_Expr -> word64
+CLT_Kernel_Expr	CL_Expr_bvarBRaw	CL_Expr -> num
+CLT_Kernel_ExprOps	CL_Expr_bvarBoundGo	(CL_Expr |-> num) -> CL_Expr -> (num # (CL_Expr |-> num))
+CLT_Kernel_ExprOps	CL_Expr_bvarBoundMemo	CL_Expr -> num
+CLT_Kernel_ExprOps	CL_Expr_bvarB	CL_Expr -> num
+CLT_Kernel_CoreDefs	CL_Expr_hasLooseBVarB	num -> CL_Expr -> bool
+CLT_Kernel_CoreDefs	CL_structUsedLater	CL_Expr -> num -> num -> bool
+CLT_Kernel_CoreDefs	CL_projGuardRowsGo	num -> num -> CL_Expr -> (((num # CL_Expr)) list) option
+CLT_Kernel_CoreDefs	CL_projGuardRows	(CL_Name -> (CL_ConstantInfo) option) -> CL_ProjEntry -> (CL_Level) list -> (((num # CL_Expr)) list) option
+CLT_Kernel_PropRead	CL_Expr_peelPis	num -> CL_Expr -> (CL_Expr) option
+CLT_Kernel_CoreDefs	CL_unitFieldTele	CL_Expr -> num -> (CL_Expr) list -> (CL_Expr) option
+CLT_Kernel_CoreDefs	CL_unitLikeShape	CL_Env -> CL_Expr -> ((CL_Expr # num)) option
+CLT_Kernel_PropRead	CL_Expr_binderDom	num -> CL_Expr -> (CL_Expr) option
+CLT_Kernel_PropRead	CL_Expr_numArgs	CL_Expr -> num
+CLT_Kernel_PropRead	CL_lamProjQ	num -> CL_Expr -> ((num # num)) option
+CLT_Kernel_PropWhen	CL_PropWhen_never	CL_PropWhen
+CLT_Kernel_PropWhen	CL_PropWhen_ifAllZero	(CL_Name) list -> CL_PropWhen
+CLT_Kernel_PropRead	CL_PropWhen_isProp	CL_PropWhen -> bool
+CLT_Kernel_PropWhen	CL_PropWhen_holds	(CL_Name -> num) -> CL_PropWhen -> bool
+CLT_Kernel_PropWhen	CL_PropWhen_isNever	CL_PropWhen -> bool
+CLT_Kernel_PropWhen	CL_PropWhen_inter	CL_PropWhen -> CL_PropWhen -> CL_PropWhen
+CLT_Kernel_Level	CL_Level_zeronessOf	CL_Level -> CL_PropWhen
+CLT_Kernel_CoreDefs	CL_formerZ	CL_ConstantVal -> CL_PropWhen
+CLT_Kernel_Level	CL_Level_isAlwaysZero	CL_Level -> bool
+CLT_Kernel_Level	CL_Level_zeroWhereZero	CL_Level -> CL_Level -> bool
+CLT_Kernel_PropRead	CL_residualPW	(CL_Expr) option -> (CL_PropWhen) option
+CLT_Kernel_PropRead	CL_unwrapIdDefs	(CL_Name -> (CL_ConstantInfo) option) -> num -> CL_Expr -> CL_Expr
+CLT_Kernel_PropRead	CL_peelPisW	(CL_Name -> (CL_ConstantInfo) option) -> num -> CL_Expr -> (CL_Expr) option
+CLT_Kernel_PropWhen	CL_PropWhen_bindZ_go	(CL_Name -> CL_PropWhen) -> (CL_Name) list -> CL_PropWhen
+CLT_Kernel_PropWhen	CL_PropWhen_bindZ	(CL_Name -> CL_PropWhen) -> CL_PropWhen -> CL_PropWhen
+CLT_Kernel_Level	CL_Level_substPW	(CL_Name) list -> (CL_Level) list -> CL_PropWhen -> CL_PropWhen
+CLT_Kernel_CoreDefs	CL_formerNeverZero	CL_ConstantVal -> (CL_Level) list -> bool
+CLT_Kernel_PropRead	CL_headTypePW	(CL_Name -> (CL_ConstantInfo) option) -> CL_Expr -> num -> CL_Expr -> num -> (CL_PropWhen) option
+CLT_Kernel_PropRead	CL_typeSortPWGo	(CL_Name -> (CL_ConstantInfo) option) -> CL_Expr -> CL_Expr -> num -> (CL_PropWhen) option
+CLT_Kernel_PropRead	CL_typeSortPW	(CL_Name -> (CL_ConstantInfo) option) -> CL_Expr -> (CL_PropWhen) option
+CLT_Kernel_PropRead	CL_headProofPW	(CL_Name -> (CL_ConstantInfo) option) -> (CL_Name -> (CL_ProjTable) option) -> CL_Expr -> (CL_PropWhen) option
+CLT_Kernel_PropRead	CL_proofPW	(CL_Name -> (CL_ConstantInfo) option) -> (CL_Name -> (CL_ProjTable) option) -> CL_Expr -> (CL_PropWhen) option
+CLT_Kernel_PropRead	CL_isProofFast	(CL_Name -> (CL_ConstantInfo) option) -> (CL_Name -> (CL_ProjTable) option) -> CL_Expr -> bool
+CLT_Model_Env_Laws	CL_Model_ctorTypeFamily	(CL_Name -> (CL_ConstantInfo) option) -> CL_ConstantVal -> ((CL_ConstantVal # CL_IndCaps)) option
+CLT_Model_Env_Laws	CL_Model_RecRuleLevels	CL_Env -> CL_RecRule -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_LeavesSub	CL_Expr -> CL_Expr -> bool
+CLT_Rules_Rel	CL_Rules_Grade_full	CL_Rules_Grade
+CLT_Rules_Rel	CL_Rules_Grade_io	CL_Rules_Grade
+CLT_Rules_Rel	CL_Rules_natBinOpNames	(CL_Name) list
+CLT_Rules_Rel	CL_Rules_Red	CL_Env -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Rules_Rel	CL_Rules_DefEq	CL_Env -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Rules_Rel	CL_Rules_DefEqExpand	CL_Env -> num -> CL_Expr -> CL_Expr -> CL_Expr -> bool
+CLT_Rules_Rel	CL_Rules_UnitLike	CL_Env -> num -> CL_Expr -> bool
+CLT_Rules_Rel	CL_Rules_UnitFields	CL_Env -> num -> CL_Expr -> num -> bool
+CLT_Rules_Rel	CL_Rules_DefEqLams	CL_Env -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Rules_Rel	CL_Rules_Infer	CL_Env -> CL_Rules_Grade -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Rules_Rel	CL_Rules_FormerSort	CL_Env -> num -> num -> CL_Expr -> CL_Level -> bool
+CLT_Rules_Rel	CL_Rules_IotaCase	CL_Env -> bool -> CL_Name -> (CL_Level) list -> bool -> bool
+CLT_Rules_Rel	CL_Rules_IotaCaseS	CL_Env -> bool -> CL_Name -> (CL_Level) list -> bool -> bool
+CLT_Rules_Rel	CL_Rules_GuardRows	CL_Env -> CL_Level -> ((num # CL_Expr)) list -> bool
+CLT_Rules_Rel	CL_Rules_ProjGuard	CL_Env -> CL_ProjEntry -> (CL_Level) list -> bool
+CLT_Rules_Rel	CL_Rules_CertsF	CL_Env -> num -> CL_Expr -> (CL_Expr) list -> bool
+CLT_Rules_Rel	CL_Rules_DefEqList	CL_Env -> num -> (CL_Expr) list -> (CL_Expr) list -> bool
+CLT_Semantics_Interp	CL_Semantics_cons	'V -> (num -> 'V) -> num -> 'V
+CLT_SetTheory_Core	CL_Equinumerous	('V -> ('V -> bool)) -> 'V -> 'V -> bool
+CLT_SetTheory_Core	CL_IsTGUniverse	('V -> ('V -> bool)) -> 'V -> bool
+CLT_SetTheory_Core	CL_SetTheory	'V CL_SetTheory_ops -> bool
+CLT_SetTheory_Core	CL_SetTheory_Subset	('V) CL_SetTheory_ops -> 'V -> 'V -> bool
+CLT_SetTheory_Derive_Choice	CL_SetTheory_schoice	('V) CL_SetTheory_ops -> 'V -> 'V
+CLT_SetTheory_Derive_Empty	CL_SetTheory_empty	('V) CL_SetTheory_ops -> 'V
+CLT_SetTheory_Basic	CL_SetTheory_natzero	('V) CL_SetTheory_ops -> 'V
+CLT_SetTheory_Derive_LfpFam	CL_SetTheory_dropTo	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Pair	CL_SetTheory_sing	('V) CL_SetTheory_ops -> 'V -> 'V
+CLT_SetTheory_Derive_Pair	CL_SetTheory_binUnion	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Omega	CL_SetTheory_vsucc	('V) CL_SetTheory_ops -> 'V -> 'V
+CLT_SetTheory_Basic	CL_SetTheory_natsucc	('V) CL_SetTheory_ops -> 'V -> 'V
+CLT_SetTheory_Derive_Omega	CL_SetTheory_Inductive	('V) CL_SetTheory_ops -> 'V -> bool
+CLT_SetTheory_Derive_Omega	CL_SetTheory_vnat	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetTheory_Derive_Pair	CL_SetTheory_kpair	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Graphs	CL_SetTheory_graph	('V) CL_SetTheory_ops -> ('V -> 'V) -> 'V -> 'V
+CLT_SetTheory_Derive_Graphs	CL_SetTheory_sigmaPairs	('V) CL_SetTheory_ops -> 'V -> ('V -> 'V) -> 'V
+CLT_SetTheory_Derive_Pt	CL_SetTheory_ptTag	('V) CL_SetTheory_ops -> 'V
+CLT_SetTheory_Derive_Pt	CL_SetTheory_pt	('V) CL_SetTheory_ops -> 'V
+CLT_SetModel_Ops	CL_SetModel_lamR	('V) CL_SetTheory_ops -> num -> 'V -> ('V -> 'V) -> 'V
+CLT_SetModel_Ops	CL_SetModel_ptN	('V) CL_SetTheory_ops -> 'V -> ('V -> 'V) -> num
+CLT_SetModel_Ops	CL_SetModel_lamV	('V) CL_SetTheory_ops -> 'V -> ('V -> 'V) -> 'V
+CLT_SetTheory_Derive_LfpFam	CL_SetTheory_famOf	('V) CL_SetTheory_ops -> ('V -> 'V) -> 'V -> 'V
+CLT_SetTheory_Derive_Pt	CL_SetTheory_unitSet	('V) CL_SetTheory_ops -> 'V
+CLT_SetTheory_Derive_Pt	CL_SetTheory_univZero	('V) CL_SetTheory_ops -> 'V
+CLT_SetModel_Ops	CL_SetModel_propN	('V) CL_SetTheory_ops -> 'V -> ('V -> 'V) -> num
+CLT_SetTheory_Derive_Pt	CL_SetTheory_truthVal	('V) CL_SetTheory_ops -> bool -> 'V
+CLT_SetTheory_Derive_Pt	CL_SetTheory_eqv	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Sep	CL_SetTheory_sep	('V) CL_SetTheory_ops -> 'V -> ('V -> bool) -> 'V
+CLT_SetTheory_Derive_Graphs	CL_SetTheory_app	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Graphs	CL_SetTheory_piSet	('V) CL_SetTheory_ops -> 'V -> ('V -> 'V) -> 'V
+CLT_SetModel_Ops	CL_SetModel_piR	('V) CL_SetTheory_ops -> num -> 'V -> ('V -> 'V) -> 'V
+CLT_SetModel_Ops	CL_SetModel_piV	('V) CL_SetTheory_ops -> 'V -> ('V -> 'V) -> 'V
+CLT_SetModel_Value	CL_SetModel_quotInvSpace	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V -> 'V
+CLT_SetModel_Value	CL_SetModel_dnegSpace	('V) CL_SetTheory_ops -> 'V -> 'V
+CLT_SetTheory_Derive_LfpFam	CL_SetTheory_FamLe	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V -> bool
+CLT_SetTheory_Derive_LfpFam	CL_SetTheory_famSpaceIn	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_LfpFam	CL_SetTheory_IsClosedFamIn	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V -> 'V -> bool
+CLT_SetTheory_Derive_LfpFam	CL_SetTheory_lfpFamIn	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_LfpTuple	CL_SetTheory_TupleLe	('V) CL_SetTheory_ops -> num -> (num -> 'V) -> (num -> 'V) -> (num -> 'V) -> bool
+CLT_SetTheory_Derive_Natrec	CL_SetTheory_natIter	('V) CL_SetTheory_ops -> 'V -> 'V -> num -> 'V
+CLT_SetTheory_Derive_Natrec	CL_SetTheory_natrec	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Omega	CL_SetTheory_omega	('V) CL_SetTheory_ops -> 'V
+CLT_SetModel_Value	CL_SetModel_natSuccV	('V) CL_SetTheory_ops -> 'V
+CLT_SetModel_Value	CL_SetModel_natStepSpace	('V) CL_SetTheory_ops -> 'V -> 'V
+CLT_SetTheory_Derive_Quot	CL_SetTheory_QuotRel	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V -> 'V -> bool
+CLT_SetTheory_Derive_Quot	CL_SetTheory_qclass	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Quot	CL_SetTheory_quotSet	('V) CL_SetTheory_ops -> num -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Quot	CL_SetTheory_quotClass	('V) CL_SetTheory_ops -> num -> 'V -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Quot	CL_SetTheory_qrep	('V) CL_SetTheory_ops -> num -> 'V -> 'V -> 'V -> 'V
+CLT_SetModel_Value	CL_SetModel_quotLiftR	('V) CL_SetTheory_ops -> num -> 'V -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_Sigma	CL_SetTheory_sigmaSet	('V) CL_SetTheory_ops -> num -> 'V -> ('V -> 'V) -> 'V
+CLT_SetTheory_Derive_Sigma	CL_SetTheory_spair	('V) CL_SetTheory_ops -> 'V -> 'V -> 'V
+CLT_SetModel_TupleTower	CL_SetTheory_Tower_mkTower	('V) CL_SetTheory_ops -> ('V) list -> 'V
+CLT_SetTheory_Derive_Sigma	CL_SetTheory_sfst	('V) CL_SetTheory_ops -> 'V -> 'V
+CLT_SetTheory_Derive_Sigma	CL_SetTheory_ssnd	('V) CL_SetTheory_ops -> 'V -> 'V
+CLT_SetModel_TupleTower	CL_SetTheory_Tower_projS	('V) CL_SetTheory_ops -> num -> 'V -> 'V
+CLT_SetModel_Value	CL_SetModel_tupleOpV	('V) CL_SetTheory_ops -> num -> 'V -> (num -> 'V) -> num -> 'V
+CLT_SetTheory_Derive_Sigma	CL_SetTheory_unitSetAt	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_ndTowerSet	('V) CL_SetTheory_ops -> num -> (num -> 'V) -> num -> num -> 'V
+CLT_SetTheory_Derive_Sigma	CL_SetTheory_unitAt	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetTheory_Derive_Tg	CL_SetTheory_tg	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetTheory_Derive_TypeU	CL_SetTheory_Strict	('V) CL_SetTheory_ops -> 'V -> bool
+CLT_SetTheory_Derive_TypeU	CL_SetTheory_IsTy	('V) CL_SetTheory_ops -> 'V -> bool
+CLT_SetModel_Ops	CL_SetModel_AppliesTo	('V) CL_SetTheory_ops -> 'V -> 'V -> bool
+CLT_SetTheory_Derive_TypeU	CL_SetTheory_strictU	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetTheory_Derive_LfpFam	CL_SetTheory_famSpace	('V) CL_SetTheory_ops -> num -> 'V -> 'V
+CLT_SetTheory_Derive_LfpFam	CL_SetTheory_lfpFamSet	('V) CL_SetTheory_ops -> num -> 'V -> 'V -> 'V
+CLT_SetTheory_Derive_LfpTuple	CL_SetTheory_InTupleSpace	('V) CL_SetTheory_ops -> num -> num -> (num -> 'V) -> (num -> 'V) -> bool
+CLT_SetTheory_Derive_LfpTuple	CL_SetTheory_IsClosedTuple	('V) CL_SetTheory_ops -> num -> num -> (num -> 'V) -> ((num -> 'V) -> (num -> 'V)) -> (num -> 'V) -> bool
+CLT_SetTheory_Derive_LfpTuple	CL_SetTheory_lfpTuple	('V) CL_SetTheory_ops -> num -> num -> (num -> 'V) -> ((num -> 'V) -> (num -> 'V)) -> num -> 'V
+CLT_SetTheory_Derive_TypeU	CL_SetTheory_tyU	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetTheory_Derive_Univ	CL_SetTheory_univ	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetModel_Tower	CL_SetModel_TowerEnds	('V) CL_SetTheory_ops -> num -> 'V -> num -> bool
+CLT_SetModel_Tower	CL_SetModel_TowerEndsPt	('V) CL_SetTheory_ops -> num -> 'V -> num -> bool
+CLT_SetModel_Value	CL_SetModel_natMotiveSpace	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_natRecV	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_psigmaFibreSpace	('V) CL_SetTheory_ops -> num -> 'V -> 'V
+CLT_SetModel_Value	CL_SetModel_psigmaV	('V) CL_SetTheory_ops -> num -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_psigmaMkV	('V) CL_SetTheory_ops -> num -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_relSpace	('V) CL_SetTheory_ops -> 'V -> 'V
+CLT_SetModel_Value	CL_SetModel_quotV	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_quotMkV	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_quotLiftV	('V) CL_SetTheory_ops -> num -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_choiceV	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_emptyMotiveSpace	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_emptyRecV	('V) CL_SetTheory_ops -> num -> 'V
+CLT_SetModel_Value	CL_SetModel_lfpFamSpace	('V) CL_SetTheory_ops -> num -> 'V -> 'V
+CLT_SetModel_Value	CL_SetModel_lfpFamFunSpace	('V) CL_SetTheory_ops -> num -> 'V -> 'V
+CLT_SetModel_Value	CL_SetModel_lfpFamV	('V) CL_SetTheory_ops -> num -> num -> 'V
+CLT_Term_Const	CL_Term_lv	(num) list -> num -> num
+CLT_Term_Const	CL_Term_levMax	(num) list -> num
+CLT_Term_Const	CL_Term_tupleIdxSort	(num) list -> num
+CLT_SetModel_Value	CL_SetModel_tupleSortsSpace	('V) CL_SetTheory_ops -> num -> (num) list -> 'V
+CLT_Term_Const	CL_Term_tupleFamSort	num -> (num) list -> num
+CLT_SetModel_Value	CL_SetModel_tupleFamsSpace	('V) CL_SetTheory_ops -> num -> (num) list -> 'V -> 'V
+CLT_SetModel_Value	CL_SetModel_lfpTupleV	('V) CL_SetTheory_ops -> num -> (num) list -> 'V
+CLT_Term_Syntax	CL_Term_BConst_nat	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_natZero	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_natSucc	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_natRec	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_punit	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_punitUnit	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_psigma	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_psigmaMk	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_empty	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_emptyRec	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_quot	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_quotMk	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_quotLift	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_quotInd	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_quotSound	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_propext	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_choice	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_lfpFam	CL_Term_BConst
+CLT_Term_Syntax	CL_Term_BConst_lfpTuple	num -> CL_Term_BConst
+CLT_SetModel_Value	CL_SetModel_bval	('V) CL_SetTheory_ops -> CL_Term_BConst -> (num) list -> 'V
+CLT_Term_Syntax	CL_Term_Term_bvar	num -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_sort	num -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_const	CL_Term_BConst -> (num) list -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_app	CL_Term_Term -> CL_Term_Term -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_lam	CL_Term_Term -> CL_Term_Term -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_pi	CL_Term_Term -> CL_Term_Term -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_letE	CL_Term_Term -> CL_Term_Term -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_eqE	CL_Term_Term -> CL_Term_Term -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_fst	CL_Term_Term -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_snd	CL_Term_Term -> CL_Term_Term
+CLT_Term_Syntax	CL_Term_Term_prf	CL_Term_Term
+CLT_Semantics_Interp	CL_Semantics_interp	('V) CL_SetTheory_ops -> (num -> 'V) -> CL_Term_Term -> 'V
+CLT_Model_Env_Laws	CL_Model_TeleFit	('V) CL_SetTheory_ops -> (num -> 'V) -> CL_Term_Term -> ('V) list -> 'V -> bool
+CLT_Model_Env_Laws	CL_Model_TeleSkipFit	('V) CL_SetTheory_ops -> (num -> 'V) -> CL_Term_Term -> ('V) list -> ('V) list -> 'V -> bool
+CLT_Semantics_Sat	CL_Semantics_Sat	('V) CL_SetTheory_ops -> (CL_Term_Term) list -> (num -> 'V) -> bool
+CLT_Semantics_Tower_TowerKit	CL_Semantics_mkLamsAV	(CL_Term_Term) list -> CL_Term_Term -> CL_Term_Term
+CLT_Semantics_Tower_TowerKit	CL_Semantics_mkPisAV	(CL_Term_Term) list -> CL_Term_Term -> CL_Term_Term
+CLT_Semantics_WellDenoted	CL_Semantics_WellDenoted	('V) CL_SetTheory_ops -> (num -> 'V) -> CL_Term_Term -> bool
+CLT_Model_Currency	CL_Model_WellDenotedTy	('V) CL_SetTheory_ops -> (num -> 'V) -> CL_Term_Term -> bool
+CLT_Model_Env_Laws	CL_Model_LeafReads	('V) CL_SetTheory_ops -> CL_Term_Term -> CL_Term_Term -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_Graded	('V) CL_SetTheory_ops -> (CL_Term_Term) list -> CL_Term_Term -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_GradedTy	('V) CL_SetTheory_ops -> (CL_Term_Term) list -> CL_Term_Term -> bool
+CLT_Term_Subst	CL_Term_Term_liftN	num -> CL_Term_Term -> num -> CL_Term_Term
+CLT_Term_Subst	CL_Term_Term_inst	CL_Term_Term -> CL_Term_Term -> num -> CL_Term_Term
+CLT_Model_Env_Laws	CL_Model_TeleFitPA	('V) CL_SetTheory_ops -> (num -> 'V) -> CL_Term_Term -> (CL_Term_Term) list -> CL_Term_Term -> bool
+CLT_Model_Env_Laws	CL_Term_Term_instRevChain	(CL_Term_Term) list -> CL_Term_Term -> CL_Term_Term
+CLT_Model_Env_Laws	CL_Term_Term_peelPis	CL_Term_Term -> (CL_Term_Term) list -> (CL_Term_Term) option
+CLT_Term_Syntax	CL_Term_instInhabitedTerm	CL_Term_Term
+CLT_Model_Env_Laws	CL_Model_TowerRowsAt	('V) CL_SetTheory_ops -> num -> CL_Expr -> num -> num -> (CL_Term_Term) list -> bool
+CLT_Term_Syntax	CL_Term_Term_mkAppN	CL_Term_Term -> (CL_Term_Term) list -> CL_Term_Term
+CLT_Model_Env_Laws	CL_Model_FamFit	('V) CL_SetTheory_ops -> (num -> 'V) -> CL_Term_Term -> ('V) list -> bool
+CLT_Model_Env_Laws	CL_Model_IotaIndexPin	('V) CL_SetTheory_ops -> (num -> 'V) -> CL_Term_Term -> num -> num -> num -> (CL_Term_Term) list -> bool
+CLT_Model_Env_Laws	CL_Model_IotaIndexPinC	('V) CL_SetTheory_ops -> (num -> 'V) -> CL_Term_Term -> num -> num -> num -> (CL_Term_Term) list -> bool
+CLT_Verify_Denote	CL_Verify_natLitT	CL_Term_Term -> CL_Term_Term -> num -> CL_Term_Term
+CLT_Verify_Denote	CL_Verify_charListT	CL_Term_Term -> CL_Term_Term -> CL_Term_Term -> CL_Term_Term -> CL_Term_Term -> (CL_Char) list -> CL_Term_Term
+CLT_Verify_Denote	CL_Verify_levelParamsAt	CL_Env -> CL_Name -> (CL_Name) list
+CLT_Verify_Denote	CL_Verify_projNV	num -> CL_Term_Term -> CL_Term_Term
+CLT_Verify_Denote_OpenVars	CL_Verify_openRev	num -> num -> CL_Expr -> CL_Expr
+CLT_Verify_Denote_Pinned	CL_Verify_PinCopy	CL_ConstantInfo -> CL_ConstantInfo -> bool
+CLT_Verify_Denote_VClosed	CL_Term_Term_bvarsBelow	num -> CL_Term_Term -> bool
+CLT_Verify_Denote_VClosed	CL_Term_Term_Closed	CL_Term_Term -> bool
+CLT_Verify_EnvPreds	CL_uN	CL_Name
+CLT_Verify_EnvPreds	CL_vN	CL_Name
+CLT_Verify_Denote_Pinned	CL_Verify_pinnedStructT	CL_Name -> (CL_Name -> num) -> (CL_Term_Term) option
+CLT_Verify_EnvPreds	CL_RecCtorsStored	CL_Env -> bool
+CLT_Verify_EnvPreds	CL_TableHead	CL_Env -> CL_ProjTable -> bool
+CLT_Verify_EnvPreds	CL_ProjOkT	CL_Env -> bool
+CLT_Verify_EnvPreds	CL_eqI	CL_ConstantInfo
+CLT_Verify_EnvPreds	CL_natI	CL_ConstantInfo
+CLT_Verify_EnvPreds	CL_emptyI	CL_ConstantInfo
+CLT_Verify_EnvPreds	CL_falseI	CL_ConstantInfo
+CLT_Verify_EnvPreds	CL_pinnedInfo	CL_Name -> CL_ConstantInfo
+CLT_Verify_Denote_Pinned	CL_Verify_PinLinked	CL_Env -> CL_Name -> CL_ConstantInfo -> bool
+CLT_Verify_EnvWF	CL_TableWF	CL_Env -> CL_ProjTable -> bool
+CLT_Verify_EnvWF	CL_IndWF	CL_ConstantInfo -> bool
+CLT_Verify_EnvWF	CL_CtorWF	CL_ConstantInfo -> bool
+CLT_Verify_EnvWF	CL_RuleWF	CL_ConstantInfo -> bool
+CLT_Verify_Inductives_NestedRead	CL_NestedRead	(CL_Expr -> bool) -> (CL_Name) list -> CL_Expr -> num -> num -> num -> (CL_Level) list -> (CL_Expr) list -> bool
+CLT_Verify_EnvWF	CL_ConstWF	CL_Env -> CL_ConstantInfo -> bool
+CLT_Verify_EnvWF	CL_EnvWF	CL_Env -> bool
+CLT_Verify_InferLeaves	CL_Expr_LeavesBounded	CL_Expr -> bool
+CLT_Verify_Level	CL_Level_substFn	(CL_Name -> num) -> (CL_Name) list -> (CL_Level) list -> CL_Name -> num
+CLT_Verify_Denote	CL_Verify_denote	(CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> CL_Env -> (CL_Name -> num) -> num -> CL_Expr -> (CL_Term_Term) option
+CLT_Model_Env_Laws	CL_Model_FamNZ	('V) CL_SetTheory_ops -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> CL_Env -> (CL_Name -> num) -> CL_ConstantVal -> (CL_Level) list -> bool
+CLT_Verify_Denote_Lemmas	CL_Verify_DenoteSpine	(CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> CL_Env -> (CL_Name -> num) -> num -> (CL_Expr) list -> (CL_Term_Term) list -> bool
+CLT_Verify_Denote_Pinned	CL_Verify_pinVal	(CL_Name) list -> (CL_Name) list -> (CL_Name -> num) -> CL_Name -> num
+CLT_Verify_Denote_Pinned	CL_Verify_BasisPinnedTT	CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> bool
+CLT_Model_Env_EnvModel	CL_Model_EnvModel	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> bool
+CLT_Model_Currency	CL_Model_LeavesGr	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> (num -> 'V) -> bool
+CLT_Model_Env_Laws	CL_Model_EtaCoherent	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_Name -> CL_Name -> (CL_Name) list -> (CL_Level) list -> num -> ((num -> 'V) -> (('V) list -> ('V -> ('V) list))) -> bool
+CLT_Model_Env_Laws	CL_Model_RecRuleExtra	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_Name -> CL_ConstantVal -> num -> num -> bool -> CL_RecRule -> bool
+CLT_Model_Env_Laws	CL_Model_RuleParamsRead	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_ConstantVal -> num -> num -> (CL_Level) list -> CL_RecRule -> (num -> 'V) -> (CL_Term_Term) list -> (CL_Term_Term) list -> bool
+CLT_Model_Env_Laws	CL_Model_RecRuleFit	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_ConstantVal -> num -> num -> CL_RecRule -> bool
+CLT_Model_Env_Laws	CL_Model_RecRuleLaw	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_Name -> CL_ConstantVal -> num -> num -> bool -> CL_RecRule -> bool
+CLT_Model_Env_Laws	CL_Model_RecRules	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> bool
+CLT_Model_Env_Laws	CL_Model_TowerEtaLaw	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_Name -> CL_ProjTable -> bool
+CLT_Model_Env_Laws	CL_Model_TowerTableLaw	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_Name -> CL_ProjTable -> bool
+CLT_Model_Env_Laws	CL_Model_RowsAt	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_ProjEntry -> (CL_Level) list -> CL_ConstantVal -> num -> bool
+CLT_Model_Env_Laws	CL_Model_TowerGuardAt	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_ProjEntry -> (CL_Level) list -> CL_ConstantVal -> bool
+CLT_Model_Env_Laws	CL_Model_ConstType	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> bool
+CLT_Model_Env_Laws	CL_Model_NatHeads	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> bool
+CLT_Model_Env_Laws	CL_Model_AcvalDefnInst	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> bool
+CLT_Model_Rules_IORel	CL_Model_Rules_IOMem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> (num -> 'V) -> 'V -> bool
+CLT_Model_Rules_IORel	CL_Model_Rules_IOHered	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> (num -> 'V) -> 'V -> bool
+CLT_Model_Rules_IORel	CL_Model_Rules_IORel	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> (num -> 'V) -> 'V -> bool
+CLT_Model_Rules_IORel	CL_Model_Rules_IORelN	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> CL_Expr -> (num -> 'V) -> 'V -> bool
+CLT_Model_Rules_Inputs	CL_Model_Rules_NatSuccRow	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> bool
+CLT_Model_Rules_Inputs	CL_Model_Rules_NatOpRow	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> bool
+CLT_Model_Rules_Inputs	CL_Model_Rules_NatOpHead	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_ProjGuardSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_ProjEntry -> (CL_Level) list -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_IotaCaseSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> bool -> CL_ConstantVal -> (CL_Level) list -> bool -> bool
+CLT_Verify_ProjTele	CL_projTele	num -> CL_Expr -> CL_Expr
+CLT_Model_Env_Laws	CL_Model_TowerEntryLaw	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_Name -> num -> CL_ProjEntry -> bool
+CLT_Model_Env_Laws	CL_Model_TowerOk	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> bool
+CLT_Model_Rules_Inputs	CL_Model_Rules_RulesInputs	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> bool
+CLT_Verify_Shift	CL_Expr_fvarsBelow	num -> CL_Expr -> bool
+CLT_Model_Currency	CL_Model_CtxOk	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> (CL_Term_Term) list -> CL_Expr -> bool
+CLT_Model_Currency	CL_Model_CtxOkS	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> (CL_Term_Term) list -> CL_Expr -> bool
+CLT_Verify_Shift	CL_Expr_WScoped	num -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_Frame	num -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_RedSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_DefEqSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_DefEqLamsSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_InferSemFull	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_InferSemIO	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_PropPt	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_GuardRowsSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_Level -> ((num # CL_Expr)) list -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_FormerSortSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> num -> CL_Expr -> CL_Level -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_InferSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> CL_Rules_Grade -> num -> CL_Expr -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_CertsFSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> (CL_Expr) list -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_DefEqListSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> (CL_Expr) list -> (CL_Expr) list -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_UnitLikeSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_UnitFieldsSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> num -> bool
+CLT_Model_Rules_Motive	CL_Model_Rules_DefEqExpandSem	('V) CL_SetTheory_ops -> CL_Env -> (CL_Name -> ((CL_Name -> num) -> CL_Term_Term)) -> (CL_Name -> num) -> num -> CL_Expr -> CL_Expr -> CL_Expr -> bool

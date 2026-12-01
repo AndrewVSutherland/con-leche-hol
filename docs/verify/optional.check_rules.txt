@@ -1,0 +1,47 @@
+# output of the optional check, run on a copy of this tree. Home directories are written as ~.
+Red_refl                 binders  2  premises  0  OK
+Red_trans                binders  4  premises  2  OK
+Red_appFn                binders  4  premises  1  OK
+Red_beta                 binders  4  premises  0  OK
+Red_zeta                 binders  4  premises  0  OK
+Red_delta                binders  5  premises  3  OK
+Red_iota                 binders 26  premises 27  OK
+Red_iotaProp             binders 27  premises 30  OK
+Red_iotaNested           binders 31  premises 29  OK
+Red_iotaSlot             binders 25  premises 25  OK
+Red_iotaNestedSlot       binders 30  premises 27  OK
+Red_iotaStrict           binders 31  premises 28  OK
+Red_iotaNestedStrict     binders 36  premises 30  OK
+Red_iotaK                binders 16  premises 11  OK
+DefEq_refl               binders  2  premises  0  OK
+DefEq_symm               binders  3  premises  1  OK
+DefEq_redL               binders  4  premises  2  OK
+DefEq_sort               binders  3  premises  1  OK
+DefEq_const              binders  4  premises  1  OK
+DefEq_pi                 binders  5  premises  2  OK
+DefEq_lam                binders  7  premises  5  OK
+DefEq_lamProp            binders  7  premises  5  OK
+DefEq_lamConst           binders  5  premises  4  OK
+DefEq_etaProp            binders  9  premises  7  OK
+DefEq_appIn              binders  8  premises  4  OK
+DefEq_app                binders  5  premises  2  OK
+DefEq_eta                binders  8  premises  6  OK
+DefEq_proofIrrel         binders  9  premises  8  OK
+DefEq_lams               binders  3  premises  1  OK
+DefEqLams_refl           binders  2  premises  0  OK
+DefEqLams_inner          binders  7  premises  5  OK
+DefEqLams_outer          binders  5  premises  2  OK
+DefEqIn_of               binders  4  premises  1  OK
+DefEqIn_symm             binders  4  premises  1  OK
+DefEqIn_lam              binders  8  premises  2  OK
+DefEqIn_eta              binders  7  premises  2  OK
+Infer_bvar               binders  3  premises  1  OK
+Infer_sort               binders  2  premises  0  OK
+Infer_const              binders  4  premises  2  OK
+Infer_pi                 binders  7  premises  4  OK
+Infer_lam                binders  6  premises  3  OK
+Infer_app                binders  7  premises  4  OK
+Infer_letE               binders  8  premises  5  OK
+rules per relation: Red 14, DefEq 15, DefEqLams 3, DefEqIn 4, Infer 7 ; total 43
+ALL RULES AGREE
+exit 0

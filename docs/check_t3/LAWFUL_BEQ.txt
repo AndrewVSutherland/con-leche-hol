@@ -1,0 +1,15 @@
+ConLeche.Name	ConLeche.instBEqName	LawfulBEq proved by instance resolution in Lean
+Nat	instBEqOfDecidableEq	LawfulBEq proved by instance resolution in Lean
+UInt64	instLinearOrderPackageUInt64.toBEq	LawfulBEq proved by instance resolution in Lean
+List ConLeche.Name	List.instBEq	LawfulBEq proved by instance resolution in Lean
+ConLeche.Expr	ConLeche.Expr.instBEq	LawfulBEq proved by instance resolution in Lean
+Bool	instBEqOfDecidableEq	LawfulBEq proved by instance resolution in Lean
+List ConLeche.Level	List.instBEq	LawfulBEq proved by instance resolution in Lean
+List ConLeche.Expr	List.instBEq	LawfulBEq proved by instance resolution in Lean
+Array ConLeche.Expr	Array.instBEq	LawfulBEq proved by instance resolution in Lean
+UInt32	instLinearOrderPackageUInt32.toBEq	LawfulBEq proved by instance resolution in Lean
+ConLeche.Level	ConLeche.instBEqLevel	LawfulBEq proved by instance resolution in Lean
+ConLeche.Literal	instBEqOfDecidableEq	LawfulBEq proved by instance resolution in Lean
+Option Bool	instBEqOption	LawfulBEq proved by instance resolution in Lean
+Option Nat	instBEqOption	LawfulBEq proved by instance resolution in Lean
+ConLeche.RecRuleFire	instBEqOfDecidableEq	LawfulBEq proved by instance resolution in Lean

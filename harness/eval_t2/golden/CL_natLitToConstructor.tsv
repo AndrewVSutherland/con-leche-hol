@@ -1,0 +1,6 @@
+CL_natLitToConstructor	0	(const (str (str anonymous "Nat") "zero") [])
+CL_natLitToConstructor	1	(app (const (str (str anonymous "Nat") "succ") []) @E215)
+CL_natLitToConstructor	2	(app (const (str (str anonymous "Nat") "succ") []) (lit (natVal 1)))
+CL_natLitToConstructor	3	(app (const (str (str anonymous "Nat") "succ") []) (lit (natVal 2)))
+CL_natLitToConstructor	5	(app (const (str (str anonymous "Nat") "succ") []) (lit (natVal 4)))
+CL_natLitToConstructor	20	(app (const (str (str anonymous "Nat") "succ") []) (lit (natVal 19)))

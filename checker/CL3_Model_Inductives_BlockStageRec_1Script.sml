@@ -1,0 +1,21 @@
+Theory CL3_Model_Inductives_BlockStageRec_1
+Ancestors
+  list rich_list option arithmetic words integer finite_map gcd string alist sum combin relation pred_set pair
+  CLT_Prelude CLT3_Prelude CL_T3Lemmas CL_T3Instances CLT3_Kernel_Inductives_BlockShape CLT_Kernel_CoreDefs
+  CLT_Kernel_Env CLT_Kernel_Expr CLT_Kernel_Name CLT_Term_Syntax CLT_Verify_Denote CLT_Verify_Denote_Pinned
+  CLT_Verify_EnvPreds CLT_Verify_EnvWF CLT3_Kernel_CoreDefs CLT_Kernel_Basis_Names CLT_Kernel_ExprOps
+  CLT_Kernel_Level CLT_Model_Currency CLT_Model_Env_EnvModel CLT_Model_Env_Laws CLT_Semantics_Interp
+  CLT_Semantics_WellDenoted CLT_SetTheory_Core CLT_Verify_Denote_VClosed CL_T3FEnvOk CL_T3InstancesPairM
+  CL_T3PairM CL_T3TeleS CL_T3Triple CL3_Kernel_Inductives_BlockInstall_1 CL3_Semantics_IndBlockFacts_1
+  CL3_Verify_Denote_ConstsBound_1 CL3_Verify_Denote_ConstsBound_2 CL3_Verify_Extend_Recs_1
+  CL3_Verify_Inductives_BlockWF_1 CL3_Verify_Inductives_BlockWF_2 CL3_Verify_Inductives_BlockWF_3
+  CL3_Verify_Inductives_BlockWF_4 CL3_Model_Env_BlockLfp_1 CL3_Model_Env_BlockLfp_2 CL3_Model_Env_BlockLfp_3
+  CL3_Model_Env_BlockLfp_4 CL3_Model_Env_BlockLfp_5 CL3_Model_Env_BlockLfp_6 CL3_Model_Env_BlockLfp_7
+  CL3_Model_Env_BlockLfp_8 CL3_Model_Env_EnvModelM_1 CL3_Model_Env_EnvModelM_2 CL3_Model_Env_EnvModelM_3
+  CL3_Model_Env_EnvModelM_4 CL3_Verify_EnvWF_1 CL3_Verify_EnvWF_2 CL3_Verify_EnvWF_3
+Libs intLib wordsLib
+
+val _ = (intLib.deprecate_int (); numLib.prefer_num ());
+
+(* Lean: ConLeche.Model.RecDatum  Model_Inductives_BlockStageRec.lean:59 *)
+(* erased: type abbreviation: unfolded at each use *)

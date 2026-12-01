@@ -1,0 +1,1710 @@
+(IndSpec_classField @S15@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S15@ @N0@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (const "S" [])))
+(IndSpec_classField @S15@ @N0@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S15@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S15@ @N0@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S15@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S15@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S15@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S15@ @N0@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "S" []) (bvar 0)))
+(IndSpec_classField @S15@ @N0@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S15@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S15@ @N0@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S15@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S15@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S15@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S15@ @N0@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S15@ @N0@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S15@ @N0@ 2 Field_container)	container
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S15@ @N0@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S15@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S15@ @N0@ 2 Field_container)	container
+(IndSpec_classField @S16@ @N1@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S16@ @N1@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (const "T" [(param "u")])))
+(IndSpec_classField @S16@ @N1@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S16@ @N1@ 0 Field_container)	container
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S16@ @N1@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S16@ @N1@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S16@ @N1@ 0 Field_container)	container
+(IndSpec_classField @S16@ @N1@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S16@ @N1@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "T" [(param "u")]) (bvar 0)))
+(IndSpec_classField @S16@ @N1@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S16@ @N1@ 1 Field_container)	container
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S16@ @N1@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S16@ @N1@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S16@ @N1@ 1 Field_container)	container
+(IndSpec_classField @S16@ @N1@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S16@ @N1@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S16@ @N1@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S16@ @N1@ 2 Field_container)	container
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S16@ @N1@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S16@ @N1@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S16@ @N1@ 2 Field_container)	container
+(IndSpec_classField @S17@ @N2@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S17@ @N2@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (const "T" [])))
+(IndSpec_classField @S17@ @N2@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S17@ @N2@ 0 Field_container)	container
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S17@ @N2@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S17@ @N2@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S17@ @N2@ 0 Field_container)	container
+(IndSpec_classField @S17@ @N2@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S17@ @N2@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "T" []) (bvar 0)))
+(IndSpec_classField @S17@ @N2@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S17@ @N2@ 1 Field_container)	container
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S17@ @N2@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S17@ @N2@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S17@ @N2@ 1 Field_container)	container
+(IndSpec_classField @S17@ @N2@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S17@ @N2@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S17@ @N2@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S17@ @N2@ 2 Field_container)	container
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S17@ @N2@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S17@ @N2@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S17@ @N2@ 2 Field_container)	container
+(IndSpec_classField @S18@ @N3@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "True" []))
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S18@ @N3@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "PAnd" []) (const "True" [])))
+(IndSpec_classField @S18@ @N3@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S18@ @N3@ 0 Field_container)	container
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "True" []))
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S18@ @N3@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S18@ @N3@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S18@ @N3@ 0 Field_container)	container
+(IndSpec_classField @S18@ @N3@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "True" []))
+(IndSpec_classField @S18@ @N3@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "True" []) (bvar 0)))
+(IndSpec_classField @S18@ @N3@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S18@ @N3@ 1 Field_container)	container
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "True" []))
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S18@ @N3@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S18@ @N3@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S18@ @N3@ 1 Field_container)	container
+(IndSpec_classField @S18@ @N3@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S18@ @N3@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S18@ @N3@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S18@ @N3@ 2 Field_container)	container
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "True" []))
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_bvar 3)))	(reflexive [] [])
+(IndSpec_classField @S18@ @N3@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S18@ @N3@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S18@ @N3@ 2 Field_container)	container
+(IndSpec_classField @S19@ @N4@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "TI" []))
+(IndSpec_classField @S19@ @N4@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "TI" []) (app (const "Bool.not" []) (const "Bool.false" []))))
+(IndSpec_classField @S19@ @N4@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S19@ @N4@ 0 Field_container)	container
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "TI" []))
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S19@ @N4@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S19@ @N4@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S19@ @N4@ 0 Field_container)	container
+(IndSpec_classField @S19@ @N4@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S19@ @N4@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "Bool.not" []) (const "Bool.false" [])) (bvar 0)))
+(IndSpec_classField @S19@ @N4@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S19@ @N4@ 1 Field_container)	container
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "TI" []))
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S19@ @N4@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S19@ @N4@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S19@ @N4@ 1 Field_container)	container
+(IndSpec_classField @S19@ @N4@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S19@ @N4@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S19@ @N4@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S19@ @N4@ 2 Field_container)	container
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (const "TI" []))
+(IndSpec_classField @S19@ @N4@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S19@ @N4@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S19@ @N4@ 2 Field_container)	container
+(IndSpec_classField @S20@ @N5@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "True" []))
+(IndSpec_classField @S20@ @N5@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "True" []) (const "NOr" [])))
+(IndSpec_classField @S20@ @N5@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S20@ @N5@ 0 Field_container)	container
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "True" []))
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S20@ @N5@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S20@ @N5@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S20@ @N5@ 0 Field_container)	container
+(IndSpec_classField @S20@ @N5@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S20@ @N5@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "NOr" []) (bvar 0)))
+(IndSpec_classField @S20@ @N5@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S20@ @N5@ 1 Field_container)	container
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "True" []))
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S20@ @N5@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S20@ @N5@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S20@ @N5@ 1 Field_container)	container
+(IndSpec_classField @S20@ @N5@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S20@ @N5@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S20@ @N5@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S20@ @N5@ 2 Field_container)	container
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (const "True" []))
+(IndSpec_classField @S20@ @N5@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S20@ @N5@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S20@ @N5@ 2 Field_container)	container
+(IndSpec_classField @S21@ @N6@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S21@ @N6@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "Nat" []) (const "T" [])))
+(IndSpec_classField @S21@ @N6@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S21@ @N6@ 0 Field_container)	container
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S21@ @N6@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S21@ @N6@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S21@ @N6@ 0 Field_container)	container
+(IndSpec_classField @S21@ @N6@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "T" []))
+(IndSpec_classField @S21@ @N6@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "T" []) (bvar 0)))
+(IndSpec_classField @S21@ @N6@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S21@ @N6@ 1 Field_container)	container
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "T" []))
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S21@ @N6@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S21@ @N6@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S21@ @N6@ 1 Field_container)	container
+(IndSpec_classField @S21@ @N6@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S21@ @N6@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S21@ @N6@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S21@ @N6@ 2 Field_container)	container
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "T" []))
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S21@ @N6@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S21@ @N6@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S21@ @N6@ 2 Field_container)	container
+(IndSpec_classField @S28@ @N7@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S28@ @N7@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (const "P" [])))
+(IndSpec_classField @S28@ @N7@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S28@ @N7@ 0 Field_container)	container
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S28@ @N7@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S28@ @N7@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S28@ @N7@ 0 Field_container)	container
+(IndSpec_classField @S28@ @N7@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S28@ @N7@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "P" []) (bvar 0)))
+(IndSpec_classField @S28@ @N7@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S28@ @N7@ 1 Field_container)	container
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S28@ @N7@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S28@ @N7@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S28@ @N7@ 1 Field_container)	container
+(IndSpec_classField @S28@ @N7@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S28@ @N7@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S28@ @N7@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S28@ @N7@ 2 Field_container)	container
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S28@ @N7@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S28@ @N7@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S28@ @N7@ 2 Field_container)	container
+(IndSpec_classField @S29@ @N8@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S29@ @N8@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (const "NegT" [])))
+(IndSpec_classField @S29@ @N8@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S29@ @N8@ 0 Field_container)	container
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S29@ @N8@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S29@ @N8@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S29@ @N8@ 0 Field_container)	container
+(IndSpec_classField @S29@ @N8@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S29@ @N8@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "NegT" []) (bvar 0)))
+(IndSpec_classField @S29@ @N8@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S29@ @N8@ 1 Field_container)	container
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S29@ @N8@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S29@ @N8@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S29@ @N8@ 1 Field_container)	container
+(IndSpec_classField @S29@ @N8@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S29@ @N8@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S29@ @N8@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S29@ @N8@ 2 Field_container)	container
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S29@ @N8@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S29@ @N8@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S29@ @N8@ 2 Field_container)	container
+(IndSpec_classField @S30@ @N9@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "T.base" []))
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S30@ @N9@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "T" []) (const "T.base" [])))
+(IndSpec_classField @S30@ @N9@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S30@ @N9@ 0 Field_container)	container
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "T.base" []))
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S30@ @N9@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S30@ @N9@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S30@ @N9@ 0 Field_container)	container
+(IndSpec_classField @S30@ @N9@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "T.base" []))
+(IndSpec_classField @S30@ @N9@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "T.base" []) (bvar 0)))
+(IndSpec_classField @S30@ @N9@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S30@ @N9@ 1 Field_container)	container
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "T.base" []))
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S30@ @N9@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S30@ @N9@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S30@ @N9@ 1 Field_container)	container
+(IndSpec_classField @S30@ @N9@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S30@ @N9@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S30@ @N9@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S30@ @N9@ 2 Field_container)	container
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "T.base" []))
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_bvar 3)))	(reflexive [] [])
+(IndSpec_classField @S30@ @N9@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S30@ @N9@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S30@ @N9@ 2 Field_container)	container
+(IndSpec_classField @S45@ @N10@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [(const "Nat.zero" [])])
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S45@ @N10@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (const "IdxSort.NT" []) (const "Nat.zero" []))))
+(IndSpec_classField @S45@ @N10@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S45@ @N10@ 0 Field_container)	container
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [(const "Nat.zero" [])])
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S45@ @N10@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S45@ @N10@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S45@ @N10@ 0 Field_container)	container
+(IndSpec_classField @S45@ @N10@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [(const "Nat.zero" [])])
+(IndSpec_classField @S45@ @N10@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "IdxSort.NT" []) (const "Nat.zero" [])) (bvar 0)))
+(IndSpec_classField @S45@ @N10@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S45@ @N10@ 1 Field_container)	container
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [(const "Nat.zero" [])])
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S45@ @N10@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S45@ @N10@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S45@ @N10@ 1 Field_container)	container
+(IndSpec_classField @S45@ @N10@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S45@ @N10@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S45@ @N10@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S45@ @N10@ 2 Field_container)	container
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [(const "Nat.zero" [])])
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S45@ @N10@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S45@ @N10@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S45@ @N10@ 2 Field_container)	container
+(IndSpec_classField @S55@ @N11@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S55@ @N11@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (const "RP" []) (bvar 0))))
+(IndSpec_classField @S55@ @N11@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S55@ @N11@ 0 Field_container)	container
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S55@ @N11@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S55@ @N11@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S55@ @N11@ 0 Field_container)	container
+(IndSpec_classField @S55@ @N11@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S55@ @N11@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "RP" []) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S55@ @N11@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S55@ @N11@ 1 Field_container)	container
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S55@ @N11@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S55@ @N11@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S55@ @N11@ 1 Field_container)	container
+(IndSpec_classField @S55@ @N11@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S55@ @N11@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S55@ @N11@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S55@ @N11@ 2 Field_container)	container
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S55@ @N11@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S55@ @N11@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S55@ @N11@ 2 Field_container)	container
+(IndSpec_classField @S56@ @N12@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S56@ @N12@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (const "RR" []) (bvar 0))))
+(IndSpec_classField @S56@ @N12@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S56@ @N12@ 0 Field_container)	container
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S56@ @N12@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S56@ @N12@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S56@ @N12@ 0 Field_container)	container
+(IndSpec_classField @S56@ @N12@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S56@ @N12@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "RR" []) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S56@ @N12@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S56@ @N12@ 1 Field_container)	container
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S56@ @N12@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S56@ @N12@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S56@ @N12@ 1 Field_container)	container
+(IndSpec_classField @S56@ @N12@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S56@ @N12@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S56@ @N12@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S56@ @N12@ 2 Field_container)	container
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S56@ @N12@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S56@ @N12@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S56@ @N12@ 2 Field_container)	container
+(IndSpec_classField @S57@ @N13@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S57@ @N13@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (const "E" []) (bvar 0))))
+(IndSpec_classField @S57@ @N13@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S57@ @N13@ 0 Field_container)	container
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S57@ @N13@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S57@ @N13@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S57@ @N13@ 0 Field_container)	container
+(IndSpec_classField @S57@ @N13@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S57@ @N13@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "E" []) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S57@ @N13@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S57@ @N13@ 1 Field_container)	container
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S57@ @N13@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S57@ @N13@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S57@ @N13@ 1 Field_container)	container
+(IndSpec_classField @S57@ @N13@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S57@ @N13@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S57@ @N13@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S57@ @N13@ 2 Field_container)	container
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S57@ @N13@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S57@ @N13@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S57@ @N13@ 2 Field_container)	container
+(IndSpec_classField @S58@ @N14@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (app (const "E" []) (bvar 0)))
+(IndSpec_classField @S58@ @N14@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "E" []) (bvar 0)) (app (const "Option.none" [zero]) (bvar 0))))
+(IndSpec_classField @S58@ @N14@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S58@ @N14@ 0 Field_container)	container
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (app (const "E" []) (bvar 0)))
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 0))
+(IndSpec_classField @S58@ @N14@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 1))
+(IndSpec_classField @S58@ @N14@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S58@ @N14@ 0 Field_container)	container
+(IndSpec_classField @S58@ @N14@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S58@ @N14@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "Option.none" [zero]) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S58@ @N14@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S58@ @N14@ 1 Field_container)	container
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (app (const "E" []) (bvar 1)))
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S58@ @N14@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 1))
+(IndSpec_classField @S58@ @N14@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S58@ @N14@ 1 Field_container)	container
+(IndSpec_classField @S58@ @N14@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S58@ @N14@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S58@ @N14@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S58@ @N14@ 2 Field_container)	container
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (app (const "E" []) (bvar 2)))
+(IndSpec_classField @S58@ @N14@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S58@ @N14@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S58@ @N14@ 2 Field_container)	container
+(IndSpec_classField @S64@ @N15@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S64@ @N15@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (const "P4C" []) (bvar 0))))
+(IndSpec_classField @S64@ @N15@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S64@ @N15@ 0 Field_container)	container
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S64@ @N15@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S64@ @N15@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S64@ @N15@ 0 Field_container)	container
+(IndSpec_classField @S64@ @N15@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S64@ @N15@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "P4C" []) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S64@ @N15@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S64@ @N15@ 1 Field_container)	container
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S64@ @N15@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S64@ @N15@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S64@ @N15@ 1 Field_container)	container
+(IndSpec_classField @S64@ @N15@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S64@ @N15@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S64@ @N15@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S64@ @N15@ 2 Field_container)	container
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S64@ @N15@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S64@ @N15@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S64@ @N15@ 2 Field_container)	container
+(IndSpec_classField @S65@ @N16@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S65@ @N16@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (const "T" []) (bvar 0))))
+(IndSpec_classField @S65@ @N16@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S65@ @N16@ 0 Field_container)	container
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S65@ @N16@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S65@ @N16@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S65@ @N16@ 0 Field_container)	container
+(IndSpec_classField @S65@ @N16@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S65@ @N16@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "T" []) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S65@ @N16@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S65@ @N16@ 1 Field_container)	container
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S65@ @N16@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S65@ @N16@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S65@ @N16@ 1 Field_container)	container
+(IndSpec_classField @S65@ @N16@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S65@ @N16@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S65@ @N16@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S65@ @N16@ 2 Field_container)	container
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S65@ @N16@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S65@ @N16@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S65@ @N16@ 2 Field_container)	container
+(IndSpec_classField @S66@ @N17@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (app (const "PEq" []) (bvar 0)))
+(IndSpec_classField @S66@ @N17@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "PEq" []) (bvar 0)) (const "True" [])))
+(IndSpec_classField @S66@ @N17@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S66@ @N17@ 0 Field_container)	container
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (app (const "PEq" []) (bvar 0)))
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (sort zero))
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 0))
+(IndSpec_classField @S66@ @N17@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 1))
+(IndSpec_classField @S66@ @N17@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S66@ @N17@ 0 Field_container)	container
+(IndSpec_classField @S66@ @N17@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S66@ @N17@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "True" []) (bvar 0)))
+(IndSpec_classField @S66@ @N17@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S66@ @N17@ 1 Field_container)	container
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (app (const "PEq" []) (bvar 1)))
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (sort zero))
+(IndSpec_classField @S66@ @N17@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 1))
+(IndSpec_classField @S66@ @N17@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S66@ @N17@ 1 Field_container)	container
+(IndSpec_classField @S66@ @N17@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S66@ @N17@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S66@ @N17@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S66@ @N17@ 2 Field_container)	container
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (app (const "PEq" []) (bvar 2)))
+(IndSpec_classField @S66@ @N17@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (sort zero))
+(IndSpec_classField @S66@ @N17@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S66@ @N17@ 2 Field_container)	container
+(IndSpec_classField @S67@ @N18@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (app (const "E" []) (bvar 0)))
+(IndSpec_classField @S67@ @N18@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "E" []) (bvar 0)) (app (const "Option.none" [zero]) (bvar 0))))
+(IndSpec_classField @S67@ @N18@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S67@ @N18@ 0 Field_container)	container
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (app (const "E" []) (bvar 0)))
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 0))
+(IndSpec_classField @S67@ @N18@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 1))
+(IndSpec_classField @S67@ @N18@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S67@ @N18@ 0 Field_container)	container
+(IndSpec_classField @S67@ @N18@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S67@ @N18@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "Option.none" [zero]) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S67@ @N18@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S67@ @N18@ 1 Field_container)	container
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (app (const "E" []) (bvar 1)))
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S67@ @N18@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 1))
+(IndSpec_classField @S67@ @N18@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S67@ @N18@ 1 Field_container)	container
+(IndSpec_classField @S67@ @N18@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S67@ @N18@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S67@ @N18@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S67@ @N18@ 2 Field_container)	container
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (app (const "E" []) (bvar 2)))
+(IndSpec_classField @S67@ @N18@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S67@ @N18@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S67@ @N18@ 2 Field_container)	container
+(IndSpec_classField @S90@ @N19@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [(bvar 0)])
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S90@ @N19@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (app (app (const "P7" []) (bvar 1)) (bvar 0)) (bvar 0))))
+(IndSpec_classField @S90@ @N19@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S90@ @N19@ 0 Field_container)	container
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [(bvar 0)])
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S90@ @N19@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S90@ @N19@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S90@ @N19@ 0 Field_container)	container
+(IndSpec_classField @S90@ @N19@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [(bvar 1)])
+(IndSpec_classField @S90@ @N19@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (app (app (const "P7" []) (bvar 2)) (bvar 1)) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S90@ @N19@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S90@ @N19@ 1 Field_container)	container
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [(bvar 1)])
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S90@ @N19@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S90@ @N19@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S90@ @N19@ 1 Field_container)	container
+(IndSpec_classField @S90@ @N19@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S90@ @N19@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S90@ @N19@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S90@ @N19@ 2 Field_container)	container
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [(bvar 2)])
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S90@ @N19@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S90@ @N19@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S90@ @N19@ 2 Field_container)	container
+(IndSpec_classField @S98@ @N20@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S98@ @N20@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (app (app (const "Ex" [(param "u")]) (bvar 2)) (bvar 1)) (bvar 0))))
+(IndSpec_classField @S98@ @N20@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S98@ @N20@ 0 Field_container)	container
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S98@ @N20@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S98@ @N20@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S98@ @N20@ 0 Field_container)	container
+(IndSpec_classField @S98@ @N20@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S98@ @N20@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (app (app (const "Ex" [(param "u")]) (bvar 3)) (bvar 2)) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S98@ @N20@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S98@ @N20@ 1 Field_container)	container
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S98@ @N20@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S98@ @N20@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S98@ @N20@ 1 Field_container)	container
+(IndSpec_classField @S98@ @N20@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S98@ @N20@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S98@ @N20@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S98@ @N20@ 2 Field_container)	container
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S98@ @N20@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S98@ @N20@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S98@ @N20@ 2 Field_container)	container
+(IndSpec_classField @S104@ @N21@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S104@ @N21@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "T" []) (bvar 0)) (const "Nat" [])))
+(IndSpec_classField @S104@ @N21@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S104@ @N21@ 0 Field_container)	container
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S104@ @N21@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S104@ @N21@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S104@ @N21@ 0 Field_container)	container
+(IndSpec_classField @S104@ @N21@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S104@ @N21@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "Nat" []) (bvar 0)))
+(IndSpec_classField @S104@ @N21@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S104@ @N21@ 1 Field_container)	container
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S104@ @N21@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S104@ @N21@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S104@ @N21@ 1 Field_container)	container
+(IndSpec_classField @S104@ @N21@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S104@ @N21@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S104@ @N21@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S104@ @N21@ 2 Field_container)	container
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_bvar 3)))	(reflexive [] [])
+(IndSpec_classField @S104@ @N21@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S104@ @N21@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S104@ @N21@ 2 Field_container)	container
+(IndSpec_classField @S105@ @N22@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S105@ @N22@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "Nat" []) (app (const "T" []) (bvar 0))))
+(IndSpec_classField @S105@ @N22@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S105@ @N22@ 0 Field_container)	container
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S105@ @N22@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S105@ @N22@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S105@ @N22@ 0 Field_container)	container
+(IndSpec_classField @S105@ @N22@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S105@ @N22@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "T" []) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S105@ @N22@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S105@ @N22@ 1 Field_container)	container
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S105@ @N22@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S105@ @N22@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S105@ @N22@ 1 Field_container)	container
+(IndSpec_classField @S105@ @N22@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S105@ @N22@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S105@ @N22@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S105@ @N22@ 2 Field_container)	container
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S105@ @N22@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S105@ @N22@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S105@ @N22@ 2 Field_container)	container
+(IndSpec_classField @S106@ @N23@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [(const "Nat.zero" [])])
+(IndSpec_classField @S106@ @N23@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (app (const "T" [(param "v")]) (bvar 0)) (const "Nat.zero" [])) (const "Nat" [])))
+(IndSpec_classField @S106@ @N23@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S106@ @N23@ 0 Field_container)	container
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [(const "Nat.zero" [])])
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S106@ @N23@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S106@ @N23@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S106@ @N23@ 0 Field_container)	container
+(IndSpec_classField @S106@ @N23@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S106@ @N23@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "Nat" []) (bvar 0)))
+(IndSpec_classField @S106@ @N23@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S106@ @N23@ 1 Field_container)	container
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [(const "Nat.zero" [])])
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S106@ @N23@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S106@ @N23@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S106@ @N23@ 1 Field_container)	container
+(IndSpec_classField @S106@ @N23@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S106@ @N23@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S106@ @N23@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S106@ @N23@ 2 Field_container)	container
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_bvar 3)))	(reflexive [] [(const "Nat.zero" [])])
+(IndSpec_classField @S106@ @N23@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S106@ @N23@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S106@ @N23@ 2 Field_container)	container
+(IndSpec_classField @S108@ @N24@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 1))
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S108@ @N24@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (app (app (const "T" []) (bvar 2)) (bvar 1)) (bvar 0)) (bvar 1)))
+(IndSpec_classField @S108@ @N24@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S108@ @N24@ 0 Field_container)	container
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 1))
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S108@ @N24@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S108@ @N24@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S108@ @N24@ 0 Field_container)	container
+(IndSpec_classField @S108@ @N24@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 2))
+(IndSpec_classField @S108@ @N24@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 2) (bvar 0)))
+(IndSpec_classField @S108@ @N24@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S108@ @N24@ 1 Field_container)	container
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 2))
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S108@ @N24@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S108@ @N24@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S108@ @N24@ 1 Field_container)	container
+(IndSpec_classField @S108@ @N24@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S108@ @N24@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S108@ @N24@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S108@ @N24@ 2 Field_container)	container
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 3))
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_bvar 3)))	(reflexive [] [])
+(IndSpec_classField @S108@ @N24@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S108@ @N24@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S108@ @N24@ 2 Field_container)	container
+(IndSpec_classField @S109@ @N25@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [(bvar 0)])
+(IndSpec_classField @S109@ @N25@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (app (const "T" []) (bvar 0)) (bvar 0)) (const "Nat" [])))
+(IndSpec_classField @S109@ @N25@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S109@ @N25@ 0 Field_container)	container
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_bvar 0)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [(bvar 0)])
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 0))
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S109@ @N25@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S109@ @N25@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S109@ @N25@ 0 Field_container)	container
+(IndSpec_classField @S109@ @N25@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S109@ @N25@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "Nat" []) (bvar 0)))
+(IndSpec_classField @S109@ @N25@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S109@ @N25@ 1 Field_container)	container
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_bvar 1)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [(bvar 1)])
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 1))
+(IndSpec_classField @S109@ @N25@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S109@ @N25@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S109@ @N25@ 1 Field_container)	container
+(IndSpec_classField @S109@ @N25@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S109@ @N25@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S109@ @N25@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S109@ @N25@ 2 Field_container)	container
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_bvar 2)))	(ordinary (const "Nat" []))
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_bvar 3)))	(reflexive [] [(bvar 2)])
+(IndSpec_classField @S109@ @N25@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 2))
+(IndSpec_classField @S109@ @N25@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S109@ @N25@ 2 Field_container)	container
+(IndSpec_classField @S0@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S0@ @N0@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (const "Nat" [])))
+(IndSpec_classField @S0@ @N0@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S0@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S0@ @N0@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S0@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S0@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S0@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S0@ @N0@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (const "Nat" []) (bvar 0)))
+(IndSpec_classField @S0@ @N0@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S0@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S0@ @N0@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S0@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S0@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S0@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S0@ @N0@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S0@ @N0@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S0@ @N0@ 2 Field_container)	container
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S0@ @N0@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S0@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S0@ @N0@ 2 Field_container)	container
+(IndSpec_classField @S1@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S1@ @N0@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (const "List" [(param "u")]) (bvar 0))))
+(IndSpec_classField @S1@ @N0@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S1@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S1@ @N0@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S1@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S1@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S1@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S1@ @N0@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (const "List" [(param "u")]) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S1@ @N0@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S1@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S1@ @N0@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S1@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S1@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S1@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S1@ @N0@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S1@ @N0@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S1@ @N0@ 2 Field_container)	container
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S1@ @N0@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S1@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S1@ @N0@ 2 Field_container)	container
+(IndSpec_classField @S2@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S2@ @N0@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (app (const "Eq" [(param "w")]) (bvar 1)) (bvar 0))))
+(IndSpec_classField @S2@ @N0@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S2@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S2@ @N0@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S2@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S2@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S2@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S2@ @N0@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (app (const "Eq" [(param "w")]) (bvar 2)) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S2@ @N0@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S2@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S2@ @N0@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S2@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S2@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S2@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S2@ @N0@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S2@ @N0@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S2@ @N0@ 2 Field_container)	container
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S2@ @N0@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S2@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S2@ @N0@ 2 Field_container)	container
+(IndSpec_classField @S3@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S3@ @N0@ 0 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 0) (app (app (const "And" []) (bvar 1)) (bvar 0))))
+(IndSpec_classField @S3@ @N0@ 0 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S3@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_bvar 0)))	(reflexive [] [])
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 0))
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S3@ @N0@ 0 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S3@ @N0@ 0 (Field_reflexive [] []))	container
+(IndSpec_classField @S3@ @N0@ 0 Field_container)	container
+(IndSpec_classField @S3@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S3@ @N0@ 1 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (app (app (const "And" []) (bvar 2)) (bvar 1)) (bvar 0)))
+(IndSpec_classField @S3@ @N0@ 1 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S3@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_bvar 1)))	(reflexive [] [])
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_bvar 2)))	(ordinary (bvar 1))
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S3@ @N0@ 1 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S3@ @N0@ 1 (Field_reflexive [] []))	container
+(IndSpec_classField @S3@ @N0@ 1 Field_container)	container
+(IndSpec_classField @S3@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S3@ @N0@ 2 (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	container
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	(ordinary (app (bvar 1) (bvar 0)))
+(IndSpec_classField @S3@ @N0@ 2 (Field_reflexive [] [(Expr_bvar 0)]))	container
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_const "Nat" [])))	(ordinary (const "Nat" []))
+(IndSpec_classField @S3@ @N0@ 2 Field_container)	container
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_const "Bool" [])))	(ordinary (const "Bool" []))
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_const "P" [])))	(ordinary (const "P" []))
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	(ordinary (app (const "PLift" [zero]) (const "PPin" [])))
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_sort (Level_succ Level_zero))))	(ordinary (sort (succ zero)))
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_bvar 0)))	(ordinary (bvar 0))
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_bvar 1)))	(ordinary (bvar 1))
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_bvar 2)))	(reflexive [] [])
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_bvar 3)))	(ordinary (bvar 2))
+(IndSpec_classField @S3@ @N0@ 2 (Field_ordinary (Expr_bvar 4)))	(ordinary (bvar 3))
+(IndSpec_classField @S3@ @N0@ 2 (Field_reflexive [] []))	container
+(IndSpec_classField @S3@ @N0@ 2 Field_container)	container

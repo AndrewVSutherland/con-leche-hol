@@ -1,0 +1,10 @@
+PROBE	FIND (\x. x > 2) []	none
+PROBE	FIND (\x. x = 0) []	none
+PROBE	FIND (\x. x > 2) [1]	none
+PROBE	FIND (\x. x = 0) [1]	none
+PROBE	FIND (\x. x > 2) [1; 2; 3]	(some 3)
+PROBE	FIND (\x. x = 0) [1; 2; 3]	none
+PROBE	FIND (\x. x > 2) [5; 0; 7; 2]	(some 5)
+PROBE	FIND (\x. x = 0) [5; 0; 7; 2]	(some 0)
+PROBE	FIND (\x. x > 2) [9; 9; 9; 9; 9; 9]	(some 9)
+PROBE	FIND (\x. x = 0) [9; 9; 9; 9; 9; 9]	none

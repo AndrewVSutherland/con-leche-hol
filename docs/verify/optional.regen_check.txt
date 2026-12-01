@@ -1,0 +1,20 @@
+# output of the optional check, run on a copy of this tree. Home directories are written as ~.
+== T2 ==
+  [identical] harness/t2/export.jsonl = output of Export.lean on 4d398342
+  generator: declarations: 508   paired: 508   failures: 0   theories: 67
+  [identical] trusted_t2/: 68 generated files = output of harness/t2/gen.py
+  not generated (hand-written or bookkeeping): CLT_PreludeScript.sml FROZEN.sha256
+== T3 ==
+  [identical] harness/t3/export.jsonl = output of Export.lean on 4d398342
+  generator: declarations: 1045   frozen T2: 259   paired: 1045   failures: 0   theories: 57
+  [identical] trusted_t3/: 58 generated files = output of harness/t3/gen3.py
+  not generated (hand-written or bookkeeping): CLT3_PreludeScript.sml FROZEN.sha256 Holmakefile
+== T4 (consistency theorems): trusted_t4/ = what the T3 generator adds for the roots of harness/t4/roots.txt ==
+  generator: declarations: 1060   frozen T2: 260   paired: 1060   failures: 0   theories: 57
+  [identical] trusted_t4/CLT4_IsModelBasisScript.sml and the generated part of trusted_t4/TOP_STATEMENTS.txt: trusted_t4: 9 generated definitions, 5 generated statements (check)
+  not generated: the two COMPOSED statements of trusted_t4/TOP_STATEMENTS.txt (harness/t4/composed_statements.txt, hand-written)
+== T3: the 21 Lean-proved erased equations ==
+  [identical] docs/check_t3/ERASED_EQUATIONS.txt = output of Erasure.lean (21 theorems; axioms: -- axioms: [propext, Classical.choice, Quot.sound] )
+work directory: (a scratch directory)
+REGEN CHECK: PASS
+exit 0

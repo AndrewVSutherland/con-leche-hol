@@ -1,0 +1,35 @@
+PROBE	REVERSE []	[]
+PROBE	MAP (\x. x + 1) []	[]
+PROBE	EVERY (\x. x < 6) []	T
+PROBE	MEM 7 []	F
+PROBE	LENGTH []	0
+PROBE	NULL []	T
+PROBE	[] ++ [4; 4]	[4 4]
+PROBE	REVERSE [1]	[1]
+PROBE	MAP (\x. x + 1) [1]	[2]
+PROBE	EVERY (\x. x < 6) [1]	T
+PROBE	MEM 7 [1]	F
+PROBE	LENGTH [1]	1
+PROBE	NULL [1]	F
+PROBE	[1] ++ [4; 4]	[1 4 4]
+PROBE	REVERSE [1; 2; 3]	[3 2 1]
+PROBE	MAP (\x. x + 1) [1; 2; 3]	[2 3 4]
+PROBE	EVERY (\x. x < 6) [1; 2; 3]	T
+PROBE	MEM 7 [1; 2; 3]	F
+PROBE	LENGTH [1; 2; 3]	3
+PROBE	NULL [1; 2; 3]	F
+PROBE	[1; 2; 3] ++ [4; 4]	[1 2 3 4 4]
+PROBE	REVERSE [5; 0; 7; 2]	[2 7 0 5]
+PROBE	MAP (\x. x + 1) [5; 0; 7; 2]	[6 1 8 3]
+PROBE	EVERY (\x. x < 6) [5; 0; 7; 2]	F
+PROBE	MEM 7 [5; 0; 7; 2]	T
+PROBE	LENGTH [5; 0; 7; 2]	4
+PROBE	NULL [5; 0; 7; 2]	F
+PROBE	[5; 0; 7; 2] ++ [4; 4]	[5 0 7 2 4 4]
+PROBE	REVERSE [9; 9; 9; 9; 9; 9]	[9 9 9 9 9 9]
+PROBE	MAP (\x. x + 1) [9; 9; 9; 9; 9; 9]	[10 10 10 10 10 10]
+PROBE	EVERY (\x. x < 6) [9; 9; 9; 9; 9; 9]	F
+PROBE	MEM 7 [9; 9; 9; 9; 9; 9]	F
+PROBE	LENGTH [9; 9; 9; 9; 9; 9]	6
+PROBE	NULL [9; 9; 9; 9; 9; 9]	F
+PROBE	[9; 9; 9; 9; 9; 9] ++ [4; 4]	[9 9 9 9 9 9 4 4]

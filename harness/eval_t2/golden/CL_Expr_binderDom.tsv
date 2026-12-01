@@ -1,0 +1,420 @@
+CL_Expr_binderDom	0	@E0	(some (sort (param (str anonymous "u_1"))))
+CL_Expr_binderDom	0	@E3	none
+CL_Expr_binderDom	0	@E7	none
+CL_Expr_binderDom	0	@E11	none
+CL_Expr_binderDom	0	@E14	(some (sort (succ (param (str anonymous "u")))))
+CL_Expr_binderDom	0	@E18	none
+CL_Expr_binderDom	0	@E22	none
+CL_Expr_binderDom	0	@E25	none
+CL_Expr_binderDom	0	@E29	none
+CL_Expr_binderDom	0	@E33	(some (const (str anonymous "SR") []))
+CL_Expr_binderDom	0	@E37	(some (forallE (const (str (str anonymous "InModelMutual") "A") []) @E238))
+CL_Expr_binderDom	0	@E40	none
+CL_Expr_binderDom	0	@E44	(some (sort (succ (param (str anonymous "u")))))
+CL_Expr_binderDom	0	@E48	none
+CL_Expr_binderDom	0	@E51	(some (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (sort (param (str anonymous "u_1")))))
+CL_Expr_binderDom	0	@E55	(some @E251)
+CL_Expr_binderDom	0	@E59	none
+CL_Expr_binderDom	0	@E62	none
+CL_Expr_binderDom	0	@E66	none
+CL_Expr_binderDom	0	@E70	(some @E239)
+CL_Expr_binderDom	0	@E74	(some @E239)
+CL_Expr_binderDom	0	@E77	none
+CL_Expr_binderDom	0	@E81	none
+CL_Expr_binderDom	0	@E85	none
+CL_Expr_binderDom	0	@E88	none
+CL_Expr_binderDom	0	@E92	(some @E262)
+CL_Expr_binderDom	0	@E96	none
+CL_Expr_binderDom	0	@E100	none
+CL_Expr_binderDom	0	@E103	none
+CL_Expr_binderDom	0	@E107	none
+CL_Expr_binderDom	0	@E111	none
+CL_Expr_binderDom	0	@E114	none
+CL_Expr_binderDom	0	@E118	none
+CL_Expr_binderDom	0	@E122	none
+CL_Expr_binderDom	0	@E125	(some (const (str anonymous "Lam'") []))
+CL_Expr_binderDom	0	@E129	none
+CL_Expr_binderDom	0	@E133	none
+CL_Expr_binderDom	0	@E137	none
+CL_Expr_binderDom	0	@E140	none
+CL_Expr_binderDom	0	@E144	none
+CL_Expr_binderDom	0	@E148	none
+CL_Expr_binderDom	0	@E151	none
+CL_Expr_binderDom	0	@E155	none
+CL_Expr_binderDom	0	@E159	none
+CL_Expr_binderDom	0	@E163	none
+CL_Expr_binderDom	0	@E166	none
+CL_Expr_binderDom	0	@E170	none
+CL_Expr_binderDom	0	@E174	none
+CL_Expr_binderDom	0	@E177	none
+CL_Expr_binderDom	0	@E181	(some (fvar 2 (sort (imax (param (str anonymous "v")) (max zero (param (str anonymous "u")))))))
+CL_Expr_binderDom	0	@E185	none
+CL_Expr_binderDom	0	@E188	none
+CL_Expr_binderDom	0	@E192	none
+CL_Expr_binderDom	0	@E196	none
+CL_Expr_binderDom	0	@E200	none
+CL_Expr_binderDom	0	@E203	none
+CL_Expr_binderDom	0	@E207	none
+CL_Expr_binderDom	0	@E211	none
+CL_Expr_binderDom	0	@E214	none
+CL_Expr_binderDom	0	@E218	none
+CL_Expr_binderDom	0	@E222	none
+CL_Expr_binderDom	0	@E225	(some @E239)
+CL_Expr_binderDom	0	@E229	(some @E238)
+CL_Expr_binderDom	0	@E233	(some @E238)
+CL_Expr_binderDom	0	@E237	none
+CL_Expr_binderDom	0	@E240	none
+CL_Expr_binderDom	0	@E244	(some (sort (param (str anonymous "u_1"))))
+CL_Expr_binderDom	0	@E248	none
+CL_Expr_binderDom	0	@E251	none
+CL_Expr_binderDom	0	@E255	none
+CL_Expr_binderDom	0	@E259	none
+CL_Expr_binderDom	0	@E263	(some (const (str anonymous "Chain") []))
+CL_Expr_binderDom	0	@E266	none
+CL_Expr_binderDom	0	@E270	(some (forallE @E262 @E275))
+CL_Expr_binderDom	0	@E274	none
+CL_Expr_binderDom	0	@E277	none
+CL_Expr_binderDom	0	@E281	(some (sort (succ (param (str anonymous "u")))))
+CL_Expr_binderDom	0	@E285	none
+CL_Expr_binderDom	0	@E288	(some (sort (succ (param (str anonymous "u")))))
+CL_Expr_binderDom	0	@E292	none
+CL_Expr_binderDom	0	@E296	none
+CL_Expr_binderDom	0	@E300	(some (forallE @E292 @E275))
+CL_Expr_binderDom	0	@E303	(some @E301)
+CL_Expr_binderDom	0	@E307	(some (forallE (const (str anonymous "Bar") []) (const (str anonymous "W") [])))
+CL_Expr_binderDom	0	@E311	(some @E238)
+CL_Expr_binderDom	0	@E314	none
+CL_Expr_binderDom	0	@E318	none
+CL_Expr_binderDom	0	@E322	(some @E2)
+CL_Expr_binderDom	0	@E326	(some (forallE @E318 (sort (param (str anonymous "u_1")))))
+CL_Expr_binderDom	0	@E329	none
+CL_Expr_binderDom	0	@E333	none
+CL_Expr_binderDom	0	@E337	(some @E238)
+CL_Expr_binderDom	0	@E340	none
+CL_Expr_binderDom	0	@E344	(some @E238)
+CL_Expr_binderDom	0	@E348	none
+CL_Expr_binderDom	0	@E351	(some @E262)
+CL_Expr_binderDom	0	@E355	(some (forallE @E262 @E239))
+CL_Expr_binderDom	0	@E359	(some (sort (succ (param (str anonymous "u")))))
+CL_Expr_binderDom	0	@E363	(some @E239)
+CL_Expr_binderDom	0	@E366	none
+CL_Expr_binderDom	0	@E370	(some @E262)
+CL_Expr_binderDom	0	@E374	none
+CL_Expr_binderDom	0	@E377	(some @E238)
+CL_Expr_binderDom	0	@E381	(some (sort (param (str anonymous "v"))))
+CL_Expr_binderDom	0	@E385	none
+CL_Expr_binderDom	1	@E0	(some @E95)
+CL_Expr_binderDom	1	@E3	none
+CL_Expr_binderDom	1	@E7	none
+CL_Expr_binderDom	1	@E11	none
+CL_Expr_binderDom	1	@E14	(some (app (const (str anonymous "List'") [(param (str anonymous "u"))]) @E95))
+CL_Expr_binderDom	1	@E18	none
+CL_Expr_binderDom	1	@E22	none
+CL_Expr_binderDom	1	@E25	none
+CL_Expr_binderDom	1	@E29	none
+CL_Expr_binderDom	1	@E33	none
+CL_Expr_binderDom	1	@E37	(some (forallE (const (str (str anonymous "InModelMutual") "B") []) @E238))
+CL_Expr_binderDom	1	@E40	none
+CL_Expr_binderDom	1	@E44	(some (forallE (app (const (str anonymous "L") [(param (str anonymous "u"))]) @E95) (sort (param (str anonymous "u_1")))))
+CL_Expr_binderDom	1	@E48	none
+CL_Expr_binderDom	1	@E51	(some (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1")))))
+CL_Expr_binderDom	1	@E55	none
+CL_Expr_binderDom	1	@E59	none
+CL_Expr_binderDom	1	@E62	none
+CL_Expr_binderDom	1	@E66	none
+CL_Expr_binderDom	1	@E70	(some (forallE @E95 (forallE (bvar 1) @E238)))
+CL_Expr_binderDom	1	@E74	(some (forallE (app (const (str anonymous "RR") []) @E95) @E275))
+CL_Expr_binderDom	1	@E77	none
+CL_Expr_binderDom	1	@E81	none
+CL_Expr_binderDom	1	@E85	none
+CL_Expr_binderDom	1	@E88	none
+CL_Expr_binderDom	1	@E92	(some (app (const (str anonymous "WideRel") []) @E95))
+CL_Expr_binderDom	1	@E96	none
+CL_Expr_binderDom	1	@E100	none
+CL_Expr_binderDom	1	@E103	none
+CL_Expr_binderDom	1	@E107	none
+CL_Expr_binderDom	1	@E111	none
+CL_Expr_binderDom	1	@E114	none
+CL_Expr_binderDom	1	@E118	none
+CL_Expr_binderDom	1	@E122	none
+CL_Expr_binderDom	1	@E125	(some (const (str anonymous "Lam'") []))
+CL_Expr_binderDom	1	@E129	none
+CL_Expr_binderDom	1	@E133	none
+CL_Expr_binderDom	1	@E137	none
+CL_Expr_binderDom	1	@E140	none
+CL_Expr_binderDom	1	@E144	none
+CL_Expr_binderDom	1	@E148	none
+CL_Expr_binderDom	1	@E151	none
+CL_Expr_binderDom	1	@E155	none
+CL_Expr_binderDom	1	@E159	none
+CL_Expr_binderDom	1	@E163	none
+CL_Expr_binderDom	1	@E166	none
+CL_Expr_binderDom	1	@E170	none
+CL_Expr_binderDom	1	@E174	none
+CL_Expr_binderDom	1	@E177	none
+CL_Expr_binderDom	1	@E181	none
+CL_Expr_binderDom	1	@E185	none
+CL_Expr_binderDom	1	@E188	none
+CL_Expr_binderDom	1	@E192	none
+CL_Expr_binderDom	1	@E196	none
+CL_Expr_binderDom	1	@E200	none
+CL_Expr_binderDom	1	@E203	none
+CL_Expr_binderDom	1	@E207	none
+CL_Expr_binderDom	1	@E211	none
+CL_Expr_binderDom	1	@E214	none
+CL_Expr_binderDom	1	@E218	none
+CL_Expr_binderDom	1	@E222	none
+CL_Expr_binderDom	1	@E225	(some @E95)
+CL_Expr_binderDom	1	@E229	(some @E238)
+CL_Expr_binderDom	1	@E233	(some @E238)
+CL_Expr_binderDom	1	@E237	none
+CL_Expr_binderDom	1	@E240	none
+CL_Expr_binderDom	1	@E244	(some @E95)
+CL_Expr_binderDom	1	@E248	none
+CL_Expr_binderDom	1	@E251	none
+CL_Expr_binderDom	1	@E255	none
+CL_Expr_binderDom	1	@E259	none
+CL_Expr_binderDom	1	@E263	none
+CL_Expr_binderDom	1	@E266	none
+CL_Expr_binderDom	1	@E270	(some (app @E95 (const (str (str anonymous "Nat") "zero") [])))
+CL_Expr_binderDom	1	@E274	none
+CL_Expr_binderDom	1	@E277	none
+CL_Expr_binderDom	1	@E281	(some (sort (succ (param (str anonymous "v")))))
+CL_Expr_binderDom	1	@E285	none
+CL_Expr_binderDom	1	@E288	(some @E262)
+CL_Expr_binderDom	1	@E292	none
+CL_Expr_binderDom	1	@E296	none
+CL_Expr_binderDom	1	@E300	(some (app @E95 @E291))
+CL_Expr_binderDom	1	@E303	none
+CL_Expr_binderDom	1	@E307	none
+CL_Expr_binderDom	1	@E311	(some (app (const (str anonymous "P") []) @E95))
+CL_Expr_binderDom	1	@E314	none
+CL_Expr_binderDom	1	@E318	none
+CL_Expr_binderDom	1	@E322	(some @E2)
+CL_Expr_binderDom	1	@E326	(some (app @E95 (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])))
+CL_Expr_binderDom	1	@E329	none
+CL_Expr_binderDom	1	@E333	none
+CL_Expr_binderDom	1	@E337	(some @E238)
+CL_Expr_binderDom	1	@E340	none
+CL_Expr_binderDom	1	@E344	(some @E238)
+CL_Expr_binderDom	1	@E348	none
+CL_Expr_binderDom	1	@E351	none
+CL_Expr_binderDom	1	@E355	(some @E239)
+CL_Expr_binderDom	1	@E359	none
+CL_Expr_binderDom	1	@E363	(some (forallE (app (const (str anonymous "RL") []) @E95) @E275))
+CL_Expr_binderDom	1	@E366	none
+CL_Expr_binderDom	1	@E370	none
+CL_Expr_binderDom	1	@E374	none
+CL_Expr_binderDom	1	@E377	(some (forallE (app (const (str anonymous "Dec") []) @E95) @E275))
+CL_Expr_binderDom	1	@E381	(some (sort (param (str anonymous "v"))))
+CL_Expr_binderDom	1	@E385	none
+CL_Expr_binderDom	2	@E0	(some (bvar 1))
+CL_Expr_binderDom	2	@E3	none
+CL_Expr_binderDom	2	@E7	none
+CL_Expr_binderDom	2	@E11	none
+CL_Expr_binderDom	2	@E14	none
+CL_Expr_binderDom	2	@E18	none
+CL_Expr_binderDom	2	@E22	none
+CL_Expr_binderDom	2	@E25	none
+CL_Expr_binderDom	2	@E29	none
+CL_Expr_binderDom	2	@E33	none
+CL_Expr_binderDom	2	@E37	(some (forallE (const (str (str anonymous "InModelMutual") "B") []) (forallE (app (bvar 1) @E95) (app @E188 (app (const (str (str (str anonymous "InModelMutual") "A") "mk") []) (bvar 1))))))
+CL_Expr_binderDom	2	@E40	none
+CL_Expr_binderDom	2	@E44	(some (app @E95 @E109))
+CL_Expr_binderDom	2	@E48	none
+CL_Expr_binderDom	2	@E51	(some (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 1) @E95) (app @E188 (app (const (str (str anonymous "T") "mk") [(param (str anonymous "u"))]) (bvar 1))))))
+CL_Expr_binderDom	2	@E55	none
+CL_Expr_binderDom	2	@E59	none
+CL_Expr_binderDom	2	@E62	none
+CL_Expr_binderDom	2	@E66	none
+CL_Expr_binderDom	2	@E70	(some (forallE (bvar 1) (forallE (app (app (app (const (str anonymous "Acc'") []) @E205) (bvar 1)) @E95) @E275)))
+CL_Expr_binderDom	2	@E74	(some (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RR") []) (bvar 1))) @E275))
+CL_Expr_binderDom	2	@E77	none
+CL_Expr_binderDom	2	@E81	none
+CL_Expr_binderDom	2	@E85	none
+CL_Expr_binderDom	2	@E88	none
+CL_Expr_binderDom	2	@E92	none
+CL_Expr_binderDom	2	@E96	none
+CL_Expr_binderDom	2	@E100	none
+CL_Expr_binderDom	2	@E103	none
+CL_Expr_binderDom	2	@E107	none
+CL_Expr_binderDom	2	@E111	none
+CL_Expr_binderDom	2	@E114	none
+CL_Expr_binderDom	2	@E118	none
+CL_Expr_binderDom	2	@E122	none
+CL_Expr_binderDom	2	@E125	(some (app (bvar 6) (bvar 1)))
+CL_Expr_binderDom	2	@E129	none
+CL_Expr_binderDom	2	@E133	none
+CL_Expr_binderDom	2	@E137	none
+CL_Expr_binderDom	2	@E140	none
+CL_Expr_binderDom	2	@E144	none
+CL_Expr_binderDom	2	@E148	none
+CL_Expr_binderDom	2	@E151	none
+CL_Expr_binderDom	2	@E155	none
+CL_Expr_binderDom	2	@E159	none
+CL_Expr_binderDom	2	@E163	none
+CL_Expr_binderDom	2	@E166	none
+CL_Expr_binderDom	2	@E170	none
+CL_Expr_binderDom	2	@E174	none
+CL_Expr_binderDom	2	@E177	none
+CL_Expr_binderDom	2	@E181	none
+CL_Expr_binderDom	2	@E185	none
+CL_Expr_binderDom	2	@E188	none
+CL_Expr_binderDom	2	@E192	none
+CL_Expr_binderDom	2	@E196	none
+CL_Expr_binderDom	2	@E200	none
+CL_Expr_binderDom	2	@E203	none
+CL_Expr_binderDom	2	@E207	none
+CL_Expr_binderDom	2	@E211	none
+CL_Expr_binderDom	2	@E214	none
+CL_Expr_binderDom	2	@E218	none
+CL_Expr_binderDom	2	@E222	none
+CL_Expr_binderDom	2	@E225	none
+CL_Expr_binderDom	2	@E229	(some (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95))
+CL_Expr_binderDom	2	@E233	(some (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95))
+CL_Expr_binderDom	2	@E237	none
+CL_Expr_binderDom	2	@E240	none
+CL_Expr_binderDom	2	@E244	none
+CL_Expr_binderDom	2	@E248	none
+CL_Expr_binderDom	2	@E251	none
+CL_Expr_binderDom	2	@E255	none
+CL_Expr_binderDom	2	@E259	none
+CL_Expr_binderDom	2	@E263	none
+CL_Expr_binderDom	2	@E266	none
+CL_Expr_binderDom	2	@E270	(some (forallE @E262 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))))
+CL_Expr_binderDom	2	@E274	none
+CL_Expr_binderDom	2	@E277	none
+CL_Expr_binderDom	2	@E281	(some (app (const (str anonymous "outParam") [(succ (succ (param (str anonymous "w"))))]) (sort (succ (param (str anonymous "w"))))))
+CL_Expr_binderDom	2	@E285	none
+CL_Expr_binderDom	2	@E288	(some (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) (bvar 1)) @E95))
+CL_Expr_binderDom	2	@E292	none
+CL_Expr_binderDom	2	@E296	none
+CL_Expr_binderDom	2	@E300	(some @E292)
+CL_Expr_binderDom	2	@E303	none
+CL_Expr_binderDom	2	@E307	none
+CL_Expr_binderDom	2	@E311	none
+CL_Expr_binderDom	2	@E314	none
+CL_Expr_binderDom	2	@E318	none
+CL_Expr_binderDom	2	@E322	none
+CL_Expr_binderDom	2	@E326	(some @E318)
+CL_Expr_binderDom	2	@E329	none
+CL_Expr_binderDom	2	@E333	none
+CL_Expr_binderDom	2	@E337	(some (app (app (const (str anonymous "And") []) (bvar 1)) @E95))
+CL_Expr_binderDom	2	@E340	none
+CL_Expr_binderDom	2	@E344	(some (forallE (app (app (const (str anonymous "And") []) (bvar 1)) @E95) @E275))
+CL_Expr_binderDom	2	@E348	none
+CL_Expr_binderDom	2	@E351	none
+CL_Expr_binderDom	2	@E355	(some (forallE (app (app (const (str anonymous "Term'") []) (bvar 1)) @E95) @E239))
+CL_Expr_binderDom	2	@E359	none
+CL_Expr_binderDom	2	@E363	(some (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 1))) @E275))
+CL_Expr_binderDom	2	@E366	none
+CL_Expr_binderDom	2	@E370	none
+CL_Expr_binderDom	2	@E374	none
+CL_Expr_binderDom	2	@E377	(some (app (const (str anonymous "Dec") []) (bvar 1)))
+CL_Expr_binderDom	2	@E381	(some (app (app (app (const (str anonymous "MyEq") [(succ (param (str anonymous "v")))]) (sort (param (str anonymous "v")))) (bvar 1)) @E95))
+CL_Expr_binderDom	2	@E385	none
+CL_Expr_binderDom	3	@E0	none
+CL_Expr_binderDom	3	@E3	none
+CL_Expr_binderDom	3	@E7	none
+CL_Expr_binderDom	3	@E11	none
+CL_Expr_binderDom	3	@E14	none
+CL_Expr_binderDom	3	@E18	none
+CL_Expr_binderDom	3	@E22	none
+CL_Expr_binderDom	3	@E25	none
+CL_Expr_binderDom	3	@E29	none
+CL_Expr_binderDom	3	@E33	none
+CL_Expr_binderDom	3	@E37	(some (forallE (const (str (str anonymous "InModelMutual") "A") []) (forallE (app @E188 @E95) (app @E188 (app (const (str (str (str anonymous "InModelMutual") "B") "mk") []) (bvar 1))))))
+CL_Expr_binderDom	3	@E40	none
+CL_Expr_binderDom	3	@E44	(some (forallE @E205 (forallE (app (const (str anonymous "L") [(param (str anonymous "u"))]) @E188) (forallE (app @E188 @E95) (app @E203 (app (app (app (const (str (str anonymous "L") "cons") [(param (str anonymous "u"))]) (bvar 5)) @E205) (bvar 1)))))))
+CL_Expr_binderDom	3	@E48	none
+CL_Expr_binderDom	3	@E51	(some (app (bvar 1) (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))]))))
+CL_Expr_binderDom	3	@E55	none
+CL_Expr_binderDom	3	@E59	none
+CL_Expr_binderDom	3	@E62	none
+CL_Expr_binderDom	3	@E66	none
+CL_Expr_binderDom	3	@E70	(some (forallE @E205 (forallE (forallE @E188 (forallE (app (app @E188 @E95) (bvar 1)) (app (app (app (const (str anonymous "Acc'") []) (bvar 5)) @E203) (bvar 1)))) (forallE (forallE @E203 (forallE (app (app @E203 @E95) @E205) (app (app @E203 (bvar 1)) (app (app @E205 (bvar 1)) @E95)))) (app (app @E188 @E205) (app (app (app (app (const (str (str anonymous "Acc'") "intro") []) (bvar 5)) @E203) @E205) (bvar 1)))))))
+CL_Expr_binderDom	3	@E74	(some (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RR") []) @E188)) (forallE (app @E205 @E95) (app @E203 (app (app (app (const (str (str anonymous "RR") "node") []) (bvar 5)) @E205) (bvar 1)))))))
+CL_Expr_binderDom	3	@E77	none
+CL_Expr_binderDom	3	@E81	none
+CL_Expr_binderDom	3	@E85	none
+CL_Expr_binderDom	3	@E88	none
+CL_Expr_binderDom	3	@E92	none
+CL_Expr_binderDom	3	@E96	none
+CL_Expr_binderDom	3	@E100	none
+CL_Expr_binderDom	3	@E103	none
+CL_Expr_binderDom	3	@E107	none
+CL_Expr_binderDom	3	@E111	none
+CL_Expr_binderDom	3	@E114	none
+CL_Expr_binderDom	3	@E118	none
+CL_Expr_binderDom	3	@E122	none
+CL_Expr_binderDom	3	@E125	(some @E119)
+CL_Expr_binderDom	3	@E129	none
+CL_Expr_binderDom	3	@E133	none
+CL_Expr_binderDom	3	@E137	none
+CL_Expr_binderDom	3	@E140	none
+CL_Expr_binderDom	3	@E144	none
+CL_Expr_binderDom	3	@E148	none
+CL_Expr_binderDom	3	@E151	none
+CL_Expr_binderDom	3	@E155	none
+CL_Expr_binderDom	3	@E159	none
+CL_Expr_binderDom	3	@E163	none
+CL_Expr_binderDom	3	@E166	none
+CL_Expr_binderDom	3	@E170	none
+CL_Expr_binderDom	3	@E174	none
+CL_Expr_binderDom	3	@E177	none
+CL_Expr_binderDom	3	@E181	none
+CL_Expr_binderDom	3	@E185	none
+CL_Expr_binderDom	3	@E188	none
+CL_Expr_binderDom	3	@E192	none
+CL_Expr_binderDom	3	@E196	none
+CL_Expr_binderDom	3	@E200	none
+CL_Expr_binderDom	3	@E203	none
+CL_Expr_binderDom	3	@E207	none
+CL_Expr_binderDom	3	@E211	none
+CL_Expr_binderDom	3	@E214	none
+CL_Expr_binderDom	3	@E218	none
+CL_Expr_binderDom	3	@E222	none
+CL_Expr_binderDom	3	@E225	none
+CL_Expr_binderDom	3	@E229	none
+CL_Expr_binderDom	3	@E233	none
+CL_Expr_binderDom	3	@E237	none
+CL_Expr_binderDom	3	@E240	none
+CL_Expr_binderDom	3	@E244	none
+CL_Expr_binderDom	3	@E248	none
+CL_Expr_binderDom	3	@E251	none
+CL_Expr_binderDom	3	@E255	none
+CL_Expr_binderDom	3	@E259	none
+CL_Expr_binderDom	3	@E263	none
+CL_Expr_binderDom	3	@E266	none
+CL_Expr_binderDom	3	@E270	(some @E262)
+CL_Expr_binderDom	3	@E274	none
+CL_Expr_binderDom	3	@E277	none
+CL_Expr_binderDom	3	@E281	(some (app (app (app (const (str anonymous "HMul") [(param (str anonymous "u")) (param (str anonymous "v")) (param (str anonymous "w"))]) @E205) (bvar 1)) @E95))
+CL_Expr_binderDom	3	@E285	none
+CL_Expr_binderDom	3	@E288	none
+CL_Expr_binderDom	3	@E292	none
+CL_Expr_binderDom	3	@E296	none
+CL_Expr_binderDom	3	@E300	none
+CL_Expr_binderDom	3	@E303	none
+CL_Expr_binderDom	3	@E307	none
+CL_Expr_binderDom	3	@E311	none
+CL_Expr_binderDom	3	@E314	none
+CL_Expr_binderDom	3	@E318	none
+CL_Expr_binderDom	3	@E322	none
+CL_Expr_binderDom	3	@E326	none
+CL_Expr_binderDom	3	@E329	none
+CL_Expr_binderDom	3	@E333	none
+CL_Expr_binderDom	3	@E337	none
+CL_Expr_binderDom	3	@E340	none
+CL_Expr_binderDom	3	@E344	(some (forallE @E205 (forallE @E205 (app @E205 (app (app (app (app (const (str (str anonymous "And") "intro") []) @E203) @E188) (bvar 1)) @E95)))))
+CL_Expr_binderDom	3	@E348	none
+CL_Expr_binderDom	3	@E351	none
+CL_Expr_binderDom	3	@E355	(some (forallE (bvar 1) (app (bvar 1) (app (app (app (const (str (str anonymous "Term'") "var") []) @E188) @E205) @E95))))
+CL_Expr_binderDom	3	@E359	none
+CL_Expr_binderDom	3	@E363	(some (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E188)) (forallE (app @E205 @E95) (app @E203 (app (app (app (const (str (str anonymous "RL") "node") []) (bvar 5)) @E205) (bvar 1)))))))
+CL_Expr_binderDom	3	@E366	none
+CL_Expr_binderDom	3	@E370	none
+CL_Expr_binderDom	3	@E374	none
+CL_Expr_binderDom	3	@E377	(some (forallE (app (const (str anonymous "Not") []) @E205) (app @E205 (app (app (const (str (str anonymous "Dec") "isFalse") []) @E188) @E95))))
+CL_Expr_binderDom	3	@E381	(some @E205)
+CL_Expr_binderDom	3	@E385	none

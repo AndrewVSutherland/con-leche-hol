@@ -1,0 +1,49 @@
+Std.HashMap.isEmpty@Nat	(inserts [])	T
+Std.HashMap.isEmpty@Nat	(inserts [(pair 0 0)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 0 0) (pair 0 10)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 0 0) (pair 1 11)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 1 1) (pair 0 10)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 0 0) (pair 0 10) (pair 0 20)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 0 0) (pair 1 11) (pair 0 20)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 1 1) (pair 1 11) (pair 0 20) (pair 0 30)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 2 2) (pair 1 11) (pair 0 20) (pair 2 32) (pair 1 41) (pair 0 50)])	F
+Std.HashMap.isEmpty@Nat	(inserts [])	T
+Std.HashMap.isEmpty@Nat	(inserts [(pair 2 2)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551618 5) (pair 2 12)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 1 1) (pair 1 11) (pair 18446744073709551617 24)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 2 2) (pair 36893488147419103234 18) (pair 18446744073709551618 25) (pair 18446744073709551618 35)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551616 3) (pair 0 10) (pair 18446744073709551616 23) (pair 36893488147419103234 38) (pair 18446744073709551618 45)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551616 3) (pair 18446744073709551616 13) (pair 18446744073709551618 25) (pair 18446744073709551616 33) (pair 1 41) (pair 18446744073709551616 53)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103232 6) (pair 18446744073709551618 15) (pair 36893488147419103234 28) (pair 36893488147419103233 37) (pair 36893488147419103234 48) (pair 0 50) (pair 36893488147419103233 67)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551617 4) (pair 18446744073709551616 13) (pair 36893488147419103234 28) (pair 36893488147419103234 38) (pair 18446744073709551616 43) (pair 36893488147419103232 56) (pair 36893488147419103234 68) (pair 36893488147419103233 77)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103233 7) (pair 18446744073709551617 14) (pair 36893488147419103233 27) (pair 36893488147419103232 36) (pair 36893488147419103234 48) (pair 36893488147419103234 58) (pair 0 60) (pair 0 70) (pair 18446744073709551617 84)])	F
+Std.HashMap.isEmpty@Nat	(inserts [])	T
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551618 5)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 0 0) (pair 18446744073709551618 15)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103233 7) (pair 36893488147419103232 16) (pair 18446744073709551616 23)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551616 3) (pair 0 10) (pair 36893488147419103232 26) (pair 18446744073709551616 33)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 2 2) (pair 0 10) (pair 36893488147419103233 27) (pair 18446744073709551618 35) (pair 36893488147419103233 47)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551617 4) (pair 18446744073709551617 14) (pair 18446744073709551618 25) (pair 2 32) (pair 36893488147419103232 46) (pair 36893488147419103234 58)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 1 1) (pair 0 10) (pair 0 20) (pair 18446744073709551617 34) (pair 36893488147419103232 46) (pair 36893488147419103234 58) (pair 0 60)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103232 6) (pair 36893488147419103232 16) (pair 2 22) (pair 36893488147419103232 36) (pair 36893488147419103233 47) (pair 18446744073709551617 54) (pair 18446744073709551616 63) (pair 36893488147419103233 77)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 2 2) (pair 18446744073709551618 15) (pair 36893488147419103232 26) (pair 36893488147419103232 36) (pair 0 40) (pair 18446744073709551616 53) (pair 1 61) (pair 36893488147419103232 76) (pair 18446744073709551618 85)])	F
+Std.HashMap.isEmpty@Nat	(inserts [])	T
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551616 3)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551618 5) (pair 0 10)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103232 6) (pair 18446744073709551617 14) (pair 36893488147419103234 28)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103233 7) (pair 18446744073709551617 14) (pair 18446744073709551616 23) (pair 36893488147419103233 37)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103232 6) (pair 18446744073709551617 14) (pair 2 22) (pair 18446744073709551617 34) (pair 18446744073709551617 44)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 1 1) (pair 18446744073709551618 15) (pair 18446744073709551616 23) (pair 36893488147419103232 36) (pair 18446744073709551617 44) (pair 1 51)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103232 6) (pair 18446744073709551616 13) (pair 1 21) (pair 18446744073709551616 33) (pair 0 40) (pair 2 52) (pair 36893488147419103233 67)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551618 5) (pair 36893488147419103234 18) (pair 18446744073709551618 25) (pair 18446744073709551617 34) (pair 1 41) (pair 36893488147419103233 57) (pair 36893488147419103233 67) (pair 18446744073709551616 73)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103233 7) (pair 36893488147419103234 18) (pair 18446744073709551617 24) (pair 36893488147419103233 37) (pair 1 41) (pair 2 52) (pair 18446744073709551618 65) (pair 18446744073709551616 73) (pair 18446744073709551616 83)])	F
+Std.HashMap.isEmpty@Nat	(inserts [])	T
+Std.HashMap.isEmpty@Nat	(inserts [(pair 1 1)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103233 7) (pair 1 11)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 1 1) (pair 0 10) (pair 0 20)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 1 1) (pair 2 12) (pair 18446744073709551618 25) (pair 2 32)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103233 7) (pair 18446744073709551616 13) (pair 18446744073709551618 25) (pair 0 30) (pair 2 42)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551616 3) (pair 36893488147419103233 17) (pair 36893488147419103233 27) (pair 18446744073709551616 33) (pair 1 41) (pair 2 52)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103232 6) (pair 18446744073709551618 15) (pair 18446744073709551617 24) (pair 0 30) (pair 2 42) (pair 18446744073709551618 55) (pair 18446744073709551617 64)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 36893488147419103234 8) (pair 2 12) (pair 36893488147419103233 27) (pair 18446744073709551616 33) (pair 2 42) (pair 36893488147419103234 58) (pair 36893488147419103234 68) (pair 1 71)])	F
+Std.HashMap.isEmpty@Nat	(inserts [(pair 18446744073709551618 5) (pair 0 10) (pair 36893488147419103234 28) (pair 36893488147419103232 36) (pair 1 41) (pair 36893488147419103232 56) (pair 18446744073709551617 64) (pair 18446744073709551616 73) (pair 36893488147419103232 86)])	F

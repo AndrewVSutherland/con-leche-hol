@@ -1,0 +1,26 @@
+theories: 68
+stored theorems+definitions: 1027; with oracle/axiom tags: 0; axioms declared: 0
+constants occurring in no stored theorem of their theory, i.e. uninterpreted (3): CLT_Prelude$CL_mixHash CLT_Prelude$CL_String_hash CLT_Kernel_NatHash$CL_natBigHash
+TYPES: 523 of 523 constants have the type of the Lean signature
+RULES: 84 of 84 rules are equal to the explicit rendering (up to names of parameters and type variables)
+DEFINITIONS: 396 of 434 stored definitions are clause by clause equal to the explicit rendering; the other 38 were expanded by the pattern-match compiler (see TRUSTED_DEFS_AS_PROVED.txt): CL_Expr_fvarLeaves_def CL_Expr_isForallE_def CL_Expr_binderPairQ_def CL_Expr_getAppFn_def CL_Expr_getAppArgs_def CL_Expr_lamBody_def CL_Expr_stripLams_def CL_Expr_stripPis_def CL_Expr_piResult_def CL_Level_combining_def CL_Level_subst_go_def CL_RecRuleFire_atLps_def CL_Level_leqCore_def CL_Level_isEquivList_def CL_Expr_isNatSuccApp_def CL_natIndOk_def CL_natZeroOk_def CL_natSuccOk_def CL_litToCtorIfNat_def CL_rawNatLitQ_def CL_piResidual_def CL_openPisAtFvars_def CL_projGuardRowsGo_def CL_Expr_peelPis_def CL_Expr_binderDom_def CL_Expr_numArgs_def CL_lamProjQ_def CL_PropWhen_isProp_def CL_residualPW_def CL_peelPisW_def CL_headTypePW_def CL_typeSortPWGo_def CL_headProofPW_def CL_proofPW_def CL_Term_Term_peelPis_def CL_Level_substFn_def CL_Verify_denote_def CL_Model_Rules_IOHered_def
+VARIABLES: all 259 variable names parse as variables
+TOP_STATEMENT CL_Model_Rules_iotaNoCert_sem: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_InferSemFull_global: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_red_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_defeq_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_defEqExpand_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_unitLike_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_unitFields_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_defEqLams_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_infer_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_prop_pt_io: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_formerSort_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_iotaCase_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_iotaCaseS_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_projGuard_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_guardRows_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_certsF_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_defEqList_sound: parses, closed, type bool
+TOP_STATEMENT CL_Model_Rules_red_sound_ty: parses, closed, type bool
+HOL CHECKS OK

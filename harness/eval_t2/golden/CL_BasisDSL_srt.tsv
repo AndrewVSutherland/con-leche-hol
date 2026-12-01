@@ -1,0 +1,12 @@
+CL_BasisDSL_srt	zero	@E238
+CL_BasisDSL_srt	(succ (succ zero))	(sort (succ (succ zero)))
+CL_BasisDSL_srt	(succ (param (str anonymous "u")))	(sort (succ (param (str anonymous "u"))))
+CL_BasisDSL_srt	(max (param (str anonymous "v")) (param (str anonymous "u")))	(sort (max (param (str anonymous "v")) (param (str anonymous "u"))))
+CL_BasisDSL_srt	(max zero (param (str anonymous "u")))	@E192
+CL_BasisDSL_srt	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(sort (imax (param (str anonymous "u")) (param (str anonymous "v"))))
+CL_BasisDSL_srt	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(sort (imax (param (str anonymous "u")) (succ (param (str anonymous "v")))))
+CL_BasisDSL_srt	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(sort (imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w")))))
+CL_BasisDSL_srt	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(sort (max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u")))))
+CL_BasisDSL_srt	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(sort (max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w")))))
+CL_BasisDSL_srt	(param (str anonymous (s 945)))	(sort (param (str anonymous (s 945))))
+CL_BasisDSL_srt	(param (str anonymous "u_1"))	(sort (param (str anonymous "u_1")))

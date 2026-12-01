@@ -1,0 +1,120 @@
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e0@ [])	(some (pair (bvar 0) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e0@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e0@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e1@ [])	(some (pair (bvar 3) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e1@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e1@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e2@ [])	(some (pair (sort zero) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e2@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e2@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e3@ [])	(some (pair (sort (param "u")) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e3@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e3@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e4@ [])	(some (pair (const "Nat" []) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e4@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e4@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e5@ [])	(some (pair (const "L" [(param "u") zero]) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e5@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e5@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e6@ [])	(some (pair (app (bvar 0) (bvar 1)) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e6@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e6@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e7@ [])	(some (pair (lam (sort (succ zero)) (bvar 0)) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e7@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e7@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e8@ [])	(some (pair (lam (bvar 0) (app (bvar 1) (bvar 0))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e8@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e8@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e9@ [])	(some (pair (pi (sort (succ zero)) (pi (bvar 0) (app (bvar 1) (bvar 0)))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e9@ [5])	(some (pair (pi (bvar 0) (app (bvar 1) (bvar 0))) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e9@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e10@ [])	(some (pair (pi (const "Nat" []) (pi (bvar 0) (pi (bvar 1) (app (app (bvar 4) (bvar 1)) (bvar 0))))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e10@ [5])	(some (pair (pi (bvar 0) (pi (bvar 1) (app (app (bvar 4) (bvar 1)) (bvar 0)))) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e10@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e11@ [])	(some (pair (letE (sort (succ zero)) (const "Nat" []) (app (bvar 0) (bvar 2))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e11@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e11@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e12@ [])	(some (pair (letE (bvar 0) (bvar 1) (pi (bvar 0) (bvar 3))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e12@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e12@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e13@ [])	(some (pair (app (app (const "Eq" [(succ zero)]) (bvar 0)) (bvar 1)) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e13@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e13@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e14@ [])	(some (pair (pi (sort (param "v")) (sort (param "v"))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e14@ [5])	(some (pair (sort (param "v")) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e14@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e15@ [])	(some (pair (lam (bvar 2) (sort (imax (param "w") (param "v")))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e15@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e15@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e16@ [])	(some (pair (pi (app (const "c" [(param "u") (succ zero)]) (sort (imax (param "v") (param "v")))) (pi (const "c" [(succ zero)]) (sort (max (succ zero) zero)))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e16@ [5])	(some (pair (pi (const "c" [(succ zero)]) (sort (max (succ zero) zero))) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e16@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e17@ [])	(some (pair (pi (lam (bvar 0) (app (sort (param "u")) (sort (imax zero (succ zero))))) (bvar 1)) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e17@ [5])	(some (pair (bvar 1) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e17@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e18@ [])	(some (pair (letE (letE (pi (bvar 3) (letE (const "L" [(param "w") (param "u")]) (bvar 3) (const "L" []))) (lam (letE (sort (imax (succ zero) zero)) (const "c" []) (const "L" [])) (app (const "N" [(succ zero)]) (bvar 3))) (const "L" [zero zero])) (pi (pi (pi (const "N" [(param "u")]) (const "N" [])) (app (sort (imax (param "v") (param "u"))) (bvar 4))) (app (bvar 4) (letE (sort (succ (succ zero))) (bvar 3) (sort (succ (param "u")))))) (app (app (app (const "N" []) (const "c" [(param "u")])) (pi (const "L" [(param "w") (succ (param "u"))]) (bvar 3))) (app (bvar 4) (pi (const "c" []) (const "c" [(param "u")]))))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e18@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e18@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e19@ [])	(some (pair (letE (const "N" []) (const "L" []) (const "L" [zero (max (imax zero (succ zero)) zero)])) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e19@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e19@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e20@ [])	(some (pair (const "L" []) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e20@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e20@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e21@ [])	(some (pair (const "N" []) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e21@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e21@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e22@ [])	(some (pair (lam (letE (pi (app (const "c" [zero]) (const "c" [])) (app (const "c" [(param "u") (succ (max (succ zero) (param "v")))]) (const "c" [(succ (param "v"))]))) (lam (const "c" [(succ zero)]) (pi (const "c" [(param "v")]) (const "L" [(param "v") (imax (param "w") zero)]))) (letE (pi (const "L" [(max (max zero (param "u")) (max (succ zero) zero))]) (sort (param "v"))) (letE (const "N" [(succ zero)]) (const "c" [(param "v")]) (bvar 3)) (const "c" [(param "v")]))) (pi (const "c" [(param "w")]) (const "L" [(succ zero)]))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e22@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e22@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e23@ [])	(some (pair (lam (const "N" [zero]) (bvar 3)) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e23@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e23@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e24@ [])	(some (pair (pi (pi (const "c" [zero]) (const "N" [(param "u")])) (lam (bvar 3) (sort (succ (param "v"))))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e24@ [5])	(some (pair (lam (bvar 3) (sort (succ (param "v")))) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e24@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e25@ [])	(some (pair (pi (pi (app (bvar 3) (const "L" [])) (pi (sort zero) (const "c" [(param "w")]))) (pi (app (const "N" []) (const "c" [(succ (param "w"))])) (app (sort (imax (succ zero) (param "u"))) (const "N" [(succ (succ zero))])))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e25@ [5])	(some (pair (pi (app (const "N" []) (const "c" [(succ (param "w"))])) (app (sort (imax (succ zero) (param "u"))) (const "N" [(succ (succ zero))]))) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e25@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e26@ [])	(some (pair (letE (bvar 2) (pi (app (pi (bvar 3) (sort zero)) (letE (const "c" [zero (succ zero)]) (const "N" [(param "u") (param "u")]) (const "c" [(param "w") (param "u")]))) (pi (pi (sort (param "u")) (sort (succ zero))) (const "N" []))) (letE (app (lam (const "N" []) (bvar 0)) (pi (bvar 4) (const "L" []))) (pi (app (const "N" [(max (param "u") zero)]) (const "N" [])) (app (sort (imax (param "w") (param "u"))) (const "N" [(succ zero)]))) (letE (pi (const "L" []) (const "c" [(succ zero)])) (pi (const "N" [(succ zero) (imax (param "v") (param "w"))]) (const "L" [zero (param "w")])) (lam (sort (succ (param "u"))) (const "N" []))))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e26@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e26@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e27@ [])	(some (pair (app (sort (max (param "v") (param "v"))) (sort (max (succ zero) (param "v")))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e27@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e27@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e28@ [])	(some (pair (sort (param "u")) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e28@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e28@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e29@ [])	(some (pair (app (app (lam (const "N" []) (const "c" [(param "v")])) (letE (const "N" [(max zero (param "v")) (succ zero)]) (sort (succ (param "w"))) (bvar 3))) (app (pi (sort zero) (const "c" [(succ zero) (param "u")])) (lam (const "L" [(imax (param "u") (param "w"))]) (bvar 4)))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e29@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e29@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e30@ [])	(some (pair (lam (const "N" [zero (param "u")]) (app (lam (lam (const "c" []) (const "N" [(param "u")])) (app (sort (imax (succ zero) (param "w"))) (const "N" [zero (param "v")]))) (lam (letE (sort (param "u")) (const "c" []) (sort (max zero (succ zero)))) (letE (sort (succ zero)) (const "N" []) (sort (param "w")))))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e30@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e30@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e31@ [])	(some (pair (pi (const "L" [(param "w")]) (const "L" [])) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e31@ [5])	(some (pair (const "L" []) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e31@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e32@ [])	(some (pair (pi (letE (bvar 3) (const "L" []) (sort (succ zero))) (pi (sort (max (param "w") (succ zero))) (const "L" []))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e32@ [5])	(some (pair (pi (sort (max (param "w") (succ zero))) (const "L" [])) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e32@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e33@ [])	(some (pair (letE (app (lam (sort (succ (param "v"))) (bvar 2)) (app (bvar 4) (const "c" [(succ zero)]))) (app (letE (bvar 1) (const "L" [(imax (succ zero) (succ zero))]) (const "L" [(param "u") (succ zero)])) (app (bvar 2) (sort (max zero zero)))) (letE (lam (const "L" [(max (param "w") zero)]) (const "L" [])) (pi (const "L" [(param "u")]) (bvar 1)) (pi (bvar 0) (bvar 3)))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e33@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e33@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e34@ [])	(some (pair (letE (lam (app (lam (sort (param "v")) (bvar 2)) (pi (const "N" []) (const "c" [(param "w")]))) (app (app (sort (param "v")) (sort (max (param "v") zero))) (lam (const "c" [(succ zero)]) (const "c" [(param "u")])))) (const "L" [(param "w")]) (app (const "c" []) (lam (pi (const "c" []) (bvar 2)) (app (const "L" []) (const "L" [(param "v") (succ (param "v"))]))))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e34@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e34@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e35@ [])	(some (pair (bvar 0) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e35@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e35@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e36@ [])	(some (pair (bvar 3) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e36@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e36@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e37@ [])	(some (pair (lam (app (pi (const "N" []) (sort (param "w"))) (pi (const "c" [(succ zero)]) (const "L" [(param "w") (max (succ zero) (succ zero))]))) (pi (pi (const "N" [zero (param "w")]) (bvar 3)) (letE (const "c" [(param "w")]) (const "c" []) (sort (param "w"))))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e37@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e37@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e38@ [])	(some (pair (lam (lam (app (lam (const "L" [(param "w") (succ (succ zero))]) (const "c" [zero])) (pi (const "L" [(param "w")]) (const "c" []))) (app (app (const "L" []) (const "L" [])) (lam (bvar 3) (bvar 2)))) (lam (app (lam (bvar 2) (bvar 3)) (letE (const "N" [zero]) (bvar 1) (const "L" [(succ zero) (param "v")]))) (const "c" [(succ zero) (param "v")]))) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e38@ [5])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e38@ [5; 6; 7; 8])	none
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e39@ [])	(some (pair (pi (const "c" [(imax (succ zero) (param "v"))]) (const "N" [(succ zero)])) [1 11 21 31 41 51]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e39@ [5])	(some (pair (const "N" [(succ zero)]) [5 1 11 21 31 41]))
+OPTION_MAP (\p. (FST p, MAP (SND p) (COUNT_LIST 6))) (piBodyV (\i. 10 * i + 1) @e39@ [5; 6; 7; 8])	none

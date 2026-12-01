@@ -1,0 +1,9 @@
+PROBE	FLOOKUP (FEMPTY : num |-> num) 1	none
+PROBE	FLOOKUP ((FEMPTY : num |-> num) |+ (1, 2)) 1	(some 2)
+PROBE	FLOOKUP ((((FEMPTY : num |-> num) |+ (1, 2)) |+ (3, 4)) |+ (1, 9)) 1	(some 9)
+PROBE	FLOOKUP (FEMPTY : num |-> num) 3	none
+PROBE	FLOOKUP ((FEMPTY : num |-> num) |+ (1, 2)) 3	none
+PROBE	FLOOKUP ((((FEMPTY : num |-> num) |+ (1, 2)) |+ (3, 4)) |+ (1, 9)) 3	(some 4)
+PROBE	FLOOKUP (FEMPTY : num |-> num) 5	none
+PROBE	FLOOKUP ((FEMPTY : num |-> num) |+ (1, 2)) 5	none
+PROBE	FLOOKUP ((((FEMPTY : num |-> num) |+ (1, 2)) |+ (3, 4)) |+ (1, 9)) 5	none

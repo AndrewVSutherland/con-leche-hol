@@ -1,0 +1,16 @@
+CL_Term_tupleFamSort	0	[]	1
+CL_Term_tupleFamSort	0	[0]	1
+CL_Term_tupleFamSort	0	[3 1 2]	4
+CL_Term_tupleFamSort	0	[7 9]	9
+CL_Term_tupleFamSort	1	[]	1
+CL_Term_tupleFamSort	1	[0]	1
+CL_Term_tupleFamSort	1	[3 1 2]	3
+CL_Term_tupleFamSort	1	[7 9]	10
+CL_Term_tupleFamSort	2	[]	1
+CL_Term_tupleFamSort	2	[0]	1
+CL_Term_tupleFamSort	2	[3 1 2]	3
+CL_Term_tupleFamSort	2	[7 9]	9
+CL_Term_tupleFamSort	5	[]	1
+CL_Term_tupleFamSort	5	[0]	1
+CL_Term_tupleFamSort	5	[3 1 2]	3
+CL_Term_tupleFamSort	5	[7 9]	9

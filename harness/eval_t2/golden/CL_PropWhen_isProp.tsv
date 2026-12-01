@@ -1,0 +1,6 @@
+CL_PropWhen_isProp	never	F
+CL_PropWhen_isProp	(ifAllZero [])	T
+CL_PropWhen_isProp	(ifAllZero [(str anonymous "u")])	F
+CL_PropWhen_isProp	(ifAllZero [(str anonymous "u") (str anonymous "v")])	F
+CL_PropWhen_isProp	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	F
+CL_PropWhen_isProp	(ifAllZero [(str anonymous "w")])	F

@@ -1,0 +1,420 @@
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[]	(some [(pair 2 (fvar 0 @E238))])
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[zero]	(some [(pair 2 (fvar 0 @E238))])
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[(param (str anonymous "u")) (succ zero)]	(some [(pair 2 (fvar 0 @E238))])
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[zero]	(some [(pair 3 (fvar 1 @E238))])
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	(some [(pair 3 (fvar 1 @E238))])
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[zero]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V0)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[]	(some [(pair 2 (fvar 0 (sort (succ (param (str anonymous "u"))))))])
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[(param (str anonymous "u")) (succ zero)]	(some [(pair 2 (fvar 0 (sort (succ (param (str anonymous "u"))))))])
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[zero]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V1)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[zero]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V2)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[]	(some [(pair 2 (fvar 0 (sort (succ (param (str anonymous "u"))))))])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[(param (str anonymous "u")) (succ zero)]	(some [(pair 2 (fvar 0 (sort (succ (param (str anonymous "u"))))))])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[]	(some [(pair 1 (fvar 0 @E238))])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	(some [(pair 1 (fvar 0 @E238))])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[]	(some [(pair 2 (app (const (str anonymous "PChain") []) (fvar 0 @E238)))])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[(param (str anonymous "u")) (succ zero)]	(some [(pair 2 (app (const (str anonymous "PChain") []) (fvar 0 @E238)))])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[]	(some [(pair 0 @E262)])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[(param (str anonymous "u")) (succ zero)]	(some [(pair 0 @E262)])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[]	(some [(pair 1 (const (str anonymous "Chain") []))])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[zero]	(some [(pair 1 (const (str anonymous "Chain") []))])
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[zero]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V3)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[zero]	(some [(pair 2 (fvar 0 @E239))])
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[(param (str anonymous "u")) (succ zero)]	(some [(pair 2 (fvar 0 (sort (succ (param (str anonymous "u"))))))])
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	(some [(pair 3 (forallE (fvar 0 @E239) (forallE (fvar 1 (sort (succ (param (str anonymous "v"))))) (fvar 2 (app (const (str anonymous "outParam") [(succ (succ (param (str anonymous "w"))))]) (sort (succ (param (str anonymous "w")))))))))])
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[(param (str anonymous "u")) (succ zero)]	(some [(pair 3 (forallE (fvar 0 (sort (succ (param (str anonymous "u"))))) (forallE (fvar 1 (sort (succ (succ zero)))) (fvar 2 (app (const (str anonymous "outParam") [(succ (succ (param (str anonymous "w"))))]) (sort (succ (param (str anonymous "w")))))))))])
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[zero]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V4)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[]	(some [(pair 2 (fvar 0 (sort (succ (param (str anonymous "u"))))))])
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[(param (str anonymous "u")) (succ zero)]	(some [(pair 2 (fvar 0 (sort (succ (param (str anonymous "u"))))))])
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[zero]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V5)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[zero]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V6)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PropPair") 2 [] 2 (str (str anonymous "PropPair") "intro") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "OfNat") 1 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PChain") 0 [] 1 (str (str anonymous "PChain") "mk") 2 (bvar 1))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1)))	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PChain") 2 [] 1 (str (str anonymous "PChain") "mk") 2 @E95)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Chain") 0 [] 0 (str (str anonymous "Chain") "mk") 2 @E262)	[(param (str anonymous "u")) (succ zero)]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") []))	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Chain") 2 [] 0 (str (str anonymous "Chain") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "PUnit") 0 [(str anonymous "u")] 0 (str (str anonymous "PUnit") "unit") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "HMul") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "U") 0 [] 0 (str (str anonymous "U") "mk") 0 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[]	(some [(pair 0 @E301)])
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301)	[zero]	(some [(pair 0 @E301)])
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "Bar") 1 [] 0 (str (str anonymous "Bar") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[]	(some [(pair 0 @E251)])
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251)	[zero]	(some [(pair 0 @E251)])
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[]	(some [(pair 1 @E301)])
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301)	[zero]	(some [(pair 1 @E301)])
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "T") 2 [] 0 (str (str anonymous "T") "mk") 2 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "LE") 1 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188)))	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "HAdd") 1 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 @E95)	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238)))	[zero]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[]	none
+CL_projGuardRows	(envfind @V7)	(rec (str anonymous "LT") 1 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 @E95)	[zero]	none

@@ -1,0 +1,12 @@
+CL_levelsHaveParam	[]	F
+CL_levelsHaveParam	[zero]	F
+CL_levelsHaveParam	[zero (param (str anonymous "u"))]	T
+CL_levelsHaveParam	[(succ zero) (max zero zero)]	F
+CL_levelsHaveParam	[zero zero]	F
+CL_levelsHaveParam	[(param (str anonymous "v")) zero]	T
+CL_levelsHaveParam	[(max (param (str anonymous "v")) (param (str anonymous "u"))) zero]	T
+CL_levelsHaveParam	[(max (param (str anonymous "u")) (succ (param (str anonymous "u")))) zero]	T
+CL_levelsHaveParam	[(imax (param (str anonymous "u")) (succ (param (str anonymous "v")))) zero]	T
+CL_levelsHaveParam	[(imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w")))) zero]	T
+CL_levelsHaveParam	[(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w")))) zero]	T
+CL_levelsHaveParam	[(imax (succ zero) (param (str anonymous "u"))) zero]	T

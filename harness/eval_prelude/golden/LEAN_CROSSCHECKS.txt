@@ -1,0 +1,27 @@
+bind (Except) = Except.bind	compared=320	differ=0
+Functor.map (Except) = Except.map	compared=320	differ=0
+Except.isOk = Except.toBool	compared=8	differ=0
+bind (StateT) = StateT.bind	compared=400	differ=0
+pure (StateT) = StateT.pure	compared=64	differ=0
+throw (StateT) = StateT.lift (throw e)	compared=64	differ=0
+get (StateT) = StateT.get	compared=8	differ=0
+Array.foldlM = List.foldlM	compared=242	differ=0
+Nat.repr = toString	compared=531	differ=0
+Nat.repr = String.ofList (Nat.toDigits 10 n)	compared=531	differ=0
+Nat.toDigits b n = Nat.toDigitsCore b (n+1) n []	compared=499	differ=0
+List.eraseDups = List.eraseDupsBy.loop (· == ·) l []	compared=223	differ=0
+List.findIdx? = List.findIdx?.go p l 0	compared=223	differ=0
+List.zipIdx l = List.zipIdx l 0	compared=223	differ=0
+String.intercalate s (a :: as) = String.intercalate.go a s as	compared=445	differ=0
+Nat.log2 n = if 2 ≤ n then Nat.log2 (n / 2) + 1 else 0   (Nat.log2_def, one step, run-time function)	compared=800	differ=0
+n = 0 ∨ 2 ^ Nat.log2 n ≤ n < 2 ^ (Nat.log2 n + 1)	compared=800	differ=0
+Char.isAlpha = isUpper || isLower	compared=13659	differ=0
+Char.isAlphanum = isAlpha || isDigit	compared=13659	differ=0
+∀ scalar c outside [0,0x2D00) ∪ [0x1D400,0x1D800): ¬ Char.isAlpha	compared=1099520	differ=0
+∀ scalar c outside [0,0x2D00) ∪ [0x1D400,0x1D800): ¬ Char.isAlphanum	compared=1099520	differ=0
+∀ scalar c outside [0,0x2D00) ∪ [0x1D400,0x1D800): ¬ Char.toUpper c ≠ c	compared=1099520	differ=0
+∀ scalar c outside [0,0x2D00) ∪ [0x1D400,0x1D800): ¬ Lean.isLetterLike	compared=1099520	differ=0
+∀ scalar c outside [0,0x2D00) ∪ [0x1D400,0x1D800): ¬ Lean.isSubScriptAlnum	compared=1099520	differ=0
+∀ scalar c outside [0,0x2D00) ∪ [0x1D400,0x1D800): ¬ Lean.isIdFirst	compared=1099520	differ=0
+∀ scalar c outside [0,0x2D00) ∪ [0x1D400,0x1D800): ¬ Lean.isIdRest	compared=1099520	differ=0
+every code point of the region is a golden input	compared=1	differ=0

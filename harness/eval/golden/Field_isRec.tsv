@@ -1,0 +1,40 @@
+(Field_isRec (Field_reflexive [] []))	T
+(Field_isRec (Field_ordinary (Expr_bvar 0)))	F
+(Field_isRec (Field_ordinary (Expr_bvar 1)))	F
+(Field_isRec (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	T
+(Field_isRec (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	F
+(Field_isRec (Field_reflexive [] [(Expr_bvar 0)]))	T
+(Field_isRec (Field_ordinary (Expr_const "Nat" [])))	F
+(Field_isRec Field_container)	T
+(Field_isRec (Field_ordinary (Expr_const "Bool" [])))	F
+(Field_isRec (Field_ordinary (Expr_const "P" [])))	F
+(Field_isRec (Field_ordinary (Expr_app (Expr_const "PLift" [Level_zero]) (Expr_const "PPin" []))))	F
+(Field_isRec (Field_ordinary (Expr_sort (Level_succ Level_zero))))	F
+(Field_isRec (Field_ordinary (Expr_sort (Level_param "v"))))	F
+(Field_isRec (Field_reflexive [(Expr_const "Bool" [])] []))	T
+(Field_isRec (Field_reflexive [(Expr_const "Nat" [])] []))	T
+(Field_isRec (Field_ordinary (Expr_const "Nat.zero" [])))	F
+(Field_isRec (Field_reflexive [] [(Expr_bvar 1)]))	T
+(Field_isRec (Field_reflexive [] [(Expr_app (Expr_const "Nat.succ" []) (Expr_bvar 0)); (Expr_bvar 0)]))	T
+(Field_isRec (Field_reflexive [] [(Expr_bvar 1); (Expr_bvar 0)]))	T
+(Field_isRec (Field_reflexive [(Expr_bvar 0)] []))	T
+(Field_isRec (Field_ordinary (Expr_app (Expr_app (Expr_app (Expr_const "Eq" [(Level_succ Level_zero)]) (Expr_sort Level_zero)) (Expr_app (Expr_const "EPin" []) (Expr_bvar 0))) (Expr_const "True" []))))	F
+(Field_isRec (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_const "Nat" [])] [(Expr_bvar 1)]))	T
+(Field_isRec (Field_reflexive [] [(Expr_const "Bool.false" [])]))	T
+(Field_isRec (Field_ordinary (Expr_const "Unit" [])))	F
+(Field_isRec (Field_reflexive [] [(Expr_bvar 2); (Expr_bvar 1)]))	T
+(Field_isRec (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 3) (Expr_bvar 2)) (Expr_bvar 0)); (Expr_const "Nat" [])] [(Expr_bvar 1); (Expr_bvar 2)]))	T
+(Field_isRec (Field_reflexive [(Expr_app (Expr_bvar 1) (Expr_bvar 0))] []))	T
+(Field_isRec (Field_ordinary (Expr_pi (Expr_bvar 1) (Expr_bvar 1))))	F
+(Field_isRec (Field_reflexive [] [(Expr_app (Expr_app (Expr_const "J._model._impl.tag.2" []) (Expr_bvar 2)) (Expr_bvar 1))]))	T
+(Field_isRec (Field_reflexive [] [(Expr_app (Expr_app (Expr_const "J._model._impl.tag.1" []) (Expr_bvar 1)) (Expr_bvar 0))]))	T
+(Field_isRec (Field_reflexive [] [(Expr_app (Expr_app (Expr_const "J._model._impl.tag.0" []) (Expr_bvar 2)) (Expr_bvar 1))]))	T
+(Field_isRec (Field_ordinary (Expr_app (Expr_app (Expr_bvar 3) (Expr_bvar 2)) (Expr_bvar 1))))	F
+(Field_isRec (Field_ordinary (Expr_app (Expr_app (Expr_const "Nat.le" []) (Expr_bvar 2)) (Expr_bvar 0))))	F
+(Field_isRec (Field_ordinary (Expr_app (Expr_app (Expr_app (Expr_const "F" []) (Expr_bvar 2)) (Expr_bvar 1)) (Expr_bvar 0))))	F
+(Field_isRec (Field_ordinary (Expr_bvar 2)))	F
+(Field_isRec (Field_ordinary (Expr_pi (Expr_bvar 2) (Expr_bvar 2))))	F
+(Field_isRec (Field_ordinary (Expr_pi (Expr_bvar 5) (Expr_pi (Expr_app (Expr_app (Expr_bvar 5) (Expr_bvar 0)) (Expr_bvar 3)) (Expr_app (Expr_app (Expr_bvar 5) (Expr_bvar 1)) (Expr_app (Expr_app (Expr_bvar 3) (Expr_bvar 1)) (Expr_bvar 0)))))))	F
+(Field_isRec (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 4) (Expr_bvar 0)) (Expr_bvar 2)); (Expr_bvar 4)] [(Expr_bvar 1); (Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 1)) (Expr_bvar 0))]))	T
+(Field_isRec (Field_ordinary (Expr_pi (Expr_bvar 3) (Expr_pi (Expr_app (Expr_app (Expr_bvar 3) (Expr_bvar 0)) (Expr_bvar 1)) (Expr_app (Expr_app (Expr_app (Expr_const "Acc'" []) (Expr_bvar 5)) (Expr_bvar 4)) (Expr_bvar 1))))))	F
+(Field_isRec (Field_ordinary (Expr_app (Expr_app (Expr_bvar 4) (Expr_bvar 3)) (Expr_bvar 2))))	F

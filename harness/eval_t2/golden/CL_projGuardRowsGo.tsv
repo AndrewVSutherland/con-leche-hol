@@ -1,0 +1,420 @@
+CL_projGuardRowsGo	0	0	@E0	(some [(pair 0 (sort (param (str anonymous "u_1"))))])
+CL_projGuardRowsGo	0	0	@E6	(some [(pair 0 @E262)])
+CL_projGuardRowsGo	0	0	@E12	none
+CL_projGuardRowsGo	0	0	@E19	none
+CL_projGuardRowsGo	0	0	@E32	(some [(pair 0 (forallE (const (str anonymous "S") []) @E275))])
+CL_projGuardRowsGo	0	0	@E38	(some [(pair 0 (const (str (str anonymous "InModelNested") "Op") []))])
+CL_projGuardRowsGo	0	0	@E45	(some [(pair 0 @E239)])
+CL_projGuardRowsGo	0	0	@E58	none
+CL_projGuardRowsGo	0	0	@E64	none
+CL_projGuardRowsGo	0	0	@E71	none
+CL_projGuardRowsGo	0	0	@E77	none
+CL_projGuardRowsGo	0	0	@E90	(some [(pair 0 @E239)])
+CL_projGuardRowsGo	0	0	@E97	none
+CL_projGuardRowsGo	0	0	@E103	none
+CL_projGuardRowsGo	0	0	@E116	none
+CL_projGuardRowsGo	0	0	@E123	none
+CL_projGuardRowsGo	0	0	@E129	none
+CL_projGuardRowsGo	0	0	@E136	none
+CL_projGuardRowsGo	0	0	@E149	none
+CL_projGuardRowsGo	0	0	@E155	none
+CL_projGuardRowsGo	0	0	@E162	none
+CL_projGuardRowsGo	0	0	@E175	none
+CL_projGuardRowsGo	0	0	@E181	(some [(pair 0 (fvar 2 (sort (imax (param (str anonymous "v")) (max zero (param (str anonymous "u")))))))])
+CL_projGuardRowsGo	0	0	@E188	none
+CL_projGuardRowsGo	0	0	@E194	none
+CL_projGuardRowsGo	0	0	@E207	none
+CL_projGuardRowsGo	0	0	@E213	none
+CL_projGuardRowsGo	0	0	@E220	none
+CL_projGuardRowsGo	0	0	@E233	(some [(pair 0 @E238)])
+CL_projGuardRowsGo	0	0	@E239	none
+CL_projGuardRowsGo	0	0	@E246	(some [(pair 0 (forallE @E301 @E275))])
+CL_projGuardRowsGo	0	0	@E252	(some [(pair 0 @E262)])
+CL_projGuardRowsGo	0	0	@E265	(some [(pair 0 @E238)])
+CL_projGuardRowsGo	0	0	@E272	(some [(pair 0 @E238)])
+CL_projGuardRowsGo	0	0	@E278	(some [(pair 0 (sort (succ (param (str anonymous "u")))))])
+CL_projGuardRowsGo	0	0	@E291	none
+CL_projGuardRowsGo	0	0	@E298	none
+CL_projGuardRowsGo	0	0	@E304	(some [(pair 0 @E251)])
+CL_projGuardRowsGo	0	0	@E311	(some [(pair 0 @E238)])
+CL_projGuardRowsGo	0	0	@E324	(some [(pair 0 (const (str anonymous "PUnit") [(succ (succ zero))]))])
+CL_projGuardRowsGo	0	0	@E330	(some [(pair 0 @E327)])
+CL_projGuardRowsGo	0	0	@E337	(some [(pair 0 @E238)])
+CL_projGuardRowsGo	0	0	@E350	(some [(pair 0 (forallE @E262 @E239))])
+CL_projGuardRowsGo	0	0	@E356	(some [(pair 0 @E239)])
+CL_projGuardRowsGo	0	0	@E363	(some [(pair 0 @E239)])
+CL_projGuardRowsGo	0	0	@E369	none
+CL_projGuardRowsGo	0	0	@E382	(some [(pair 0 @E238)])
+CL_projGuardRowsGo	0	1	@E0	(some [(pair 1 (sort (param (str anonymous "u_1"))))])
+CL_projGuardRowsGo	0	1	@E6	(some [(pair 1 @E262)])
+CL_projGuardRowsGo	0	1	@E19	none
+CL_projGuardRowsGo	0	1	@E25	none
+CL_projGuardRowsGo	0	1	@E32	(some [(pair 1 (forallE (const (str anonymous "S") []) @E275))])
+CL_projGuardRowsGo	0	1	@E38	(some [(pair 1 (const (str (str anonymous "InModelNested") "Op") []))])
+CL_projGuardRowsGo	0	1	@E51	(some [(pair 1 (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	0	1	@E58	none
+CL_projGuardRowsGo	0	1	@E64	none
+CL_projGuardRowsGo	0	1	@E77	none
+CL_projGuardRowsGo	0	1	@E84	none
+CL_projGuardRowsGo	0	1	@E90	(some [(pair 1 @E239)])
+CL_projGuardRowsGo	0	1	@E97	none
+CL_projGuardRowsGo	0	1	@E110	none
+CL_projGuardRowsGo	0	1	@E116	none
+CL_projGuardRowsGo	0	1	@E123	none
+CL_projGuardRowsGo	0	1	@E136	none
+CL_projGuardRowsGo	0	1	@E142	none
+CL_projGuardRowsGo	0	1	@E149	none
+CL_projGuardRowsGo	0	1	@E155	none
+CL_projGuardRowsGo	0	1	@E168	none
+CL_projGuardRowsGo	0	1	@E175	none
+CL_projGuardRowsGo	0	1	@E181	(some [(pair 1 (fvar 2 (sort (imax (param (str anonymous "v")) (max zero (param (str anonymous "u")))))))])
+CL_projGuardRowsGo	0	1	@E194	none
+CL_projGuardRowsGo	0	1	@E200	none
+CL_projGuardRowsGo	0	1	@E207	none
+CL_projGuardRowsGo	0	1	@E213	none
+CL_projGuardRowsGo	0	1	@E226	none
+CL_projGuardRowsGo	0	1	@E233	(some [(pair 1 @E238)])
+CL_projGuardRowsGo	0	1	@E239	none
+CL_projGuardRowsGo	0	1	@E252	(some [(pair 1 @E262)])
+CL_projGuardRowsGo	0	1	@E259	none
+CL_projGuardRowsGo	0	1	@E265	(some [(pair 1 @E238)])
+CL_projGuardRowsGo	0	1	@E272	(some [(pair 1 @E238)])
+CL_projGuardRowsGo	0	1	@E285	none
+CL_projGuardRowsGo	0	1	@E291	none
+CL_projGuardRowsGo	0	1	@E298	none
+CL_projGuardRowsGo	0	1	@E311	(some [(pair 1 @E238)])
+CL_projGuardRowsGo	0	1	@E317	(some [(pair 1 @E238)])
+CL_projGuardRowsGo	0	1	@E324	(some [(pair 1 (const (str anonymous "PUnit") [(succ (succ zero))]))])
+CL_projGuardRowsGo	0	1	@E330	(some [(pair 1 @E327)])
+CL_projGuardRowsGo	0	1	@E343	none
+CL_projGuardRowsGo	0	1	@E350	(some [(pair 1 (forallE @E262 @E239))])
+CL_projGuardRowsGo	0	1	@E356	(some [(pair 1 @E239)])
+CL_projGuardRowsGo	0	1	@E369	none
+CL_projGuardRowsGo	0	1	@E376	none
+CL_projGuardRowsGo	0	1	@E382	(some [(pair 1 @E238)])
+CL_projGuardRowsGo	0	3	@E0	(some [(pair 3 (sort (param (str anonymous "u_1"))))])
+CL_projGuardRowsGo	0	3	@E12	none
+CL_projGuardRowsGo	0	3	@E19	none
+CL_projGuardRowsGo	0	3	@E25	none
+CL_projGuardRowsGo	0	3	@E38	(some [(pair 3 (const (str (str anonymous "InModelNested") "Op") []))])
+CL_projGuardRowsGo	0	3	@E45	(some [(pair 3 @E239)])
+CL_projGuardRowsGo	0	3	@E51	(some [(pair 3 (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	0	3	@E58	none
+CL_projGuardRowsGo	0	3	@E71	none
+CL_projGuardRowsGo	0	3	@E77	none
+CL_projGuardRowsGo	0	3	@E84	none
+CL_projGuardRowsGo	0	3	@E97	none
+CL_projGuardRowsGo	0	3	@E103	none
+CL_projGuardRowsGo	0	3	@E110	none
+CL_projGuardRowsGo	0	3	@E116	none
+CL_projGuardRowsGo	0	3	@E129	none
+CL_projGuardRowsGo	0	3	@E136	none
+CL_projGuardRowsGo	0	3	@E142	none
+CL_projGuardRowsGo	0	3	@E155	none
+CL_projGuardRowsGo	0	3	@E162	none
+CL_projGuardRowsGo	0	3	@E168	none
+CL_projGuardRowsGo	0	3	@E175	none
+CL_projGuardRowsGo	0	3	@E188	none
+CL_projGuardRowsGo	0	3	@E194	none
+CL_projGuardRowsGo	0	3	@E200	none
+CL_projGuardRowsGo	0	3	@E213	none
+CL_projGuardRowsGo	0	3	@E220	none
+CL_projGuardRowsGo	0	3	@E226	none
+CL_projGuardRowsGo	0	3	@E233	(some [(pair 3 @E238)])
+CL_projGuardRowsGo	0	3	@E246	(some [(pair 3 (forallE @E301 @E275))])
+CL_projGuardRowsGo	0	3	@E252	(some [(pair 3 @E262)])
+CL_projGuardRowsGo	0	3	@E259	none
+CL_projGuardRowsGo	0	3	@E272	(some [(pair 3 @E238)])
+CL_projGuardRowsGo	0	3	@E278	(some [(pair 3 (sort (succ (param (str anonymous "u")))))])
+CL_projGuardRowsGo	0	3	@E285	none
+CL_projGuardRowsGo	0	3	@E291	none
+CL_projGuardRowsGo	0	3	@E304	(some [(pair 3 @E251)])
+CL_projGuardRowsGo	0	3	@E311	(some [(pair 3 @E238)])
+CL_projGuardRowsGo	0	3	@E317	(some [(pair 3 @E238)])
+CL_projGuardRowsGo	0	3	@E330	(some [(pair 3 @E327)])
+CL_projGuardRowsGo	0	3	@E337	(some [(pair 3 @E238)])
+CL_projGuardRowsGo	0	3	@E343	none
+CL_projGuardRowsGo	0	3	@E350	(some [(pair 3 (forallE @E262 @E239))])
+CL_projGuardRowsGo	0	3	@E363	(some [(pair 3 @E239)])
+CL_projGuardRowsGo	0	3	@E369	none
+CL_projGuardRowsGo	0	3	@E376	none
+CL_projGuardRowsGo	1	0	@E0	(some [(pair 0 (sort (param (str anonymous "u_1")))) (pair 1 (fvar 0 (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	1	0	@E6	(some [(pair 0 @E262) (pair 1 @E262)])
+CL_projGuardRowsGo	1	0	@E12	none
+CL_projGuardRowsGo	1	0	@E19	none
+CL_projGuardRowsGo	1	0	@E32	(some [(pair 0 (forallE (const (str anonymous "S") []) @E275)) (pair 1 (forallE @E262 (app (fvar 0 (forallE (const (str anonymous "S") []) @E275)) (app (const (str (str anonymous "S") "mk") []) @E95))))])
+CL_projGuardRowsGo	1	0	@E38	none
+CL_projGuardRowsGo	1	0	@E45	(some [(pair 0 @E239) (pair 1 (forallE (fvar 0 @E239) @E239))])
+CL_projGuardRowsGo	1	0	@E58	none
+CL_projGuardRowsGo	1	0	@E64	none
+CL_projGuardRowsGo	1	0	@E71	none
+CL_projGuardRowsGo	1	0	@E77	none
+CL_projGuardRowsGo	1	0	@E90	(some [(pair 0 @E239) (pair 1 (forallE (app (const (str anonymous "J") []) (fvar 0 @E239)) @E275))])
+CL_projGuardRowsGo	1	0	@E97	none
+CL_projGuardRowsGo	1	0	@E103	none
+CL_projGuardRowsGo	1	0	@E116	none
+CL_projGuardRowsGo	1	0	@E123	none
+CL_projGuardRowsGo	1	0	@E129	none
+CL_projGuardRowsGo	1	0	@E136	none
+CL_projGuardRowsGo	1	0	@E149	none
+CL_projGuardRowsGo	1	0	@E155	none
+CL_projGuardRowsGo	1	0	@E162	none
+CL_projGuardRowsGo	1	0	@E175	none
+CL_projGuardRowsGo	1	0	@E181	none
+CL_projGuardRowsGo	1	0	@E188	none
+CL_projGuardRowsGo	1	0	@E194	none
+CL_projGuardRowsGo	1	0	@E207	none
+CL_projGuardRowsGo	1	0	@E213	none
+CL_projGuardRowsGo	1	0	@E220	none
+CL_projGuardRowsGo	1	0	@E233	(some [(pair 0 @E238) (pair 1 @E238)])
+CL_projGuardRowsGo	1	0	@E239	none
+CL_projGuardRowsGo	1	0	@E246	(some [(pair 0 (forallE @E301 @E275)) (pair 1 (app (fvar 0 (forallE @E301 @E275)) @E240))])
+CL_projGuardRowsGo	1	0	@E252	none
+CL_projGuardRowsGo	1	0	@E265	(some [(pair 0 @E238) (pair 1 (app (const (str anonymous "PChain") []) (fvar 0 @E238)))])
+CL_projGuardRowsGo	1	0	@E272	(some [(pair 0 @E238) (pair 1 (forallE (app (const (str anonymous "PChain") []) (fvar 0 @E238)) @E275))])
+CL_projGuardRowsGo	1	0	@E278	(some [(pair 0 (sort (succ (param (str anonymous "u"))))) (pair 1 @E262)])
+CL_projGuardRowsGo	1	0	@E291	none
+CL_projGuardRowsGo	1	0	@E298	none
+CL_projGuardRowsGo	1	0	@E304	(some [(pair 1 (const (str anonymous "Bar") []))])
+CL_projGuardRowsGo	1	0	@E311	(some [(pair 0 @E238) (pair 1 (app (const (str anonymous "P") []) (fvar 0 @E238)))])
+CL_projGuardRowsGo	1	0	@E324	(some [(pair 0 (const (str anonymous "PUnit") [(succ (succ zero))])) (pair 1 (const (str anonymous "PUnit") [(succ (succ zero))]))])
+CL_projGuardRowsGo	1	0	@E330	none
+CL_projGuardRowsGo	1	0	@E337	(some [(pair 0 @E238) (pair 1 @E238)])
+CL_projGuardRowsGo	1	0	@E350	(some [(pair 0 (forallE @E262 @E239)) (pair 1 @E239)])
+CL_projGuardRowsGo	1	0	@E356	(some [(pair 0 @E239) (pair 1 (forallE (fvar 0 @E239) @E239))])
+CL_projGuardRowsGo	1	0	@E363	(some [(pair 0 @E239) (pair 1 (forallE (app (const (str anonymous "RL") []) (fvar 0 @E239)) @E275))])
+CL_projGuardRowsGo	1	0	@E369	none
+CL_projGuardRowsGo	1	0	@E382	(some [(pair 0 @E238) (pair 1 @E238)])
+CL_projGuardRowsGo	1	1	@E0	(some [(pair 1 (sort (param (str anonymous "u_1")))) (pair 2 (fvar 1 (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	1	1	@E6	(some [(pair 1 @E262) (pair 2 @E262)])
+CL_projGuardRowsGo	1	1	@E19	none
+CL_projGuardRowsGo	1	1	@E25	none
+CL_projGuardRowsGo	1	1	@E32	(some [(pair 1 (forallE (const (str anonymous "S") []) @E275)) (pair 2 (forallE @E262 (app (fvar 1 (forallE (const (str anonymous "S") []) @E275)) (app (const (str (str anonymous "S") "mk") []) @E95))))])
+CL_projGuardRowsGo	1	1	@E38	none
+CL_projGuardRowsGo	1	1	@E51	(some [(pair 1 (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (sort (param (str anonymous "u_1"))))) (pair 2 (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	1	1	@E58	none
+CL_projGuardRowsGo	1	1	@E64	none
+CL_projGuardRowsGo	1	1	@E77	none
+CL_projGuardRowsGo	1	1	@E84	none
+CL_projGuardRowsGo	1	1	@E90	(some [(pair 1 @E239) (pair 2 (forallE (app (const (str anonymous "J") []) (fvar 1 @E239)) @E275))])
+CL_projGuardRowsGo	1	1	@E97	none
+CL_projGuardRowsGo	1	1	@E110	none
+CL_projGuardRowsGo	1	1	@E116	none
+CL_projGuardRowsGo	1	1	@E123	none
+CL_projGuardRowsGo	1	1	@E136	none
+CL_projGuardRowsGo	1	1	@E142	none
+CL_projGuardRowsGo	1	1	@E149	none
+CL_projGuardRowsGo	1	1	@E155	none
+CL_projGuardRowsGo	1	1	@E168	none
+CL_projGuardRowsGo	1	1	@E175	none
+CL_projGuardRowsGo	1	1	@E181	none
+CL_projGuardRowsGo	1	1	@E194	none
+CL_projGuardRowsGo	1	1	@E200	none
+CL_projGuardRowsGo	1	1	@E207	none
+CL_projGuardRowsGo	1	1	@E213	none
+CL_projGuardRowsGo	1	1	@E226	none
+CL_projGuardRowsGo	1	1	@E233	(some [(pair 1 @E238) (pair 2 @E238)])
+CL_projGuardRowsGo	1	1	@E239	none
+CL_projGuardRowsGo	1	1	@E252	none
+CL_projGuardRowsGo	1	1	@E259	none
+CL_projGuardRowsGo	1	1	@E265	(some [(pair 1 @E238) (pair 2 (app (const (str anonymous "PChain") []) (fvar 1 @E238)))])
+CL_projGuardRowsGo	1	1	@E272	(some [(pair 1 @E238) (pair 2 (forallE (app (const (str anonymous "PChain") []) (fvar 1 @E238)) @E275))])
+CL_projGuardRowsGo	1	1	@E285	none
+CL_projGuardRowsGo	1	1	@E291	none
+CL_projGuardRowsGo	1	1	@E298	none
+CL_projGuardRowsGo	1	1	@E311	(some [(pair 1 @E238) (pair 2 (app (const (str anonymous "P") []) (fvar 1 @E238)))])
+CL_projGuardRowsGo	1	1	@E317	(some [(pair 1 @E238) (pair 2 (forallE (app (const (str anonymous "P") []) (fvar 1 @E238)) @E275))])
+CL_projGuardRowsGo	1	1	@E324	(some [(pair 1 (const (str anonymous "PUnit") [(succ (succ zero))])) (pair 2 (const (str anonymous "PUnit") [(succ (succ zero))]))])
+CL_projGuardRowsGo	1	1	@E330	none
+CL_projGuardRowsGo	1	1	@E343	none
+CL_projGuardRowsGo	1	1	@E350	(some [(pair 1 (forallE @E262 @E239)) (pair 2 @E239)])
+CL_projGuardRowsGo	1	1	@E356	(some [(pair 1 @E239) (pair 2 (forallE (fvar 1 @E239) @E239))])
+CL_projGuardRowsGo	1	1	@E369	none
+CL_projGuardRowsGo	1	1	@E376	none
+CL_projGuardRowsGo	1	1	@E382	(some [(pair 1 @E238) (pair 2 @E238)])
+CL_projGuardRowsGo	1	3	@E0	(some [(pair 3 (sort (param (str anonymous "u_1")))) (pair 4 (fvar 3 (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	1	3	@E12	none
+CL_projGuardRowsGo	1	3	@E19	none
+CL_projGuardRowsGo	1	3	@E25	none
+CL_projGuardRowsGo	1	3	@E38	none
+CL_projGuardRowsGo	1	3	@E45	(some [(pair 3 @E239) (pair 4 (forallE (fvar 3 @E239) @E239))])
+CL_projGuardRowsGo	1	3	@E51	(some [(pair 3 (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (sort (param (str anonymous "u_1"))))) (pair 4 (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	1	3	@E58	none
+CL_projGuardRowsGo	1	3	@E71	none
+CL_projGuardRowsGo	1	3	@E77	none
+CL_projGuardRowsGo	1	3	@E84	none
+CL_projGuardRowsGo	1	3	@E97	none
+CL_projGuardRowsGo	1	3	@E103	none
+CL_projGuardRowsGo	1	3	@E110	none
+CL_projGuardRowsGo	1	3	@E116	none
+CL_projGuardRowsGo	1	3	@E129	none
+CL_projGuardRowsGo	1	3	@E136	none
+CL_projGuardRowsGo	1	3	@E142	none
+CL_projGuardRowsGo	1	3	@E155	none
+CL_projGuardRowsGo	1	3	@E162	none
+CL_projGuardRowsGo	1	3	@E168	none
+CL_projGuardRowsGo	1	3	@E175	none
+CL_projGuardRowsGo	1	3	@E188	none
+CL_projGuardRowsGo	1	3	@E194	none
+CL_projGuardRowsGo	1	3	@E200	none
+CL_projGuardRowsGo	1	3	@E213	none
+CL_projGuardRowsGo	1	3	@E220	none
+CL_projGuardRowsGo	1	3	@E226	none
+CL_projGuardRowsGo	1	3	@E233	(some [(pair 3 @E238) (pair 4 @E238)])
+CL_projGuardRowsGo	1	3	@E246	(some [(pair 3 (forallE @E301 @E275)) (pair 4 (app (fvar 3 (forallE @E301 @E275)) @E240))])
+CL_projGuardRowsGo	1	3	@E252	none
+CL_projGuardRowsGo	1	3	@E259	none
+CL_projGuardRowsGo	1	3	@E272	(some [(pair 3 @E238) (pair 4 (forallE (app (const (str anonymous "PChain") []) (fvar 3 @E238)) @E275))])
+CL_projGuardRowsGo	1	3	@E278	(some [(pair 3 (sort (succ (param (str anonymous "u"))))) (pair 4 @E262)])
+CL_projGuardRowsGo	1	3	@E285	none
+CL_projGuardRowsGo	1	3	@E291	none
+CL_projGuardRowsGo	1	3	@E304	(some [(pair 4 (const (str anonymous "Bar") []))])
+CL_projGuardRowsGo	1	3	@E311	(some [(pair 3 @E238) (pair 4 (app (const (str anonymous "P") []) (fvar 3 @E238)))])
+CL_projGuardRowsGo	1	3	@E317	(some [(pair 3 @E238) (pair 4 (forallE (app (const (str anonymous "P") []) (fvar 3 @E238)) @E275))])
+CL_projGuardRowsGo	1	3	@E330	none
+CL_projGuardRowsGo	1	3	@E337	(some [(pair 3 @E238) (pair 4 @E238)])
+CL_projGuardRowsGo	1	3	@E343	none
+CL_projGuardRowsGo	1	3	@E350	(some [(pair 3 (forallE @E262 @E239)) (pair 4 @E239)])
+CL_projGuardRowsGo	1	3	@E363	(some [(pair 3 @E239) (pair 4 (forallE (app (const (str anonymous "RL") []) (fvar 3 @E239)) @E275))])
+CL_projGuardRowsGo	1	3	@E369	none
+CL_projGuardRowsGo	1	3	@E376	none
+CL_projGuardRowsGo	2	0	@E0	(some [(pair 0 (sort (param (str anonymous "u_1")))) (pair 2 (fvar 0 (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	2	0	@E6	(some [(pair 0 @E262) (pair 1 @E262) (pair 2 (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) (fvar 0 @E262)) (fvar 1 @E262)))])
+CL_projGuardRowsGo	2	0	@E12	none
+CL_projGuardRowsGo	2	0	@E19	none
+CL_projGuardRowsGo	2	0	@E32	(some [(pair 0 (forallE (const (str anonymous "S") []) @E275)) (pair 2 (const (str anonymous "S") []))])
+CL_projGuardRowsGo	2	0	@E38	none
+CL_projGuardRowsGo	2	0	@E45	(some [(pair 0 @E239) (pair 1 (forallE (fvar 0 @E239) @E239)) (pair 2 (fvar 0 @E239))])
+CL_projGuardRowsGo	2	0	@E58	none
+CL_projGuardRowsGo	2	0	@E64	none
+CL_projGuardRowsGo	2	0	@E71	none
+CL_projGuardRowsGo	2	0	@E77	none
+CL_projGuardRowsGo	2	0	@E90	(some [(pair 0 @E239) (pair 1 (forallE (app (const (str anonymous "J") []) (fvar 0 @E239)) @E275)) (pair 2 (forallE (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) (fvar 0 @E239))) @E275))])
+CL_projGuardRowsGo	2	0	@E97	none
+CL_projGuardRowsGo	2	0	@E103	none
+CL_projGuardRowsGo	2	0	@E116	none
+CL_projGuardRowsGo	2	0	@E123	none
+CL_projGuardRowsGo	2	0	@E129	none
+CL_projGuardRowsGo	2	0	@E136	none
+CL_projGuardRowsGo	2	0	@E149	none
+CL_projGuardRowsGo	2	0	@E155	none
+CL_projGuardRowsGo	2	0	@E162	none
+CL_projGuardRowsGo	2	0	@E175	none
+CL_projGuardRowsGo	2	0	@E181	none
+CL_projGuardRowsGo	2	0	@E188	none
+CL_projGuardRowsGo	2	0	@E194	none
+CL_projGuardRowsGo	2	0	@E207	none
+CL_projGuardRowsGo	2	0	@E213	none
+CL_projGuardRowsGo	2	0	@E220	none
+CL_projGuardRowsGo	2	0	@E233	(some [(pair 0 @E238) (pair 1 @E238) (pair 2 (app (app (const (str anonymous "PropPair") []) (fvar 0 @E238)) (fvar 1 @E238)))])
+CL_projGuardRowsGo	2	0	@E239	none
+CL_projGuardRowsGo	2	0	@E246	(some [(pair 0 (forallE @E301 @E275)) (pair 2 @E301)])
+CL_projGuardRowsGo	2	0	@E252	none
+CL_projGuardRowsGo	2	0	@E265	none
+CL_projGuardRowsGo	2	0	@E272	(some [(pair 0 @E238) (pair 1 (forallE (app (const (str anonymous "PChain") []) (fvar 0 @E238)) @E275)) (pair 2 (forallE (fvar 0 @E238) (forallE (app (const (str anonymous "PChain") []) (fvar 0 @E238)) (forallE (app (fvar 1 (forallE (app (const (str anonymous "PChain") []) (fvar 0 @E238)) @E275)) @E95) (app (fvar 1 (forallE (app (const (str anonymous "PChain") []) (fvar 0 @E238)) @E275)) (app (app (app (const (str (str anonymous "PChain") "mk") []) (fvar 0 @E238)) @E205) (bvar 1)))))))])
+CL_projGuardRowsGo	2	0	@E278	(some [(pair 0 (sort (succ (param (str anonymous "u"))))) (pair 1 @E262) (pair 2 (fvar 0 (sort (succ (param (str anonymous "u"))))))])
+CL_projGuardRowsGo	2	0	@E291	none
+CL_projGuardRowsGo	2	0	@E298	none
+CL_projGuardRowsGo	2	0	@E304	none
+CL_projGuardRowsGo	2	0	@E311	none
+CL_projGuardRowsGo	2	0	@E324	none
+CL_projGuardRowsGo	2	0	@E330	none
+CL_projGuardRowsGo	2	0	@E337	(some [(pair 0 @E238) (pair 1 @E238) (pair 2 (app (app (const (str anonymous "And") []) (fvar 0 @E238)) (fvar 1 @E238)))])
+CL_projGuardRowsGo	2	0	@E350	(some [(pair 0 (forallE @E262 @E239)) (pair 1 @E239) (pair 2 (fvar 1 @E239))])
+CL_projGuardRowsGo	2	0	@E356	(some [(pair 0 @E239) (pair 1 (forallE (fvar 0 @E239) @E239)) (pair 2 (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (fvar 0 @E239)) (fvar 1 (forallE (fvar 0 @E239) @E239))) @E95) (sort (param (str anonymous "u_1"))))))])
+CL_projGuardRowsGo	2	0	@E363	(some [(pair 0 @E239) (pair 1 (forallE (app (const (str anonymous "RL") []) (fvar 0 @E239)) @E275)) (pair 2 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (fvar 0 @E239))) @E275))])
+CL_projGuardRowsGo	2	0	@E369	none
+CL_projGuardRowsGo	2	0	@E382	(some [(pair 0 @E238) (pair 1 @E238) (pair 2 (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) (fvar 0 @E238)) (fvar 1 @E238)))])
+CL_projGuardRowsGo	2	1	@E0	(some [(pair 1 (sort (param (str anonymous "u_1")))) (pair 3 (fvar 1 (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	2	1	@E6	(some [(pair 1 @E262) (pair 2 @E262) (pair 3 (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) (fvar 1 @E262)) (fvar 2 @E262)))])
+CL_projGuardRowsGo	2	1	@E19	none
+CL_projGuardRowsGo	2	1	@E25	none
+CL_projGuardRowsGo	2	1	@E32	(some [(pair 1 (forallE (const (str anonymous "S") []) @E275)) (pair 3 (const (str anonymous "S") []))])
+CL_projGuardRowsGo	2	1	@E38	none
+CL_projGuardRowsGo	2	1	@E51	(some [(pair 1 (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (sort (param (str anonymous "u_1"))))) (pair 2 (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1"))))) (pair 3 (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (fvar 2 (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1"))))) @E95) (app (fvar 1 (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (sort (param (str anonymous "u_1"))))) (app (const (str (str anonymous "T") "mk") [(param (str anonymous "u"))]) (bvar 1))))))])
+CL_projGuardRowsGo	2	1	@E58	none
+CL_projGuardRowsGo	2	1	@E64	none
+CL_projGuardRowsGo	2	1	@E77	none
+CL_projGuardRowsGo	2	1	@E84	none
+CL_projGuardRowsGo	2	1	@E90	(some [(pair 1 @E239) (pair 2 (forallE (app (const (str anonymous "J") []) (fvar 1 @E239)) @E275)) (pair 3 (forallE (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) (fvar 1 @E239))) @E275))])
+CL_projGuardRowsGo	2	1	@E97	none
+CL_projGuardRowsGo	2	1	@E110	none
+CL_projGuardRowsGo	2	1	@E116	none
+CL_projGuardRowsGo	2	1	@E123	none
+CL_projGuardRowsGo	2	1	@E136	none
+CL_projGuardRowsGo	2	1	@E142	none
+CL_projGuardRowsGo	2	1	@E149	none
+CL_projGuardRowsGo	2	1	@E155	none
+CL_projGuardRowsGo	2	1	@E168	none
+CL_projGuardRowsGo	2	1	@E175	none
+CL_projGuardRowsGo	2	1	@E181	none
+CL_projGuardRowsGo	2	1	@E194	none
+CL_projGuardRowsGo	2	1	@E200	none
+CL_projGuardRowsGo	2	1	@E207	none
+CL_projGuardRowsGo	2	1	@E213	none
+CL_projGuardRowsGo	2	1	@E226	none
+CL_projGuardRowsGo	2	1	@E233	(some [(pair 1 @E238) (pair 2 @E238) (pair 3 (app (app (const (str anonymous "PropPair") []) (fvar 1 @E238)) (fvar 2 @E238)))])
+CL_projGuardRowsGo	2	1	@E239	none
+CL_projGuardRowsGo	2	1	@E252	none
+CL_projGuardRowsGo	2	1	@E259	none
+CL_projGuardRowsGo	2	1	@E265	none
+CL_projGuardRowsGo	2	1	@E272	(some [(pair 1 @E238) (pair 2 (forallE (app (const (str anonymous "PChain") []) (fvar 1 @E238)) @E275)) (pair 3 (forallE (fvar 1 @E238) (forallE (app (const (str anonymous "PChain") []) (fvar 1 @E238)) (forallE (app (fvar 2 (forallE (app (const (str anonymous "PChain") []) (fvar 1 @E238)) @E275)) @E95) (app (fvar 2 (forallE (app (const (str anonymous "PChain") []) (fvar 1 @E238)) @E275)) (app (app (app (const (str (str anonymous "PChain") "mk") []) (fvar 1 @E238)) @E205) (bvar 1)))))))])
+CL_projGuardRowsGo	2	1	@E285	none
+CL_projGuardRowsGo	2	1	@E291	none
+CL_projGuardRowsGo	2	1	@E298	none
+CL_projGuardRowsGo	2	1	@E311	none
+CL_projGuardRowsGo	2	1	@E317	(some [(pair 1 @E238) (pair 2 (forallE (app (const (str anonymous "P") []) (fvar 1 @E238)) @E275)) (pair 3 (forallE (fvar 1 @E238) (app (fvar 2 (forallE (app (const (str anonymous "P") []) (fvar 1 @E238)) @E275)) (app (app (const (str (str anonymous "P") "mk") []) (fvar 1 @E238)) @E95))))])
+CL_projGuardRowsGo	2	1	@E324	none
+CL_projGuardRowsGo	2	1	@E330	none
+CL_projGuardRowsGo	2	1	@E343	none
+CL_projGuardRowsGo	2	1	@E350	(some [(pair 1 (forallE @E262 @E239)) (pair 2 @E239) (pair 3 (fvar 2 @E239))])
+CL_projGuardRowsGo	2	1	@E356	(some [(pair 1 @E239) (pair 2 (forallE (fvar 1 @E239) @E239)) (pair 3 (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (fvar 1 @E239)) (fvar 2 (forallE (fvar 1 @E239) @E239))) @E95) (sort (param (str anonymous "u_1"))))))])
+CL_projGuardRowsGo	2	1	@E369	none
+CL_projGuardRowsGo	2	1	@E376	none
+CL_projGuardRowsGo	2	1	@E382	(some [(pair 1 @E238) (pair 2 @E238) (pair 3 (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) (fvar 1 @E238)) (fvar 2 @E238)))])
+CL_projGuardRowsGo	2	3	@E0	(some [(pair 3 (sort (param (str anonymous "u_1")))) (pair 5 (fvar 3 (sort (param (str anonymous "u_1")))))])
+CL_projGuardRowsGo	2	3	@E12	none
+CL_projGuardRowsGo	2	3	@E19	none
+CL_projGuardRowsGo	2	3	@E25	none
+CL_projGuardRowsGo	2	3	@E38	none
+CL_projGuardRowsGo	2	3	@E45	(some [(pair 3 @E239) (pair 4 (forallE (fvar 3 @E239) @E239)) (pair 5 (fvar 3 @E239))])
+CL_projGuardRowsGo	2	3	@E51	(some [(pair 3 (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (sort (param (str anonymous "u_1"))))) (pair 4 (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1"))))) (pair 5 (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (fvar 4 (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1"))))) @E95) (app (fvar 3 (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (sort (param (str anonymous "u_1"))))) (app (const (str (str anonymous "T") "mk") [(param (str anonymous "u"))]) (bvar 1))))))])
+CL_projGuardRowsGo	2	3	@E58	none
+CL_projGuardRowsGo	2	3	@E71	none
+CL_projGuardRowsGo	2	3	@E77	none
+CL_projGuardRowsGo	2	3	@E84	none
+CL_projGuardRowsGo	2	3	@E97	none
+CL_projGuardRowsGo	2	3	@E103	none
+CL_projGuardRowsGo	2	3	@E110	none
+CL_projGuardRowsGo	2	3	@E116	none
+CL_projGuardRowsGo	2	3	@E129	none
+CL_projGuardRowsGo	2	3	@E136	none
+CL_projGuardRowsGo	2	3	@E142	none
+CL_projGuardRowsGo	2	3	@E155	none
+CL_projGuardRowsGo	2	3	@E162	none
+CL_projGuardRowsGo	2	3	@E168	none
+CL_projGuardRowsGo	2	3	@E175	none
+CL_projGuardRowsGo	2	3	@E188	none
+CL_projGuardRowsGo	2	3	@E194	none
+CL_projGuardRowsGo	2	3	@E200	none
+CL_projGuardRowsGo	2	3	@E213	none
+CL_projGuardRowsGo	2	3	@E220	none
+CL_projGuardRowsGo	2	3	@E226	none
+CL_projGuardRowsGo	2	3	@E233	(some [(pair 3 @E238) (pair 4 @E238) (pair 5 (app (app (const (str anonymous "PropPair") []) (fvar 3 @E238)) (fvar 4 @E238)))])
+CL_projGuardRowsGo	2	3	@E246	(some [(pair 3 (forallE @E301 @E275)) (pair 5 @E301)])
+CL_projGuardRowsGo	2	3	@E252	none
+CL_projGuardRowsGo	2	3	@E259	none
+CL_projGuardRowsGo	2	3	@E272	(some [(pair 3 @E238) (pair 4 (forallE (app (const (str anonymous "PChain") []) (fvar 3 @E238)) @E275)) (pair 5 (forallE (fvar 3 @E238) (forallE (app (const (str anonymous "PChain") []) (fvar 3 @E238)) (forallE (app (fvar 4 (forallE (app (const (str anonymous "PChain") []) (fvar 3 @E238)) @E275)) @E95) (app (fvar 4 (forallE (app (const (str anonymous "PChain") []) (fvar 3 @E238)) @E275)) (app (app (app (const (str (str anonymous "PChain") "mk") []) (fvar 3 @E238)) @E205) (bvar 1)))))))])
+CL_projGuardRowsGo	2	3	@E278	(some [(pair 3 (sort (succ (param (str anonymous "u"))))) (pair 4 @E262) (pair 5 (fvar 3 (sort (succ (param (str anonymous "u"))))))])
+CL_projGuardRowsGo	2	3	@E285	none
+CL_projGuardRowsGo	2	3	@E291	none
+CL_projGuardRowsGo	2	3	@E304	none
+CL_projGuardRowsGo	2	3	@E311	none
+CL_projGuardRowsGo	2	3	@E317	(some [(pair 3 @E238) (pair 4 (forallE (app (const (str anonymous "P") []) (fvar 3 @E238)) @E275)) (pair 5 (forallE (fvar 3 @E238) (app (fvar 4 (forallE (app (const (str anonymous "P") []) (fvar 3 @E238)) @E275)) (app (app (const (str (str anonymous "P") "mk") []) (fvar 3 @E238)) @E95))))])
+CL_projGuardRowsGo	2	3	@E330	none
+CL_projGuardRowsGo	2	3	@E337	(some [(pair 3 @E238) (pair 4 @E238) (pair 5 (app (app (const (str anonymous "And") []) (fvar 3 @E238)) (fvar 4 @E238)))])
+CL_projGuardRowsGo	2	3	@E343	none
+CL_projGuardRowsGo	2	3	@E350	(some [(pair 3 (forallE @E262 @E239)) (pair 4 @E239) (pair 5 (fvar 4 @E239))])
+CL_projGuardRowsGo	2	3	@E363	(some [(pair 3 @E239) (pair 4 (forallE (app (const (str anonymous "RL") []) (fvar 3 @E239)) @E275)) (pair 5 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (fvar 3 @E239))) @E275))])
+CL_projGuardRowsGo	2	3	@E369	none
+CL_projGuardRowsGo	2	3	@E376	none

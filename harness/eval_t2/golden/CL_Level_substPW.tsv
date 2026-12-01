@@ -1,0 +1,72 @@
+CL_Level_substPW	[]	[]	never	never
+CL_Level_substPW	[]	[]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[]	[]	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u")])
+CL_Level_substPW	[]	[]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])
+CL_Level_substPW	[]	[]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_Level_substPW	[]	[]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[]	[zero]	never	never
+CL_Level_substPW	[]	[zero]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[]	[zero]	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u")])
+CL_Level_substPW	[]	[zero]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])
+CL_Level_substPW	[]	[zero]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_Level_substPW	[]	[zero]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[]	[(succ zero) zero]	never	never
+CL_Level_substPW	[]	[(succ zero) zero]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[]	[(succ zero) zero]	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u")])
+CL_Level_substPW	[]	[(succ zero) zero]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])
+CL_Level_substPW	[]	[(succ zero) zero]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_Level_substPW	[]	[(succ zero) zero]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[]	[(param (str anonymous "v")) (param (str anonymous "u"))]	never	never
+CL_Level_substPW	[]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u")])
+CL_Level_substPW	[]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])
+CL_Level_substPW	[]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_Level_substPW	[]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u")]	[]	never	never
+CL_Level_substPW	[(str anonymous "u")]	[]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u")]	[]	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u")])
+CL_Level_substPW	[(str anonymous "u")]	[]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])
+CL_Level_substPW	[(str anonymous "u")]	[]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u")]	[]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u")]	[zero]	never	never
+CL_Level_substPW	[(str anonymous "u")]	[zero]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u")]	[zero]	(ifAllZero [(str anonymous "u")])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u")]	[zero]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "v")])
+CL_Level_substPW	[(str anonymous "u")]	[zero]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u")]	[zero]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u")]	[(succ zero) zero]	never	never
+CL_Level_substPW	[(str anonymous "u")]	[(succ zero) zero]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u")]	[(succ zero) zero]	(ifAllZero [(str anonymous "u")])	never
+CL_Level_substPW	[(str anonymous "u")]	[(succ zero) zero]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	never
+CL_Level_substPW	[(str anonymous "u")]	[(succ zero) zero]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	never
+CL_Level_substPW	[(str anonymous "u")]	[(succ zero) zero]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	never	never
+CL_Level_substPW	[(str anonymous "u")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "v")])
+CL_Level_substPW	[(str anonymous "u")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "v") (str anonymous "v")])
+CL_Level_substPW	[(str anonymous "u")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "v") (str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[]	never	never
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[]	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[zero]	never	never
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[zero]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[zero]	(ifAllZero [(str anonymous "u")])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[zero]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "v")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[zero]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[zero]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(succ zero) zero]	never	never
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(succ zero) zero]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(succ zero) zero]	(ifAllZero [(str anonymous "u")])	never
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(succ zero) zero]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	never
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(succ zero) zero]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	never
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(succ zero) zero]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	never	never
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [])	(ifAllZero [])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "v")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "v") (str anonymous "u")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "u") (str anonymous "v") (str anonymous "w")])
+CL_Level_substPW	[(str anonymous "u") (str anonymous "v")]	[(param (str anonymous "v")) (param (str anonymous "u"))]	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])

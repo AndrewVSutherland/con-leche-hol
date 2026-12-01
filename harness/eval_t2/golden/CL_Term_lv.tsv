@@ -1,0 +1,12 @@
+CL_Term_lv	[]	0	0
+CL_Term_lv	[]	1	0
+CL_Term_lv	[]	2	0
+CL_Term_lv	[]	5	0
+CL_Term_lv	[5]	0	5
+CL_Term_lv	[5]	1	0
+CL_Term_lv	[5]	2	0
+CL_Term_lv	[5]	5	0
+CL_Term_lv	[1 2 3]	0	1
+CL_Term_lv	[1 2 3]	1	2
+CL_Term_lv	[1 2 3]	2	3
+CL_Term_lv	[1 2 3]	5	0

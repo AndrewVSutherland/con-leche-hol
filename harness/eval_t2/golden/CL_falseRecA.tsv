@@ -1,0 +1,1 @@
+CL_falseRecA	(recInfo (rec (str (str anonymous "False") "rec") [(str anonymous "u")] (forallE (forallE (const (str anonymous "False") []) @E275) (forallE (const (str anonymous "False") []) (app (bvar 1) @E95)))) 1 1 F [])

@@ -1,0 +1,74 @@
+# Top statements of T4 as HOL4 terms over trusted_t2/CLT_*, trusted_t3/CLT3_* and trusted_t4/CLT4_IsModelBasis.
+# Format: `== NAME` starts a statement; the term follows up to the next `==`; lines starting with `#` are comments.
+# GENERATED part (harness/t3/gen3.py on the roots of harness/t4/roots.txt, from the elaborated Lean statements;
+# `[SetTheory V]` is the hypothesis `CL_SetTheory L`): the five Lean theorems below.
+#
+# Lean: ConLeche.IsModel.false_empty  ConLeche/Semantics/IsModelBasis.lean:43-58
+== CL_IsModel_false_empty
+!L.
+  CL_SetTheory L ==>
+  (!model R. CL_IsModel L model R ==> CL_DeclaresFalse R ==> model CL_falseName [] = CL_SetTheory_empty L)
+
+# Lean: ConLeche.IsModel.eq_eqv  ConLeche/Semantics/IsModelBasis.lean:60-132
+== CL_IsModel_eq_eqv
+!L.
+  CL_SetTheory L ==>
+  (!model R.
+     CL_IsModel L model R ==>
+     CL_DeclaresEq R ==>
+     (!k A a b.
+        L.Mem A (CL_SetTheory_univ L k) ==>
+        L.Mem a A ==>
+        L.Mem b A ==>
+        CL_SetTheory_app L (CL_SetTheory_app L (CL_SetTheory_app L (model CL_eqName [k]) A) a) b =
+          CL_SetTheory_eqv L a b))
+
+# Lean: ConLeche.IsModel.no_false_record  ConLeche/Semantics/IsModelBasis.lean:134-142
+== CL_IsModel_no_false_record
+!L.
+  CL_SetTheory L ==>
+  (!model R.
+     CL_IsModel L model R ==>
+     CL_DeclaresFalse R ==>
+     (!t ps. CL_HasConstant R t ps (CL_Expr_const CL_falseName []) ==> F))
+
+# Lean: ConLeche.IsModel.no_False_constant  ConLeche/Semantics/NoFalse.lean:31-36
+== CL_IsModel_no_False_constant
+!L.
+  CL_SetTheory L ==>
+  (!CC.
+     (?model. CL_IsModel L model CC) ==>
+     CL_DeclaresFalse CC ==>
+     (!c. CC c ==> CL_ConstantInfo_type c = CL_Expr_const CL_falseName [] ==> F))
+
+# Lean: ConLeche.checkDecls_declaresFalse_of_constant  ConLeche/Semantics/NoFalse.lean:38-56
+== CL_checkDecls_declaresFalse_of_constant
+!pins maxNatSize ds.
+  CL_Except_isOk (CL_Cached_checkDecls CL_CheckMode_verified pins maxNatSize ds) ==>
+  (!c.
+     MEM c (CL_constantsOf ds) ==>
+     CL_ConstantInfo_type c = CL_Expr_const CL_falseName [] ==>
+     CL_DeclaresFalse (\x. MEM x (CL_constantsOf ds)))
+
+# COMPOSED (hand-written, not generated; not single Lean theorems).  Lean concludes ConLeche.json_no_False
+# (ConLeche/Model/IsModelJson.lean:55-62) by applying IsModel.no_False_constant to model_exists and
+# checkDecls_declaresFalse_of_constant; the two statements below are that composition, stated for the checking function.
+#
+# No accepted stream that declares the prelude's `False` has a constant of type `False`
+# (model_exists + IsModel.no_False_constant).
+== CL_no_False_of_declaresFalse
+!L.
+  CL_SetTheory L ==>
+  (!pins maxNatSize ds.
+     CL_Except_isOk (CL_Cached_checkDecls CL_CheckMode_verified pins maxNatSize ds) ==>
+     CL_DeclaresFalse (\x. MEM x (CL_constantsOf ds)) ==>
+     (!c. MEM c (CL_constantsOf ds) ==> CL_ConstantInfo_type c = CL_Expr_const CL_falseName [] ==> F))
+
+# No accepted stream has a constant of type `False`
+# (the statement above + checkDecls_declaresFalse_of_constant).
+== CL_no_False
+!L.
+  CL_SetTheory L ==>
+  (!pins maxNatSize ds.
+     CL_Except_isOk (CL_Cached_checkDecls CL_CheckMode_verified pins maxNatSize ds) ==>
+     (!c. MEM c (CL_constantsOf ds) ==> CL_ConstantInfo_type c = CL_Expr_const CL_falseName [] ==> F))

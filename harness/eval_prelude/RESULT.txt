@@ -1,0 +1,50 @@
+function                       #cases  #mismatch      sec
+CL_Bool_toString                    2          0     0.0s
+CL_Char_isAlpha                 13659          0     2.3s
+CL_Char_isAlphanum              13659          0     3.2s
+CL_Char_toUpper                 13659          0     1.2s
+CL_Except_bind                    320          0     0.0s
+CL_Except_isOk                     40          0     0.0s
+CL_Except_map                     320          0     0.0s
+CL_HashMap_getD                   640          0     0.1s
+CL_Lean_isIdFirst               13659          0     6.0s
+CL_Lean_isIdRest                13659          0    10.0s
+CL_Lean_isLetterLike            13659          0     3.4s
+CL_Lean_isSubScriptAlnum        13659          0     1.8s
+CL_List_eraseDups                 504          0     0.0s
+CL_List_eraseDups_loop            420          0     0.0s
+CL_List_filterMap                 423          0     0.0s
+CL_List_filterMapM_opt            423          0     0.0s
+CL_List_findIdxQ                  423          0     0.0s
+CL_List_findIdxQ_go               423          0     0.0s
+CL_List_findSomeQ                 423          0     0.0s
+CL_List_foldlM_exc                422          0     0.2s
+CL_List_forM_exc                  423          0     0.0s
+CL_List_getLastQ                  223          0     0.0s
+CL_List_headD                     223          0     0.0s
+CL_List_headQ                     223          0     0.0s
+CL_List_mapM_opt                  423          0     0.0s
+CL_List_mapM_st                   423          0     0.1s
+CL_List_toString                  473          0     1.2s
+CL_List_zipIdx                    446          0     0.0s
+CL_Nat_digitChar                   79          0     0.0s
+CL_Nat_log2                       800          0    31.4s
+CL_Nat_repr                       531          0     8.3s
+CL_Nat_toDigits                   499          0     1.4s
+CL_Nat_toDigitsCore               952          0     0.6s
+CL_StateT_bind                    400          0     0.0s
+CL_StateT_get                      40          0     0.0s
+CL_StateT_modify                  300          0     0.0s
+CL_StateT_modifyGet               300          0     0.0s
+CL_StateT_pure                     64          0     0.0s
+CL_StateT_throw                    64          0     0.0s
+CL_String_intercalate             445          0     0.0s
+CL_String_intercalate_go          216          0     0.0s
+TOTAL                          107943          0   (41 functions)
+HOL wall time: 77 s  (DONE files=41 cases=107943 mismatches=0 eval_seconds=71.6)
+REGION theorems proved: 7 of 7
+ALL EQUAL
+
+real	1m17.206s
+user	1m15.305s
+sys	0m1.784s

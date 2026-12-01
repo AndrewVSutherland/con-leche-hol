@@ -1,0 +1,420 @@
+CL_Env_findProjQ	@V0	(str anonymous "PropPair")	0	(some (rec (str anonymous "PropPair") 0 [] 2 (str (str anonymous "PropPair") "intro") 2 @E205))
+CL_Env_findProjQ	@V0	(str anonymous "PropPair")	1	(some (rec (str anonymous "PropPair") 1 [] 2 (str (str anonymous "PropPair") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V0	(str anonymous "PropPair")	2	none
+CL_Env_findProjQ	@V0	(str anonymous "PropPair")	99	none
+CL_Env_findProjQ	@V0	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V0	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V0	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V0	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V1	(str anonymous "OfNat")	0	(some (rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205))
+CL_Env_findProjQ	@V1	(str anonymous "OfNat")	1	none
+CL_Env_findProjQ	@V1	(str anonymous "OfNat")	2	none
+CL_Env_findProjQ	@V1	(str anonymous "OfNat")	99	none
+CL_Env_findProjQ	@V1	(str anonymous "True")	0	none
+CL_Env_findProjQ	@V1	(str anonymous "True")	0	none
+CL_Env_findProjQ	@V1	(str anonymous "True")	99	none
+CL_Env_findProjQ	@V1	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V1	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V1	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V1	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V2	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V2	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V2	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V2	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V3	(str anonymous "PChain")	1	(some (rec (str anonymous "PChain") 1 [] 1 (str (str anonymous "PChain") "mk") 2 (app (const (str anonymous "PChain") []) (bvar 1))))
+CL_Env_findProjQ	@V3	(str anonymous "PChain")	2	none
+CL_Env_findProjQ	@V3	(str anonymous "PChain")	3	none
+CL_Env_findProjQ	@V3	(str anonymous "Dep")	0	(some (rec (str anonymous "Dep") 0 [(str anonymous "u")] 2 (str (str anonymous "Dep") "mk") 3 @E205))
+CL_Env_findProjQ	@V3	(str anonymous "Dep")	2	(some (rec (str anonymous "Dep") 2 [(str anonymous "u")] 2 (str (str anonymous "Dep") "mk") 3 (app (app (const (str anonymous "Dep") [(param (str anonymous "u"))]) @E205) (bvar 1))))
+CL_Env_findProjQ	@V3	(str anonymous "Dep")	4	none
+CL_Env_findProjQ	@V3	(str anonymous "Dep")	99	none
+CL_Env_findProjQ	@V3	(str anonymous "OfNat")	0	(some (rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205))
+CL_Env_findProjQ	@V3	(str anonymous "OfNat")	1	none
+CL_Env_findProjQ	@V3	(str anonymous "OfNat")	2	none
+CL_Env_findProjQ	@V3	(str anonymous "OfNat")	99	none
+CL_Env_findProjQ	@V3	(str anonymous "Chain")	1	(some (rec (str anonymous "Chain") 1 [] 0 (str (str anonymous "Chain") "mk") 2 (const (str anonymous "Chain") [])))
+CL_Env_findProjQ	@V3	(str anonymous "Chain")	2	none
+CL_Env_findProjQ	@V3	(str anonymous "Chain")	3	none
+CL_Env_findProjQ	@V3	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V3	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V3	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V3	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V4	(str anonymous "PProd")	0	(some (rec (str anonymous "PProd") 0 [(str anonymous "u") (str anonymous "v")] 2 (str (str anonymous "PProd") "mk") 2 @E205))
+CL_Env_findProjQ	@V4	(str anonymous "PProd")	2	none
+CL_Env_findProjQ	@V4	(str anonymous "PProd")	3	none
+CL_Env_findProjQ	@V4	(str anonymous "PProd")	99	none
+CL_Env_findProjQ	@V4	(str anonymous "PUnit")	0	none
+CL_Env_findProjQ	@V4	(str anonymous "PUnit")	0	none
+CL_Env_findProjQ	@V4	(str anonymous "PUnit")	1	none
+CL_Env_findProjQ	@V4	(str anonymous "Mul")	0	(some (rec (str anonymous "Mul") 0 [(str anonymous "u")] 1 (str (str anonymous "Mul") "mk") 1 (forallE (bvar 1) (forallE @E205 @E188))))
+CL_Env_findProjQ	@V4	(str anonymous "Mul")	0	(some (rec (str anonymous "Mul") 0 [(str anonymous "u")] 1 (str (str anonymous "Mul") "mk") 1 (forallE (bvar 1) (forallE @E205 @E188))))
+CL_Env_findProjQ	@V4	(str anonymous "Mul")	1	none
+CL_Env_findProjQ	@V4	(str anonymous "Mul")	99	none
+CL_Env_findProjQ	@V4	(str anonymous "HMul")	0	(some (rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188))))
+CL_Env_findProjQ	@V4	(str anonymous "HMul")	0	(some (rec (str anonymous "HMul") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HMul") "mk") 1 (forallE @E188 (forallE @E188 @E188))))
+CL_Env_findProjQ	@V4	(str anonymous "HMul")	2	none
+CL_Env_findProjQ	@V4	(str anonymous "HMul")	99	none
+CL_Env_findProjQ	@V4	(str anonymous "OfNat")	0	(some (rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205))
+CL_Env_findProjQ	@V4	(str anonymous "OfNat")	1	none
+CL_Env_findProjQ	@V4	(str anonymous "OfNat")	2	none
+CL_Env_findProjQ	@V4	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V4	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V4	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V4	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V5	(str anonymous "OfNat")	0	(some (rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205))
+CL_Env_findProjQ	@V5	(str anonymous "OfNat")	0	(some (rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205))
+CL_Env_findProjQ	@V5	(str anonymous "OfNat")	2	none
+CL_Env_findProjQ	@V5	(str anonymous "OfNat")	99	none
+CL_Env_findProjQ	@V5	(str anonymous "S")	0	(some (rec (str anonymous "S") 0 [] 0 (str (str anonymous "S") "mk") 2 @E262))
+CL_Env_findProjQ	@V5	(str anonymous "S")	2	none
+CL_Env_findProjQ	@V5	(str anonymous "S")	3	none
+CL_Env_findProjQ	@V5	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V5	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V5	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V5	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V6	(str anonymous "V")	0	none
+CL_Env_findProjQ	@V6	(str anonymous "V")	0	none
+CL_Env_findProjQ	@V6	(str anonymous "V")	1	none
+CL_Env_findProjQ	@V6	(str anonymous "V")	99	none
+CL_Env_findProjQ	@V6	(str anonymous "U")	0	none
+CL_Env_findProjQ	@V6	(str anonymous "U")	0	none
+CL_Env_findProjQ	@V6	(str anonymous "U")	1	none
+CL_Env_findProjQ	@V6	(str anonymous "U")	99	none
+CL_Env_findProjQ	@V6	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V6	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V6	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V7	(str anonymous "W")	0	(some (rec (str anonymous "W") 0 [] 0 (str (str anonymous "W") "mk") 2 @E251))
+CL_Env_findProjQ	@V7	(str anonymous "W")	1	(some (rec (str anonymous "W") 1 [] 0 (str (str anonymous "W") "mk") 2 (const (str anonymous "Bar") [])))
+CL_Env_findProjQ	@V7	(str anonymous "W")	3	none
+CL_Env_findProjQ	@V7	(str anonymous "W")	99	none
+CL_Env_findProjQ	@V7	(str anonymous "Bar")	0	(some (rec (str anonymous "Bar") 0 [] 0 (str (str anonymous "Bar") "mk") 1 @E301))
+CL_Env_findProjQ	@V7	(str anonymous "Bar")	1	none
+CL_Env_findProjQ	@V7	(str anonymous "Bar")	2	none
+CL_Env_findProjQ	@V7	(str anonymous "Bar")	99	none
+CL_Env_findProjQ	@V7	(str anonymous "Q")	1	(some (rec (str anonymous "Q") 1 [] 0 (str (str anonymous "Q") "mk") 2 @E301))
+CL_Env_findProjQ	@V7	(str anonymous "Q")	2	none
+CL_Env_findProjQ	@V7	(str anonymous "Q")	3	none
+CL_Env_findProjQ	@V7	(str anonymous "T")	0	(some (rec (str anonymous "T") 0 [] 0 (str (str anonymous "T") "mk") 2 @E251))
+CL_Env_findProjQ	@V7	(str anonymous "T")	1	(some (rec (str anonymous "T") 1 [] 0 (str (str anonymous "T") "mk") 2 @E301))
+CL_Env_findProjQ	@V7	(str anonymous "T")	3	none
+CL_Env_findProjQ	@V7	(str anonymous "T")	99	none
+CL_Env_findProjQ	@V7	(str anonymous "True")	0	none
+CL_Env_findProjQ	@V7	(str anonymous "True")	0	none
+CL_Env_findProjQ	@V7	(str anonymous "True")	1	none
+CL_Env_findProjQ	@V7	(str anonymous "True")	99	none
+CL_Env_findProjQ	@V7	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V7	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V7	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V8	(str anonymous "P")	0	(some (rec (str anonymous "P") 0 [] 1 (str (str anonymous "P") "mk") 1 (bvar 1)))
+CL_Env_findProjQ	@V8	(str anonymous "P")	0	(some (rec (str anonymous "P") 0 [] 1 (str (str anonymous "P") "mk") 1 (bvar 1)))
+CL_Env_findProjQ	@V8	(str anonymous "P")	1	none
+CL_Env_findProjQ	@V8	(str anonymous "P")	99	none
+CL_Env_findProjQ	@V8	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V8	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V8	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V8	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V9	(str anonymous "PUnit")	0	none
+CL_Env_findProjQ	@V9	(str anonymous "PUnit")	0	none
+CL_Env_findProjQ	@V9	(str anonymous "PUnit")	1	none
+CL_Env_findProjQ	@V9	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V9	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V9	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V9	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V10	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V10	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V10	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V10	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V11	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V11	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V11	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V12	(str anonymous "LE")	0	(some (rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238))))
+CL_Env_findProjQ	@V12	(str anonymous "LE")	0	(some (rec (str anonymous "LE") 0 [(str anonymous "u")] 1 (str (str anonymous "LE") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238))))
+CL_Env_findProjQ	@V12	(str anonymous "LE")	1	none
+CL_Env_findProjQ	@V12	(str anonymous "LE")	99	none
+CL_Env_findProjQ	@V12	(str anonymous "OfNat")	0	(some (rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205))
+CL_Env_findProjQ	@V12	(str anonymous "OfNat")	0	(some (rec (str anonymous "OfNat") 0 [(str anonymous "u")] 2 (str (str anonymous "OfNat") "mk") 1 @E205))
+CL_Env_findProjQ	@V12	(str anonymous "OfNat")	2	none
+CL_Env_findProjQ	@V12	(str anonymous "OfNat")	99	none
+CL_Env_findProjQ	@V12	(str anonymous "PProd")	0	(some (rec (str anonymous "PProd") 0 [(str anonymous "u") (str anonymous "v")] 2 (str (str anonymous "PProd") "mk") 2 @E205))
+CL_Env_findProjQ	@V12	(str anonymous "PProd")	2	none
+CL_Env_findProjQ	@V12	(str anonymous "PProd")	3	none
+CL_Env_findProjQ	@V12	(str anonymous "PUnit")	0	none
+CL_Env_findProjQ	@V12	(str anonymous "PUnit")	0	none
+CL_Env_findProjQ	@V12	(str anonymous "PUnit")	0	none
+CL_Env_findProjQ	@V12	(str anonymous "PUnit")	99	none
+CL_Env_findProjQ	@V12	(str anonymous "Add")	0	(some (rec (str anonymous "Add") 0 [(str anonymous "u")] 1 (str (str anonymous "Add") "mk") 1 (forallE (bvar 1) (forallE @E205 @E188))))
+CL_Env_findProjQ	@V12	(str anonymous "Add")	0	(some (rec (str anonymous "Add") 0 [(str anonymous "u")] 1 (str (str anonymous "Add") "mk") 1 (forallE (bvar 1) (forallE @E205 @E188))))
+CL_Env_findProjQ	@V12	(str anonymous "Add")	2	none
+CL_Env_findProjQ	@V12	(str anonymous "Add")	99	none
+CL_Env_findProjQ	@V12	(str anonymous "HAdd")	0	(some (rec (str anonymous "HAdd") 0 [(str anonymous "u") (str anonymous "v") (str anonymous "w")] 3 (str (str anonymous "HAdd") "mk") 1 (forallE @E188 (forallE @E188 @E188))))
+CL_Env_findProjQ	@V12	(str anonymous "HAdd")	1	none
+CL_Env_findProjQ	@V12	(str anonymous "HAdd")	2	none
+CL_Env_findProjQ	@V12	(str anonymous "HAdd")	99	none
+CL_Env_findProjQ	@V12	(str anonymous "Fin")	1	(some (rec (str anonymous "Fin") 1 [] 1 (str (str anonymous "Fin") "mk") 2 (app (app (app (app (const (str (str anonymous "LT") "lt") [zero]) @E262) (const (str anonymous "instLTNat") [])) (proj (str anonymous "Fin") 0 @E95)) (bvar 1))))
+CL_Env_findProjQ	@V12	(str anonymous "Fin")	2	none
+CL_Env_findProjQ	@V12	(str anonymous "Fin")	99	none
+CL_Env_findProjQ	@V12	(str anonymous "LT")	0	(some (rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238))))
+CL_Env_findProjQ	@V12	(str anonymous "LT")	0	(some (rec (str anonymous "LT") 0 [(str anonymous "u")] 1 (str (str anonymous "LT") "mk") 1 (forallE (bvar 1) (forallE @E205 @E238))))
+CL_Env_findProjQ	@V12	(str anonymous "LT")	2	none
+CL_Env_findProjQ	@V12	(str anonymous "LT")	99	none
+CL_Env_findProjQ	@V12	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V12	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V12	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V12	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V13	(str anonymous "TL")	0	(some (rec (str anonymous "TL") 0 [] 0 (str (str anonymous "TL") "node") 1 (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (const (str anonymous "TL") [])))))
+CL_Env_findProjQ	@V13	(str anonymous "TL")	1	none
+CL_Env_findProjQ	@V13	(str anonymous "TL")	2	none
+CL_Env_findProjQ	@V13	(str anonymous "RL")	0	(some (rec (str anonymous "RL") 0 [] 1 (str (str anonymous "RL") "node") 2 (bvar 1)))
+CL_Env_findProjQ	@V13	(str anonymous "RL")	1	(some (rec (str anonymous "RL") 1 [] 1 (str (str anonymous "RL") "node") 2 (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 1)))))
+CL_Env_findProjQ	@V13	(str anonymous "RL")	3	none
+CL_Env_findProjQ	@V13	(str anonymous "RL")	99	none
+CL_Env_findProjQ	@V13	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V13	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V13	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V13	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V14	(str anonymous "PUnit")	0	none
+CL_Env_findProjQ	@V14	(str anonymous "PUnit")	0	none
+CL_Env_findProjQ	@V14	(str anonymous "PUnit")	1	none
+CL_Env_findProjQ	@V14	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V14	(str anonymous "And")	1	(some (rec (str anonymous "And") 1 [] 2 (str (str anonymous "And") "intro") 2 (bvar 1)))
+CL_Env_findProjQ	@V14	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V14	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V15	(str anonymous "And")	0	(some (rec (str anonymous "And") 0 [] 2 (str (str anonymous "And") "intro") 2 @E205))
+CL_Env_findProjQ	@V15	(str anonymous "And")	2	none
+CL_Env_findProjQ	@V15	(str anonymous "And")	3	none
+CL_Env_findProjQ	@V15	(str anonymous "And")	99	none
+CL_Env_findProjQ	@V0	anonymous	1	none
+CL_Env_findProjQ	@V0	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V0	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V0	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V0	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V0	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V0	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V0	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V0	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V0	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V0	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V0	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V0	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V0	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V1	anonymous	0	none
+CL_Env_findProjQ	@V1	anonymous	1	none
+CL_Env_findProjQ	@V1	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V1	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V1	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V1	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V1	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V1	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V1	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V1	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V1	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V1	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V1	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V1	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V1	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V2	anonymous	0	none
+CL_Env_findProjQ	@V2	anonymous	1	none
+CL_Env_findProjQ	@V2	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V2	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V2	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V2	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V2	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V2	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V2	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V2	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V2	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V2	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V2	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V2	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V2	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V3	anonymous	0	none
+CL_Env_findProjQ	@V3	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V3	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V3	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V3	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V3	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V3	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V3	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V3	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V3	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V3	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V3	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V3	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V3	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V3	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V4	anonymous	1	none
+CL_Env_findProjQ	@V4	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V4	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V4	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V4	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V4	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V4	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V4	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V4	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V4	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V4	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V4	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V4	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V4	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V5	anonymous	0	none
+CL_Env_findProjQ	@V5	anonymous	1	none
+CL_Env_findProjQ	@V5	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V5	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V5	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V5	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V5	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V5	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V5	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V5	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V5	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V5	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V5	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V5	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V5	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V6	anonymous	0	none
+CL_Env_findProjQ	@V6	anonymous	1	none
+CL_Env_findProjQ	@V6	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V6	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V6	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V6	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V6	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V6	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V6	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V6	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V6	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V6	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V6	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V6	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V6	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V7	anonymous	0	none
+CL_Env_findProjQ	@V7	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V7	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V7	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V7	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V7	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V7	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V7	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V7	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V7	(str anonymous "W")	1	(some (rec (str anonymous "W") 1 [] 0 (str (str anonymous "W") "mk") 2 (const (str anonymous "Bar") [])))
+CL_Env_findProjQ	@V7	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V7	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V7	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V7	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V7	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V8	anonymous	1	none
+CL_Env_findProjQ	@V8	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V8	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V8	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V8	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V8	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V8	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V8	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V8	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V8	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V8	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V8	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V8	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V8	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V9	anonymous	0	none
+CL_Env_findProjQ	@V9	anonymous	1	none
+CL_Env_findProjQ	@V9	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V9	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V9	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V9	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V9	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V9	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V9	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V9	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V9	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V9	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V9	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V9	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V9	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V10	anonymous	0	none
+CL_Env_findProjQ	@V10	anonymous	1	none
+CL_Env_findProjQ	@V10	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V10	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V10	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V10	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V10	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V10	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V10	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V10	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V10	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V10	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V10	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V10	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V10	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V11	anonymous	0	none
+CL_Env_findProjQ	@V11	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V11	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V11	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V11	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V11	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V11	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V11	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V11	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V11	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V11	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V11	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V11	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V11	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V11	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V12	anonymous	1	none
+CL_Env_findProjQ	@V12	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V12	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V12	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V12	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V12	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V12	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V12	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V12	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V12	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V12	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V12	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V12	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V12	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V13	anonymous	0	none
+CL_Env_findProjQ	@V13	anonymous	1	none
+CL_Env_findProjQ	@V13	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V13	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V13	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V13	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V13	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V13	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V13	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V13	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V13	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V13	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V13	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V13	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V13	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V14	anonymous	0	none
+CL_Env_findProjQ	@V14	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V14	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V14	(str anonymous "Mod")	0	none
+CL_Env_findProjQ	@V14	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V14	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V14	(str (str anonymous "PChain") "use")	0	none
+CL_Env_findProjQ	@V14	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V14	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V14	(str anonymous "W")	0	none
+CL_Env_findProjQ	@V14	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V14	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V14	(str (str anonymous "Lam'") "elim_halt")	0	none
+CL_Env_findProjQ	@V14	(str (str anonymous "Dec") "decide_false")	0	none
+CL_Env_findProjQ	@V14	(str (str anonymous "Dec") "decide_false")	1	none
+CL_Env_findProjQ	@V15	anonymous	1	none
+CL_Env_findProjQ	@V15	(str (num (str anonymous "A") 7) "m")	0	none
+CL_Env_findProjQ	@V15	(str (num (str anonymous "A") 7) "m")	1	none
+CL_Env_findProjQ	@V15	(str anonymous "Mod")	1	none
+CL_Env_findProjQ	@V15	(str anonymous "rfl")	0	none
+CL_Env_findProjQ	@V15	(str anonymous "rfl")	1	none
+CL_Env_findProjQ	@V15	(str (str anonymous "PChain") "use")	1	none
+CL_Env_findProjQ	@V15	(str anonymous "t2")	0	none
+CL_Env_findProjQ	@V15	(str anonymous "t2")	1	none
+CL_Env_findProjQ	@V15	(str anonymous "W")	1	none
+CL_Env_findProjQ	@V15	(str (str anonymous "List'") "map_cons")	0	none
+CL_Env_findProjQ	@V15	(str (str anonymous "List'") "map_cons")	1	none
+CL_Env_findProjQ	@V15	(str (str anonymous "Lam'") "elim_halt")	1	none
+CL_Env_findProjQ	@V15	(str (str anonymous "Dec") "decide_false")	0	none

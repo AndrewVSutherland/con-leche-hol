@@ -1,0 +1,420 @@
+CL_unitFieldTele	@E0	0	[]	(some @E0)
+CL_unitFieldTele	@E0	0	[@E95]	(some @E0)
+CL_unitFieldTele	@E0	1	[]	(some (forallE @E95 (forallE (bvar 1) @E238)))
+CL_unitFieldTele	@E0	1	[@E238 (bvar 1)]	(some (forallE (bvar 1) (forallE (bvar 1) @E238)))
+CL_unitFieldTele	@E0	2	[]	(some (forallE (bvar 1) @E238))
+CL_unitFieldTele	@E0	2	[@E238 (bvar 1)]	(some @E310)
+CL_unitFieldTele	@E0	4	[@E95]	none
+CL_unitFieldTele	@E6	0	[]	(some @E6)
+CL_unitFieldTele	@E6	0	[@E95]	(some @E6)
+CL_unitFieldTele	@E6	1	[]	(some (forallE @E262 (forallE (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) (bvar 1)) @E95) (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) @E205) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))))
+CL_unitFieldTele	@E6	1	[@E238 (bvar 1)]	(some (forallE @E262 (forallE (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) (bvar 1)) @E95) (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) (bvar 1)) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))))
+CL_unitFieldTele	@E6	2	[]	(some (forallE (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) (bvar 1)) @E95) (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) @E205) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1)))))
+CL_unitFieldTele	@E6	2	[@E238 (bvar 1)]	(some (forallE (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) @E238) (bvar 1)) (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) @E238) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1)))))
+CL_unitFieldTele	@E6	4	[@E95]	none
+CL_unitFieldTele	@E12	0	[]	(some @E12)
+CL_unitFieldTele	@E12	0	[@E95]	(some @E12)
+CL_unitFieldTele	@E12	1	[]	none
+CL_unitFieldTele	@E12	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E12	2	[]	none
+CL_unitFieldTele	@E12	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E12	4	[@E95]	none
+CL_unitFieldTele	@E19	0	[]	(some @E19)
+CL_unitFieldTele	@E19	0	[@E95]	(some @E19)
+CL_unitFieldTele	@E19	1	[]	none
+CL_unitFieldTele	@E19	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E19	2	[]	none
+CL_unitFieldTele	@E19	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E19	4	[@E95]	none
+CL_unitFieldTele	@E25	0	[]	(some @E25)
+CL_unitFieldTele	@E25	0	[@E95]	(some @E25)
+CL_unitFieldTele	@E25	1	[]	none
+CL_unitFieldTele	@E25	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E25	2	[]	none
+CL_unitFieldTele	@E25	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E25	4	[@E95]	none
+CL_unitFieldTele	@E32	0	[]	(some @E32)
+CL_unitFieldTele	@E32	0	[@E95]	(some @E32)
+CL_unitFieldTele	@E32	1	[]	(some (forallE (forallE @E262 (app (bvar 1) (app (const (str (str anonymous "S") "mk") []) @E95))) (forallE (const (str anonymous "S") []) (app @E205 @E95))))
+CL_unitFieldTele	@E32	1	[@E238 (bvar 1)]	(some (forallE (forallE @E262 (app (bvar 1) (app (const (str (str anonymous "S") "mk") []) @E95))) (forallE (const (str anonymous "S") []) (app (bvar 1) @E95))))
+CL_unitFieldTele	@E32	2	[]	(some (forallE (const (str anonymous "S") []) (app @E205 @E95)))
+CL_unitFieldTele	@E32	2	[@E238 (bvar 1)]	(some (forallE (const (str anonymous "S") []) (app @E238 @E95)))
+CL_unitFieldTele	@E32	4	[@E95]	none
+CL_unitFieldTele	@E38	0	[]	(some @E38)
+CL_unitFieldTele	@E38	0	[@E95]	(some @E38)
+CL_unitFieldTele	@E38	1	[]	(some @E262)
+CL_unitFieldTele	@E38	1	[@E238 (bvar 1)]	(some @E262)
+CL_unitFieldTele	@E38	2	[]	none
+CL_unitFieldTele	@E38	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E38	4	[@E95]	none
+CL_unitFieldTele	@E45	0	[]	(some @E45)
+CL_unitFieldTele	@E45	0	[@E95]	(some @E45)
+CL_unitFieldTele	@E45	1	[]	(some (forallE (forallE @E95 @E239) (forallE (bvar 1) (forallE (app (bvar 1) @E95) (forallE (app (app (const (str anonymous "P2D") []) @E188) @E205) (app (app (const (str anonymous "P2D") []) @E203) @E188))))))
+CL_unitFieldTele	@E45	1	[@E238 (bvar 1)]	(some (forallE (forallE (bvar 1) @E239) (forallE (bvar 1) (forallE (app (bvar 1) @E95) (forallE (app (app (const (str anonymous "P2D") []) (bvar 1)) @E205) (app (app (const (str anonymous "P2D") []) (bvar 1)) @E188))))))
+CL_unitFieldTele	@E45	2	[]	(some (forallE (bvar 1) (forallE (app (bvar 1) @E95) (forallE (app (app (const (str anonymous "P2D") []) @E188) @E205) (app (app (const (str anonymous "P2D") []) @E203) @E188)))))
+CL_unitFieldTele	@E45	2	[@E238 (bvar 1)]	(some (forallE @E238 (forallE (app (bvar 1) @E95) (forallE (app (app (const (str anonymous "P2D") []) @E238) (bvar 1)) (app (app (const (str anonymous "P2D") []) @E238) (bvar 1))))))
+CL_unitFieldTele	@E45	4	[@E95]	(some (forallE (app (app (const (str anonymous "P2D") []) @E205) (bvar 1)) (app (app (const (str anonymous "P2D") []) @E188) @E205)))
+CL_unitFieldTele	@E51	0	[]	(some @E51)
+CL_unitFieldTele	@E51	0	[@E95]	(some @E51)
+CL_unitFieldTele	@E51	1	[]	(some (forallE (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1")))) (forallE (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 1) @E95) (app @E188 (app (const (str (str anonymous "T") "mk") [(param (str anonymous "u"))]) (bvar 1))))) (forallE (app (bvar 1) (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))]))) (forallE (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) @E188) @E205)))))) (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (app (bvar 5) @E95)))))))
+CL_unitFieldTele	@E51	1	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1")))) (forallE (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 1) @E95) (app (bvar 1) (app (const (str (str anonymous "T") "mk") [(param (str anonymous "u"))]) (bvar 1))))) (forallE (app (bvar 1) (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))]))) (forallE (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 1) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) @E188) @E205)))))) (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (app (bvar 1) @E95)))))))
+CL_unitFieldTele	@E51	2	[]	(some (forallE (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 1) @E95) (app @E188 (app (const (str (str anonymous "T") "mk") [(param (str anonymous "u"))]) (bvar 1))))) (forallE (app (bvar 1) (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))]))) (forallE (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) @E188) @E205)))))) (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (app (bvar 5) @E95))))))
+CL_unitFieldTele	@E51	2	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 1) @E95) (app @E238 (app (const (str (str anonymous "T") "mk") [(param (str anonymous "u"))]) (bvar 1))))) (forallE (app (bvar 1) (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))]))) (forallE (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app @E238 (bvar 1)) (forallE (app (bvar 1) (bvar 1)) (app (bvar 1) (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) @E188) @E205)))))) (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (app @E238 @E95))))))
+CL_unitFieldTele	@E51	4	[@E95]	(some (forallE (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app @E203 (bvar 1)) (forallE (app @E203 (bvar 1)) (app (bvar 5) (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) @E188) @E205)))))) (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (app @E203 @E95))))
+CL_unitFieldTele	@E58	0	[]	(some @E58)
+CL_unitFieldTele	@E58	0	[@E95]	(some @E58)
+CL_unitFieldTele	@E58	1	[]	none
+CL_unitFieldTele	@E58	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E58	2	[]	none
+CL_unitFieldTele	@E58	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E58	4	[@E95]	none
+CL_unitFieldTele	@E64	0	[]	(some @E64)
+CL_unitFieldTele	@E64	0	[@E95]	(some @E64)
+CL_unitFieldTele	@E64	1	[]	none
+CL_unitFieldTele	@E64	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E64	2	[]	none
+CL_unitFieldTele	@E64	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E64	4	[@E95]	none
+CL_unitFieldTele	@E71	0	[]	(some @E71)
+CL_unitFieldTele	@E71	0	[@E95]	(some @E71)
+CL_unitFieldTele	@E71	1	[]	none
+CL_unitFieldTele	@E71	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E71	2	[]	none
+CL_unitFieldTele	@E71	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E71	4	[@E95]	none
+CL_unitFieldTele	@E77	0	[]	(some @E77)
+CL_unitFieldTele	@E77	0	[@E95]	(some @E77)
+CL_unitFieldTele	@E77	1	[]	none
+CL_unitFieldTele	@E77	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E77	2	[]	none
+CL_unitFieldTele	@E77	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E77	4	[@E95]	none
+CL_unitFieldTele	@E84	0	[]	(some @E84)
+CL_unitFieldTele	@E84	0	[@E95]	(some @E84)
+CL_unitFieldTele	@E84	1	[]	none
+CL_unitFieldTele	@E84	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E84	2	[]	none
+CL_unitFieldTele	@E84	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E84	4	[@E95]	none
+CL_unitFieldTele	@E90	0	[]	(some @E90)
+CL_unitFieldTele	@E90	0	[@E95]	(some @E90)
+CL_unitFieldTele	@E90	1	[]	(some (forallE (forallE (app (const (str anonymous "J") []) @E95) @E275) (forallE (forallE (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) (bvar 1))) @E275) (forallE (forallE (forallE @E262 (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) @E188))) (forallE (forallE @E262 (app @E205 (app (bvar 1) @E95))) (app @E188 (app (app (const (str (str anonymous "J") "node") []) @E203) (bvar 1))))) (forallE (forallE (app (const (str anonymous "J") []) @E188) (forallE (app @E188 @E95) (app @E188 (app (app @E139 (app (const (str anonymous "J") []) (bvar 5))) (bvar 1))))) (forallE (app (const (str anonymous "J") []) @E203) (app @E203 @E95)))))))
+CL_unitFieldTele	@E90	1	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "J") []) (bvar 1)) @E275) (forallE (forallE (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) (bvar 1))) @E275) (forallE (forallE (forallE @E262 (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) (bvar 1)))) (forallE (forallE @E262 (app @E205 (app (bvar 1) @E95))) (app @E188 (app (app (const (str (str anonymous "J") "node") []) (bvar 1)) (bvar 1))))) (forallE (forallE (app (const (str anonymous "J") []) (bvar 1)) (forallE (app @E188 @E95) (app @E188 (app (app @E139 (app (const (str anonymous "J") []) (bvar 1))) (bvar 1))))) (forallE (app (const (str anonymous "J") []) (bvar 1)) (app @E203 @E95)))))))
+CL_unitFieldTele	@E90	2	[]	(some (forallE (forallE (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) (bvar 1))) @E275) (forallE (forallE (forallE @E262 (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) @E188))) (forallE (forallE @E262 (app @E205 (app (bvar 1) @E95))) (app @E188 (app (app (const (str (str anonymous "J") "node") []) @E203) (bvar 1))))) (forallE (forallE (app (const (str anonymous "J") []) @E188) (forallE (app @E188 @E95) (app @E188 (app (app @E139 (app (const (str anonymous "J") []) (bvar 5))) (bvar 1))))) (forallE (app (const (str anonymous "J") []) @E203) (app @E203 @E95))))))
+CL_unitFieldTele	@E90	2	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) @E238)) @E275) (forallE (forallE (forallE @E262 (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) @E238))) (forallE (forallE @E262 (app @E205 (app (bvar 1) @E95))) (app (bvar 1) (app (app (const (str (str anonymous "J") "node") []) @E238) (bvar 1))))) (forallE (forallE (app (const (str anonymous "J") []) @E238) (forallE (app (bvar 1) @E95) (app @E188 (app (app @E139 (app (const (str anonymous "J") []) @E238)) (bvar 1))))) (forallE (app (const (str anonymous "J") []) @E238) (app (bvar 1) @E95))))))
+CL_unitFieldTele	@E90	4	[@E95]	(some (forallE (forallE (app (const (str anonymous "J") []) @E205) (forallE (app @E205 @E95) (app @E205 (app (app @E139 (app (const (str anonymous "J") []) @E203)) (bvar 1))))) (forallE (app (const (str anonymous "J") []) @E188) (app @E188 @E95))))
+CL_unitFieldTele	@E97	0	[]	(some @E97)
+CL_unitFieldTele	@E97	0	[@E95]	(some @E97)
+CL_unitFieldTele	@E97	1	[]	none
+CL_unitFieldTele	@E97	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E97	2	[]	none
+CL_unitFieldTele	@E97	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E97	4	[@E95]	none
+CL_unitFieldTele	@E103	0	[]	(some @E103)
+CL_unitFieldTele	@E103	0	[@E95]	(some (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) @E95) @E95))
+CL_unitFieldTele	@E103	1	[]	none
+CL_unitFieldTele	@E103	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E103	2	[]	none
+CL_unitFieldTele	@E103	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E103	4	[@E95]	none
+CL_unitFieldTele	@E110	0	[]	(some @E110)
+CL_unitFieldTele	@E110	0	[@E95]	(some (lam (forallE @E251 (app @E95 (app (const (str (str anonymous "P") "mk") []) @E95))) (lam @E251 (app (bvar 1) @E95))))
+CL_unitFieldTele	@E110	1	[]	none
+CL_unitFieldTele	@E110	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E110	2	[]	none
+CL_unitFieldTele	@E110	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E110	4	[@E95]	none
+CL_unitFieldTele	@E116	0	[]	(some @E116)
+CL_unitFieldTele	@E116	0	[@E95]	(some @E116)
+CL_unitFieldTele	@E116	1	[]	none
+CL_unitFieldTele	@E116	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E116	2	[]	none
+CL_unitFieldTele	@E116	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E116	4	[@E95]	none
+CL_unitFieldTele	@E123	0	[]	(some @E123)
+CL_unitFieldTele	@E123	0	[@E95]	(some (app @E203 (app (const (str (str anonymous "MB") "mk") []) @E95)))
+CL_unitFieldTele	@E123	1	[]	none
+CL_unitFieldTele	@E123	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E123	2	[]	none
+CL_unitFieldTele	@E123	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E123	4	[@E95]	none
+CL_unitFieldTele	@E129	0	[]	(some @E129)
+CL_unitFieldTele	@E129	0	[@E95]	(some (app (app (app (const (str (str (str anonymous "InModelNested") "Tree") "rec") [(param (str anonymous "u"))]) @E205) (bvar 1)) (lam (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E205)) @E318)))
+CL_unitFieldTele	@E129	1	[]	none
+CL_unitFieldTele	@E129	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E129	2	[]	none
+CL_unitFieldTele	@E129	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E129	4	[@E95]	none
+CL_unitFieldTele	@E136	0	[]	(some @E136)
+CL_unitFieldTele	@E136	0	[@E95]	(some @E136)
+CL_unitFieldTele	@E136	1	[]	none
+CL_unitFieldTele	@E136	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E136	2	[]	none
+CL_unitFieldTele	@E136	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E136	4	[@E95]	none
+CL_unitFieldTele	@E142	0	[]	(some @E142)
+CL_unitFieldTele	@E142	0	[@E95]	(some (app (bvar 5) (app (app (app (app (const (str (str anonymous "Prod") "mk") [zero zero]) (bvar 8)) (app (const (str anonymous "T") []) (bvar 8))) (bvar 1)) @E95)))
+CL_unitFieldTele	@E142	1	[]	none
+CL_unitFieldTele	@E142	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E142	2	[]	none
+CL_unitFieldTele	@E142	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E142	4	[@E95]	none
+CL_unitFieldTele	@E149	0	[]	(some @E149)
+CL_unitFieldTele	@E149	0	[@E95]	(some @E149)
+CL_unitFieldTele	@E149	1	[]	none
+CL_unitFieldTele	@E149	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E149	2	[]	none
+CL_unitFieldTele	@E149	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E149	4	[@E95]	none
+CL_unitFieldTele	@E155	0	[]	(some @E155)
+CL_unitFieldTele	@E155	0	[@E95]	(some @E155)
+CL_unitFieldTele	@E155	1	[]	none
+CL_unitFieldTele	@E155	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E155	2	[]	none
+CL_unitFieldTele	@E155	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E155	4	[@E95]	none
+CL_unitFieldTele	@E162	0	[]	(some @E162)
+CL_unitFieldTele	@E162	0	[@E95]	(some (app (forallE (lam @E238 (forallE (sort (max (succ (succ (succ zero))) (param (str anonymous "u")))) (const (str (str anonymous "A") "b") []))) (forallE (app (const (str anonymous "f") []) @E262) (app @E238 @E192))) (app (app (letE @E262 @E262 @E205) (proj (str (str anonymous "A") "b") 0 @E188)) (app @E205 @E205))))
+CL_unitFieldTele	@E162	1	[]	none
+CL_unitFieldTele	@E162	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E162	2	[]	none
+CL_unitFieldTele	@E162	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E162	4	[@E95]	none
+CL_unitFieldTele	@E168	0	[]	(some @E168)
+CL_unitFieldTele	@E168	0	[@E95]	(some (lam (app (bvar 1) (const (str anonymous "f") [])) (app (const (num (str anonymous "x") 3) []) @E192)))
+CL_unitFieldTele	@E168	1	[]	none
+CL_unitFieldTele	@E168	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E168	2	[]	none
+CL_unitFieldTele	@E168	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E168	4	[@E95]	none
+CL_unitFieldTele	@E175	0	[]	(some @E175)
+CL_unitFieldTele	@E175	0	[@E95]	(some @E175)
+CL_unitFieldTele	@E175	1	[]	none
+CL_unitFieldTele	@E175	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E175	2	[]	none
+CL_unitFieldTele	@E175	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E175	4	[@E95]	none
+CL_unitFieldTele	@E181	0	[]	(some @E181)
+CL_unitFieldTele	@E181	0	[@E95]	(some @E181)
+CL_unitFieldTele	@E181	1	[]	(some (fvar 1 @E238))
+CL_unitFieldTele	@E181	1	[@E238 (bvar 1)]	(some (fvar 1 @E238))
+CL_unitFieldTele	@E181	2	[]	none
+CL_unitFieldTele	@E181	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E181	4	[@E95]	none
+CL_unitFieldTele	@E188	0	[]	(some @E188)
+CL_unitFieldTele	@E188	0	[@E95]	(some @E205)
+CL_unitFieldTele	@E188	1	[]	none
+CL_unitFieldTele	@E188	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E188	2	[]	none
+CL_unitFieldTele	@E188	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E188	4	[@E95]	none
+CL_unitFieldTele	@E194	0	[]	(some @E194)
+CL_unitFieldTele	@E194	0	[@E95]	(some (app (forallE (const (str (str anonymous "A") "b") []) @E239) (forallE (bvar 1) @E188)))
+CL_unitFieldTele	@E194	1	[]	none
+CL_unitFieldTele	@E194	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E194	2	[]	none
+CL_unitFieldTele	@E194	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E194	4	[@E95]	none
+CL_unitFieldTele	@E200	0	[]	(some @E200)
+CL_unitFieldTele	@E200	0	[@E95]	(some @E200)
+CL_unitFieldTele	@E200	1	[]	none
+CL_unitFieldTele	@E200	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E200	2	[]	none
+CL_unitFieldTele	@E200	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E200	4	[@E95]	none
+CL_unitFieldTele	@E207	0	[]	(some @E207)
+CL_unitFieldTele	@E207	0	[@E95]	(some @E207)
+CL_unitFieldTele	@E207	1	[]	none
+CL_unitFieldTele	@E207	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E207	2	[]	none
+CL_unitFieldTele	@E207	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E207	4	[@E95]	none
+CL_unitFieldTele	@E213	0	[]	(some @E213)
+CL_unitFieldTele	@E213	0	[@E95]	(some @E213)
+CL_unitFieldTele	@E213	1	[]	none
+CL_unitFieldTele	@E213	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E213	2	[]	none
+CL_unitFieldTele	@E213	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E213	4	[@E95]	none
+CL_unitFieldTele	@E220	0	[]	(some @E220)
+CL_unitFieldTele	@E220	0	[@E95]	(some @E220)
+CL_unitFieldTele	@E220	1	[]	none
+CL_unitFieldTele	@E220	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E220	2	[]	none
+CL_unitFieldTele	@E220	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E220	4	[@E95]	none
+CL_unitFieldTele	@E226	0	[]	(some @E226)
+CL_unitFieldTele	@E226	0	[@E95]	(some @E226)
+CL_unitFieldTele	@E226	1	[]	none
+CL_unitFieldTele	@E226	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E226	2	[]	none
+CL_unitFieldTele	@E226	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E226	4	[@E95]	none
+CL_unitFieldTele	@E233	0	[]	(some @E233)
+CL_unitFieldTele	@E233	0	[@E95]	(some @E233)
+CL_unitFieldTele	@E233	1	[]	(some (forallE @E238 (forallE (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95) (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E205))))
+CL_unitFieldTele	@E233	1	[@E238 (bvar 1)]	(some (forallE @E238 (forallE (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95) (app (app (const (str anonymous "PropPair") []) (bvar 1)) (bvar 1)))))
+CL_unitFieldTele	@E233	2	[]	(some (forallE (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95) (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E205)))
+CL_unitFieldTele	@E233	2	[@E238 (bvar 1)]	(some (forallE (app (app (const (str anonymous "PropPair") []) @E238) (bvar 1)) (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E238)))
+CL_unitFieldTele	@E233	4	[@E95]	none
+CL_unitFieldTele	@E239	0	[]	(some @E239)
+CL_unitFieldTele	@E239	0	[@E95]	(some @E239)
+CL_unitFieldTele	@E239	1	[]	none
+CL_unitFieldTele	@E239	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E239	2	[]	none
+CL_unitFieldTele	@E239	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E239	4	[@E95]	none
+CL_unitFieldTele	@E246	0	[]	(some @E246)
+CL_unitFieldTele	@E246	0	[@E95]	(some @E246)
+CL_unitFieldTele	@E246	1	[]	(some (forallE (app @E95 @E240) (forallE @E301 (app @E205 @E95))))
+CL_unitFieldTele	@E246	1	[@E238 (bvar 1)]	(some (forallE (app (bvar 1) @E240) (forallE @E301 (app (bvar 1) @E95))))
+CL_unitFieldTele	@E246	2	[]	(some (forallE @E301 (app @E205 @E95)))
+CL_unitFieldTele	@E246	2	[@E238 (bvar 1)]	(some (forallE @E301 (app @E238 @E95)))
+CL_unitFieldTele	@E246	4	[@E95]	none
+CL_unitFieldTele	@E252	0	[]	(some @E252)
+CL_unitFieldTele	@E252	0	[@E95]	(some @E252)
+CL_unitFieldTele	@E252	1	[]	(some @E238)
+CL_unitFieldTele	@E252	1	[@E238 (bvar 1)]	(some @E238)
+CL_unitFieldTele	@E252	2	[]	none
+CL_unitFieldTele	@E252	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E252	4	[@E95]	none
+CL_unitFieldTele	@E259	0	[]	(some @E259)
+CL_unitFieldTele	@E259	0	[@E95]	(some @E259)
+CL_unitFieldTele	@E259	1	[]	none
+CL_unitFieldTele	@E259	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E259	2	[]	none
+CL_unitFieldTele	@E259	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E259	4	[@E95]	none
+CL_unitFieldTele	@E265	0	[]	(some @E265)
+CL_unitFieldTele	@E265	0	[@E95]	(some @E265)
+CL_unitFieldTele	@E265	1	[]	(some (forallE (app (const (str anonymous "PChain") []) @E95) (bvar 1)))
+CL_unitFieldTele	@E265	1	[@E238 (bvar 1)]	(some (forallE (app (const (str anonymous "PChain") []) (bvar 1)) (bvar 1)))
+CL_unitFieldTele	@E265	2	[]	(some (bvar 1))
+CL_unitFieldTele	@E265	2	[@E238 (bvar 1)]	(some @E238)
+CL_unitFieldTele	@E265	4	[@E95]	none
+CL_unitFieldTele	@E272	0	[]	(some @E272)
+CL_unitFieldTele	@E272	0	[@E95]	(some @E272)
+CL_unitFieldTele	@E272	1	[]	(some (forallE (forallE (app (const (str anonymous "PChain") []) @E95) @E275) (forallE (forallE (bvar 1) (forallE (app (const (str anonymous "PChain") []) @E205) (forallE (app @E205 @E95) (app @E188 (app (app (app (const (str (str anonymous "PChain") "mk") []) @E203) @E205) (bvar 1)))))) (forallE (app (const (str anonymous "PChain") []) @E205) (app @E205 @E95)))))
+CL_unitFieldTele	@E272	1	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "PChain") []) (bvar 1)) @E275) (forallE (forallE (bvar 1) (forallE (app (const (str anonymous "PChain") []) (bvar 1)) (forallE (app @E205 @E95) (app @E188 (app (app (app (const (str (str anonymous "PChain") "mk") []) (bvar 1)) @E205) (bvar 1)))))) (forallE (app (const (str anonymous "PChain") []) (bvar 1)) (app @E205 @E95)))))
+CL_unitFieldTele	@E272	2	[]	(some (forallE (forallE (bvar 1) (forallE (app (const (str anonymous "PChain") []) @E205) (forallE (app @E205 @E95) (app @E188 (app (app (app (const (str (str anonymous "PChain") "mk") []) @E203) @E205) (bvar 1)))))) (forallE (app (const (str anonymous "PChain") []) @E205) (app @E205 @E95))))
+CL_unitFieldTele	@E272	2	[@E238 (bvar 1)]	(some (forallE (forallE @E238 (forallE (app (const (str anonymous "PChain") []) @E238) (forallE (app (bvar 1) @E95) (app (bvar 1) (app (app (app (const (str (str anonymous "PChain") "mk") []) @E238) @E205) (bvar 1)))))) (forallE (app (const (str anonymous "PChain") []) @E238) (app (bvar 1) @E95))))
+CL_unitFieldTele	@E272	4	[@E95]	(some (app (bvar 1) @E95))
+CL_unitFieldTele	@E278	0	[]	(some @E278)
+CL_unitFieldTele	@E278	0	[@E95]	(some @E278)
+CL_unitFieldTele	@E278	1	[]	(some (forallE @E262 (forallE (bvar 1) (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) @E205) (bvar 1)))))
+CL_unitFieldTele	@E278	1	[@E238 (bvar 1)]	(some (forallE @E262 (forallE (bvar 1) (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) (bvar 1)) (bvar 1)))))
+CL_unitFieldTele	@E278	2	[]	(some (forallE (bvar 1) (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) @E205) (bvar 1))))
+CL_unitFieldTele	@E278	2	[@E238 (bvar 1)]	(some (forallE @E238 (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) @E238) (bvar 1))))
+CL_unitFieldTele	@E278	4	[@E95]	none
+CL_unitFieldTele	@E285	0	[]	(some @E285)
+CL_unitFieldTele	@E285	0	[@E95]	(some @E285)
+CL_unitFieldTele	@E285	1	[]	none
+CL_unitFieldTele	@E285	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E285	2	[]	none
+CL_unitFieldTele	@E285	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E285	4	[@E95]	none
+CL_unitFieldTele	@E291	0	[]	(some @E291)
+CL_unitFieldTele	@E291	0	[@E95]	(some @E291)
+CL_unitFieldTele	@E291	1	[]	none
+CL_unitFieldTele	@E291	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E291	2	[]	none
+CL_unitFieldTele	@E291	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E291	4	[@E95]	none
+CL_unitFieldTele	@E298	0	[]	(some @E298)
+CL_unitFieldTele	@E298	0	[@E95]	(some @E298)
+CL_unitFieldTele	@E298	1	[]	none
+CL_unitFieldTele	@E298	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E298	2	[]	none
+CL_unitFieldTele	@E298	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E298	4	[@E95]	none
+CL_unitFieldTele	@E304	0	[]	(some @E304)
+CL_unitFieldTele	@E304	0	[@E95]	(some @E304)
+CL_unitFieldTele	@E304	1	[]	(some (forallE (const (str anonymous "Bar") []) (const (str anonymous "W") [])))
+CL_unitFieldTele	@E304	1	[@E238 (bvar 1)]	(some (forallE (const (str anonymous "Bar") []) (const (str anonymous "W") [])))
+CL_unitFieldTele	@E304	2	[]	(some (const (str anonymous "W") []))
+CL_unitFieldTele	@E304	2	[@E238 (bvar 1)]	(some (const (str anonymous "W") []))
+CL_unitFieldTele	@E304	4	[@E95]	none
+CL_unitFieldTele	@E311	0	[]	(some @E311)
+CL_unitFieldTele	@E311	0	[@E95]	(some @E311)
+CL_unitFieldTele	@E311	1	[]	(some (forallE (app (const (str anonymous "P") []) @E95) (bvar 1)))
+CL_unitFieldTele	@E311	1	[@E238 (bvar 1)]	(some (forallE (app (const (str anonymous "P") []) (bvar 1)) (bvar 1)))
+CL_unitFieldTele	@E311	2	[]	(some (bvar 1))
+CL_unitFieldTele	@E311	2	[@E238 (bvar 1)]	(some @E238)
+CL_unitFieldTele	@E311	4	[@E95]	none
+CL_unitFieldTele	@E317	0	[]	(some @E317)
+CL_unitFieldTele	@E317	0	[@E95]	(some @E317)
+CL_unitFieldTele	@E317	1	[]	(some (forallE (forallE (app (const (str anonymous "P") []) @E95) @E275) (forallE (forallE (bvar 1) (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) @E205) @E95))) (forallE (app (const (str anonymous "P") []) @E205) (app @E205 @E95)))))
+CL_unitFieldTele	@E317	1	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "P") []) (bvar 1)) @E275) (forallE (forallE (bvar 1) (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) (bvar 1)) @E95))) (forallE (app (const (str anonymous "P") []) (bvar 1)) (app @E205 @E95)))))
+CL_unitFieldTele	@E317	2	[]	(some (forallE (forallE (bvar 1) (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) @E205) @E95))) (forallE (app (const (str anonymous "P") []) @E205) (app @E205 @E95))))
+CL_unitFieldTele	@E317	2	[@E238 (bvar 1)]	(some (forallE (forallE @E238 (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) @E238) @E95))) (forallE (app (const (str anonymous "P") []) @E238) (app (bvar 1) @E95))))
+CL_unitFieldTele	@E317	4	[@E95]	(some (app (bvar 1) @E95))
+CL_unitFieldTele	@E324	0	[]	(some @E324)
+CL_unitFieldTele	@E324	0	[@E95]	(some @E324)
+CL_unitFieldTele	@E324	1	[]	(some (forallE (const (str anonymous "PUnit") [(succ (succ zero))]) (app (app (app (const (str anonymous "Eq") [(succ (succ zero))]) (const (str anonymous "PUnit") [(succ (succ zero))])) (bvar 1)) @E95)))
+CL_unitFieldTele	@E324	1	[@E238 (bvar 1)]	(some (forallE (const (str anonymous "PUnit") [(succ (succ zero))]) (app (app (app (const (str anonymous "Eq") [(succ (succ zero))]) (const (str anonymous "PUnit") [(succ (succ zero))])) (bvar 1)) @E95)))
+CL_unitFieldTele	@E324	2	[]	(some (app (app (app (const (str anonymous "Eq") [(succ (succ zero))]) (const (str anonymous "PUnit") [(succ (succ zero))])) (bvar 1)) @E95))
+CL_unitFieldTele	@E324	2	[@E238 (bvar 1)]	(some (app (app (app (const (str anonymous "Eq") [(succ (succ zero))]) (const (str anonymous "PUnit") [(succ (succ zero))])) @E238) (bvar 1)))
+CL_unitFieldTele	@E324	4	[@E95]	none
+CL_unitFieldTele	@E330	0	[]	(some @E330)
+CL_unitFieldTele	@E330	0	[@E95]	(some @E330)
+CL_unitFieldTele	@E330	1	[]	(some (app (app (app (const (str anonymous "Eq") [(succ zero)]) @E327) (app (const (str (str anonymous "Nat'") "pred") []) (app (const (str (str anonymous "Nat'") "succ") []) @E95))) @E95))
+CL_unitFieldTele	@E330	1	[@E238 (bvar 1)]	(some (app (app (app (const (str anonymous "Eq") [(succ zero)]) @E327) (app (const (str (str anonymous "Nat'") "pred") []) (app (const (str (str anonymous "Nat'") "succ") []) (bvar 1)))) (bvar 1)))
+CL_unitFieldTele	@E330	2	[]	none
+CL_unitFieldTele	@E330	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E330	4	[@E95]	none
+CL_unitFieldTele	@E337	0	[]	(some @E337)
+CL_unitFieldTele	@E337	0	[@E95]	(some @E337)
+CL_unitFieldTele	@E337	1	[]	(some (forallE @E238 (forallE (app (app (const (str anonymous "And") []) (bvar 1)) @E95) (bvar 1))))
+CL_unitFieldTele	@E337	1	[@E238 (bvar 1)]	(some (forallE @E238 (forallE (app (app (const (str anonymous "And") []) (bvar 1)) @E95) (bvar 1))))
+CL_unitFieldTele	@E337	2	[]	(some (forallE (app (app (const (str anonymous "And") []) (bvar 1)) @E95) (bvar 1)))
+CL_unitFieldTele	@E337	2	[@E238 (bvar 1)]	(some (forallE (app (app (const (str anonymous "And") []) @E238) (bvar 1)) (bvar 1)))
+CL_unitFieldTele	@E337	4	[@E95]	none
+CL_unitFieldTele	@E343	0	[]	(some @E343)
+CL_unitFieldTele	@E343	0	[@E95]	(some @E343)
+CL_unitFieldTele	@E343	1	[]	none
+CL_unitFieldTele	@E343	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E343	2	[]	none
+CL_unitFieldTele	@E343	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E343	4	[@E95]	none
+CL_unitFieldTele	@E350	0	[]	(some @E350)
+CL_unitFieldTele	@E350	0	[@E95]	(some @E350)
+CL_unitFieldTele	@E350	1	[]	(some (forallE @E239 (forallE @E95 (app (app (const (str anonymous "Term'") []) @E205) (bvar 1)))))
+CL_unitFieldTele	@E350	1	[@E238 (bvar 1)]	(some (forallE @E239 (forallE @E95 (app (app (const (str anonymous "Term'") []) (bvar 1)) (bvar 1)))))
+CL_unitFieldTele	@E350	2	[]	(some (forallE @E95 (app (app (const (str anonymous "Term'") []) @E205) (bvar 1))))
+CL_unitFieldTele	@E350	2	[@E238 (bvar 1)]	(some (forallE (bvar 1) (app (app (const (str anonymous "Term'") []) @E238) (bvar 1))))
+CL_unitFieldTele	@E350	4	[@E95]	none
+CL_unitFieldTele	@E356	0	[]	(some @E356)
+CL_unitFieldTele	@E356	0	[@E95]	(some @E356)
+CL_unitFieldTele	@E356	1	[]	(some (forallE (forallE @E95 @E239) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E205) (bvar 1)) @E95) (sort (param (str anonymous "u_1"))))) (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E188) @E205) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) @E203) @E188) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E188 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 6)) (bvar 5)) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E203 @E188) @E205))))))))
+CL_unitFieldTele	@E356	1	[@E238 (bvar 1)]	(some (forallE (forallE (bvar 1) @E239) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 1)) (bvar 1)) @E95) (sort (param (str anonymous "u_1"))))) (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 1)) @E205) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 1)) @E188) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E188 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 1)) (bvar 5)) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E203 @E188) @E205))))))))
+CL_unitFieldTele	@E356	2	[]	(some (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E205) (bvar 1)) @E95) (sort (param (str anonymous "u_1"))))) (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E188) @E205) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) @E203) @E188) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E188 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 6)) (bvar 5)) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E203 @E188) @E205)))))))
+CL_unitFieldTele	@E356	2	[@E238 (bvar 1)]	(some (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E238) (bvar 1)) @E95) (sort (param (str anonymous "u_1"))))) (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E238) (bvar 1)) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) @E238) (bvar 1)) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E188 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E238) (bvar 1)) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E203 @E188) @E205)))))))
+CL_unitFieldTele	@E356	4	[@E95]	(some (forallE (app (app (app (const (str anonymous "CofixA'") []) @E205) (bvar 1)) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) @E188) @E205) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E205 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 5)) @E203) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app @E203 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E188 @E95) @E205)))))
+CL_unitFieldTele	@E363	0	[]	(some @E363)
+CL_unitFieldTele	@E363	0	[@E95]	(some @E363)
+CL_unitFieldTele	@E363	1	[]	(some (forallE (forallE (app (const (str anonymous "RL") []) @E95) @E275) (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 1))) @E275) (forallE (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E188)) (forallE (app @E205 @E95) (app @E203 (app (app (app (const (str (str anonymous "RL") "node") []) (bvar 5)) @E205) (bvar 1)))))) (forallE (app (bvar 1) (app @E100 (app (const (str anonymous "RL") []) @E188))) (forallE (forallE (app (const (str anonymous "RL") []) @E203) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 5))) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) (bvar 8))) @E188) @E205)))))) (forallE (app (const (str anonymous "RL") []) (bvar 5)) (app (bvar 5) @E95))))))))
+CL_unitFieldTele	@E363	1	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "RL") []) (bvar 1)) @E275) (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 1))) @E275) (forallE (forallE (bvar 1) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 1))) (forallE (app @E205 @E95) (app @E203 (app (app (app (const (str (str anonymous "RL") "node") []) (bvar 1)) @E205) (bvar 1)))))) (forallE (app (bvar 1) (app @E100 (app (const (str anonymous "RL") []) (bvar 1)))) (forallE (forallE (app (const (str anonymous "RL") []) (bvar 1)) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 1))) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) (bvar 1))) @E188) @E205)))))) (forallE (app (const (str anonymous "RL") []) (bvar 1)) (app (bvar 5) @E95))))))))
+CL_unitFieldTele	@E363	2	[]	(some (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 1))) @E275) (forallE (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E188)) (forallE (app @E205 @E95) (app @E203 (app (app (app (const (str (str anonymous "RL") "node") []) (bvar 5)) @E205) (bvar 1)))))) (forallE (app (bvar 1) (app @E100 (app (const (str anonymous "RL") []) @E188))) (forallE (forallE (app (const (str anonymous "RL") []) @E203) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 5))) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) (bvar 8))) @E188) @E205)))))) (forallE (app (const (str anonymous "RL") []) (bvar 5)) (app (bvar 5) @E95)))))))
+CL_unitFieldTele	@E363	2	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) @E275) (forallE (forallE @E238 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) (forallE (app @E205 @E95) (app (bvar 1) (app (app (app (const (str (str anonymous "RL") "node") []) @E238) @E205) (bvar 1)))))) (forallE (app (bvar 1) (app @E100 (app (const (str anonymous "RL") []) @E238))) (forallE (forallE (app (const (str anonymous "RL") []) @E238) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) (forallE (app (bvar 1) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) @E238)) @E188) @E205)))))) (forallE (app (const (str anonymous "RL") []) @E238) (app (bvar 1) @E95)))))))
+CL_unitFieldTele	@E363	4	[@E95]	(some (forallE (app @E95 (app @E100 (app (const (str anonymous "RL") []) @E205))) (forallE (forallE (app (const (str anonymous "RL") []) @E188) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E203)) (forallE (app @E203 (bvar 1)) (forallE (app @E203 (bvar 1)) (app (bvar 5) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) (bvar 7))) @E188) @E205)))))) (forallE (app (const (str anonymous "RL") []) @E203) (app @E203 @E95)))))
+CL_unitFieldTele	@E369	0	[]	(some @E369)
+CL_unitFieldTele	@E369	0	[@E95]	(some @E369)
+CL_unitFieldTele	@E369	1	[]	none
+CL_unitFieldTele	@E369	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E369	2	[]	none
+CL_unitFieldTele	@E369	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E369	4	[@E95]	none
+CL_unitFieldTele	@E376	0	[]	(some @E376)
+CL_unitFieldTele	@E376	0	[@E95]	(some @E376)
+CL_unitFieldTele	@E376	1	[]	none
+CL_unitFieldTele	@E376	1	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E376	2	[]	none
+CL_unitFieldTele	@E376	2	[@E238 (bvar 1)]	none
+CL_unitFieldTele	@E376	4	[@E95]	none
+CL_unitFieldTele	@E382	0	[]	(some @E382)
+CL_unitFieldTele	@E382	0	[@E95]	(some @E382)
+CL_unitFieldTele	@E382	1	[]	(some (forallE @E238 (forallE @E103 (forallE @E205 @E205))))
+CL_unitFieldTele	@E382	1	[@E238 (bvar 1)]	(some (forallE @E238 (forallE @E103 (forallE (bvar 1) @E205))))
+CL_unitFieldTele	@E382	2	[]	(some (forallE @E103 (forallE @E205 @E205)))
+CL_unitFieldTele	@E382	2	[@E238 (bvar 1)]	(some (forallE (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) @E238) (bvar 1)) (forallE @E238 (bvar 1))))
+CL_unitFieldTele	@E382	4	[@E95]	(some (bvar 1))

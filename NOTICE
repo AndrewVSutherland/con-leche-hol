@@ -1,0 +1,13 @@
+con-leche-hol is a proof in HOL4 of the consistency of the Lean 4 checker con-leche
+(https://github.com/leanprover/con-leche, commit 4d3983423b57b7aa127118e1677517e5b40b959e, by Joachim Breitner, Lean FRO),
+adapted from con-leche's own consistency proof in Lean.  con-leche is licensed under the Apache License, Version 2.0;
+a copy of its licence is in licenses/con-leche-Apache-2.0.txt.
+
+Derived from con-leche:
+- trusted/, trusted_t2/, trusted_t3/, trusted_t4/: HOL4 translations of definitions and theorem statements of con-leche
+  (each declaration carries a comment naming its Lean original and its source lines);
+- the proof scripts in fragment/, rules/, checker/, consistency/ follow the structure of con-leche's Lean proofs;
+- harness/*/golden*/: outputs of con-leche's code; the evaluation inputs (harness/eval/Fixtures.lean and the pools of
+  harness/eval_t2/ and harness/eval_t3/) are derived in part from con-leche's tests/e2e files.
+
+No HOL4 code other than the HOL4 distribution, which verify.sh downloads and builds, is used or included.

@@ -1,0 +1,28 @@
+Array.set! = Array.setIfInBounds	compared=622	differ=0
+(xs.set! i v).toList = xs.toList.set i v	compared=622	differ=0
+(xs.set! i v).size = xs.size	compared=622	differ=0
+xs[i] (GetElem) = xs[i]? .get! = xs.toList[i]	compared=956	differ=0
+Array.range n = (List.range n).toArray	compared=300	differ=0
+(Array.push xs v).toList = xs.toList ++ [v]	compared=223	differ=0
+Array.contains = List.contains (toList)	compared=892	differ=0
+Array.all = List.all (toList)	compared=223	differ=0
+Array.foldl = List.foldl (toList)	compared=223	differ=0
+Char.ofNat n = (if n.isValidChar then n else 0) on toNat	compared=1168	differ=0
+Char.val c = c.toNat (as UInt32.toNat)	compared=620	differ=0
+String.length s = s.toList.length	compared=1173	differ=0
+String.ofList cs |>.toList = cs	compared=50	differ=0
+s.startsWith p = p.toList.isPrefixOf s.toList	compared=2500	differ=0
+String.foldl f a s = s.toList.foldl f a	compared=50	differ=0
+(s ++ t).toList = s.toList ++ t.toList	compared=961	differ=0
+c.toString = String.ofList [c]	compared=620	differ=0
+List.mapIdx f l = (l.zipIdx).map (fun (x, i) => f i x)	compared=223	differ=0
+List.flatMap f l = (l.map f).flatten	compared=223	differ=0
+List.sum = foldr (+) 0	compared=223	differ=0
+UInt32 a ≤ b = (a.toNat ≤ b.toNat), a < b = (a.toNat < b.toNat)	compared=576	differ=0
+UInt64 a ≤ b = (a.toNat ≤ b.toNat), a < b = (a.toNat < b.toNat)	compared=196	differ=0
+HashSet Nat (colliding hashes): (s.insert x).contains y = (x == y || s.contains y)	compared=3969	differ=0
+HashMap Nat (colliding hashes): m.size = number of distinct keys inserted; isEmpty = (size == 0)	compared=49	differ=0
+hash (natKey i) = hash (natKey (i % 3))  (the Nat keys of one residue collide)	compared=9	differ=0
+HashMap Name: m.size = number of distinct keys inserted	compared=49	differ=0
+the names are pairwise different (==)	compared=196	differ=0
+the expressions are pairwise different (==)	compared=625	differ=0

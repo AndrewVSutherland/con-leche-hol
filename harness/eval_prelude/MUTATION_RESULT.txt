@@ -1,0 +1,68 @@
+MUTATION 0  CL_Lean_isLetterLike  [range bound off by one (omega U+03C9 excluded)]
+    (0x3b1 <= v /\ v <= 0x3c9 /\ v <> 0x3bb)   ->   (0x3b1 <= v /\ v <= 0x3c8 /\ v <> 0x3bb)
+    DETECTED; target file CL_Lean_isLetterLike: 1/13659; noticed by: CL_Lean_isIdFirst 1/13659, CL_Lean_isIdRest 1/13659, CL_Lean_isLetterLike 1/13659
+    loaded by HOL: SHOWDEF CL_Lean_isLetterLike_def: ⊢ ∀c. CL_Lean_isLetterLike c ⇔ (let v = CL_Char_toNat c in 945 ≤ v ∧ v ≤ 968 ∧ v ≠ 955 ∨ 913 ≤ v ∧ v ≤ 937 ∧ v ≠ 928 ∧ v ≠ 931 ∨ 970 ≤ v ∧ v ≤ 1019 ∨ 7936 ≤ v ∧ v ≤ 8190 ∨ 8448 ≤ v ∧ v ≤ 8527 ∨ 119964 ≤ v ∧ v ≤ 120223 ∨ 192 ≤ v ∧ v ≤ 255 ∧ v ≠ 215 ∧ v ≠ 247 ∨ 256 ≤ v ∧ v ≤ 383)
+MUTATION 1  CL_Lean_isSubScriptAlnum  [range bound off by one (U+209D included)]
+    (0x2090 <= v /\ v <= 0x209c)   ->   (0x2090 <= v /\ v <= 0x209d)
+    DETECTED; target file CL_Lean_isSubScriptAlnum: 1/13659; noticed by: CL_Lean_isIdRest 1/13659, CL_Lean_isSubScriptAlnum 1/13659
+    loaded by HOL: SHOWDEF CL_Lean_isSubScriptAlnum_def: ⊢ ∀c. CL_Lean_isSubScriptAlnum c ⇔ (let v = CL_Char_toNat c in 8320 ≤ v ∧ v ≤ 8329 ∨ 8336 ≤ v ∧ v ≤ 8349 ∨ 7522 ≤ v ∧ v ≤ 7530 ∨ v = 11388)
+MUTATION 2  CL_Nat_repr  [wrong base (10 -> 16)]
+    CL_Nat_repr n = CL_Nat_toDigits 10 n   ->   CL_Nat_repr n = CL_Nat_toDigits 16 n
+    DETECTED; target file CL_Nat_repr: 521/531; noticed by: CL_List_toString 40/473, CL_Nat_repr 521/531
+    loaded by HOL: SHOWDEF CL_Nat_repr_def: ⊢ ∀n. CL_Nat_repr n = CL_Nat_toDigits 16 n
+MUTATION 3  CL_String_intercalate_go  [swapped operands (separator after the element)]
+    CL_String_intercalate_go (acc ++ s ++ a) s as   ->   CL_String_intercalate_go (acc ++ a ++ s) s as
+    DETECTED; target file CL_String_intercalate_go: 120/216; noticed by: CL_String_intercalate 299/445, CL_String_intercalate_go 120/216
+    loaded by HOL: SHOWDEF CL_String_intercalate_go_def: ⊢ (∀acc s. CL_String_intercalate_go acc s [] = acc) ∧ ∀acc s a as. CL_String_intercalate_go acc s (a::as) = CL_String_intercalate_go (acc ⧺ a ⧺ s) s as
+MUTATION 4  CL_StateT_bind  [state not threaded (continuation gets the old state)]
+    (\(a, s'). f a s')   ->   (\(a, s'). f a s)
+    DETECTED; target file CL_StateT_bind: 236/400; noticed by: CL_List_mapM_st 311/423, CL_StateT_bind 236/400
+    loaded by HOL: SHOWDEF CL_StateT_bind_def: ⊢ ∀x f. CL_StateT_bind x f = (λs. CL_Except_bind (x s) (λ(a,s'). f a s))
+MUTATION 5  CL_Nat_digitChar  [off by one (digit 15 is no longer 'f')]
+    else if n < 16 then CL_Char_ofNat (87 + n)   ->   else if n < 15 then CL_Char_ofNat (87 + n)
+    DETECTED; target file CL_Nat_digitChar: 1/79; noticed by: CL_Nat_digitChar 1/79, CL_Nat_toDigits 24/499, CL_Nat_toDigitsCore 64/952
+    loaded by HOL: SHOWDEF CL_Nat_digitChar_def: ⊢ ∀n. CL_Nat_digitChar n = if n < 10 then CL_Char_ofNat (48 + n) else if n < 15 then CL_Char_ofNat (87 + n) else CL_Char_ofNat 42
+MUTATION 6  CL_List_filterMapM_opt  [dropped element (kept results are not consed)]
+    | SOME bs => SOME (case ob of NONE => bs | SOME b => b :: bs)))   ->   | SOME bs => SOME (case ob of NONE => bs | SOME b => bs)))
+    DETECTED; target file CL_List_filterMapM_opt: 250/423; noticed by: CL_List_filterMapM_opt 250/423
+    loaded by HOL: SHOWDEF CL_List_filterMapM_opt_def: ⊢ (∀f. CL_List_filterMapM_opt f [] = SOME []) ∧ ∀f a as. CL_List_filterMapM_opt f (a::as) = case f a of NONE => NONE | SOME ob => case CL_List_filterMapM_opt f as of NONE => NONE | SOME bs => SOME bs
+MUTATION 7  CL_List_forM_exc  [order of effects reversed (the LAST failing element's error)]
+    CL_List_forM_exc (a :: as) f = CL_Except_bind (f a) (\u. CL_List_forM_exc as f)   ->   CL_List_forM_exc (a :: as) f = CL_Except_bind (CL_List_forM_exc as f) (\u. f a)
+    DETECTED; target file CL_List_forM_exc: 49/423; noticed by: CL_List_forM_exc 49/423
+    loaded by HOL: SHOWDEF CL_List_forM_exc_def: ⊢ (∀f. CL_List_forM_exc [] f = CL_Except_ok ()) ∧ ∀a as f. CL_List_forM_exc (a::as) f = CL_Except_bind (CL_List_forM_exc as f) (λu. f a)
+MUTATION 8  CL_Nat_toDigits  [fuel off by one (n + 1 -> n)]
+    CL_Nat_toDigits base n = CL_Nat_toDigitsCore base (n + 1) n []   ->   CL_Nat_toDigits base n = CL_Nat_toDigitsCore base n n []
+    DETECTED; target file CL_Nat_toDigits: 37/499; noticed by: CL_List_toString 125/473, CL_Nat_repr 1/531, CL_Nat_toDigits 37/499
+    loaded by HOL: SHOWDEF CL_Nat_toDigits_def: ⊢ ∀base n. CL_Nat_toDigits base n = CL_Nat_toDigitsCore base n n []
+MUTATION 9  CL_List_foldlM_exc  [swapped arguments (f a init)]
+    CL_Except_bind (f init a) (\b. CL_List_foldlM_exc f b as)   ->   CL_Except_bind (f a init) (\b. CL_List_foldlM_exc f b as)
+    DETECTED; target file CL_List_foldlM_exc: 314/422; noticed by: CL_List_foldlM_exc 314/422
+    loaded by HOL: SHOWDEF CL_List_foldlM_exc_def: ⊢ (∀f init. CL_List_foldlM_exc f init [] = CL_Except_ok init) ∧ ∀f init a as. CL_List_foldlM_exc f init (a::as) = CL_Except_bind (f a init) (λb. CL_List_foldlM_exc f b as)
+MUTATION 10  CL_Char_toUpper  [range bound off by one ('z' not upper-cased)]
+    CL_Char_toNat c <= 122 then CL_Char_ofNat (CL_Char_toNat c - 32)   ->   CL_Char_toNat c < 122 then CL_Char_ofNat (CL_Char_toNat c - 32)
+    DETECTED; target file CL_Char_toUpper: 1/13659; noticed by: CL_Char_toUpper 1/13659
+    loaded by HOL: SHOWDEF CL_Char_toUpper_def: ⊢ ∀c. CL_Char_toUpper c = if 97 ≤ CL_Char_toNat c ∧ CL_Char_toNat c < 122 then CL_Char_ofNat (CL_Char_toNat c − 32) else c
+MUTATION 11  CL_List_findIdxQ_go  [index step off by one (i + 1 -> i + 2)]
+    if p a then SOME i else CL_List_findIdxQ_go p as (i + 1)   ->   if p a then SOME i else CL_List_findIdxQ_go p as (i + 2)
+    DETECTED; target file CL_List_findIdxQ_go: 107/423; noticed by: CL_List_findIdxQ 107/423, CL_List_findIdxQ_go 107/423
+    loaded by HOL: SHOWDEF CL_List_findIdxQ_go_def: ⊢ (∀p i. CL_List_findIdxQ_go p [] i = NONE) ∧ ∀p a as i. CL_List_findIdxQ_go p (a::as) i = if p a then SOME i else CL_List_findIdxQ_go p as (i + 2)
+MUTATION 12  CL_Nat_log2  [comparison off by one (n >= 2 -> n > 2)]
+    if n >= 2 then CL_Nat_log2 (n DIV 2) + 1 else 0   ->   if n > 2 then CL_Nat_log2 (n DIV 2) + 1 else 0
+    DETECTED; target file CL_Nat_log2: 483/800; noticed by: CL_Nat_log2 483/800
+    loaded by HOL: SHOWDEF CL_Nat_log2_def: ⊢ ∀n. CL_Nat_log2 n = if n > 2 then CL_Nat_log2 (n DIV 2) + 1 else 0
+MUTATION 13  CL_Lean_isIdRest  [wrong constant ('!' = 33 -> 34)]
+    CL_Char_toNat c = 39 \/ CL_Char_toNat c = 33 \/   ->   CL_Char_toNat c = 39 \/ CL_Char_toNat c = 34 \/
+    DETECTED; target file CL_Lean_isIdRest: 2/13659; noticed by: CL_Lean_isIdRest 2/13659
+    loaded by HOL: SHOWDEF CL_Lean_isIdRest_def: ⊢ ∀c. CL_Lean_isIdRest c ⇔ CL_Char_isAlphanum c ∨ CL_Char_toNat c = 95 ∨ CL_Char_toNat c = 39 ∨ CL_Char_toNat c = 34 ∨ CL_Char_toNat c = 63 ∨ CL_Lean_isLetterLike c ∨ CL_Lean_isSubScriptAlnum c
+MUTATION 14  CL_List_eraseDups_loop  [result not reversed (last occurrence order)]
+    CL_List_eraseDups_loop [] bs = REVERSE bs   ->   CL_List_eraseDups_loop [] bs = bs
+    DETECTED; target file CL_List_eraseDups_loop: 401/420; noticed by: CL_List_eraseDups 464/504, CL_List_eraseDups_loop 401/420
+    loaded by HOL: SHOWDEF CL_List_eraseDups_loop_def: ⊢ (∀bs. CL_List_eraseDups_loop [] bs = bs) ∧ ∀a as bs. CL_List_eraseDups_loop (a::as) bs = if MEM a bs then CL_List_eraseDups_loop as bs else CL_List_eraseDups_loop as (a::bs)
+MUTATION 15  CL_List_headD  [wrong branch (the fallback is returned for a non-empty list)]
+    CL_List_headD (a :: as) d = a   ->   CL_List_headD (a :: as) d = d
+    DETECTED; target file CL_List_headD: 220/223; noticed by: CL_List_headD 220/223
+    loaded by HOL: SHOWDEF CL_List_headD_def: ⊢ (∀d. CL_List_headD [] d = d) ∧ ∀a as d. CL_List_headD (a::as) d = d
+MUTATION 16  CL_List_mapM_st  [order of effects reversed (tail before head: state threading and first error)]
+    CL_StateT_bind (f a) (\b. CL_StateT_bind (CL_List_mapM_st f as) (\bs. CL_StateT_pure (b :: bs)))   ->   CL_StateT_bind (CL_List_mapM_st f as) (\bs. CL_StateT_bind (f a) (\b. CL_StateT_pure (b :: bs)))
+    DETECTED; target file CL_List_mapM_st: 277/423; noticed by: CL_List_mapM_st 277/423
+    loaded by HOL: SHOWDEF CL_List_mapM_st_def: ⊢ (∀f. CL_List_mapM_st f [] = CL_StateT_pure []) ∧ ∀f a as. CL_List_mapM_st f (a::as) = CL_StateT_bind (CL_List_mapM_st f as) (λbs. CL_StateT_bind (f a) (λb. CL_StateT_pure (b::bs)))

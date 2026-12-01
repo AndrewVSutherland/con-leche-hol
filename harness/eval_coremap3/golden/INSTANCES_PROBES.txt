@@ -1,0 +1,135 @@
+fun o f =>
+  @bind Option (@Monad.toBind Option instMonadOption) Nat Nat o f : Option Nat → (Nat → Option Nat) → Option Nat
+fun a =>
+  @pure Option (@Applicative.toPure Option (@Alternative.toApplicative Option instAlternativeOption)) Nat
+    a : Nat → Option Nat
+fun x f =>
+  @bind (Except Nat) (@Monad.toBind (Except Nat) (@Except.instMonad Nat)) Nat Nat x
+    f : Except Nat Nat → (Nat → Except Nat Nat) → Except Nat Nat
+fun a =>
+  @pure (Except Nat) (@Applicative.toPure (Except Nat) (@Monad.toApplicative (Except Nat) (@Except.instMonad Nat))) Nat
+    a : Nat → Except Nat Nat
+fun a =>
+  @throw Nat (Except Nat) (@instMonadExceptOfMonadExceptOf Nat (Except Nat) (instMonadExceptOfExcept Nat)) Nat
+    a : Nat → Except Nat Nat
+fun x f =>
+  @bind SE (@Monad.toBind SE (@StateT.instMonad Nat (Except Nat) (@Except.instMonad Nat))) Nat Nat x
+    f : SE Nat → (Nat → SE Nat) → SE Nat
+fun a =>
+  @pure SE
+    (@Applicative.toPure SE (@Monad.toApplicative SE (@StateT.instMonad Nat (Except Nat) (@Except.instMonad Nat)))) Nat
+    a : Nat → SE Nat
+fun a =>
+  @throw Nat SE
+    (@instMonadExceptOfMonadExceptOf Nat SE
+      (@StateT.instMonadExceptOf Nat (Except Nat) (@Except.instMonad Nat) Nat (instMonadExceptOfExcept Nat)))
+    Nat a : Nat → SE Nat
+@get Nat SE
+  (@instMonadStateOfMonadStateOf Nat SE
+    (@instMonadStateOfStateTOfMonad Nat (Except Nat) (@Except.instMonad Nat))) : SE Nat
+fun f =>
+  @modifyGet Nat SE
+    (@instMonadStateOfMonadStateOf Nat SE (@instMonadStateOfStateTOfMonad Nat (Except Nat) (@Except.instMonad Nat))) Nat
+    f : (Nat → Prod Nat Nat) → SE Nat
+fun f =>
+  @modify Nat SE
+    (@instMonadStateOfMonadStateOf Nat SE (@instMonadStateOfStateTOfMonad Nat (Except Nat) (@Except.instMonad Nat)))
+    f : (Nat → Nat) → SE PUnit
+fun f o => @Functor.map Option instFunctorOption Nat Nat f o : (Nat → Nat) → Option Nat → Option Nat
+fun b => @guard Option instAlternativeOption (@Eq Bool b true) (instDecidableEqBool b true) : Bool → Option Unit
+fun f l => @List.mapM Option instMonadOption Nat Nat f l : (Nat → Option Nat) → List Nat → Option (List Nat)
+fun f l =>
+  @List.mapM SE (@StateT.instMonad Nat (Except Nat) (@Except.instMonad Nat)) Nat Nat f
+    l : (Nat → SE Nat) → List Nat → SE (List Nat)
+fun f l =>
+  @List.forM (Except Nat) (@Except.instMonad Nat) Nat l f : (Nat → Except Nat PUnit) → List Nat → Except Nat PUnit
+fun f l =>
+  @List.filterMapM Option instMonadOption Nat Nat f l : (Nat → Option (Option Nat)) → List Nat → Option (List Nat)
+fun f i l =>
+  @Array.foldlM Nat Nat (Except Nat) (@Except.instMonad Nat) f i l
+    (@OfNat.ofNat Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+    (@Array.size Nat l) : (Nat → Nat → Except Nat Nat) → Nat → Array Nat → Except Nat Nat
+fun a b =>
+  @HAppend.hAppend (List Nat) (List Nat) (List Nat) (@instHAppendOfAppend (List Nat) (@List.instAppend Nat)) a
+    b : List Nat → List Nat → List Nat
+fun a b =>
+  @HAppend.hAppend (Array Nat) (Array Nat) (Array Nat) (@instHAppendOfAppend (Array Nat) (@Array.instAppend Nat)) a
+    b : Array Nat → Array Nat → Array Nat
+fun a b =>
+  @HAppend.hAppend (Array Nat) (List Nat) (Array Nat) (@Array.instHAppendList Nat) a
+    b : Array Nat → List Nat → Array Nat
+fun a b =>
+  @HAppend.hAppend String String String (@instHAppendOfAppend String instAppendString) a b : String → String → String
+fun a b =>
+  @Prod.mk Bool Bool (@decide (@LE.le Nat instLENat a b) (a.decLe b))
+    (@decide (@LT.lt Nat instLTNat a b) (a.decLt b)) : Nat → Nat → Prod Bool Bool
+fun a b =>
+  @Prod.mk Bool Bool (@decide (@LE.le Int Int.instLEInt a b) (a.decLe b))
+    (@decide (@LT.lt Int Int.instLTInt a b) (a.decLt b)) : Int → Int → Prod Bool Bool
+fun a b =>
+  @Prod.mk Bool Bool (@decide (@LE.le UInt32 instLEUInt32 a b) (a.decLe b))
+    (@decide (@LT.lt UInt32 instLTUInt32 a b) (a.decLt b)) : UInt32 → UInt32 → Prod Bool Bool
+fun a b =>
+  @Prod.mk Bool Bool (@decide (@LE.le UInt64 instLEUInt64 a b) (a.decLe b))
+    (@decide (@LT.lt UInt64 instLTUInt64 a b) (a.decLt b)) : UInt64 → UInt64 → Prod Bool Bool
+fun l => @List.sum Nat instAddNat (@Zero.ofOfNat0 Nat (instOfNatNat (nat_lit 0))) l : List Nat → Nat
+fun s p =>
+  @String.startsWith String s p
+    (@String.Slice.Pattern.ForwardSliceSearcher.instForwardPattern_1 p) : String → String → Bool
+fun l a =>
+  @Array.contains NestKey (@instBEqOfDecidableEq NestKey instDecidableEqNestKey) l a : Array NestKey → NestKey → Bool
+fun l => @List.eraseDups Name instBEqName l : List Name → List Name
+fun m =>
+  @Prod.mk Nat Bool (@Std.HashMap.size Name Nat instBEqName instHashableName m)
+    (@Std.HashMap.isEmpty Name Nat instBEqName instHashableName
+      m) : @Std.HashMap Name Nat instBEqName instHashableName → Prod Nat Bool
+fun m =>
+  @Std.HashMap.size (Prod Expr (Prod (List Expr) Nat)) Nat
+    (@instBEqProd Expr (Prod (List Expr) Nat) Expr.instBEq
+      (@instBEqProd (List Expr) Nat (@List.instBEq Expr Expr.instBEq) (@instBEqOfDecidableEq Nat instDecidableEqNat)))
+    (@instHashableProd Expr (Prod (List Expr) Nat) instHashableExpr
+      (@instHashableProd (List Expr) Nat (@instHashableList Expr instHashableExpr) instHashableNat))
+    m : @Std.HashMap (Prod Expr (Prod (List Expr) Nat)) Nat
+    (@instBEqProd Expr (Prod (List Expr) Nat) Expr.instBEq
+      (@instBEqProd (List Expr) Nat (@List.instBEq Expr Expr.instBEq) (@instBEqOfDecidableEq Nat instDecidableEqNat)))
+    (@instHashableProd Expr (Prod (List Expr) Nat) instHashableExpr
+      (@instHashableProd (List Expr) Nat (@instHashableList Expr instHashableExpr) instHashableNat)) →
+  Nat
+fun m e =>
+  @Prod.mk Bool (@Std.HashSet Expr Expr.instBEq instHashableExpr)
+    (@Std.HashSet.contains Expr Expr.instBEq instHashableExpr m e)
+    (@Std.HashSet.insert Expr Expr.instBEq instHashableExpr m
+      e) : @Std.HashSet Expr Expr.instBEq instHashableExpr →
+  Expr → Prod Bool (@Std.HashSet Expr Expr.instBEq instHashableExpr)
+fun m e =>
+  @Prod.mk Bool (@Std.HashSet Name instBEqName instHashableName)
+    (@Std.HashSet.contains Name instBEqName instHashableName m e)
+    (@Std.HashSet.insert Name instBEqName instHashableName m
+      e) : @Std.HashSet Name instBEqName instHashableName →
+  Name → Prod Bool (@Std.HashSet Name instBEqName instHashableName)
+fun m k =>
+  @Std.HashMap.getD Name (Array Name) instBEqName instHashableName m k
+    (@List.toArray Name
+      (@List.nil Name)) : @Std.HashMap Name (Array Name) instBEqName instHashableName → Name → Array Name
+fun n l k b s =>
+  @Prod.mk String (Prod String (Prod String (Prod String String))) (@toString Name Name.instToString n)
+    (@Prod.mk String (Prod String (Prod String String))
+      (@toString (List Name) (@instToStringList Name Name.instToString) l)
+      (@Prod.mk String (Prod String String) (@toString Nat instToStringNat k)
+        (@Prod.mk String String (@toString Bool instToStringBool b)
+          (@toString String instToStringString
+            s)))) : Name →
+  List Name → Nat → Bool → String → Prod String (Prod String (Prod String (Prod String String)))
+@EmptyCollection.emptyCollection (@Std.HashMap Nat Nat (@instBEqOfDecidableEq Nat instDecidableEqNat) instHashableNat)
+  (@Std.HashMap.instEmptyCollection Nat Nat (@instBEqOfDecidableEq Nat instDecidableEqNat)
+    instHashableNat) : @Std.HashMap Nat Nat (@instBEqOfDecidableEq Nat instDecidableEqNat) instHashableNat
+@EmptyCollection.emptyCollection (@Std.HashSet Name instBEqName instHashableName)
+  (@Std.HashSet.instEmptyCollection Name instBEqName instHashableName) : @Std.HashSet Name instBEqName instHashableName
+fun xs i h =>
+  @getElem (Array Nat) Nat Nat (fun xs i => @LT.lt Nat instLTNat i (@Array.size Nat xs))
+    (@Array.instGetElemNatLtSize Nat) xs i
+    h : (xs : Array Nat) → (i : Nat) → @LT.lt Nat instLTNat i (@Array.size Nat xs) → Nat
+fun xs i h =>
+  @getElem (List Nat) Nat Nat (fun as i => @LT.lt Nat instLTNat i (@List.length Nat as))
+    (@List.instGetElemNatLtLength Nat) xs i
+    h : (xs : List Nat) → (i : Nat) → @LT.lt Nat instLTNat i (@List.length Nat xs) → Nat

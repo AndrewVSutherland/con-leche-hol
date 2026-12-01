@@ -1,0 +1,405 @@
+@E0	real acc_major_reduce.ndjson Eq type
+@E1	real basis_quot_all_other_names.ndjson Quot type
+@E2	real binder_shared_local.ndjson Unit value
+@E3	real cmp_attack_c.ndjson List rule
+@E4	real cmp_attack_c.ndjson List.brecOn value
+@E5	real cmp_attack_c.ndjson Mod type
+@E6	real cmp_attack_c.ndjson Nat.le_succ_of_le type
+@E7	real cmp_attack_c.ndjson String.ofList value
+@E8	real corner_checkdel_d_anc_nocall.ndjson C rule
+@E9	real corner_nestind_d_dep.ndjson CB type
+@E10	real corner_nestind_unreached_f13.ndjson XR type
+@E11	real corner_nestpos_group_free.ndjson GT rule
+@E12	real corner_nestpos_redex_bad.ndjson RPin type
+@E13	real corner_posderiv_major_delta.ndjson AT rule
+@E14	real corner_rec_alien_rule.ndjson List'.append_nil type
+@E15	real corner_rec_wtype_redex.ndjson Exists rule
+@E16	real corner_unitcaps_mutual_bad.ndjson U type
+@E17	real decide_native_axiom.ndjson _private.Init.Prelude.0.of_decide_eq_true.match_1_1 type
+@E18	real delta_chain.ndjson c69 value
+@E19	real delta_chain.ndjson c151 value
+@E20	real delta_chain.ndjson c233 value
+@E21	real delta_chain.ndjson d14 value
+@E22	real delta_chain.ndjson d96 value
+@E23	real delta_chain.ndjson d178 value
+@E24	real delta_chain.ndjson d260 value
+@E25	real direct_fix_prop.ndjson Ev.elim_step value
+@E26	real direct_fix_tree.ndjson Tree.mirror_leaf type
+@E27	real direct_idx_eq.ndjson MyEq.mp value
+@E28	real direct_sum_enum.ndjson Color.casesOn type
+@E29	real direct_sum_or.ndjson Or'.resolve_left value
+@E30	real eta_struct_major_and_no_whnf.ndjson Omega value
+@E31	real grind_field_cancel_inv.ndjson Int.beq' value
+@E32	real ind_defhead_chain.ndjson S type
+@E33	real ind_former_redex.ndjson SR.self type
+@E34	real ind_mutual_wide_telescope.ndjson H type
+@E35	real ind_pos_whnf_id.ndjson T type
+@E36	real indexed_vec.ndjson VecB.two type
+@E37	real inmodel_mutual.ndjson InModelMutual.A type
+@E38	real inmodel_nested.ndjson InModelNested.Op.sum type
+@E39	real let_former_spine.ndjson T type
+@E40	real nat_div_declined.ndjson t value
+@E41	real nat_pow_exp_32bit.ndjson subHelper type
+@E42	real natop_arg_order.ndjson w1 value
+@E43	real natop_perturbed_later_reject.ndjson and_false value
+@E44	real nest_rose_tree.ndjson L type
+@E45	real nested_p02.ndjson P2D type
+@E46	real nested_pin_collide2_nomodel.ndjson J._model._impl.packUnpack_1 value
+@E47	real nested_unused_param.ndjson P rule
+@E48	real proj_of_subst_prop.ndjson PR14806Subst.b._proof_1 value
+@E49	real prop_struct_proj_wide.ndjson WideRel.e46 value
+@E50	real prop_struct_proj_wide.ndjson WideRel.e127 value
+@E51	real restrict_a14_univ_nested.ndjson T type
+@E52	real restrict_b01_idx_only_bad.ndjson T rule
+@E53	real stored_rec_outparam.ndjson Lean.SourceInfo rule
+@E54	real uh_param_domain.ndjson T type
+@E55	real unitlike_wide_boolwrap_bad.ndjson BoolWrap type
+@E56	real wide_dup.ndjson c738 value
+@E57	real wide_dup.ndjson c902 value
+@E58	real wide_dup.ndjson c1064 value
+@E59	real wide_dup.ndjson c1228 value
+@E60	real wide_dup.ndjson c1392 value
+@E61	real wide_dup.ndjson c1556 value
+@E62	real wide_dup.ndjson c1718 value
+@E63	real wide_dup.ndjson c1882 value
+@E64	real wide_dup.ndjson c2046 value
+@E65	real wide_dup.ndjson c2210 value
+@E66	real wide_dup.ndjson c2372 value
+@E67	real wide_dup.ndjson c2536 value
+@E68	real wide_dup.ndjson c2700 value
+@E69	real wide_dup.ndjson c2864 value
+@E70	real acc_major_reduce.ndjson Acc' type
+@E71	real cmp_attack_c.ndjson Nat.decLe._proof_1 value
+@E72	real cmp_attack_c.ndjson Char.ofNat value
+@E73	real corner_checkdel_d_anc_nocall_bad.ndjson R rule
+@E74	real corner_nestind_d_levels.ndjson RR type
+@E75	real corner_nestind_f18_bare_bad.ndjson T rule
+@E76	real corner_nestind_unreached_mates.ndjson UT type
+@E77	real corner_posderiv_mention_mutual.ndjson MA rule
+@E78	real corner_unitcaps_mutual_bad.ndjson U rule
+@E79	real direct_fix_term.ndjson Lam' rule
+@E80	real grind_field_cancel_inv.ndjson Int.pow_k value
+@E81	real ind_nest_key_own_ctor.ndjson T rule
+@E82	real inmodel_groups.ndjson InModelGroups.H rule
+@E83	real inmodel_nested.ndjson InModelNested.Tree.casesOn value
+@E84	real k_rescue_stuck.ndjson Nat.div.go value
+@E85	real natop_perturbed_later_reject.ndjson ite_cond_eq_false value
+@E86	real nested_aux_clash.ndjson P3 rule
+@E87	real nested_p02.ndjson P2 rule
+@E88	real nested_p25.ndjson P25V rule
+@E89	real nested_pin_collide2_nomodel.ndjson J._model._impl.congrPack_1 value
+@E90	real nested_refl_pin.ndjson J type
+@E91	real prop_struct_proj_wide.ndjson WideRel.e31 type
+@E92	real prop_struct_proj_wide.ndjson WideRel.e105 type
+@E93	real restrict_a04_nest_idx_param.ndjson T rule
+@E94	real restrict_a43_nest_prod_list.ndjson T rule
+@E95	real-subterm of real acc_major_reduce.ndjson Eq type
+@E96	real-subterm of real cmp_attack_c.ndjson List rule
+@E97	real-subterm of real cmp_attack_c.ndjson Mod type
+@E98	real-subterm of real corner_checkdel_d_anc_nocall.ndjson C rule
+@E99	real-subterm of real corner_nestind_d_dep.ndjson CB type
+@E100	real-subterm of real corner_posderiv_major_delta.ndjson AT rule
+@E101	real-subterm of real corner_rec_alien_rule.ndjson List'.append_nil type
+@E102	real-subterm of real corner_unitcaps_mutual_bad.ndjson U type
+@E103	real-subterm of real direct_idx_eq.ndjson MyEq.mp value
+@E104	real-subterm of real direct_sum_or.ndjson Or'.resolve_left value
+@E105	real-subterm of real grind_field_cancel_inv.ndjson Int.beq' value
+@E106	real-subterm of real indexed_vec.ndjson VecB.two type
+@E107	real-subterm of real nat_div_declined.ndjson t value
+@E108	real-subterm of real natop_arg_order.ndjson w1 value
+@E109	real-subterm of real nest_rose_tree.ndjson L type
+@E110	real-subterm of real nested_unused_param.ndjson P rule
+@E111	real-subterm of real restrict_b01_idx_only_bad.ndjson T rule
+@E112	real-subterm of real stored_rec_outparam.ndjson Lean.SourceInfo rule
+@E113	real-subterm of real acc_major_reduce.ndjson Acc' type
+@E114	real-subterm of real cmp_attack_c.ndjson Nat.decLe._proof_1 value
+@E115	real-subterm of real cmp_attack_c.ndjson Nat.decLe._proof_1 value
+@E116	real-subterm of real cmp_attack_c.ndjson Char.ofNat value
+@E117	real-subterm of real cmp_attack_c.ndjson Char.ofNat value
+@E118	real-subterm of real corner_checkdel_d_anc_nocall_bad.ndjson R rule
+@E119	real-subterm of real corner_checkdel_d_anc_nocall_bad.ndjson R rule
+@E120	real-subterm of real corner_nestind_d_levels.ndjson RR type
+@E121	real-subterm of real corner_nestind_unreached_mates.ndjson UT type
+@E122	real-subterm of real corner_nestind_unreached_mates.ndjson UT type
+@E123	real-subterm of real corner_posderiv_mention_mutual.ndjson MA rule
+@E124	real-subterm of real direct_fix_term.ndjson Lam' rule
+@E125	real-subterm of real direct_fix_term.ndjson Lam' rule
+@E126	real-subterm of real grind_field_cancel_inv.ndjson Int.pow_k value
+@E127	real-subterm of real ind_nest_key_own_ctor.ndjson T rule
+@E128	real-subterm of real inmodel_groups.ndjson InModelGroups.H rule
+@E129	real-subterm of real inmodel_nested.ndjson InModelNested.Tree.casesOn value
+@E130	real-subterm of real k_rescue_stuck.ndjson Nat.div.go value
+@E131	real-subterm of real k_rescue_stuck.ndjson Nat.div.go value
+@E132	real-subterm of real natop_perturbed_later_reject.ndjson ite_cond_eq_false value
+@E133	real-subterm of real natop_perturbed_later_reject.ndjson ite_cond_eq_false value
+@E134	real-subterm of real nested_aux_clash.ndjson P3 rule
+@E135	real-subterm of real nested_aux_clash.ndjson P3 rule
+@E136	real-subterm of real nested_p25.ndjson P25V rule
+@E137	real-subterm of real nested_pin_collide2_nomodel.ndjson J._model._impl.congrPack_1 value
+@E138	real-subterm of real nested_pin_collide2_nomodel.ndjson J._model._impl.congrPack_1 value
+@E139	real-subterm of real nested_refl_pin.ndjson J type
+@E140	real-subterm of real restrict_a04_nest_idx_param.ndjson T rule
+@E141	real-subterm of real restrict_a04_nest_idx_param.ndjson T rule
+@E142	real-subterm of real restrict_a43_nest_prod_list.ndjson T rule
+@E143	real let_bad_thm.ndjson letThm value
+@E144	real let_bad_type.ndjson letBadTy value
+@E145	real let_bad_value.ndjson letBad1 value
+@E146	real let_bad_value_used.ndjson letBad2 value
+@E147	real let_former_spine.ndjson T type
+@E148	real letfold_let.ndjson letfold value
+@E149	real letfold_pair_let.ndjson letfold_pair value
+@E150	real nested_unused_param.ndjson bad value
+@E151	real proj_non_structure.ndjson bad value
+@E152	real proj_pi_subject.ndjson bad value
+@E153	real proj_zero_field.ndjson bad value
+@E154	real str_lit.ndjson strA value
+@E155	real str_lit_declined.ndjson sneaky value
+@E156	random LCG(20260101) #0
+@E157	random LCG(20260101) #1
+@E158	random LCG(20260101) #2
+@E159	random LCG(20260101) #3
+@E160	random LCG(20260101) #4
+@E161	random LCG(20260101) #5
+@E162	random LCG(20260101) #6
+@E163	random LCG(20260101) #7
+@E164	random LCG(20260101) #8
+@E165	random LCG(20260101) #9
+@E166	random LCG(20260101) #10
+@E167	random LCG(20260101) #11
+@E168	random LCG(20260101) #12
+@E169	random LCG(20260101) #13
+@E170	random LCG(20260101) #14
+@E171	random LCG(20260101) #15
+@E172	random LCG(20260101) #16
+@E173	random LCG(20260101) #18
+@E174	random LCG(20260101) #19
+@E175	random LCG(20260101) #20
+@E176	random LCG(20260101) #21
+@E177	random LCG(20260101) #22
+@E178	random LCG(20260101) #23
+@E179	random LCG(20260101) #25
+@E180	random LCG(20260101) #26
+@E181	random LCG(20260101) #27
+@E182	random LCG(20260101) #28
+@E183	random LCG(20260101) #29
+@E184	random LCG(20260101) #30
+@E185	random LCG(20260101) #31
+@E186	random LCG(20260101) #32
+@E187	random LCG(20260101) #33
+@E188	random LCG(20260101) #34
+@E189	random LCG(20260101) #35
+@E190	random LCG(20260101) #36
+@E191	random LCG(20260101) #37
+@E192	random LCG(20260101) #38
+@E193	random LCG(20260101) #39
+@E194	random LCG(20260101) #40
+@E195	random LCG(20260101) #41
+@E196	random LCG(20260101) #42
+@E197	random LCG(20260101) #43
+@E198	random LCG(20260101) #44
+@E199	random LCG(20260101) #47
+@E200	random LCG(20260101) #48
+@E201	random LCG(20260101) #49
+@E202	random LCG(20260101) #50
+@E203	random LCG(20260101) #53
+@E204	random LCG(20260101) #54
+@E205	random LCG(20260101) #55
+@E206	random LCG(20260101) #57
+@E207	random LCG(20260101) #58
+@E208	random LCG(20260101) #59
+@E209	hand: bvar beyond the 15-bit saturation (satSucc/bvarB)
+@E210	hand: bvar at satRange
+@E211	hand: bvar just below satRange
+@E212	hand: lam under saturated body (satPred 32767)
+@E213	hand: closed lam chain (satPred 0 branch)
+@E214	hand: fvar beyond saturation
+@E215	hand: lit 0
+@E216	hand: lit 2^64-1 (below natHashWordBound)
+@E217	hand: lit 2^64 (natBigHash branch)
+@E218	hand: empty string literal
+@E219	hand: non-ASCII string literal
+@E220	hand: Nat.succ constant
+@E221	hand: Nat.succ applied to literal (isNatSuccApp)
+@E222	hand: Nat.add 3 4
+@E223	hand: proj of bvar
+@E224	hand: let with loose value
+@E225	hand: pi telescope ending in sort
+@E226	hand: const with level params
+@E227	real (env-paired)
+@E228	real (env-paired)
+@E229	real (env-paired)
+@E230	real (env-paired)
+@E231	real (env-paired)
+@E232	real (env-paired)
+@E233	real (env-paired)
+@E234	real (env-paired)
+@E235	real (env-paired)
+@E236	real (env-paired)
+@E237	real (env-paired)
+@E238	real (env-paired)
+@E239	real (env-paired)
+@E240	real (env-paired)
+@E241	real (env-paired)
+@E242	real (env-paired)
+@E243	real (env-paired)
+@E244	real (env-paired)
+@E245	real (env-paired)
+@E246	real (env-paired)
+@E247	real (env-paired)
+@E248	real (env-paired)
+@E249	real (env-paired)
+@E250	real (env-paired)
+@E251	real (env-paired)
+@E252	real (env-paired)
+@E253	real (env-paired)
+@E254	real (env-paired)
+@E255	real (env-paired)
+@E256	real (env-paired)
+@E257	real (env-paired)
+@E258	real (env-paired)
+@E259	real (env-paired)
+@E260	real (env-paired)
+@E261	real (env-paired)
+@E262	real (env-paired)
+@E263	real (env-paired)
+@E264	real (env-paired)
+@E265	real (env-paired)
+@E266	real (env-paired)
+@E267	real (env-paired)
+@E268	real (env-paired)
+@E269	real (env-paired)
+@E270	real (env-paired)
+@E271	real (env-paired)
+@E272	real (env-paired)
+@E273	real (env-paired)
+@E274	real (env-paired)
+@E275	real (env-paired)
+@E276	real (env-paired)
+@E277	real (env-paired)
+@E278	real (env-paired)
+@E279	real (env-paired)
+@E280	real (env-paired)
+@E281	real (env-paired)
+@E282	real (env-paired)
+@E283	real (env-paired)
+@E284	real (env-paired)
+@E285	real (env-paired)
+@E286	real (env-paired)
+@E287	real (env-paired)
+@E288	real (env-paired)
+@E289	real (env-paired)
+@E290	real (env-paired)
+@E291	real (env-paired)
+@E292	real (env-paired)
+@E293	real (env-paired)
+@E294	real (env-paired)
+@E295	real (env-paired)
+@E296	real (env-paired)
+@E297	real (env-paired)
+@E298	real (env-paired)
+@E299	real (env-paired)
+@E300	real (env-paired)
+@E301	real (env-paired)
+@E302	real (env-paired)
+@E303	real (env-paired)
+@E304	real (env-paired)
+@E305	real (env-paired)
+@E306	real (env-paired)
+@E307	real (env-paired)
+@E308	real (env-paired)
+@E309	real (env-paired)
+@E310	real (env-paired)
+@E311	real (env-paired)
+@E312	real (env-paired)
+@E313	real (env-paired)
+@E314	real (env-paired)
+@E315	real (env-paired)
+@E316	real (env-paired)
+@E317	real (env-paired)
+@E318	real (env-paired)
+@E319	real (env-paired)
+@E320	real (env-paired)
+@E321	real (env-paired)
+@E322	real (env-paired)
+@E323	real (env-paired)
+@E324	real (env-paired)
+@E325	real (env-paired)
+@E326	real (env-paired)
+@E327	real (env-paired)
+@E328	real (env-paired)
+@E329	real (env-paired)
+@E330	real (env-paired)
+@E331	real (env-paired)
+@E332	real (env-paired)
+@E333	real (env-paired)
+@E334	real (env-paired)
+@E335	real (env-paired)
+@E336	real (env-paired)
+@E337	real (env-paired)
+@E338	real (env-paired)
+@E339	real (env-paired)
+@E340	real (env-paired)
+@E341	real (env-paired)
+@E342	real (env-paired)
+@E343	real (env-paired)
+@E344	real (env-paired)
+@E345	real (env-paired)
+@E346	real (env-paired)
+@E347	real (env-paired)
+@E348	real (env-paired)
+@E349	real (env-paired)
+@E350	real (env-paired)
+@E351	real (env-paired)
+@E352	real (env-paired)
+@E353	real (env-paired)
+@E354	real (env-paired)
+@E355	real (env-paired)
+@E356	real (env-paired)
+@E357	real (env-paired)
+@E358	real (env-paired)
+@E359	real (env-paired)
+@E360	real (env-paired)
+@E361	real (env-paired)
+@E362	real (env-paired)
+@E363	real (env-paired)
+@E364	real (env-paired)
+@E365	real (env-paired)
+@E366	real (env-paired)
+@E367	real (env-paired)
+@E368	real (env-paired)
+@E369	real (env-paired)
+@E370	real (env-paired)
+@E371	real (env-paired)
+@E372	real (env-paired)
+@E373	real (env-paired)
+@E374	real (env-paired)
+@E375	real (env-paired)
+@E376	real (env-paired)
+@E377	real (env-paired)
+@E378	real (env-paired)
+@E379	real (env-paired)
+@E380	real (env-paired)
+@E381	real (env-paired)
+@E382	real (env-paired)
+@E383	real (env-paired)
+@E384	real (env-paired)
+@E385	real (env-paired)
+@E386	real (env-paired)
+@E387	real (env-paired)
+@E388	real (env-paired)
+@V0	real: env after folding tests/e2e/prop_proj.ndjson (prelude + file, the checker's declStep)
+@V1	real: env after folding tests/e2e/and_rec_def.ndjson (prelude + file, the checker's declStep)
+@V2	real: env after folding tests/e2e/indexed_vec.ndjson (prelude + file, the checker's declStep)
+@V3	real: env after folding tests/e2e/direct_fix_struct_proj.ndjson (prelude + file, the checker's declStep)
+@V4	real: env after folding tests/e2e/ctor_sc_nat.ndjson (prelude + file, the checker's declStep)
+@V5	real: env after folding tests/e2e/ctor_sc_struct_eta.ndjson (prelude + file, the checker's declStep)
+@V6	real: env after folding tests/e2e/ctor_sc_unit_like.ndjson (prelude + file, the checker's declStep)
+@V7	real: env after folding tests/e2e/eta_partial_ctor.ndjson (prelude + file, the checker's declStep)
+@V8	real: env after folding tests/e2e/eta_prop_struct.ndjson (prelude + file, the checker's declStep)
+@V9	real: env after folding tests/e2e/corner_punit_unit_eta.ndjson (prelude + file, the checker's declStep)
+@V10	real: env after folding tests/e2e/direct_fix_nat.ndjson (prelude + file, the checker's declStep)
+@V11	real: env after folding tests/e2e/corner_andpin_std.ndjson (prelude + file, the checker's declStep)
+@V12	real: env after folding tests/e2e/direct_fix_term.ndjson (prelude + file, the checker's declStep)
+@V13	real: env after folding tests/e2e/corner_nestind_f13_listrose.ndjson (prelude + file, the checker's declStep)
+@V14	real: env after folding tests/e2e/direct_sum_option.ndjson (prelude + file, the checker's declStep)
+@V15	real: env after folding tests/e2e/direct_idx_eq.ndjson (prelude + file, the checker's declStep)

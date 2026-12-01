@@ -1,0 +1,420 @@
+CL_Expr_leavesSubC	[]	@E0	T
+CL_Expr_leavesSubC	[]	@E0	T
+CL_Expr_leavesSubC	[]	@E1	T
+CL_Expr_leavesSubC	[]	@E2	T
+CL_Expr_leavesSubC	[]	@E3	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E4	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E5	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E6	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E7	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E8	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E9	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E10	T
+CL_Expr_leavesSubC	[]	@E11	T
+CL_Expr_leavesSubC	[]	@E12	T
+CL_Expr_leavesSubC	[]	@E12	T
+CL_Expr_leavesSubC	[]	@E13	T
+CL_Expr_leavesSubC	[]	@E14	T
+CL_Expr_leavesSubC	[]	@E15	T
+CL_Expr_leavesSubC	[]	@E16	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E17	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E18	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E19	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E20	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E21	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E22	T
+CL_Expr_leavesSubC	[]	@E23	T
+CL_Expr_leavesSubC	[]	@E24	T
+CL_Expr_leavesSubC	[]	@E25	T
+CL_Expr_leavesSubC	[]	@E25	T
+CL_Expr_leavesSubC	[]	@E26	T
+CL_Expr_leavesSubC	[]	@E27	T
+CL_Expr_leavesSubC	[]	@E28	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E29	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E30	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E31	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E32	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E33	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E34	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E35	T
+CL_Expr_leavesSubC	[]	@E36	T
+CL_Expr_leavesSubC	[]	@E37	T
+CL_Expr_leavesSubC	[]	@E37	T
+CL_Expr_leavesSubC	[]	@E38	T
+CL_Expr_leavesSubC	[]	@E39	T
+CL_Expr_leavesSubC	[]	@E40	T
+CL_Expr_leavesSubC	[]	@E41	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E42	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E43	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E44	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E45	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E46	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E47	T
+CL_Expr_leavesSubC	[]	@E48	T
+CL_Expr_leavesSubC	[]	@E49	T
+CL_Expr_leavesSubC	[]	@E50	T
+CL_Expr_leavesSubC	[]	@E50	T
+CL_Expr_leavesSubC	[]	@E51	T
+CL_Expr_leavesSubC	[]	@E52	T
+CL_Expr_leavesSubC	[]	@E53	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E54	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E55	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E56	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E57	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E58	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E59	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E60	T
+CL_Expr_leavesSubC	[]	@E61	T
+CL_Expr_leavesSubC	[]	@E62	T
+CL_Expr_leavesSubC	[]	@E62	T
+CL_Expr_leavesSubC	[]	@E63	T
+CL_Expr_leavesSubC	[]	@E64	T
+CL_Expr_leavesSubC	[]	@E65	T
+CL_Expr_leavesSubC	[]	@E66	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E67	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E68	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E69	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E70	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E71	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E72	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E73	T
+CL_Expr_leavesSubC	[]	@E74	T
+CL_Expr_leavesSubC	[]	@E75	T
+CL_Expr_leavesSubC	[]	@E75	T
+CL_Expr_leavesSubC	[]	@E76	T
+CL_Expr_leavesSubC	[]	@E77	T
+CL_Expr_leavesSubC	[]	@E78	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E79	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E80	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E81	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E82	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E83	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E84	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E85	T
+CL_Expr_leavesSubC	[]	@E86	T
+CL_Expr_leavesSubC	[]	@E87	T
+CL_Expr_leavesSubC	[]	@E87	T
+CL_Expr_leavesSubC	[]	@E88	T
+CL_Expr_leavesSubC	[]	@E89	T
+CL_Expr_leavesSubC	[]	@E90	T
+CL_Expr_leavesSubC	[]	@E91	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E92	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E93	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E94	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E95	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E96	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E97	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E98	T
+CL_Expr_leavesSubC	[]	@E99	T
+CL_Expr_leavesSubC	[]	@E100	T
+CL_Expr_leavesSubC	[]	@E100	T
+CL_Expr_leavesSubC	[]	@E101	T
+CL_Expr_leavesSubC	[]	@E102	T
+CL_Expr_leavesSubC	[]	@E103	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E104	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E105	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E106	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E107	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E108	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E109	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E110	T
+CL_Expr_leavesSubC	[]	@E111	T
+CL_Expr_leavesSubC	[]	@E112	T
+CL_Expr_leavesSubC	[]	@E112	T
+CL_Expr_leavesSubC	[]	@E113	T
+CL_Expr_leavesSubC	[]	@E114	T
+CL_Expr_leavesSubC	[]	@E115	T
+CL_Expr_leavesSubC	[]	@E116	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E117	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E118	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E119	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E120	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E121	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E122	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E123	T
+CL_Expr_leavesSubC	[]	@E124	T
+CL_Expr_leavesSubC	[]	@E125	T
+CL_Expr_leavesSubC	[]	@E125	T
+CL_Expr_leavesSubC	[]	@E126	T
+CL_Expr_leavesSubC	[]	@E127	T
+CL_Expr_leavesSubC	[]	@E128	T
+CL_Expr_leavesSubC	[]	@E129	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E130	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E131	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E132	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E133	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E134	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E135	T
+CL_Expr_leavesSubC	[]	@E136	T
+CL_Expr_leavesSubC	[]	@E137	T
+CL_Expr_leavesSubC	[]	@E138	T
+CL_Expr_leavesSubC	[]	@E138	T
+CL_Expr_leavesSubC	[]	@E139	T
+CL_Expr_leavesSubC	[]	@E140	T
+CL_Expr_leavesSubC	[]	@E141	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E142	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E143	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E144	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E145	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E146	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E147	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E148	T
+CL_Expr_leavesSubC	[]	@E149	T
+CL_Expr_leavesSubC	[]	@E150	T
+CL_Expr_leavesSubC	[]	@E150	T
+CL_Expr_leavesSubC	[]	@E151	T
+CL_Expr_leavesSubC	[]	@E152	T
+CL_Expr_leavesSubC	[]	@E153	T
+CL_Expr_leavesSubC	[]	@E154	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E155	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E156	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E157	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E158	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E159	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E160	T
+CL_Expr_leavesSubC	[]	@E161	F
+CL_Expr_leavesSubC	[]	@E162	T
+CL_Expr_leavesSubC	[]	@E163	F
+CL_Expr_leavesSubC	[(pair 2 @E238)]	@E163	F
+CL_Expr_leavesSubC	[]	@E164	T
+CL_Expr_leavesSubC	[]	@E165	T
+CL_Expr_leavesSubC	[]	@E166	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E167	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E168	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E169	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E170	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E171	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E172	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E173	F
+CL_Expr_leavesSubC	[]	@E174	T
+CL_Expr_leavesSubC	[]	@E175	F
+CL_Expr_leavesSubC	[(pair 2 @E192)]	@E175	T
+CL_Expr_leavesSubC	[]	@E176	T
+CL_Expr_leavesSubC	[(pair 0 (const (str (str anonymous "A") "b") []))]	@E177	T
+CL_Expr_leavesSubC	[]	@E178	T
+CL_Expr_leavesSubC	[]	@E179	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E180	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E181	F
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E182	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E183	F
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E184	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E185	F
+CL_Expr_leavesSubC	[]	@E186	T
+CL_Expr_leavesSubC	[]	@E187	F
+CL_Expr_leavesSubC	[]	@E188	T
+CL_Expr_leavesSubC	[]	@E188	T
+CL_Expr_leavesSubC	[(pair 0 (sort (imax (param (str anonymous "v")) (imax (param (str anonymous "v")) (imax (param (str anonymous "v")) (succ (succ zero)))))))]	@E189	T
+CL_Expr_leavesSubC	[]	@E190	T
+CL_Expr_leavesSubC	[]	@E191	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E192	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E193	F
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E194	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E195	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E196	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E197	F
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E198	T
+CL_Expr_leavesSubC	[]	@E199	T
+CL_Expr_leavesSubC	[]	@E200	F
+CL_Expr_leavesSubC	[(pair 2 (sort (imax (param (str anonymous "v")) (max (imax (param (str anonymous "v")) (succ (succ zero))) (param (str anonymous "u"))))))]	@E200	T
+CL_Expr_leavesSubC	[(pair 2 (const (num (str anonymous "x") 3) []))]	@E201	T
+CL_Expr_leavesSubC	[(pair 1 (const (str (str anonymous "A") "b") []))]	@E202	T
+CL_Expr_leavesSubC	[]	@E203	T
+CL_Expr_leavesSubC	[(pair 0 (const (num (str anonymous "x") 3) []))]	@E204	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E205	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E206	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E207	F
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E208	F
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E209	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E210	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E211	T
+CL_Expr_leavesSubC	[]	@E212	T
+CL_Expr_leavesSubC	[]	@E213	T
+CL_Expr_leavesSubC	[]	@E213	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E214	T
+CL_Expr_leavesSubC	[]	@E215	T
+CL_Expr_leavesSubC	[]	@E216	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E217	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E218	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E219	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E220	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E221	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E222	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E223	T
+CL_Expr_leavesSubC	[]	@E224	T
+CL_Expr_leavesSubC	[]	@E225	T
+CL_Expr_leavesSubC	[]	@E225	T
+CL_Expr_leavesSubC	[]	@E226	T
+CL_Expr_leavesSubC	[]	@E227	T
+CL_Expr_leavesSubC	[]	@E228	T
+CL_Expr_leavesSubC	[]	@E229	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E230	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E231	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E232	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E233	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E234	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E235	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E236	T
+CL_Expr_leavesSubC	[]	@E237	T
+CL_Expr_leavesSubC	[]	@E238	T
+CL_Expr_leavesSubC	[]	@E238	T
+CL_Expr_leavesSubC	[]	@E239	T
+CL_Expr_leavesSubC	[]	@E240	T
+CL_Expr_leavesSubC	[]	@E241	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E242	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E243	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E244	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E245	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E246	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E247	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E248	T
+CL_Expr_leavesSubC	[]	@E249	T
+CL_Expr_leavesSubC	[]	@E250	T
+CL_Expr_leavesSubC	[]	@E250	T
+CL_Expr_leavesSubC	[]	@E251	T
+CL_Expr_leavesSubC	[]	@E252	T
+CL_Expr_leavesSubC	[]	@E253	T
+CL_Expr_leavesSubC	[]	@E254	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E255	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E256	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E257	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E258	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E259	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E260	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E261	T
+CL_Expr_leavesSubC	[]	@E262	T
+CL_Expr_leavesSubC	[]	@E263	T
+CL_Expr_leavesSubC	[]	@E263	T
+CL_Expr_leavesSubC	[]	@E264	T
+CL_Expr_leavesSubC	[]	@E265	T
+CL_Expr_leavesSubC	[]	@E266	T
+CL_Expr_leavesSubC	[]	@E267	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E268	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E269	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E270	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E271	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E272	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E273	T
+CL_Expr_leavesSubC	[]	@E274	T
+CL_Expr_leavesSubC	[]	@E275	T
+CL_Expr_leavesSubC	[]	@E276	T
+CL_Expr_leavesSubC	[]	@E276	T
+CL_Expr_leavesSubC	[]	@E277	T
+CL_Expr_leavesSubC	[]	@E278	T
+CL_Expr_leavesSubC	[]	@E279	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E280	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E281	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E282	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E283	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E284	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E285	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E286	T
+CL_Expr_leavesSubC	[]	@E287	T
+CL_Expr_leavesSubC	[]	@E288	T
+CL_Expr_leavesSubC	[]	@E288	T
+CL_Expr_leavesSubC	[]	@E289	T
+CL_Expr_leavesSubC	[]	@E290	T
+CL_Expr_leavesSubC	[]	@E291	T
+CL_Expr_leavesSubC	[]	@E292	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E293	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E294	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E295	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E296	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E297	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E298	T
+CL_Expr_leavesSubC	[]	@E299	T
+CL_Expr_leavesSubC	[]	@E300	T
+CL_Expr_leavesSubC	[]	@E301	T
+CL_Expr_leavesSubC	[]	@E301	T
+CL_Expr_leavesSubC	[]	@E302	T
+CL_Expr_leavesSubC	[]	@E303	T
+CL_Expr_leavesSubC	[]	@E304	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E305	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E306	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E307	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E308	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E309	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E310	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E311	T
+CL_Expr_leavesSubC	[]	@E312	T
+CL_Expr_leavesSubC	[]	@E313	T
+CL_Expr_leavesSubC	[]	@E313	T
+CL_Expr_leavesSubC	[]	@E314	T
+CL_Expr_leavesSubC	[]	@E315	T
+CL_Expr_leavesSubC	[]	@E316	T
+CL_Expr_leavesSubC	[]	@E317	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E318	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E319	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E320	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E321	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E322	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E323	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E324	T
+CL_Expr_leavesSubC	[]	@E325	T
+CL_Expr_leavesSubC	[]	@E326	T
+CL_Expr_leavesSubC	[]	@E326	T
+CL_Expr_leavesSubC	[]	@E327	T
+CL_Expr_leavesSubC	[]	@E328	T
+CL_Expr_leavesSubC	[]	@E329	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E330	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E331	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E332	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E333	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E334	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E335	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E336	T
+CL_Expr_leavesSubC	[]	@E337	T
+CL_Expr_leavesSubC	[]	@E338	T
+CL_Expr_leavesSubC	[]	@E338	T
+CL_Expr_leavesSubC	[]	@E339	T
+CL_Expr_leavesSubC	[]	@E340	T
+CL_Expr_leavesSubC	[]	@E341	T
+CL_Expr_leavesSubC	[]	@E342	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E343	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E344	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E345	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E346	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E347	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E348	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E349	T
+CL_Expr_leavesSubC	[]	@E350	T
+CL_Expr_leavesSubC	[]	@E351	T
+CL_Expr_leavesSubC	[]	@E351	T
+CL_Expr_leavesSubC	[]	@E352	T
+CL_Expr_leavesSubC	[]	@E353	T
+CL_Expr_leavesSubC	[]	@E354	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E355	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E356	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E357	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E358	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E359	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E360	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E361	T
+CL_Expr_leavesSubC	[]	@E362	T
+CL_Expr_leavesSubC	[]	@E363	T
+CL_Expr_leavesSubC	[]	@E363	T
+CL_Expr_leavesSubC	[]	@E364	T
+CL_Expr_leavesSubC	[]	@E365	T
+CL_Expr_leavesSubC	[]	@E366	T
+CL_Expr_leavesSubC	[]	@E367	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E368	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E369	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E370	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E371	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E372	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E373	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E374	T
+CL_Expr_leavesSubC	[]	@E375	T
+CL_Expr_leavesSubC	[]	@E376	T
+CL_Expr_leavesSubC	[]	@E376	T
+CL_Expr_leavesSubC	[]	@E377	T
+CL_Expr_leavesSubC	[]	@E378	T
+CL_Expr_leavesSubC	[]	@E379	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E380	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E381	T
+CL_Expr_leavesSubC	[(pair 40000 @E275)]	@E382	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E383	T
+CL_Expr_leavesSubC	[(pair 1 @E275) (pair 0 @E238)]	@E384	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E385	T
+CL_Expr_leavesSubC	[(pair 0 @E238)]	@E386	T
+CL_Expr_leavesSubC	[]	@E387	T
+CL_Expr_leavesSubC	[]	@E388	T

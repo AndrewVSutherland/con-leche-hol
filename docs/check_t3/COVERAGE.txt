@@ -1,0 +1,124 @@
+trusted Lean declarations: 1134
+with a HOL declaration: 755; in the frozen T2 theories: 259; top statements: 1; erased with a reason: 119; missing: 0
+pointers to declarations outside the trusted set: none
+proved lemmas inside the trusted theories (needed by termination proofs; not definitions): []
+  erased ConLeche.BVarIdx: erased: type abbreviation: unfolded at each use
+  erased ConLeche.Cached.CheckCM: erased: type abbreviation: unfolded at each use
+  erased ConLeche.Cached.NeedsSt: erased: type abbreviation: unfolded at each use
+  erased ConLeche.Cached.constsResolveFXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Cached.enterCRF: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.CheckM: erased: type abbreviation: unfolded at each use
+  erased ConLeche.Expr.BEnt: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.BEnt.hit: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.BTab: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.HTab: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoB: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoB.insert: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoB.shared: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoB0: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoB0.shared: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoN: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoN.insert: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoN.shared: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoXP.insert: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoXP.shared: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoXP0: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.MemoXP0.shared: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.NEnt: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.NEnt.hit: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.NTab: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.PEnt: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.PEnt.hit: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.PKey: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.ReentListP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.ReentRevP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.ResB: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.ResB0: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.ResN: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.ResXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.ResXP0: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.abstract1XP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.abstractRangeXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.allLevelParamsDefinedXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.depthXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enter1P: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterAbs1P: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterAbsRP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterDepth: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterLBP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterLIP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterLLP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterLPD: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterLPP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterLSub: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterLiftP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterListP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterMAC: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterNO: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterRA: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterRFV: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterRevP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterSCA: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterTA: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.enterWSP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.hasLooseBVarBXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.hasLooseBVarInXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.instBEqPKey: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.instHashablePKey: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.instLevelParamsXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.instantiate1XP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.instantiateLiftXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.instantiateListXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.instantiateRevXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.isCompound: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.isCompoundF: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.leafListP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.leafRevP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.leavesSubXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.liftLooseBVarsXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.mentionsAnyConstXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.nestOccXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.pkey: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.ptrDec: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.reentListP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.reentRevP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.replaceAppsXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.replaceFVarsXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.resBool: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.resNat: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.resTerm: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.substConstAllXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.targetAbsXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.withAddr: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.Expr.wscopedBXP: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.LevelParam: erased: type abbreviation: unfolded at each use
+  erased ConLeche.Name.instToString: erased: instance `ToString`: its function is written at each use
+  erased ConLeche.instDecidableEqConstantInfo: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqConstantInfo.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqConstantVal: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqConstantVal.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqIndCaps: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqIndCaps.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqNestFieldKind: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqNestFieldKind.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqNestKey: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqNestKey.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqRecRule: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqRecRule.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqRecRuleFire: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqRecRuleFire.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqReducibilityHint: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqReducibilityHint.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instHashableLevel: erased: instance `Hashable`: its function is written at each use
+  erased ConLeche.instInhabitedClassKey.default: erased: auxiliary constant of the derived `Inhabited` instance, inlined
+  erased ConLeche.instInhabitedClassSlot.default: erased: auxiliary constant of the derived `Inhabited` instance, inlined
+  erased ConLeche.instInhabitedConstantVal.default: erased: auxiliary constant of the derived `Inhabited` instance, inlined
+  erased ConLeche.instInhabitedMemberShape.default: erased: auxiliary constant of the derived `Inhabited` instance, inlined
+  erased ConLeche.instInhabitedName.default: erased: auxiliary constant of the derived `Inhabited` instance, inlined
+  erased ConLeche.instInhabitedRecShape.default: erased: auxiliary constant of the derived `Inhabited` instance, inlined
+  erased ConLeche.instInhabitedTargetMajor.default: erased: auxiliary constant of the derived `Inhabited` instance, inlined
+  erased ConLeche.ptrDecEq: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.withExcl: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+  erased ConLeche.withExclusive: erased: reachable only under resTerm/resBool/resNat, replaced by the Lean-proved equations *.eq_erased
+COVERAGE OK: 1134/1134

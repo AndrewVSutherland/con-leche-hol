@@ -1,0 +1,4 @@
+QUICK_EVAL applyAll ds Env.empty: EQUAL
+QUICK_EVAL Decl.stores (each decl): EQUAL
+QUICK_EVAL Expr functions at stored types, rule right-hand sides and their open bodies: EQUAL
+QUICK_EVAL Scoped / isK / memberLevel / recFields: EQUAL

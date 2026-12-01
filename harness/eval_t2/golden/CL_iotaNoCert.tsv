@@ -1,0 +1,420 @@
+CL_iotaNoCert	(envfind @V0)	T	anonymous	0	T
+CL_iotaNoCert	(envfind @V0)	T	(str (num (str anonymous "A") 7) "m")	0	T
+CL_iotaNoCert	(envfind @V0)	T	(str anonymous "Mod")	0	T
+CL_iotaNoCert	(envfind @V0)	T	(str anonymous "rfl")	0	T
+CL_iotaNoCert	(envfind @V0)	T	(str (str anonymous "PChain") "use")	0	T
+CL_iotaNoCert	(envfind @V0)	T	(str anonymous "t2")	1	T
+CL_iotaNoCert	(envfind @V0)	T	(str anonymous "W")	1	T
+CL_iotaNoCert	(envfind @V0)	T	(str (str anonymous "List'") "map_cons")	1	T
+CL_iotaNoCert	(envfind @V0)	T	(str (str anonymous "Lam'") "elim_halt")	1	T
+CL_iotaNoCert	(envfind @V0)	T	(str (str anonymous "Dec") "decide_false")	1	T
+CL_iotaNoCert	(envfind @V0)	T	(str (str anonymous "PropPair") "intro")	3	T
+CL_iotaNoCert	(envfind @V0)	T	(str (str anonymous "Bool") "true")	3	T
+CL_iotaNoCert	(envfind @V0)	T	(str (str anonymous "Bool") "false")	3	T
+CL_iotaNoCert	(envfind @V0)	T	(str (str anonymous "And") "intro")	3	T
+CL_iotaNoCert	(envfind @V0)	F	anonymous	3	F
+CL_iotaNoCert	(envfind @V0)	F	(str anonymous "Mod")	0	F
+CL_iotaNoCert	(envfind @V0)	F	(str anonymous "rfl")	0	F
+CL_iotaNoCert	(envfind @V0)	F	(str (str anonymous "PChain") "use")	0	F
+CL_iotaNoCert	(envfind @V0)	F	(str anonymous "t2")	0	F
+CL_iotaNoCert	(envfind @V0)	F	(str anonymous "W")	0	F
+CL_iotaNoCert	(envfind @V0)	F	(str (str anonymous "List'") "map_cons")	1	F
+CL_iotaNoCert	(envfind @V0)	F	(str (str anonymous "Lam'") "elim_halt")	1	F
+CL_iotaNoCert	(envfind @V0)	F	(str (str anonymous "Dec") "decide_false")	1	F
+CL_iotaNoCert	(envfind @V0)	F	(str (str anonymous "PropPair") "intro")	1	F
+CL_iotaNoCert	(envfind @V0)	F	(str (str anonymous "Bool") "true")	1	F
+CL_iotaNoCert	(envfind @V0)	F	(str (str anonymous "Bool") "false")	3	F
+CL_iotaNoCert	(envfind @V0)	F	(str (str anonymous "And") "intro")	3	F
+CL_iotaNoCert	(envfind @V1)	T	anonymous	3	T
+CL_iotaNoCert	(envfind @V1)	T	(str (num (str anonymous "A") 7) "m")	3	T
+CL_iotaNoCert	(envfind @V1)	T	(str anonymous "Mod")	3	T
+CL_iotaNoCert	(envfind @V1)	T	(str (str anonymous "PChain") "use")	0	T
+CL_iotaNoCert	(envfind @V1)	T	(str anonymous "t2")	0	T
+CL_iotaNoCert	(envfind @V1)	T	(str anonymous "W")	0	T
+CL_iotaNoCert	(envfind @V1)	T	(str (str anonymous "List'") "map_cons")	0	T
+CL_iotaNoCert	(envfind @V1)	T	(str (str anonymous "Lam'") "elim_halt")	0	T
+CL_iotaNoCert	(envfind @V1)	T	(str (str anonymous "Dec") "decide_false")	1	T
+CL_iotaNoCert	(envfind @V1)	T	(str (str anonymous "PropPair") "intro")	1	T
+CL_iotaNoCert	(envfind @V1)	T	(str (str anonymous "Bool") "true")	1	T
+CL_iotaNoCert	(envfind @V1)	T	(str (str anonymous "Bool") "false")	1	T
+CL_iotaNoCert	(envfind @V1)	T	(str (str anonymous "And") "intro")	1	T
+CL_iotaNoCert	(envfind @V1)	F	anonymous	3	F
+CL_iotaNoCert	(envfind @V1)	F	(str (num (str anonymous "A") 7) "m")	3	F
+CL_iotaNoCert	(envfind @V1)	F	(str anonymous "Mod")	3	F
+CL_iotaNoCert	(envfind @V1)	F	(str anonymous "rfl")	3	F
+CL_iotaNoCert	(envfind @V1)	F	(str (str anonymous "PChain") "use")	3	F
+CL_iotaNoCert	(envfind @V1)	F	(str anonymous "W")	0	F
+CL_iotaNoCert	(envfind @V1)	F	(str (str anonymous "List'") "map_cons")	0	F
+CL_iotaNoCert	(envfind @V1)	F	(str (str anonymous "Lam'") "elim_halt")	0	F
+CL_iotaNoCert	(envfind @V1)	F	(str (str anonymous "Dec") "decide_false")	0	F
+CL_iotaNoCert	(envfind @V1)	F	(str (str anonymous "PropPair") "intro")	0	F
+CL_iotaNoCert	(envfind @V1)	F	(str (str anonymous "Bool") "true")	1	F
+CL_iotaNoCert	(envfind @V1)	F	(str (str anonymous "Bool") "false")	1	F
+CL_iotaNoCert	(envfind @V1)	F	(str (str anonymous "And") "intro")	1	F
+CL_iotaNoCert	(envfind @V2)	T	anonymous	1	T
+CL_iotaNoCert	(envfind @V2)	T	(str (num (str anonymous "A") 7) "m")	1	T
+CL_iotaNoCert	(envfind @V2)	T	(str anonymous "Mod")	3	T
+CL_iotaNoCert	(envfind @V2)	T	(str anonymous "rfl")	3	T
+CL_iotaNoCert	(envfind @V2)	T	(str (str anonymous "PChain") "use")	3	T
+CL_iotaNoCert	(envfind @V2)	T	(str anonymous "t2")	3	T
+CL_iotaNoCert	(envfind @V2)	T	(str anonymous "W")	3	T
+CL_iotaNoCert	(envfind @V2)	T	(str (str anonymous "Lam'") "elim_halt")	0	T
+CL_iotaNoCert	(envfind @V2)	T	(str (str anonymous "Dec") "decide_false")	0	T
+CL_iotaNoCert	(envfind @V2)	T	(str (str anonymous "PropPair") "intro")	0	T
+CL_iotaNoCert	(envfind @V2)	T	(str (str anonymous "Bool") "true")	0	T
+CL_iotaNoCert	(envfind @V2)	T	(str (str anonymous "Bool") "false")	0	T
+CL_iotaNoCert	(envfind @V2)	T	(str (str anonymous "And") "intro")	1	T
+CL_iotaNoCert	(envfind @V2)	F	anonymous	1	F
+CL_iotaNoCert	(envfind @V2)	F	(str (num (str anonymous "A") 7) "m")	1	F
+CL_iotaNoCert	(envfind @V2)	F	(str anonymous "Mod")	1	F
+CL_iotaNoCert	(envfind @V2)	F	(str anonymous "rfl")	1	F
+CL_iotaNoCert	(envfind @V2)	F	(str (str anonymous "PChain") "use")	3	F
+CL_iotaNoCert	(envfind @V2)	F	(str anonymous "t2")	3	F
+CL_iotaNoCert	(envfind @V2)	F	(str anonymous "W")	3	F
+CL_iotaNoCert	(envfind @V2)	F	(str (str anonymous "List'") "map_cons")	3	F
+CL_iotaNoCert	(envfind @V2)	F	(str (str anonymous "Lam'") "elim_halt")	3	F
+CL_iotaNoCert	(envfind @V2)	F	(str (str anonymous "PropPair") "intro")	0	F
+CL_iotaNoCert	(envfind @V2)	F	(str (str anonymous "Bool") "true")	0	F
+CL_iotaNoCert	(envfind @V2)	F	(str (str anonymous "Bool") "false")	0	F
+CL_iotaNoCert	(envfind @V2)	F	(str (str anonymous "And") "intro")	0	F
+CL_iotaNoCert	(envfind @V3)	T	anonymous	0	T
+CL_iotaNoCert	(envfind @V3)	T	(str (num (str anonymous "A") 7) "m")	1	T
+CL_iotaNoCert	(envfind @V3)	T	(str anonymous "Mod")	1	T
+CL_iotaNoCert	(envfind @V3)	T	(str anonymous "rfl")	1	T
+CL_iotaNoCert	(envfind @V3)	T	(str (str anonymous "PChain") "use")	1	T
+CL_iotaNoCert	(envfind @V3)	T	(str anonymous "t2")	1	T
+CL_iotaNoCert	(envfind @V3)	T	(str anonymous "W")	3	T
+CL_iotaNoCert	(envfind @V3)	T	(str (str anonymous "List'") "map_cons")	3	T
+CL_iotaNoCert	(envfind @V3)	T	(str (str anonymous "Lam'") "elim_halt")	3	T
+CL_iotaNoCert	(envfind @V3)	T	(str (str anonymous "Dec") "decide_false")	3	T
+CL_iotaNoCert	(envfind @V3)	T	(str (str anonymous "PropPair") "intro")	3	T
+CL_iotaNoCert	(envfind @V3)	T	(str (str anonymous "Bool") "false")	0	T
+CL_iotaNoCert	(envfind @V3)	T	(str (str anonymous "And") "intro")	0	T
+CL_iotaNoCert	(envfind @V3)	F	anonymous	0	F
+CL_iotaNoCert	(envfind @V3)	F	(str (num (str anonymous "A") 7) "m")	0	F
+CL_iotaNoCert	(envfind @V3)	F	(str anonymous "Mod")	0	F
+CL_iotaNoCert	(envfind @V3)	F	(str anonymous "rfl")	1	F
+CL_iotaNoCert	(envfind @V3)	F	(str (str anonymous "PChain") "use")	1	F
+CL_iotaNoCert	(envfind @V3)	F	(str anonymous "t2")	1	F
+CL_iotaNoCert	(envfind @V3)	F	(str anonymous "W")	1	F
+CL_iotaNoCert	(envfind @V3)	F	(str (str anonymous "List'") "map_cons")	1	F
+CL_iotaNoCert	(envfind @V3)	F	(str (str anonymous "Lam'") "elim_halt")	3	F
+CL_iotaNoCert	(envfind @V3)	F	(str (str anonymous "Dec") "decide_false")	3	F
+CL_iotaNoCert	(envfind @V3)	F	(str (str anonymous "PropPair") "intro")	3	F
+CL_iotaNoCert	(envfind @V3)	F	(str (str anonymous "Bool") "true")	3	F
+CL_iotaNoCert	(envfind @V3)	F	(str (str anonymous "Bool") "false")	3	F
+CL_iotaNoCert	(envfind @V4)	T	anonymous	0	T
+CL_iotaNoCert	(envfind @V4)	T	(str (num (str anonymous "A") 7) "m")	0	T
+CL_iotaNoCert	(envfind @V4)	T	(str anonymous "Mod")	0	T
+CL_iotaNoCert	(envfind @V4)	T	(str anonymous "rfl")	0	T
+CL_iotaNoCert	(envfind @V4)	T	(str (str anonymous "PChain") "use")	0	T
+CL_iotaNoCert	(envfind @V4)	T	(str anonymous "t2")	1	T
+CL_iotaNoCert	(envfind @V4)	T	(str anonymous "W")	1	T
+CL_iotaNoCert	(envfind @V4)	T	(str (str anonymous "List'") "map_cons")	1	T
+CL_iotaNoCert	(envfind @V4)	T	(str (str anonymous "Lam'") "elim_halt")	1	T
+CL_iotaNoCert	(envfind @V4)	T	(str (str anonymous "Dec") "decide_false")	1	T
+CL_iotaNoCert	(envfind @V4)	T	(str (str anonymous "PropPair") "intro")	3	T
+CL_iotaNoCert	(envfind @V4)	T	(str (str anonymous "Bool") "true")	3	T
+CL_iotaNoCert	(envfind @V4)	T	(str (str anonymous "Bool") "false")	3	T
+CL_iotaNoCert	(envfind @V4)	T	(str (str anonymous "And") "intro")	3	T
+CL_iotaNoCert	(envfind @V4)	F	anonymous	3	F
+CL_iotaNoCert	(envfind @V4)	F	(str anonymous "Mod")	0	F
+CL_iotaNoCert	(envfind @V4)	F	(str anonymous "rfl")	0	F
+CL_iotaNoCert	(envfind @V4)	F	(str (str anonymous "PChain") "use")	0	F
+CL_iotaNoCert	(envfind @V4)	F	(str anonymous "t2")	0	F
+CL_iotaNoCert	(envfind @V4)	F	(str anonymous "W")	0	F
+CL_iotaNoCert	(envfind @V4)	F	(str (str anonymous "List'") "map_cons")	1	F
+CL_iotaNoCert	(envfind @V4)	F	(str (str anonymous "Lam'") "elim_halt")	1	F
+CL_iotaNoCert	(envfind @V4)	F	(str (str anonymous "Dec") "decide_false")	1	F
+CL_iotaNoCert	(envfind @V4)	F	(str (str anonymous "PropPair") "intro")	1	F
+CL_iotaNoCert	(envfind @V4)	F	(str (str anonymous "Bool") "true")	1	F
+CL_iotaNoCert	(envfind @V4)	F	(str (str anonymous "Bool") "false")	3	F
+CL_iotaNoCert	(envfind @V4)	F	(str (str anonymous "And") "intro")	3	F
+CL_iotaNoCert	(envfind @V5)	T	anonymous	3	T
+CL_iotaNoCert	(envfind @V5)	T	(str (num (str anonymous "A") 7) "m")	3	T
+CL_iotaNoCert	(envfind @V5)	T	(str anonymous "Mod")	3	T
+CL_iotaNoCert	(envfind @V5)	T	(str (str anonymous "PChain") "use")	0	T
+CL_iotaNoCert	(envfind @V5)	T	(str anonymous "t2")	0	T
+CL_iotaNoCert	(envfind @V5)	T	(str anonymous "W")	0	T
+CL_iotaNoCert	(envfind @V5)	T	(str (str anonymous "List'") "map_cons")	0	T
+CL_iotaNoCert	(envfind @V5)	T	(str (str anonymous "Lam'") "elim_halt")	0	T
+CL_iotaNoCert	(envfind @V5)	T	(str (str anonymous "Dec") "decide_false")	1	T
+CL_iotaNoCert	(envfind @V5)	T	(str (str anonymous "PropPair") "intro")	1	T
+CL_iotaNoCert	(envfind @V5)	T	(str (str anonymous "Bool") "true")	1	T
+CL_iotaNoCert	(envfind @V5)	T	(str (str anonymous "Bool") "false")	1	T
+CL_iotaNoCert	(envfind @V5)	T	(str (str anonymous "And") "intro")	1	T
+CL_iotaNoCert	(envfind @V5)	F	anonymous	3	F
+CL_iotaNoCert	(envfind @V5)	F	(str (num (str anonymous "A") 7) "m")	3	F
+CL_iotaNoCert	(envfind @V5)	F	(str anonymous "Mod")	3	F
+CL_iotaNoCert	(envfind @V5)	F	(str anonymous "rfl")	3	F
+CL_iotaNoCert	(envfind @V5)	F	(str (str anonymous "PChain") "use")	3	F
+CL_iotaNoCert	(envfind @V5)	F	(str anonymous "W")	0	F
+CL_iotaNoCert	(envfind @V5)	F	(str (str anonymous "List'") "map_cons")	0	F
+CL_iotaNoCert	(envfind @V5)	F	(str (str anonymous "Lam'") "elim_halt")	0	F
+CL_iotaNoCert	(envfind @V5)	F	(str (str anonymous "Dec") "decide_false")	0	F
+CL_iotaNoCert	(envfind @V5)	F	(str (str anonymous "PropPair") "intro")	0	F
+CL_iotaNoCert	(envfind @V5)	F	(str (str anonymous "Bool") "true")	1	F
+CL_iotaNoCert	(envfind @V5)	F	(str (str anonymous "Bool") "false")	1	F
+CL_iotaNoCert	(envfind @V5)	F	(str (str anonymous "And") "intro")	1	F
+CL_iotaNoCert	(envfind @V6)	T	anonymous	1	T
+CL_iotaNoCert	(envfind @V6)	T	(str (num (str anonymous "A") 7) "m")	1	T
+CL_iotaNoCert	(envfind @V6)	T	(str anonymous "Mod")	3	T
+CL_iotaNoCert	(envfind @V6)	T	(str anonymous "rfl")	3	T
+CL_iotaNoCert	(envfind @V6)	T	(str (str anonymous "PChain") "use")	3	T
+CL_iotaNoCert	(envfind @V6)	T	(str anonymous "t2")	3	T
+CL_iotaNoCert	(envfind @V6)	T	(str anonymous "W")	3	T
+CL_iotaNoCert	(envfind @V6)	T	(str (str anonymous "Lam'") "elim_halt")	0	T
+CL_iotaNoCert	(envfind @V6)	T	(str (str anonymous "Dec") "decide_false")	0	T
+CL_iotaNoCert	(envfind @V6)	T	(str (str anonymous "PropPair") "intro")	0	T
+CL_iotaNoCert	(envfind @V6)	T	(str (str anonymous "Bool") "true")	0	T
+CL_iotaNoCert	(envfind @V6)	T	(str (str anonymous "Bool") "false")	0	T
+CL_iotaNoCert	(envfind @V6)	T	(str (str anonymous "And") "intro")	1	T
+CL_iotaNoCert	(envfind @V6)	F	anonymous	1	F
+CL_iotaNoCert	(envfind @V6)	F	(str (num (str anonymous "A") 7) "m")	1	F
+CL_iotaNoCert	(envfind @V6)	F	(str anonymous "Mod")	1	F
+CL_iotaNoCert	(envfind @V6)	F	(str anonymous "rfl")	1	F
+CL_iotaNoCert	(envfind @V6)	F	(str (str anonymous "PChain") "use")	3	F
+CL_iotaNoCert	(envfind @V6)	F	(str anonymous "t2")	3	F
+CL_iotaNoCert	(envfind @V6)	F	(str anonymous "W")	3	F
+CL_iotaNoCert	(envfind @V6)	F	(str (str anonymous "List'") "map_cons")	3	F
+CL_iotaNoCert	(envfind @V6)	F	(str (str anonymous "Lam'") "elim_halt")	3	F
+CL_iotaNoCert	(envfind @V6)	F	(str (str anonymous "PropPair") "intro")	0	F
+CL_iotaNoCert	(envfind @V6)	F	(str (str anonymous "Bool") "true")	0	F
+CL_iotaNoCert	(envfind @V6)	F	(str (str anonymous "Bool") "false")	0	F
+CL_iotaNoCert	(envfind @V6)	F	(str (str anonymous "And") "intro")	0	F
+CL_iotaNoCert	(envfind @V7)	T	anonymous	0	T
+CL_iotaNoCert	(envfind @V7)	T	(str (num (str anonymous "A") 7) "m")	1	T
+CL_iotaNoCert	(envfind @V7)	T	(str anonymous "Mod")	1	T
+CL_iotaNoCert	(envfind @V7)	T	(str anonymous "rfl")	1	T
+CL_iotaNoCert	(envfind @V7)	T	(str (str anonymous "PChain") "use")	1	T
+CL_iotaNoCert	(envfind @V7)	T	(str anonymous "t2")	1	T
+CL_iotaNoCert	(envfind @V7)	T	(str anonymous "W")	3	T
+CL_iotaNoCert	(envfind @V7)	T	(str (str anonymous "List'") "map_cons")	3	T
+CL_iotaNoCert	(envfind @V7)	T	(str (str anonymous "Lam'") "elim_halt")	3	T
+CL_iotaNoCert	(envfind @V7)	T	(str (str anonymous "Dec") "decide_false")	3	T
+CL_iotaNoCert	(envfind @V7)	T	(str (str anonymous "PropPair") "intro")	3	T
+CL_iotaNoCert	(envfind @V7)	T	(str (str anonymous "Bool") "false")	0	T
+CL_iotaNoCert	(envfind @V7)	T	(str (str anonymous "And") "intro")	0	T
+CL_iotaNoCert	(envfind @V7)	F	anonymous	0	F
+CL_iotaNoCert	(envfind @V7)	F	(str (num (str anonymous "A") 7) "m")	0	F
+CL_iotaNoCert	(envfind @V7)	F	(str anonymous "Mod")	0	F
+CL_iotaNoCert	(envfind @V7)	F	(str anonymous "rfl")	1	F
+CL_iotaNoCert	(envfind @V7)	F	(str (str anonymous "PChain") "use")	1	F
+CL_iotaNoCert	(envfind @V7)	F	(str anonymous "t2")	1	F
+CL_iotaNoCert	(envfind @V7)	F	(str anonymous "W")	1	F
+CL_iotaNoCert	(envfind @V7)	F	(str (str anonymous "List'") "map_cons")	1	F
+CL_iotaNoCert	(envfind @V7)	F	(str (str anonymous "Lam'") "elim_halt")	3	F
+CL_iotaNoCert	(envfind @V7)	F	(str (str anonymous "Dec") "decide_false")	3	F
+CL_iotaNoCert	(envfind @V7)	F	(str (str anonymous "PropPair") "intro")	3	F
+CL_iotaNoCert	(envfind @V7)	F	(str (str anonymous "Bool") "true")	3	F
+CL_iotaNoCert	(envfind @V7)	F	(str (str anonymous "Bool") "false")	3	F
+CL_iotaNoCert	(envfind @V8)	T	anonymous	0	T
+CL_iotaNoCert	(envfind @V8)	T	(str (num (str anonymous "A") 7) "m")	0	T
+CL_iotaNoCert	(envfind @V8)	T	(str anonymous "Mod")	0	T
+CL_iotaNoCert	(envfind @V8)	T	(str anonymous "rfl")	0	T
+CL_iotaNoCert	(envfind @V8)	T	(str (str anonymous "PChain") "use")	0	T
+CL_iotaNoCert	(envfind @V8)	T	(str anonymous "t2")	1	T
+CL_iotaNoCert	(envfind @V8)	T	(str anonymous "W")	1	T
+CL_iotaNoCert	(envfind @V8)	T	(str (str anonymous "List'") "map_cons")	1	T
+CL_iotaNoCert	(envfind @V8)	T	(str (str anonymous "Lam'") "elim_halt")	1	T
+CL_iotaNoCert	(envfind @V8)	T	(str (str anonymous "Dec") "decide_false")	1	T
+CL_iotaNoCert	(envfind @V8)	T	(str (str anonymous "PropPair") "intro")	3	T
+CL_iotaNoCert	(envfind @V8)	T	(str (str anonymous "Bool") "true")	3	T
+CL_iotaNoCert	(envfind @V8)	T	(str (str anonymous "Bool") "false")	3	T
+CL_iotaNoCert	(envfind @V8)	T	(str (str anonymous "And") "intro")	3	T
+CL_iotaNoCert	(envfind @V8)	F	anonymous	3	F
+CL_iotaNoCert	(envfind @V8)	F	(str anonymous "Mod")	0	F
+CL_iotaNoCert	(envfind @V8)	F	(str anonymous "rfl")	0	F
+CL_iotaNoCert	(envfind @V8)	F	(str (str anonymous "PChain") "use")	0	F
+CL_iotaNoCert	(envfind @V8)	F	(str anonymous "t2")	0	F
+CL_iotaNoCert	(envfind @V8)	F	(str anonymous "W")	0	F
+CL_iotaNoCert	(envfind @V8)	F	(str (str anonymous "List'") "map_cons")	1	F
+CL_iotaNoCert	(envfind @V8)	F	(str (str anonymous "Lam'") "elim_halt")	1	F
+CL_iotaNoCert	(envfind @V8)	F	(str (str anonymous "Dec") "decide_false")	1	F
+CL_iotaNoCert	(envfind @V8)	F	(str (str anonymous "PropPair") "intro")	1	F
+CL_iotaNoCert	(envfind @V8)	F	(str (str anonymous "Bool") "true")	1	F
+CL_iotaNoCert	(envfind @V8)	F	(str (str anonymous "Bool") "false")	3	F
+CL_iotaNoCert	(envfind @V8)	F	(str (str anonymous "And") "intro")	3	F
+CL_iotaNoCert	(envfind @V9)	T	anonymous	3	T
+CL_iotaNoCert	(envfind @V9)	T	(str (num (str anonymous "A") 7) "m")	3	T
+CL_iotaNoCert	(envfind @V9)	T	(str anonymous "Mod")	3	T
+CL_iotaNoCert	(envfind @V9)	T	(str (str anonymous "PChain") "use")	0	T
+CL_iotaNoCert	(envfind @V9)	T	(str anonymous "t2")	0	T
+CL_iotaNoCert	(envfind @V9)	T	(str anonymous "W")	0	T
+CL_iotaNoCert	(envfind @V9)	T	(str (str anonymous "List'") "map_cons")	0	T
+CL_iotaNoCert	(envfind @V9)	T	(str (str anonymous "Lam'") "elim_halt")	0	T
+CL_iotaNoCert	(envfind @V9)	T	(str (str anonymous "Dec") "decide_false")	1	T
+CL_iotaNoCert	(envfind @V9)	T	(str (str anonymous "PropPair") "intro")	1	T
+CL_iotaNoCert	(envfind @V9)	T	(str (str anonymous "Bool") "true")	1	T
+CL_iotaNoCert	(envfind @V9)	T	(str (str anonymous "Bool") "false")	1	T
+CL_iotaNoCert	(envfind @V9)	T	(str (str anonymous "And") "intro")	1	T
+CL_iotaNoCert	(envfind @V9)	F	anonymous	3	F
+CL_iotaNoCert	(envfind @V9)	F	(str (num (str anonymous "A") 7) "m")	3	F
+CL_iotaNoCert	(envfind @V9)	F	(str anonymous "Mod")	3	F
+CL_iotaNoCert	(envfind @V9)	F	(str anonymous "rfl")	3	F
+CL_iotaNoCert	(envfind @V9)	F	(str (str anonymous "PChain") "use")	3	F
+CL_iotaNoCert	(envfind @V9)	F	(str anonymous "W")	0	F
+CL_iotaNoCert	(envfind @V9)	F	(str (str anonymous "List'") "map_cons")	0	F
+CL_iotaNoCert	(envfind @V9)	F	(str (str anonymous "Lam'") "elim_halt")	0	F
+CL_iotaNoCert	(envfind @V9)	F	(str (str anonymous "Dec") "decide_false")	0	F
+CL_iotaNoCert	(envfind @V9)	F	(str (str anonymous "PropPair") "intro")	0	F
+CL_iotaNoCert	(envfind @V9)	F	(str (str anonymous "Bool") "true")	1	F
+CL_iotaNoCert	(envfind @V9)	F	(str (str anonymous "Bool") "false")	1	F
+CL_iotaNoCert	(envfind @V9)	F	(str (str anonymous "And") "intro")	1	F
+CL_iotaNoCert	(envfind @V10)	T	anonymous	1	T
+CL_iotaNoCert	(envfind @V10)	T	(str (num (str anonymous "A") 7) "m")	1	T
+CL_iotaNoCert	(envfind @V10)	T	(str anonymous "Mod")	3	T
+CL_iotaNoCert	(envfind @V10)	T	(str anonymous "rfl")	3	T
+CL_iotaNoCert	(envfind @V10)	T	(str (str anonymous "PChain") "use")	3	T
+CL_iotaNoCert	(envfind @V10)	T	(str anonymous "t2")	3	T
+CL_iotaNoCert	(envfind @V10)	T	(str anonymous "W")	3	T
+CL_iotaNoCert	(envfind @V10)	T	(str (str anonymous "Lam'") "elim_halt")	0	T
+CL_iotaNoCert	(envfind @V10)	T	(str (str anonymous "Dec") "decide_false")	0	T
+CL_iotaNoCert	(envfind @V10)	T	(str (str anonymous "PropPair") "intro")	0	T
+CL_iotaNoCert	(envfind @V10)	T	(str (str anonymous "Bool") "true")	0	T
+CL_iotaNoCert	(envfind @V10)	T	(str (str anonymous "Bool") "false")	0	T
+CL_iotaNoCert	(envfind @V10)	T	(str (str anonymous "And") "intro")	1	T
+CL_iotaNoCert	(envfind @V10)	F	anonymous	1	F
+CL_iotaNoCert	(envfind @V10)	F	(str (num (str anonymous "A") 7) "m")	1	F
+CL_iotaNoCert	(envfind @V10)	F	(str anonymous "Mod")	1	F
+CL_iotaNoCert	(envfind @V10)	F	(str anonymous "rfl")	1	F
+CL_iotaNoCert	(envfind @V10)	F	(str (str anonymous "PChain") "use")	3	F
+CL_iotaNoCert	(envfind @V10)	F	(str anonymous "t2")	3	F
+CL_iotaNoCert	(envfind @V10)	F	(str anonymous "W")	3	F
+CL_iotaNoCert	(envfind @V10)	F	(str (str anonymous "List'") "map_cons")	3	F
+CL_iotaNoCert	(envfind @V10)	F	(str (str anonymous "Lam'") "elim_halt")	3	F
+CL_iotaNoCert	(envfind @V10)	F	(str (str anonymous "PropPair") "intro")	0	F
+CL_iotaNoCert	(envfind @V10)	F	(str (str anonymous "Bool") "true")	0	F
+CL_iotaNoCert	(envfind @V10)	F	(str (str anonymous "Bool") "false")	0	F
+CL_iotaNoCert	(envfind @V10)	F	(str (str anonymous "And") "intro")	0	F
+CL_iotaNoCert	(envfind @V11)	T	anonymous	0	T
+CL_iotaNoCert	(envfind @V11)	T	(str (num (str anonymous "A") 7) "m")	1	T
+CL_iotaNoCert	(envfind @V11)	T	(str anonymous "Mod")	1	T
+CL_iotaNoCert	(envfind @V11)	T	(str anonymous "rfl")	1	T
+CL_iotaNoCert	(envfind @V11)	T	(str (str anonymous "PChain") "use")	1	T
+CL_iotaNoCert	(envfind @V11)	T	(str anonymous "t2")	1	T
+CL_iotaNoCert	(envfind @V11)	T	(str anonymous "W")	3	T
+CL_iotaNoCert	(envfind @V11)	T	(str (str anonymous "List'") "map_cons")	3	T
+CL_iotaNoCert	(envfind @V11)	T	(str (str anonymous "Lam'") "elim_halt")	3	T
+CL_iotaNoCert	(envfind @V11)	T	(str (str anonymous "Dec") "decide_false")	3	T
+CL_iotaNoCert	(envfind @V11)	T	(str (str anonymous "PropPair") "intro")	3	T
+CL_iotaNoCert	(envfind @V11)	T	(str (str anonymous "Bool") "false")	0	T
+CL_iotaNoCert	(envfind @V11)	T	(str (str anonymous "And") "intro")	0	T
+CL_iotaNoCert	(envfind @V11)	F	anonymous	0	F
+CL_iotaNoCert	(envfind @V11)	F	(str (num (str anonymous "A") 7) "m")	0	F
+CL_iotaNoCert	(envfind @V11)	F	(str anonymous "Mod")	0	F
+CL_iotaNoCert	(envfind @V11)	F	(str anonymous "rfl")	1	F
+CL_iotaNoCert	(envfind @V11)	F	(str (str anonymous "PChain") "use")	1	F
+CL_iotaNoCert	(envfind @V11)	F	(str anonymous "t2")	1	F
+CL_iotaNoCert	(envfind @V11)	F	(str anonymous "W")	1	F
+CL_iotaNoCert	(envfind @V11)	F	(str (str anonymous "List'") "map_cons")	1	F
+CL_iotaNoCert	(envfind @V11)	F	(str (str anonymous "Lam'") "elim_halt")	3	F
+CL_iotaNoCert	(envfind @V11)	F	(str (str anonymous "Dec") "decide_false")	3	F
+CL_iotaNoCert	(envfind @V11)	F	(str (str anonymous "PropPair") "intro")	3	F
+CL_iotaNoCert	(envfind @V11)	F	(str (str anonymous "Bool") "true")	3	F
+CL_iotaNoCert	(envfind @V11)	F	(str (str anonymous "Bool") "false")	3	F
+CL_iotaNoCert	(envfind @V12)	T	anonymous	0	T
+CL_iotaNoCert	(envfind @V12)	T	(str (num (str anonymous "A") 7) "m")	0	T
+CL_iotaNoCert	(envfind @V12)	T	(str anonymous "Mod")	0	T
+CL_iotaNoCert	(envfind @V12)	T	(str anonymous "rfl")	0	T
+CL_iotaNoCert	(envfind @V12)	T	(str (str anonymous "PChain") "use")	0	T
+CL_iotaNoCert	(envfind @V12)	T	(str anonymous "t2")	1	T
+CL_iotaNoCert	(envfind @V12)	T	(str anonymous "W")	1	T
+CL_iotaNoCert	(envfind @V12)	T	(str (str anonymous "List'") "map_cons")	1	T
+CL_iotaNoCert	(envfind @V12)	T	(str (str anonymous "Lam'") "elim_halt")	1	T
+CL_iotaNoCert	(envfind @V12)	T	(str (str anonymous "Dec") "decide_false")	1	T
+CL_iotaNoCert	(envfind @V12)	T	(str (str anonymous "PropPair") "intro")	3	T
+CL_iotaNoCert	(envfind @V12)	T	(str (str anonymous "Bool") "true")	3	T
+CL_iotaNoCert	(envfind @V12)	T	(str (str anonymous "Bool") "false")	3	T
+CL_iotaNoCert	(envfind @V12)	T	(str (str anonymous "And") "intro")	3	T
+CL_iotaNoCert	(envfind @V12)	F	anonymous	3	F
+CL_iotaNoCert	(envfind @V12)	F	(str anonymous "Mod")	0	F
+CL_iotaNoCert	(envfind @V12)	F	(str anonymous "rfl")	0	F
+CL_iotaNoCert	(envfind @V12)	F	(str (str anonymous "PChain") "use")	0	F
+CL_iotaNoCert	(envfind @V12)	F	(str anonymous "t2")	0	F
+CL_iotaNoCert	(envfind @V12)	F	(str anonymous "W")	0	F
+CL_iotaNoCert	(envfind @V12)	F	(str (str anonymous "List'") "map_cons")	1	F
+CL_iotaNoCert	(envfind @V12)	F	(str (str anonymous "Lam'") "elim_halt")	1	F
+CL_iotaNoCert	(envfind @V12)	F	(str (str anonymous "Dec") "decide_false")	1	F
+CL_iotaNoCert	(envfind @V12)	F	(str (str anonymous "PropPair") "intro")	1	F
+CL_iotaNoCert	(envfind @V12)	F	(str (str anonymous "Bool") "true")	1	F
+CL_iotaNoCert	(envfind @V12)	F	(str (str anonymous "Bool") "false")	3	F
+CL_iotaNoCert	(envfind @V12)	F	(str (str anonymous "And") "intro")	3	F
+CL_iotaNoCert	(envfind @V13)	T	anonymous	3	T
+CL_iotaNoCert	(envfind @V13)	T	(str (num (str anonymous "A") 7) "m")	3	T
+CL_iotaNoCert	(envfind @V13)	T	(str anonymous "Mod")	3	T
+CL_iotaNoCert	(envfind @V13)	T	(str (str anonymous "PChain") "use")	0	T
+CL_iotaNoCert	(envfind @V13)	T	(str anonymous "t2")	0	T
+CL_iotaNoCert	(envfind @V13)	T	(str anonymous "W")	0	T
+CL_iotaNoCert	(envfind @V13)	T	(str (str anonymous "List'") "map_cons")	0	T
+CL_iotaNoCert	(envfind @V13)	T	(str (str anonymous "Lam'") "elim_halt")	0	T
+CL_iotaNoCert	(envfind @V13)	T	(str (str anonymous "Dec") "decide_false")	1	T
+CL_iotaNoCert	(envfind @V13)	T	(str (str anonymous "PropPair") "intro")	1	T
+CL_iotaNoCert	(envfind @V13)	T	(str (str anonymous "Bool") "true")	1	T
+CL_iotaNoCert	(envfind @V13)	T	(str (str anonymous "Bool") "false")	1	T
+CL_iotaNoCert	(envfind @V13)	T	(str (str anonymous "And") "intro")	1	T
+CL_iotaNoCert	(envfind @V13)	F	anonymous	3	F
+CL_iotaNoCert	(envfind @V13)	F	(str (num (str anonymous "A") 7) "m")	3	F
+CL_iotaNoCert	(envfind @V13)	F	(str anonymous "Mod")	3	F
+CL_iotaNoCert	(envfind @V13)	F	(str anonymous "rfl")	3	F
+CL_iotaNoCert	(envfind @V13)	F	(str (str anonymous "PChain") "use")	3	F
+CL_iotaNoCert	(envfind @V13)	F	(str anonymous "W")	0	F
+CL_iotaNoCert	(envfind @V13)	F	(str (str anonymous "List'") "map_cons")	0	F
+CL_iotaNoCert	(envfind @V13)	F	(str (str anonymous "Lam'") "elim_halt")	0	F
+CL_iotaNoCert	(envfind @V13)	F	(str (str anonymous "Dec") "decide_false")	0	F
+CL_iotaNoCert	(envfind @V13)	F	(str (str anonymous "PropPair") "intro")	0	F
+CL_iotaNoCert	(envfind @V13)	F	(str (str anonymous "Bool") "true")	1	F
+CL_iotaNoCert	(envfind @V13)	F	(str (str anonymous "Bool") "false")	1	F
+CL_iotaNoCert	(envfind @V13)	F	(str (str anonymous "And") "intro")	1	F
+CL_iotaNoCert	(envfind @V14)	T	anonymous	1	T
+CL_iotaNoCert	(envfind @V14)	T	(str (num (str anonymous "A") 7) "m")	1	T
+CL_iotaNoCert	(envfind @V14)	T	(str anonymous "Mod")	3	T
+CL_iotaNoCert	(envfind @V14)	T	(str anonymous "rfl")	3	T
+CL_iotaNoCert	(envfind @V14)	T	(str (str anonymous "PChain") "use")	3	T
+CL_iotaNoCert	(envfind @V14)	T	(str anonymous "t2")	3	T
+CL_iotaNoCert	(envfind @V14)	T	(str anonymous "W")	3	T
+CL_iotaNoCert	(envfind @V14)	T	(str (str anonymous "Lam'") "elim_halt")	0	T
+CL_iotaNoCert	(envfind @V14)	T	(str (str anonymous "Dec") "decide_false")	0	T
+CL_iotaNoCert	(envfind @V14)	T	(str (str anonymous "PropPair") "intro")	0	T
+CL_iotaNoCert	(envfind @V14)	T	(str (str anonymous "Bool") "true")	0	T
+CL_iotaNoCert	(envfind @V14)	T	(str (str anonymous "Bool") "false")	0	T
+CL_iotaNoCert	(envfind @V14)	T	(str (str anonymous "And") "intro")	1	T
+CL_iotaNoCert	(envfind @V14)	F	anonymous	1	F
+CL_iotaNoCert	(envfind @V14)	F	(str (num (str anonymous "A") 7) "m")	1	F
+CL_iotaNoCert	(envfind @V14)	F	(str anonymous "Mod")	1	F
+CL_iotaNoCert	(envfind @V14)	F	(str anonymous "rfl")	1	F
+CL_iotaNoCert	(envfind @V14)	F	(str (str anonymous "PChain") "use")	3	F
+CL_iotaNoCert	(envfind @V14)	F	(str anonymous "t2")	3	F
+CL_iotaNoCert	(envfind @V14)	F	(str anonymous "W")	3	F
+CL_iotaNoCert	(envfind @V14)	F	(str (str anonymous "List'") "map_cons")	3	F
+CL_iotaNoCert	(envfind @V14)	F	(str (str anonymous "Lam'") "elim_halt")	3	F
+CL_iotaNoCert	(envfind @V14)	F	(str (str anonymous "PropPair") "intro")	0	F
+CL_iotaNoCert	(envfind @V14)	F	(str (str anonymous "Bool") "true")	0	F
+CL_iotaNoCert	(envfind @V14)	F	(str (str anonymous "Bool") "false")	0	F
+CL_iotaNoCert	(envfind @V14)	F	(str (str anonymous "And") "intro")	0	F
+CL_iotaNoCert	(envfind @V15)	T	anonymous	0	T
+CL_iotaNoCert	(envfind @V15)	T	(str (num (str anonymous "A") 7) "m")	1	T
+CL_iotaNoCert	(envfind @V15)	T	(str anonymous "Mod")	1	T
+CL_iotaNoCert	(envfind @V15)	T	(str anonymous "rfl")	1	T
+CL_iotaNoCert	(envfind @V15)	T	(str (str anonymous "PChain") "use")	1	T
+CL_iotaNoCert	(envfind @V15)	T	(str anonymous "t2")	1	T
+CL_iotaNoCert	(envfind @V15)	T	(str anonymous "W")	3	T
+CL_iotaNoCert	(envfind @V15)	T	(str (str anonymous "List'") "map_cons")	3	T
+CL_iotaNoCert	(envfind @V15)	T	(str (str anonymous "Lam'") "elim_halt")	3	T
+CL_iotaNoCert	(envfind @V15)	T	(str (str anonymous "Dec") "decide_false")	3	T
+CL_iotaNoCert	(envfind @V15)	T	(str (str anonymous "PropPair") "intro")	3	T
+CL_iotaNoCert	(envfind @V15)	T	(str (str anonymous "Bool") "false")	0	T
+CL_iotaNoCert	(envfind @V15)	T	(str (str anonymous "And") "intro")	0	T
+CL_iotaNoCert	(envfind @V15)	F	anonymous	0	F
+CL_iotaNoCert	(envfind @V15)	F	(str (num (str anonymous "A") 7) "m")	0	F
+CL_iotaNoCert	(envfind @V15)	F	(str anonymous "Mod")	0	F
+CL_iotaNoCert	(envfind @V15)	F	(str anonymous "rfl")	1	F
+CL_iotaNoCert	(envfind @V15)	F	(str (str anonymous "PChain") "use")	1	F
+CL_iotaNoCert	(envfind @V15)	F	(str anonymous "t2")	1	F
+CL_iotaNoCert	(envfind @V15)	F	(str anonymous "W")	1	F
+CL_iotaNoCert	(envfind @V15)	F	(str (str anonymous "List'") "map_cons")	1	F
+CL_iotaNoCert	(envfind @V15)	F	(str (str anonymous "Lam'") "elim_halt")	3	F
+CL_iotaNoCert	(envfind @V15)	F	(str (str anonymous "Dec") "decide_false")	3	F
+CL_iotaNoCert	(envfind @V15)	F	(str (str anonymous "PropPair") "intro")	3	F
+CL_iotaNoCert	(envfind @V15)	F	(str (str anonymous "Bool") "true")	3	F
+CL_iotaNoCert	(envfind @V15)	F	(str (str anonymous "Bool") "false")	3	F

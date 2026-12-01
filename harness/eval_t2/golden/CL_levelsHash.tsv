@@ -1,0 +1,11 @@
+CL_levelsHash	[]	13
+CL_levelsHash	[zero]	6634225825881527916
+CL_levelsHash	[(param (str anonymous "u")) (succ zero)]	17471548416607809800
+CL_levelsHash	[zero zero zero]	8796611932825373643
+CL_levelsHash	[(param (str anonymous "v")) zero (param (str anonymous "v"))]	5896628916811231337
+CL_levelsHash	[(max (param (str anonymous "v")) (param (str anonymous "u"))) zero (max (param (str anonymous "v")) (param (str anonymous "u")))]	12307694832840301328
+CL_levelsHash	[(max (param (str anonymous "u")) (succ (param (str anonymous "u")))) zero (max (param (str anonymous "u")) (succ (param (str anonymous "u"))))]	839749777996432577
+CL_levelsHash	[(imax (param (str anonymous "u")) (succ (param (str anonymous "v")))) zero (imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))]	9815749973814887205
+CL_levelsHash	[(imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w")))) zero (imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w"))))]	15040254118043070993
+CL_levelsHash	[(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w")))) zero (max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))]	7551041827921459967
+CL_levelsHash	[(imax (succ zero) (param (str anonymous "u"))) zero (imax (succ zero) (param (str anonymous "u")))]	8966546977715180324

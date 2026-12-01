@@ -1,0 +1,21 @@
+trusted Lean declarations: 506 (given closure 505 = 487 + 18 roots, plus ConLeche.Level.byCases)
+with a HOL declaration: 474; top statements: 18; erased with a reason: 14; missing: 0
+pointers to declarations outside the trusted set: none
+proved lemmas inside the trusted theories (needed by termination proofs; not definitions): ['ConLeche.Expr.sizeB_instantiate1']
+  erased ConLeche.Expr.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.Expr.instBEq: erased: instance `BEq`: its function is written at each use
+  erased ConLeche.Expr.instDecidableEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.Level.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.Literal.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.Name.decEq: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.Term.instInhabitedTerm.default: erased: auxiliary constant of the derived `Inhabited` instance, inlined
+  erased ConLeche.instBEqLevel: erased: instance `BEq`: its function is written at each use
+  erased ConLeche.instBEqName: erased: instance `BEq`: its function is written at each use
+  erased ConLeche.instDecidableEqLevel: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqLiteral: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instDecidableEqName: erased: decision procedure for equality (type `Decidable (a = b)`): HOL `=`
+  erased ConLeche.instHashableExpr: erased: instance `Hashable`: its function is written at each use
+  erased ConLeche.instHashableLiteral: erased: instance `Hashable`: its function is written at each use
+  erased ConLeche.instHashableName: erased: instance `Hashable`: its function is written at each use
+  erased ConLeche.instInhabitedExpr.default: erased: auxiliary constant of the derived `Inhabited` instance, inlined
+COVERAGE OK: 506/506

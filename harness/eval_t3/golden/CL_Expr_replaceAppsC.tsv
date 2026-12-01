@@ -1,0 +1,420 @@
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E0	@E0
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E0	@E0
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E1	@E1
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PUnit") @E238)])	1	2	@E2	@E2
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "List") @E238)])	0	0	@E3	(lam (sort (succ (param (str anonymous "u")))) (lam (forallE (app @E238 @E95) (sort (param (str anonymous "u_1")))) (lam (app @E95 (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) (bvar 1))) (lam (forallE @E205 (forallE (app @E238 @E188) (forallE (app @E188 @E95) (app @E203 (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) (bvar 5)) @E205) (bvar 1)))))) (bvar 1)))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "List") @E95) (pair (str (str anonymous "List") "below") @E95)])	2	1	@E4	@E4
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Mod") @E95) (pair (str (str anonymous "Mod") "mk") @E95)])	2	1	@E5	@E5
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "LE") "le") @E95)])	1	2	@E6	@E6
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "List") @E95) (pair (str anonymous "Char") @E95)])	0	0	@E7	(lam (app @E95 @E95) (app (app (const (str (str anonymous "String") "ofByteArray") []) (app (const (str (str anonymous "List") "utf8Encode") []) @E95)) (app (const (str (str (str anonymous "String") "ofList") "_proof_1") []) @E95)))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "C") @E95) (pair (str anonymous "F") @E95)])	0	0	@E8	(lam @E239 (lam @E95 (lam @E239 (lam (forallE (app (app (app @E95 @E205) (bvar 1)) @E95) @E275) (lam (forallE (app (app (app @E95 @E188) @E205) @E262) (forallE @E205 (app @E205 (app (app (app (app (app (const (str (str anonymous "C") "mk") []) (bvar 5)) @E203) @E188) (bvar 1)) @E95)))) (lam (app (app (app @E95 @E203) @E188) @E262) (lam @E188 (app (app @E205 (bvar 1)) @E95))))))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E9	@E9
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E10	@E10
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E11	@E11
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E12	@E12
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "RPin") @E238)])	2	1	@E12	@E12
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "AT") @E238)])	2	1	@E13	@E13
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "List'") @E238)])	1	2	@E14	@E14
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Exists") @E238)])	0	0	@E15	(lam @E275 (lam (forallE @E95 @E238) (lam (forallE (app (app @E238 (bvar 1)) @E95) @E238) (lam (forallE @E205 (forallE (app @E205 @E95) (app @E205 (app (app (app (app (const (str (str anonymous "Exists") "intro") [(param (str anonymous "u"))]) @E203) @E188) (bvar 1)) @E95)))) (lam @E188 (lam (app @E188 @E95) (app (app @E205 (bvar 1)) @E95)))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Const") @E238)])	0	0	@E16	(forallE (app (app @E238 @E262) (forallE @E292 (forallE @E292 (forallE (app (app (const (str anonymous "P") []) @E292) (bvar 1)) @E102)))) (const (str anonymous "T") []))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Decidable") @E95) (pair (str (str anonymous "Decidable") "isTrue") @E95)])	2	1	@E17	@E17
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c68") @E95)])	1	2	@E18	@E18
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c150") @E95)])	1	2	@E19	@E19
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c232") @E95)])	0	0	@E20	@E95
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E21	@E21
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E22	@E22
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E23	@E23
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E24	@E24
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E25	@E25
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Ev") @E238)])	2	1	@E25	@E25
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E238)])	1	2	@E26	@E26
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "MyEq") @E238)])	1	2	@E27	@E27
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Color") @E238)])	0	0	@E28	(forallE (forallE @E238 @E275) (forallE @E238 (forallE (app (bvar 1) (const (str (str anonymous "Color") "red") [])) (forallE (app @E205 (const (str (str anonymous "Color") "green") [])) (forallE (app @E188 (const (str (str anonymous "Color") "blue") [])) (app @E203 @E188))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Or'") @E95) (pair (str anonymous "Not") @E95)])	2	1	@E29	@E29
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "delta") @E95) (pair (str anonymous "omega") @E95)])	2	1	@E30	@E30
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Int") @E95) (pair (str (str anonymous "Int") "rec") @E95)])	1	2	@E31	@E31
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "S") @E95) (pair (str anonymous "Nat") @E95)])	0	0	@E32	(forallE (forallE @E95 @E275) (forallE (forallE @E95 (app (bvar 1) (app (const (str (str anonymous "S") "mk") []) @E95))) (forallE @E95 (app @E205 @E95))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "SR") @E95) (pair (str anonymous "Eq") @E95)])	0	0	@E33	(forallE @E95 (app (app (app @E95 @E95) @E95) @E95))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E34	@E34
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E35	@E35
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E36	@E36
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E37	@E37
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "InModelMutual") "A") @E238)])	2	1	@E37	@E37
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "InModelNested") "Op") @E238)])	2	1	@E38	@E38
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	1	2	@E39	@E39
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Eq") "refl") @E238)])	0	0	@E40	(app (app @E238 @E262) (app @E107 (app (const (str anonymous "instOfNatNat") []) @E217)))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E238)])	0	0	@E41	(app (app (app @E238 @E262) (app (app (const (str (str anonymous "Nat") "sub") []) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 9))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 9))))) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 4))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 4)))))) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 5))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 5)))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "rfl") @E95) (pair (str anonymous "Nat") @E95)])	2	1	@E42	@E42
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "eq_false") @E95) (pair (str anonymous "And") @E95)])	1	2	@E43	@E43
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "L") @E95) (pair (str (str anonymous "L") "nil") @E95)])	1	2	@E44	@E44
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "P2D") @E95)])	0	0	@E45	(forallE @E239 (forallE (forallE @E95 @E239) (forallE (bvar 1) (forallE (app (bvar 1) @E95) (forallE (app (app @E95 @E188) @E205) (app (app @E95 @E203) @E188))))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E46	@E46
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E47	@E47
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E48	@E48
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E49	@E49
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E50	@E50
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	2	1	@E50	@E50
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "T") @E238)])	1	2	@E51	@E51
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "T") @E238)])	1	2	@E52	@E52
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Lean") "SourceInfo") @E238)])	0	0	@E53	(lam (forallE @E238 @E275) (lam (forallE (const (str (str anonymous "Substring") "Raw") []) (forallE (const (str (str (str anonymous "String") "Pos") "Raw") []) (forallE (const (str (str anonymous "Substring") "Raw") []) (forallE (const (str (str (str anonymous "String") "Pos") "Raw") []) (app @E203 (app (app (app (app (const (str (str (str anonymous "Lean") "SourceInfo") "original") []) @E188) @E205) (bvar 1)) @E95)))))) (lam (forallE (const (str (str (str anonymous "String") "Pos") "Raw") []) (forallE (const (str (str (str anonymous "String") "Pos") "Raw") []) (forallE @E251 (app @E203 @E112)))) (lam (app @E205 (const (str (str (str anonymous "Lean") "SourceInfo") "none") [])) (lam (const (str (str (str anonymous "String") "Pos") "Raw") []) (lam (const (str (str (str anonymous "String") "Pos") "Raw") []) (lam @E251 (app (app (app @E203 @E205) (bvar 1)) @E95))))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "T") @E95) (pair (str (str anonymous "T") "mk") @E95)])	2	1	@E54	@E54
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Bool") @E95) (pair (str anonymous "BoolWrap") @E95)])	2	1	@E55	@E55
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c369") @E95)])	1	2	@E56	@E56
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c451") @E95)])	0	0	@E57	@E95
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c532") @E95)])	0	0	@E58	@E95
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E59	@E59
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E60	@E60
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E61	@E61
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E62	@E62
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c859") @E238)])	2	1	@E62	@E62
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c941") @E238)])	2	1	@E63	@E63
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c1023") @E238)])	1	2	@E64	@E64
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c1105") @E238)])	0	0	@E65	@E238
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c1186") @E238)])	0	0	@E66	@E238
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c1268") @E95)])	2	1	@E67	@E67
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c1350") @E95)])	1	2	@E68	@E68
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c1432") @E95)])	1	2	@E69	@E69
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Acc'") @E95) (pair (str (str anonymous "Acc'") "intro") @E95)])	0	0	@E70	(forallE @E239 (forallE (forallE @E95 (forallE (bvar 1) @E238)) (forallE (forallE (bvar 1) (forallE (app (app (app @E95 @E205) (bvar 1)) @E95) @E275)) (forallE (forallE @E205 (forallE (forallE @E188 (forallE (app (app @E188 @E95) (bvar 1)) (app (app (app @E95 (bvar 5)) @E203) (bvar 1)))) (forallE (forallE @E203 (forallE (app (app @E203 @E95) @E205) (app (app @E203 (bvar 1)) (app (app @E205 (bvar 1)) @E95)))) (app (app @E188 @E205) (app (app (app (app @E95 (bvar 5)) @E203) @E205) (bvar 1)))))) (forallE @E188 (forallE (app (app (app @E95 @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95)))))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E71	@E71
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E72	@E72
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E73	@E73
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E74	@E74
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E75	@E75
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "T") @E238)])	2	1	@E75	@E75
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "UT") @E238)])	1	2	@E76	@E76
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "MA") @E238)])	1	2	@E77	@E77
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "U") @E238)])	0	0	@E78	(lam (forallE @E238 @E275) (lam (forallE (const (str anonymous "T") []) @E275) (lam (app (bvar 1) @E291) (lam (forallE (app (app (const (str anonymous "Const") []) @E262) (forallE @E238 (forallE @E238 (forallE (app (app (const (str anonymous "P") []) @E238) (bvar 1)) (app (app (const (str anonymous "R") []) (app (app (const (str anonymous "P") []) @E238) @E205)) (app (app (const (str anonymous "id") [zero]) (app (app (const (str anonymous "P") []) @E238) (bvar 1))) @E95)))))) (app @E205 (app @E111 @E95))) (lam (app (app (const (str anonymous "Const") []) @E262) (forallE @E238 (forallE @E238 (forallE (app (app (const (str anonymous "P") []) @E238) (bvar 1)) (app (app (const (str anonymous "R") []) (app (app (const (str anonymous "P") []) @E238) @E205)) (app (app (const (str anonymous "id") [zero]) (app (app (const (str anonymous "P") []) @E238) (bvar 1))) @E95)))))) (app (bvar 1) @E95))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Lam'") @E95) (pair (str (str anonymous "Lam'") "halt") @E95)])	2	1	@E79	@E79
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Int") @E95) (pair (str anonymous "Nat") @E95)])	2	1	@E80	@E80
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "T") @E95) (pair (str anonymous "K") @E95)])	1	2	@E81	@E81
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "InModelGroups") "H") @E95) (pair (str (str anonymous "InModelGroups") "TT") @E95)])	0	0	@E82	(lam (forallE @E95 @E275) (lam (forallE (app @E95 (app (const (str anonymous "List") [zero]) @E95)) @E275) (lam (forallE (app (const (str anonymous "List") [zero]) @E95) @E275) (lam (forallE (app (const (str anonymous "List") [zero]) (app @E95 (app (const (str anonymous "List") [zero]) @E95))) @E275) (lam (forallE (app @E95 (app (const (str anonymous "List") [zero]) @E95)) (forallE (app @E188 @E95) (app (bvar 5) (app (const (str (str (str anonymous "InModelGroups") "H") "mk") []) (bvar 1))))) (lam (forallE (app (const (str anonymous "List") [zero]) @E95) (forallE (app @E188 @E95) (app (bvar 5) (app (app (const (str (str (str anonymous "InModelGroups") "TT") "text") []) (app (const (str anonymous "List") [zero]) @E95)) (bvar 1))))) (lam (forallE (app (const (str anonymous "List") [zero]) (app @E95 (app (const (str anonymous "List") [zero]) @E95))) (forallE (app @E188 @E95) (app (bvar 6) (app (app (const (str (str (str anonymous "InModelGroups") "TT") "node") []) (app (const (str anonymous "List") [zero]) @E95)) (bvar 1))))) (lam (app @E203 (app @E100 @E95)) (lam (forallE @E95 (forallE (app (const (str anonymous "List") [zero]) @E95) (forallE (app (bvar 9) (bvar 1)) (forallE (app (bvar 8) (bvar 1)) (app (bvar 9) (app (app (app (const (str (str anonymous "List") "cons") [zero]) @E95) @E188) @E205)))))) (lam (app (bvar 5) (app @E100 (app @E95 (app (const (str anonymous "List") [zero]) @E95)))) (lam (forallE (app @E95 (app (const (str anonymous "List") [zero]) @E95)) (forallE (app (const (str anonymous "List") [zero]) (app @E95 (app (const (str anonymous "List") [zero]) @E95))) (forallE (app (bvar 10) (bvar 1)) (forallE (app (bvar 9) (bvar 1)) (app (bvar 10) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app @E95 (app (const (str anonymous "List") [zero]) @E95))) @E188) @E205)))))) @E188)))))))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "InModelNested") "Tree") @E95) (pair (str anonymous "List") @E95)])	0	0	@E83	(lam @E239 (lam (forallE (app @E95 @E95) @E275) (lam (app @E95 (bvar 1)) (lam (forallE @E205 (forallE (app @E95 (app @E95 @E188)) (app @E188 (app (app (app (const (str (str (str anonymous "InModelNested") "Tree") "node") []) @E203) (bvar 1)) @E95)))) (app (app (app (app (app (app (app (const (str (str (str anonymous "InModelNested") "Tree") "rec") [(param (str anonymous "u"))]) @E188) @E205) (lam (app @E95 (app @E95 @E188)) @E318)) (lam @E188 (lam (app @E95 (app @E95 @E203)) (lam @E318 (app (app @E188 @E205) (bvar 1)))))) (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])) (lam (app @E95 @E188) (lam (app @E95 (app @E95 @E203)) (lam (app @E203 (bvar 1)) (lam @E318 (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])))))) (bvar 1))))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E84	@E84
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E85	@E85
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E86	@E86
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E87	@E87
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "P2") @E238)])	2	1	@E87	@E87
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	2	1	@E88	@E88
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Pair") @E238)])	1	2	@E89	@E89
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "J") @E238)])	0	0	@E90	(forallE @E239 (forallE (forallE (app @E238 @E95) @E275) (forallE (forallE (app (const (str anonymous "Box") []) (app @E238 (bvar 1))) @E275) (forallE (forallE (forallE @E262 (app (const (str anonymous "Box") []) (app @E238 @E188))) (forallE (forallE @E262 (app @E205 (app (bvar 1) @E95))) (app @E188 (app (app (const (str (str anonymous "J") "node") []) @E203) (bvar 1))))) (forallE (forallE (app @E238 @E188) (forallE (app @E188 @E95) (app @E188 (app (app @E139 (app @E238 (bvar 5))) (bvar 1))))) (forallE (app @E238 @E203) (app @E203 @E95)))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	0	0	@E91	(forallE @E238 (forallE (app (const (str anonymous "WideRel") []) @E95) (app (app (app (const (str anonymous "Eq") [(succ zero)]) @E238) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E238) @E238) @E238) (app (app (const (str anonymous "instHAdd") [zero]) @E238) (const (str anonymous "instAddNat") []))) (bvar 1)) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E238) (lit (natVal 31))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 31)))))) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E238) @E238) @E238) (app (app (const (str anonymous "instHAdd") [zero]) @E238) (const (str anonymous "instAddNat") []))) (bvar 1)) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E238) (lit (natVal 31))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 31))))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str anonymous "WideRel") @E95)])	2	1	@E92	@E92
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str anonymous "T") @E95)])	1	2	@E93	@E93
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "T") @E95) (pair (str anonymous "List") @E95)])	1	2	@E94	@E94
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E95	@E95
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E96	@E96
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E97	@E97
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E98	@E98
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E99	@E99
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E100	@E100
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "List") "nil") @E238)])	2	1	@E100	@E100
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E238)])	1	2	@E101	@E101
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "R") @E238)])	1	2	@E102	@E102
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "MyEq") @E238)])	0	0	@E103	(app (app (app @E238 @E238) (bvar 1)) @E95)
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "absurd") @E95)])	2	1	@E104	@E104
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "Int") "rec") @E95)])	2	1	@E105	@E105
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "VecB") @E95)])	1	2	@E106	@E106
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "OfNat") "ofNat") @E95) (pair (str anonymous "Nat") @E95)])	0	0	@E107	(app (app @E95 @E95) @E217)
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "instOfNatNat") @E95)])	0	0	@E108	(app @E95 (lit (natVal 80000)))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E109	@E109
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E110	@E110
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E111	@E111
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E112	@E112
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str (str anonymous "Lean") "SourceInfo") "synthetic") @E238)])	2	1	@E112	@E112
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Acc'") @E238)])	2	1	@E113	@E113
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Nat") "ble") @E238)])	1	2	@E114	@E114
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Bool") "noConfusion") @E238)])	0	0	@E115	(app (app (app @E238 (const (str anonymous "False") [])) (const (str (str anonymous "Bool") "true") [])) (const (str (str anonymous "Bool") "false") []))
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Nat") "isValidChar") @E238)])	0	0	@E116	(app @E238 @E95)
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "LT") "lt") @E95) (pair (str anonymous "Nat") @E95)])	2	1	@E117	@E117
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "R") "rec_1") @E95)])	1	2	@E118	@E118
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E119	@E119
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "List") "cons") @E95) (pair (str anonymous "RR") @E95)])	0	0	@E120	(app (app (app @E95 (app @E95 (bvar 8))) @E188) @E205)
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E121	@E121
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E122	@E122
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E123	@E123
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E124	@E124
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E125	@E125
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Lam'") @E238)])	2	1	@E125	@E125
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Int") "rec") @E238)])	1	2	@E126	@E126
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "T") "rec") @E238)])	1	2	@E127	@E127
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "List") @E238)])	0	0	@E128	(forallE (app @E238 (app (const (str (str anonymous "InModelGroups") "TT") []) (app @E238 (const (str (str anonymous "InModelGroups") "H") [])))) (forallE (app (bvar 10) (bvar 1)) (forallE (app (bvar 9) (bvar 1)) (app (bvar 10) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str (str anonymous "InModelGroups") "TT") []) (app @E238 (const (str (str anonymous "InModelGroups") "H") [])))) @E188) @E205)))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str (str anonymous "InModelNested") "Tree") "rec") @E238)])	0	0	@E129	(app (app (app @E238 @E188) @E205) (lam (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E188)) @E318))
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Nat") "below") @E95) (pair (str anonymous "Nat") @E95)])	2	1	@E130	@E130
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Nat") "decLe") @E95)])	1	2	@E131	@E131
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Not") @E95) (pair (str anonymous "False") @E95)])	1	2	@E132	@E132
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E95)])	0	0	@E133	(app (app @E95 (bvar 5)) (bvar 1))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E134	@E134
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E135	@E135
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E136	@E136
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E137	@E137
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E138	@E138
+CL_Expr_replaceAppsC	(apptbl [(pair (num (str (str (str (str anonymous "J") "_model") "_impl") "tag") 2) @E238)])	2	1	@E138	@E138
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Box") "mk") @E238)])	1	2	@E139	@E139
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "T") "rec_1") @E238)])	1	2	@E140	@E140
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Vec") "cons") @E238)])	0	0	@E141	(app (app (app (app @E238 (app (const (str anonymous "T") []) (bvar 9))) @E203) @E188) @E205)
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Prod") "mk") @E95) (pair (str anonymous "T") @E95)])	2	1	@E142	@E142
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "Bool") "true") @E95)])	2	1	@E143	@E143
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Bool") "true") @E95) (pair (str (str anonymous "Nat") "zero") @E95)])	1	2	@E144	@E144
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "Bool") "true") @E95)])	0	0	@E145	(letE @E95 @E95 (const (str (str anonymous "Nat") "zero") []))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "Bool") "true") @E95)])	0	0	@E146	(letE @E95 @E95 @E95)
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E147	@E147
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E148	@E148
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E149	@E149
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E150	@E150
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "E") @E238)])	2	1	@E150	@E150
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Bad") @E238)])	2	1	@E151	@E151
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "True") @E238)])	1	2	@E152	@E152
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "True") @E238)])	0	0	@E153	@E153
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E154	@E154
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E155	@E155
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "f") @E95)])	1	2	@E156	@E156
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "f") @E95)])	1	2	@E157	@E157
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "f") @E95)])	0	0	@E158	(forallE (forallE (sort (succ (imax (param (str anonymous "v")) (succ (succ (succ zero)))))) (app (forallE (sort (max (imax (param (str anonymous "v")) zero) (param (str anonymous "u")))) @E95) (lam @E203 (sort (succ (succ (max zero (param (str anonymous "u"))))))))) @E203)
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E159	@E159
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E160	@E160
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E161	@E161
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E162	@E162
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E163	@E163
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	2	1	@E163	@E163
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	1	2	@E164	@E164
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "A") "b") @E238)])	1	2	@E165	@E165
+CL_Expr_replaceAppsC	(apptbl [(pair (num (str anonymous "x") 3) @E238)])	0	0	@E166	@E238
+CL_Expr_replaceAppsC	(apptbl [(pair (num (str anonymous "x") 3) @E95) (pair (str anonymous "Nat") @E95)])	2	1	@E167	@E167
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "f") @E95) (pair (num (str anonymous "x") 3) @E95)])	2	1	@E168	@E168
+CL_Expr_replaceAppsC	(apptbl [(pair (num (str anonymous "x") 3) @E95)])	1	2	@E169	@E169
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (num (str anonymous "x") 3) @E95)])	0	0	@E170	(proj (str anonymous "Nat") 1 @E95)
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E171	@E171
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E172	@E172
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E173	@E173
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E174	@E174
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E175	@E175
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E175	@E175
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "f") @E238)])	2	1	@E176	@E176
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "A") "b") @E238)])	1	2	@E177	@E177
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "f") @E238)])	0	0	@E178	@E238
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	0	0	@E179	(proj (str anonymous "Nat") 1 @E238)
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "A") "b") @E95) (pair (str anonymous "Nat") @E95)])	2	1	@E180	@E180
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E181	@E181
+CL_Expr_replaceAppsC	(apptbl [(pair (num (str anonymous "x") 3) @E95)])	1	2	@E182	@E182
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "A") "b") @E95)])	0	0	@E183	(app (app (app @E95 @E95) (forallE (sort (imax (param (str anonymous "v")) (imax (param (str anonymous "v")) zero))) @E95)) (letE (fvar 2 @E95) (forallE @E188 @E238) (lam @E95 @E95)))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E184	@E184
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E185	@E185
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E186	@E186
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E187	@E187
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E188	@E188
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E188	@E188
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E189	@E189
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	1	2	@E190	@E190
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "A") "b") @E238)])	0	0	@E191	@E238
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E192	@E192
+CL_Expr_replaceAppsC	(apptbl [(pair (num (str anonymous "x") 3) @E95) (pair (str (str anonymous "A") "b") @E95)])	2	1	@E193	@E193
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "A") "b") @E95)])	1	2	@E194	@E194
+CL_Expr_replaceAppsC	(apptbl [(pair (num (str anonymous "x") 3) @E95)])	0	0	@E195	@E95
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (num (str anonymous "x") 3) @E95)])	0	0	@E196	(app (proj (str anonymous "Nat") 2 (proj (str anonymous "Nat") 2 (lam (sort (imax (param (str anonymous "v")) zero)) @E95))) (lam @E188 (lam (bvar 1) (letE @E238 (const (str anonymous "f") []) @E95))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E197	@E197
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E198	@E198
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E199	@E199
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E200	@E200
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E200	@E200
+CL_Expr_replaceAppsC	(apptbl [(pair (num (str anonymous "x") 3) @E238)])	2	1	@E201	@E201
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "A") "b") @E238)])	1	2	@E202	@E202
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E203	@E203
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "A") "b") @E238)])	0	0	@E204	(forallE (lam (forallE (letE @E238 @E188 @E188) (fvar 0 (const (num (str anonymous "x") 3) []))) (forallE @E205 (letE @E184 (const (num (str anonymous "x") 3) []) @E238))) (forallE (sort (imax (param (str anonymous "v")) (max zero (param (str anonymous "u"))))) (forallE (lam (const (str anonymous "f") []) @E262) (forallE (const (num (str anonymous "x") 3) []) (sort (imax (param (str anonymous "v")) (max (imax (param (str anonymous "v")) (max zero (param (str anonymous "u")))) (param (str anonymous "u")))))))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E205	@E205
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E206	@E206
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "f") @E95)])	1	2	@E207	@E207
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "A") "b") @E95) (pair (str anonymous "Nat") @E95)])	0	0	@E208	@E208
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E209	@E209
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E210	@E210
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E211	@E211
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E212	@E212
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E213	@E213
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E213	@E213
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E214	@E214
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E215	@E215
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E216	@E216
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E217	@E217
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E218	@E218
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E219	@E219
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat.succ") @E95)])	0	0	@E220	@E95
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Nat") "succ") @E95)])	0	0	@E221	(app @E95 (lit (natVal 3)))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E222	@E222
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E223	@E223
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E224	@E224
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E225	@E225
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E225	@E225
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "c") @E238)])	2	1	@E226	@E226
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E227	@E227
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PropPair") @E238)])	0	0	@E228	(forallE @E238 (forallE @E238 (forallE (app (app @E238 (bvar 1)) @E95) (bvar 1))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PropPair") @E238)])	0	0	@E229	(forallE @E238 (forallE @E238 (forallE (app (app @E238 (bvar 1)) @E95) @E205)))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PropPair") @E95)])	2	1	@E230	@E230
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PropPair") @E95)])	1	2	@E231	@E231
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PropPair") @E95)])	1	2	@E232	@E232
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PropPair") @E95)])	0	0	@E233	(forallE @E238 (forallE @E238 (forallE (app (app @E95 (bvar 1)) @E95) (app (app @E95 (bvar 1)) @E205))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E234	@E234
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E235	@E235
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E236	@E236
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E237	@E237
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E238	@E238
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E238	@E238
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E239	@E239
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "True") "intro") @E238)])	1	2	@E240	@E240
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	0	0	@E241	(forallE (sort (succ (param (str anonymous "u")))) (forallE @E238 (sort (succ (param (str anonymous "u"))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "OfNat") "mk") @E95)])	2	1	@E242	@E242
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "True") @E95) (pair (str (str anonymous "True") "intro") @E95)])	2	1	@E243	@E243
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E95)])	1	2	@E244	@E244
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E95)])	0	0	@E245	(forallE @E275 (forallE @E95 (app (app (app @E95 (bvar 1)) @E95) @E95)))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "True") @E95) (pair (str (str anonymous "True") "intro") @E95)])	0	0	@E246	(forallE (forallE @E95 @E275) (forallE (app @E95 @E95) (forallE @E95 (app @E205 @E95))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E247	@E247
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E248	@E248
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E249	@E249
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E250	@E250
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "And") @E238)])	2	1	@E250	@E250
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Bool") @E238)])	2	1	@E251	@E251
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	1	2	@E252	@E252
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Even") @E238)])	0	0	@E253	(app @E238 (const (str (str anonymous "Nat") "zero") []))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "VecB") @E238)])	0	0	@E254	(forallE (app @E238 (app (const (str (str anonymous "Nat") "succ") []) (app (const (str (str anonymous "Nat") "succ") []) (const (str (str anonymous "Nat") "zero") [])))) @E251)
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Even") @E95) (pair (str (str anonymous "Nat") "succ") @E95)])	2	1	@E255	@E255
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Bool") @E95) (pair (str (str anonymous "Bool") "false") @E95)])	1	2	@E256	@E256
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str anonymous "Bool") @E95)])	1	2	@E257	@E257
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Bool") @E95) (pair (str (str anonymous "Bool") "false") @E95)])	0	0	@E258	(forallE (forallE @E95 @E275) (forallE (app @E95 @E95) (forallE (app (bvar 1) (const (str (str anonymous "Bool") "true") [])) (forallE @E95 (app @E188 @E95)))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "VecB") @E95) (pair (str (str anonymous "Nat") "succ") @E95)])	0	0	@E259	(lam (app @E95 (app @E95 (app @E95 (const (str (str anonymous "Nat") "zero") [])))) (app (app (app (app (app (const (str (str anonymous "VecB") "rec") [(succ zero)]) (lam @E262 (lam (app @E95 @E95) @E251))) (const (str (str anonymous "Bool") "true") [])) (lam @E262 (lam @E251 (lam (app @E95 (bvar 1)) (lam @E251 @E205))))) (app @E95 (app @E95 (const (str (str anonymous "Nat") "zero") [])))) @E95))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E260	@E260
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E261	@E261
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E262	@E262
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E263	@E263
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Chain") @E238)])	2	1	@E263	@E263
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	2	1	@E264	@E264
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PChain") @E238)])	1	2	@E265	@E265
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Eq") "refl") @E238)])	0	0	@E266	(lam @E275 (lam @E95 (app (app @E238 (bvar 1)) @E95)))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Dep") @E238)])	0	0	@E267	(lam (sort (succ (param (str anonymous "u")))) (lam (forallE @E95 (sort (succ (param (str anonymous "u"))))) (lam (app (app @E238 (bvar 1)) @E95) (proj (str anonymous "Dep") 1 @E95))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Dep") @E95) (pair (str (str anonymous "Dep") "a") @E95)])	2	1	@E268	@E268
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Dep") @E95)])	1	2	@E269	@E269
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "Nat") "zero") @E95)])	1	2	@E270	@E270
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str anonymous "OfNat") @E95)])	0	0	@E271	(forallE (sort (succ (param (str anonymous "u")))) (forallE @E95 (forallE (forallE (app (app @E95 (bvar 1)) @E95) (sort (param (str anonymous "u_1")))) (forallE (forallE @E205 (app (bvar 1) (app (app (app (const (str (str anonymous "OfNat") "mk") [(param (str anonymous "u"))]) @E188) @E205) @E95))) (forallE (app (app @E95 @E188) @E205) (app @E205 @E95))))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E272	@E272
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E273	@E273
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E274	@E274
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E275	@E275
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E276	@E276
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E276	@E276
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Eq") "refl") @E238)])	1	2	@E277	@E277
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	1	2	@E278	@E278
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PProd") @E238)])	0	0	@E279	(forallE @E275 (forallE (sort (param (str anonymous "v"))) (forallE (bvar 1) (forallE (bvar 1) (app (app @E238 @E188) @E205)))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "outParam") @E95) (pair (str anonymous "HMul") @E95)])	2	1	@E280	@E280
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "outParam") @E95) (pair (str anonymous "HMul") @E95)])	2	1	@E281	@E281
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "Nat") "rec") @E95)])	1	2	@E282	@E282
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "Nat") "below") @E95)])	0	0	@E283	(forallE (forallE @E95 @E275) (forallE @E95 (forallE (forallE @E95 (forallE (app (app @E95 @E205) @E95) (app @E188 (bvar 1)))) (app (app (const (str anonymous "PProd") [(param (str anonymous "u")) (max (succ zero) (param (str anonymous "u")))]) (app @E205 (bvar 1))) (app (app @E95 @E205) (bvar 1))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E95) (pair (str (str anonymous "Eq") "refl") @E95)])	0	0	@E284	(forallE (sort (param (str anonymous "u_1"))) (forallE @E95 (forallE (forallE (bvar 1) (forallE (app (app (app @E95 @E205) (bvar 1)) @E95) @E275)) (forallE (app (app @E95 (bvar 1)) (app (app @E95 @E205) (bvar 1))) (forallE @E188 (forallE (app (app (app @E95 @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95)))))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E285	@E285
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E286	@E286
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E287	@E287
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E288	@E288
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	2	1	@E288	@E288
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "S") "mk") @E238)])	2	1	@E289	@E289
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Eq") "refl") @E238)])	1	2	@E290	@E290
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "U") "mk") @E238)])	0	0	@E291	@E238
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "U") @E238)])	0	0	@E292	@E238
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "V") @E95)])	2	1	@E293	@E293
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "V") "v") @E95)])	1	2	@E294	@E294
+CL_Expr_replaceAppsC	(apptbl [(pair (str (str anonymous "Eq") "refl") @E95) (pair (str anonymous "U") @E95)])	1	2	@E295	@E295
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E95) (pair (str anonymous "U") @E95)])	0	0	@E296	(app (app (app @E95 @E95) @E291) (const (str anonymous "u") []))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E297	@E297
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E298	@E298
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E299	@E299
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E300	@E300
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E301	@E301
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "True") @E238)])	2	1	@E301	@E301
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "T") @E238)])	1	2	@E302	@E302
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "True") @E238)])	1	2	@E303	@E303
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Bool") @E238)])	0	0	@E304	(forallE @E238 (forallE (const (str anonymous "Bar") []) (const (str anonymous "W") [])))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "True") @E95) (pair (str anonymous "Q") @E95)])	2	1	@E305	@E305
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "True") @E95) (pair (str anonymous "T") @E95)])	2	1	@E306	@E306
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Bar") @E95) (pair (str anonymous "W") @E95)])	1	2	@E307	@E307
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "True") @E95) (pair (str anonymous "T") @E95)])	0	0	@E308	(forallE (forallE @E95 @E95) (app (app (app (const (str anonymous "Eq") [(succ zero)]) (forallE @E95 @E95)) (app @E111 (app (const (str (str anonymous "T") "val") []) (app @E95 @E240)))) (lam @E95 (app (bvar 1) @E95))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "W") @E95) (pair (str anonymous "Bool") @E95)])	0	0	@E309	(lam (forallE @E95 @E275) (lam (forallE @E95 (forallE (const (str anonymous "Bar") []) (app @E205 (app (app (const (str (str anonymous "W") "mk") []) (bvar 1)) @E95)))) (lam @E95 (lam (const (str anonymous "Bar") []) (app (app @E205 (bvar 1)) @E95)))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E310	@E310
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E311	@E311
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E312	@E312
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E313	@E313
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "P") @E238)])	2	1	@E313	@E313
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "P") @E238)])	2	1	@E314	@E314
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "P") @E238)])	1	2	@E315	@E315
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "P") @E238)])	0	0	@E316	(lam @E238 (lam (forallE (app @E238 @E95) @E275) (lam (forallE (bvar 1) (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) @E205) @E95))) (lam @E205 (app (bvar 1) @E95)))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "P") @E238)])	0	0	@E317	(forallE @E238 (forallE (forallE (app @E238 @E95) @E275) (forallE (forallE (bvar 1) (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) @E205) @E95))) (forallE (app @E238 @E205) (app @E205 @E95)))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PUnit") @E95)])	2	1	@E318	@E318
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PUnit") @E95) (pair (str anonymous "rfl") @E95)])	1	2	@E319	@E319
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PUnit") @E95) (pair (str (str anonymous "PUnit") "unit") @E95)])	1	2	@E320	@E320
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PUnit") @E95) (pair (str anonymous "rfl") @E95)])	0	0	@E321	(lam @E95 (lam @E95 (app (app @E95 @E95) (bvar 1))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E322	@E322
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E323	@E323
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E324	@E324
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E325	@E325
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E326	@E326
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "PUnit") @E238)])	2	1	@E326	@E326
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat'") @E238)])	1	2	@E327	@E327
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E328	@E328
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E238)])	0	0	@E329	(app (app (app @E238 @E327) (app (const (str (str anonymous "Nat'") "pred") []) (const (str (str anonymous "Nat'") "zero") []))) (const (str (str anonymous "Nat'") "zero") []))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat'") @E95) (pair (str anonymous "Eq") @E95)])	2	1	@E330	@E330
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat'") @E95) (pair (str anonymous "rfl") @E95)])	2	1	@E331	@E331
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat'") @E95) (pair (str (str anonymous "Nat'") "rec") @E95)])	1	2	@E332	@E332
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat'") @E95) (pair (str (str anonymous "Nat'") "zero") @E95)])	0	0	@E333	(lam (forallE @E95 @E275) (lam (app @E95 @E95) (lam (forallE @E95 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat'") "succ") []) (bvar 1))))) (bvar 1))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat'") @E95) (pair (str anonymous "Eq") @E95)])	0	0	@E334	(forallE @E95 (forallE @E95 (app (app (app @E95 @E95) (app (app (const (str (str anonymous "Nat'") "add") []) (bvar 1)) (app (const (str (str anonymous "Nat'") "succ") []) @E95))) (app (const (str (str anonymous "Nat'") "succ") []) (app (app (const (str (str anonymous "Nat'") "add") []) (bvar 1)) @E95)))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E335	@E335
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E336	@E336
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E337	@E337
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E338	@E338
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "And") @E238)])	2	1	@E338	@E338
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "And") @E238)])	2	1	@E339	@E339
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "And") @E238)])	1	2	@E340	@E340
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "And") @E238)])	0	0	@E341	(forallE @E238 (forallE @E238 (forallE (bvar 1) (forallE (bvar 1) (app (app @E238 @E188) @E205)))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "And") @E238)])	0	0	@E342	(forallE @E238 (forallE @E238 (forallE (app (app @E238 (bvar 1)) @E95) (app (app @E238 (bvar 1)) @E205))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "And") @E95) (pair (str (str anonymous "And") "intro") @E95)])	2	1	@E343	@E343
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "And") @E95) (pair (str (str anonymous "And") "intro") @E95)])	1	2	@E344	@E344
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Unit") @E95)])	1	2	@E345	@E345
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "LT") @E95) (pair (str anonymous "Nat") @E95)])	0	0	@E346	(app @E95 @E95)
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E347	@E347
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E348	@E348
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E349	@E349
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E350	@E350
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E351	@E351
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E238)])	2	1	@E351	@E351
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "HEq") @E238)])	1	2	@E352	@E352
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Add") @E238)])	1	2	@E353	@E353
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Eq") @E238)])	0	0	@E354	(lam @E275 (lam @E95 (lam (bvar 1) (lam (app (app (app @E238 @E205) (bvar 1)) @E95) (app (app (app (app (app (app (const (str (str anonymous "Eq") "rec") [zero (param (str anonymous "u"))]) @E188) @E205) (lam @E188 (lam (app (app (app @E238 @E203) @E188) @E95) (app (app (app @E238 (bvar 5)) (bvar 1)) @E203)))) (app (app (const (str anonymous "rfl") [(param (str anonymous "u"))]) @E188) @E205)) (bvar 1)) @E95)))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str anonymous "Term'") @E95)])	2	1	@E355	@E355
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str anonymous "CofixA'") @E95)])	2	1	@E356	@E356
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str anonymous "Term'") @E95)])	1	2	@E357	@E357
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E358	@E358
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "List") @E95)])	0	0	@E359	(forallE (sort (succ (param (str anonymous "u")))) (app @E95 @E95))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E360	@E360
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E361	@E361
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E362	@E362
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E363	@E363
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "RL") @E238)])	2	1	@E363	@E363
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "RL") @E238)])	2	1	@E364	@E364
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "TL") @E238)])	1	2	@E365	@E365
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "RL") @E238)])	0	0	@E366	(lam @E239 (lam (forallE (app @E238 @E95) @E275) (lam (forallE (app (const (str anonymous "List") [zero]) (app @E238 (bvar 1))) @E275) (lam (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app @E238 @E188)) (forallE (app @E205 @E95) (app @E203 (app (app (app (const (str (str anonymous "RL") "node") []) (bvar 5)) @E205) (bvar 1)))))) (lam (app (bvar 1) (app @E100 (app @E238 @E188))) (lam (forallE (app @E238 @E203) (forallE (app (const (str anonymous "List") [zero]) (app @E238 (bvar 5))) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app @E238 (bvar 8))) @E188) @E205)))))) (lam (bvar 5) (lam (app (const (str anonymous "List") [zero]) (app @E238 (bvar 6))) (app (app (app @E203 (bvar 1)) @E95) (app (app (app (app (app (app (app (const (str (str anonymous "RL") "rec_1") [(param (str anonymous "u"))]) (bvar 7)) (bvar 6)) (bvar 5)) @E203) @E188) @E205) @E95))))))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "TL") @E238)])	0	0	@E367	(forallE (forallE @E238 @E275) (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) @E275) (forallE (forallE (app (const (str anonymous "RL") []) @E238) @E275) (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) (forallE (app @E205 @E95) (app @E203 (app (const (str (str anonymous "TL") "node") []) (bvar 1))))) (forallE (app @E205 (app @E100 (app (const (str anonymous "RL") []) @E238))) (forallE (forallE (app (const (str anonymous "RL") []) @E238) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) (forallE (app @E203 (bvar 1)) (forallE (app (bvar 6) (bvar 1)) (app (bvar 7) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) @E238)) @E188) @E205)))))) (forallE (forallE @E238 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) (forallE @E119 (forallE @E119 (app (bvar 7) (app (app (app (const (str (str anonymous "RL") "node") []) @E238) @E188) @E205)))))) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) (app (bvar 6) @E95)))))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "RL") @E95) (pair (str anonymous "List") @E95)])	2	1	@E368	@E368
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "TL") @E95) (pair (str anonymous "List") @E95)])	1	2	@E369	@E369
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95)])	1	2	@E370	@E370
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Dec") @E95)])	0	0	@E371	(forallE @E238 (forallE @E95 (app @E95 (bvar 1))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E372	@E372
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E373	@E373
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E374	@E374
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E375	@E375
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E376	@E376
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "rfl") @E238)])	2	1	@E376	@E376
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Dec") @E238)])	1	2	@E377	@E377
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Opt") @E238)])	1	2	@E378	@E378
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Sum'") @E238)])	0	0	@E379	(forallE (sort (succ (param (str anonymous "u_1")))) (forallE (sort (succ (param (str anonymous "u_2")))) (forallE (forallE (app (app @E238 (bvar 1)) @E95) (sort (param (str anonymous "u_3")))) (forallE (app (app @E238 @E205) (bvar 1)) (forallE (forallE @E188 (app @E205 (app (app (app (const (str (str anonymous "Sum'") "inl") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) @E203) @E188) @E95))) (forallE (forallE @E188 (app @E188 (app (app (app (const (str (str anonymous "Sum'") "inr") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) (bvar 5)) @E203) @E95))) (app @E188 @E205)))))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E380	@E380
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "MyEq") @E95)])	2	1	@E381	@E381
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "MyEq") @E95)])	1	2	@E382	@E382
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "MyEq") @E95)])	0	0	@E383	(forallE @E275 (forallE @E95 (forallE (bvar 1) (forallE @E205 (forallE (app (app (app @E95 @E188) @E205) (bvar 1)) (forallE (app (app (app @E95 @E203) @E205) (bvar 1)) (app (app (app @E95 (bvar 5)) @E203) @E205)))))))
+CL_Expr_replaceAppsC	(apptbl [(pair (str anonymous "Nat") @E95) (pair (str (str anonymous "MyEq") "refl") @E95)])	0	0	@E384	(lam @E95 (app (app @E95 @E95) (app (app (app (app (app (app (const (str (str anonymous "MyEq") "rec") [(succ zero) (succ zero)]) @E95) @E95) (lam @E95 (lam (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E95) (bvar 1)) @E95) @E95))) (const (str (str anonymous "Nat") "zero") [])) @E95) (app (app @E95 @E95) @E95))))
+CL_Expr_replaceAppsC	(apptbl [])	2	1	@E385	@E385
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E386	@E386
+CL_Expr_replaceAppsC	(apptbl [])	1	2	@E387	@E387
+CL_Expr_replaceAppsC	(apptbl [])	0	0	@E388	@E388

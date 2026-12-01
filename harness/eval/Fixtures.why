@@ -1,0 +1,110 @@
+binder_name_proj::Nat	named Nat
+complete_m3_proj_param::List	named List
+basis_eq_other_names::Eq	named Eq
+corner_andpin_std::And	named And
+irrel_commit::Acc	named Acc
+nested_idx_param::Option	named Option
+corner_nest_or_prop::Or	named Or
+corner_nestw_u4_bad::Prod	named Prod
+corner_mutual_redex_other_refl::PUnit	named PUnit
+cmp_false_ax_s::False	named False
+direct_idx_defhead::Exists	named Exists
+direct_fix_tree::Tree	named Tree
+nested_unused_param::HEq	named HEq
+corner_rec_call_const_bad::Nat.le	named Nat.le
+acc_major_reduce::False	feature (0, 0, 0, (), False, True)
+restrict_a44_structure_nested::S	feature (0, 0, 1, ('container', 'ordinary'), (0, 0, 0), True)
+restrict_l9_nest_level_illtyped::T	feature (0, 0, 1, ('container',), (0, 0, 0), False)
+restrict_l9c1_nest_ctorless_illtyped::T	feature (0, 0, 1, ('container',), (0, 0, 0), True)
+ind_nest_prop::PAnd	feature (0, 0, 1, ('container',), (0, 1, 0), False)
+corner_nestind_d_idxred::TI	feature (0, 0, 1, ('container',), (0, 1, 0), True)
+corner_nest_or_prop::NOr	feature (0, 0, 1, ('container',), (1, 1, 0), False)
+restrict_b01_idx_only_bad::T	feature (0, 0, 1, ('container',), (1, 1, 0), True)
+direct_fix_struct_eta::Chain	feature (0, 0, 1, ('ordinary', 'reflexive'), False, True)
+nested_unused_param::P	feature (0, 0, 1, ('ordinary',), False, False)
+nested_unused_param::W	feature (0, 0, 1, ('ordinary',), False, True)
+direct_fix_prop_large::Loop	feature (0, 0, 1, ('reflexive',), False, True)
+corner_rec_empty_prefix::T	feature (0, 0, 1, (), False, False)
+natop_dep_thm::P	feature (0, 0, 1, (), False, True)
+nest_rose_prop::P	feature (0, 0, 2, ('container',), (0, 0, 0), False)
+corner_nestpos_neg_bad::NegT	feature (0, 0, 2, ('container',), (0, 0, 0), True)
+ind_nest_key_own_ctor::T	feature (0, 0, 2, ('container',), (0, 1, 0), True)
+restrict_a26_u4_attempt::T	feature (0, 0, 2, ('ordinary', 'reflexive'), False, True)
+corner_nestpos_sortprop_free::SortP	feature (0, 0, 2, ('ordinary',), False, False)
+ind_stub_univ::Nat'	feature (0, 0, 2, ('ordinary',), False, True)
+direct_fix_prop::Ev	feature (0, 0, 2, ('reflexive',), False, False)
+corner_tshadow_aux_unreached::N	feature (0, 0, 2, ('reflexive',), False, True)
+corner_nestkern_f4_prop_aux_bad::O	feature (0, 0, 2, (), False, False)
+ind_ctor_order::Color	feature (0, 0, 2, (), False, True)
+corner_rec_k4_foreign_level_bad::Color	feature (0, 0, 3, ('ordinary',), False, True)
+corner_rec_k7_let_major_bad::Color	feature (0, 0, 3, (), False, True)
+direct_fix_term::Lam'	feature (0, 0, 5, ('ordinary', 'reflexive'), False, True)
+ind_empty_idx::EmptyIdxP	feature (0, 1, 0, (), False, True)
+corner_rec_mono_large_bad::Hidden	feature (0, 1, 1, ('ordinary',), False, False)
+direct_idx_prop_large_bad::Hidden	feature (0, 1, 1, ('ordinary',), False, True)
+nested_unused_param::T	feature (0, 1, 1, (), False, True)
+ind_mutual_idxsort_bad::IdxSort.NT	feature (0, 1, 2, ('container', 'ordinary'), (0, 0, 1), True)
+indexed_vec::Even	feature (0, 1, 2, ('ordinary', 'reflexive'), False, False)
+indexed_vec::VecB	feature (0, 1, 2, ('ordinary', 'reflexive'), False, True)
+direct_idx_vec::Par	feature (0, 1, 2, (), False, True)
+direct_fix_acc_large::Up	feature (0, 2, 1, ('ordinary', 'reflexive'), False, True)
+corner_rec_mono_large_bad::IsSucc	feature (0, 2, 1, ('ordinary',), False, True)
+corner_unitcaps_mutual_bad::R	feature (0, 2, 1, (), False, True)
+direct_fix_le::Le'	feature (0, 2, 2, ('ordinary', 'reflexive'), False, False)
+corner_rec_mono_large_bad::Rel	feature (0, 2, 2, ('ordinary',), False, False)
+restrict_l9c1_nest_ctorless_illtyped::R0	feature (1, 0, 0, (), False, True)
+nest_rose_prop::RP	feature (1, 0, 1, ('container', 'ordinary'), (0, 0, 0), False)
+corner_nestind_d_levels::RR	feature (1, 0, 1, ('container', 'ordinary'), (0, 0, 0), True)
+nested_nonuniform_param::E	feature (1, 0, 1, ('container',), (0, 0, 0), True)
+nested_idx_param::E	feature (1, 0, 1, ('container',), (1, 2, 0), False)
+direct_fix_struct_proj::PChain	feature (1, 0, 1, ('ordinary', 'reflexive'), False, True)
+ind_sort_u::W	feature (1, 0, 1, ('ordinary',), False, False)
+eta_prop_struct::P	feature (1, 0, 1, ('ordinary',), False, True)
+block_ctor_levels::W	feature (1, 0, 1, ('reflexive',), False, True)
+restrict_l9c2_nest_phantom_illtyped::R	feature (1, 0, 1, (), False, True)
+nested_p04::P4C	feature (1, 0, 2, ('container', 'ordinary'), (0, 0, 0), True)
+rec_nested_container_params::T	feature (1, 0, 2, ('container', 'ordinary'), (1, 1, 0), True)
+corner_nestpos_eqret_bad::PEq	feature (1, 0, 2, ('container',), (1, 2, 0), False)
+nested_idx_param_type::E	feature (1, 0, 2, ('container',), (1, 2, 0), True)
+corner_nestind_d_prop::PL	feature (1, 0, 2, ('ordinary', 'reflexive'), False, False)
+corner_tshadow_aux_good::L	feature (1, 0, 2, ('ordinary', 'reflexive'), False, True)
+corner_nestpos_eqret_free::PEq	feature (1, 0, 2, ('ordinary',), False, False)
+corner_nestind_unreached_nested::VC2	feature (1, 0, 2, ('ordinary',), False, True)
+corner_nestind_d_free::CD	feature (1, 0, 2, ('reflexive',), False, True)
+ind_sort_u::S	feature (1, 0, 2, (), False, False)
+ind_reflexive_tool::AccC	feature (1, 1, 1, ('ordinary', 'reflexive'), False, True)
+restrict_b01_idx_only_bad::Vi	feature (1, 1, 1, (), False, True)
+binder_shared_local::Nat.le	feature (1, 1, 2, ('ordinary', 'reflexive'), False, False)
+corner_nestind_d_idxred::IX	feature (1, 1, 2, ('ordinary', 'reflexive'), False, True)
+unitlike_lean4_match4::Bla	feature (1, 1, 2, ('ordinary',), False, True)
+direct_idx_vec::Vec'	feature (1, 1, 3, ('ordinary',), False, True)
+corner_rec_call_const_bad::Reach	feature (1, 2, 2, ('ordinary', 'reflexive'), False, False)
+restrict_a01b_ctorless_indexed::E2	feature (2, 0, 0, (), False, True)
+corner_rec_wtype_redex::W'	feature (2, 0, 1, ('ordinary', 'reflexive'), False, True)
+pre_decline_imax_field::PadImax	feature (2, 0, 1, ('ordinary',), False, False)
+ind_nest_key_own_ctor::K	feature (2, 0, 1, ('ordinary',), False, True)
+nested_unused_param::L	feature (2, 0, 1, (), False, True)
+nested_p02::P2D	feature (2, 0, 2, ('ordinary', 'reflexive'), False, True)
+direct_sum_or_large_bad::Or'	feature (2, 0, 2, ('ordinary',), False, True)
+restrict_a10_dep_indices::V	feature (2, 0, 2, ('reflexive',), False, True)
+nested_pin_collide2_nomodel::J._model._impl.tag	feature (2, 0, 3, (), False, True)
+nested_p07::P7	feature (2, 1, 1, ('container',), (0, 0, 1), True)
+acc_major_reduce::Acc'	feature (2, 1, 1, ('ordinary', 'reflexive'), False, True)
+direct_idx_defhead::Rel	feature (2, 1, 1, ('ordinary',), False, False)
+nested_prop_idx::C	feature (2, 1, 1, ('ordinary',), False, True)
+nested_pin_collide2_nomodel::J._model._impl.aux	feature (2, 1, 3, ('ordinary', 'reflexive'), False, True)
+binder_shared_local::HEq	feature (2, 2, 1, (), False, True)
+binder_shared_local::Nat.le.below	feature (2, 2, 2, ('ordinary', 'reflexive'), False, False)
+corner_checkdel_d_anc::C	feature (3, 0, 1, ('ordinary',), False, True)
+nested_idx_forall2::Ex	feature (3, 0, 3, ('container', 'ordinary'), (0, 0, 0), True)
+pre_decline_imax_field::PadImaxIdx	feature (3, 1, 1, ('ordinary',), False, False)
+direct_fix_acc::Acc'.below	feature (3, 2, 1, ('ordinary', 'reflexive'), False, True)
+nested_idx_forall2::F2	feature (3, 2, 2, ('ordinary', 'reflexive'), False, False)
+defer_axiom_then_value_reject::bad	defn
+defer_value_reject_then_axiom::bad	defn
+cycle_forward::a	defn
+cycle_mutual::a	defn
+zero_ctor_false_proof::bogus	thm
+natop_dep_thm::Nat.add	thm
+natop_foreign_thm::Nat.add	thm
+cmp_false_other_s::x	thm

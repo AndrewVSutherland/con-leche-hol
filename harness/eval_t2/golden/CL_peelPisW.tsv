@@ -1,0 +1,360 @@
+CL_peelPisW	(envfind @V0)	0	@E227	(some @E227)
+CL_peelPisW	(envfind @V0)	1	@E227	(some @E310)
+CL_peelPisW	(envfind @V0)	2	@E227	(some @E238)
+CL_peelPisW	(envfind @V0)	4	@E227	none
+CL_peelPisW	(envfind @V0)	0	@E229	(some @E229)
+CL_peelPisW	(envfind @V0)	1	@E229	(some (forallE @E238 (forallE (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95) @E205)))
+CL_peelPisW	(envfind @V0)	2	@E229	(some (forallE (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95) @E205))
+CL_peelPisW	(envfind @V0)	4	@E229	none
+CL_peelPisW	(envfind @V0)	0	@E231	(some @E231)
+CL_peelPisW	(envfind @V0)	1	@E231	none
+CL_peelPisW	(envfind @V0)	2	@E231	none
+CL_peelPisW	(envfind @V0)	4	@E231	none
+CL_peelPisW	(envfind @V0)	0	@E234	(some @E234)
+CL_peelPisW	(envfind @V0)	1	@E234	none
+CL_peelPisW	(envfind @V0)	2	@E234	none
+CL_peelPisW	(envfind @V0)	4	@E234	none
+CL_peelPisW	(envfind @V0)	0	@E236	(some @E236)
+CL_peelPisW	(envfind @V0)	1	@E236	(some (forallE @E238 (forallE (forallE (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95) @E275) (forallE (forallE @E205 (forallE @E205 (app @E205 (app (app (app (app (const (str (str anonymous "PropPair") "intro") []) @E203) @E188) (bvar 1)) @E95)))) (forallE (app (app (const (str anonymous "PropPair") []) @E188) @E205) (app @E205 @E95))))))
+CL_peelPisW	(envfind @V0)	2	@E236	(some (forallE (forallE (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95) @E275) (forallE (forallE @E205 (forallE @E205 (app @E205 (app (app (app (app (const (str (str anonymous "PropPair") "intro") []) @E203) @E188) (bvar 1)) @E95)))) (forallE (app (app (const (str anonymous "PropPair") []) @E188) @E205) (app @E205 @E95)))))
+CL_peelPisW	(envfind @V0)	4	@E236	(some (forallE (app (app (const (str anonymous "PropPair") []) @E188) @E205) (app @E205 @E95)))
+CL_peelPisW	(envfind @V1)	0	@E239	(some @E239)
+CL_peelPisW	(envfind @V1)	1	@E239	none
+CL_peelPisW	(envfind @V1)	2	@E239	none
+CL_peelPisW	(envfind @V1)	4	@E239	none
+CL_peelPisW	(envfind @V1)	0	@E227	(some @E227)
+CL_peelPisW	(envfind @V1)	1	@E227	(some @E310)
+CL_peelPisW	(envfind @V1)	2	@E227	(some @E238)
+CL_peelPisW	(envfind @V1)	4	@E227	none
+CL_peelPisW	(envfind @V1)	0	@E242	(some @E242)
+CL_peelPisW	(envfind @V1)	1	@E242	none
+CL_peelPisW	(envfind @V1)	2	@E242	none
+CL_peelPisW	(envfind @V1)	4	@E242	none
+CL_peelPisW	(envfind @V1)	0	@E245	(some @E245)
+CL_peelPisW	(envfind @V1)	1	@E245	(some (forallE @E95 (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u"))]) (bvar 1)) @E95) @E95)))
+CL_peelPisW	(envfind @V1)	2	@E245	(some (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u"))]) (bvar 1)) @E95) @E95))
+CL_peelPisW	(envfind @V1)	4	@E245	none
+CL_peelPisW	(envfind @V1)	0	@E247	(some @E247)
+CL_peelPisW	(envfind @V1)	1	@E247	none
+CL_peelPisW	(envfind @V1)	2	@E247	none
+CL_peelPisW	(envfind @V1)	4	@E247	none
+CL_peelPisW	(envfind @V1)	0	@E250	(some @E250)
+CL_peelPisW	(envfind @V1)	1	@E250	none
+CL_peelPisW	(envfind @V1)	2	@E250	none
+CL_peelPisW	(envfind @V1)	4	@E250	none
+CL_peelPisW	(envfind @V2)	0	@E239	(some @E239)
+CL_peelPisW	(envfind @V2)	1	@E239	none
+CL_peelPisW	(envfind @V2)	2	@E239	none
+CL_peelPisW	(envfind @V2)	4	@E239	none
+CL_peelPisW	(envfind @V2)	0	@E253	(some @E253)
+CL_peelPisW	(envfind @V2)	1	@E253	none
+CL_peelPisW	(envfind @V2)	2	@E253	none
+CL_peelPisW	(envfind @V2)	4	@E253	none
+CL_peelPisW	(envfind @V2)	0	@E255	(some @E255)
+CL_peelPisW	(envfind @V2)	1	@E255	none
+CL_peelPisW	(envfind @V2)	2	@E255	none
+CL_peelPisW	(envfind @V2)	4	@E255	none
+CL_peelPisW	(envfind @V2)	0	@E257	(some @E257)
+CL_peelPisW	(envfind @V2)	1	@E257	(some (forallE @E251 (forallE (app @E106 (bvar 1)) (app @E106 (app (const (str (str anonymous "Nat") "succ") []) @E205)))))
+CL_peelPisW	(envfind @V2)	2	@E257	(some (forallE (app @E106 (bvar 1)) (app @E106 (app (const (str (str anonymous "Nat") "succ") []) @E205))))
+CL_peelPisW	(envfind @V2)	4	@E257	none
+CL_peelPisW	(envfind @V2)	0	@E259	(some @E259)
+CL_peelPisW	(envfind @V2)	1	@E259	none
+CL_peelPisW	(envfind @V2)	2	@E259	none
+CL_peelPisW	(envfind @V2)	4	@E259	none
+CL_peelPisW	(envfind @V2)	0	@E261	(some @E261)
+CL_peelPisW	(envfind @V2)	1	@E261	(some (forallE (app (app @E95 (const (str (str anonymous "Nat") "zero") [])) (const (str (str anonymous "VecB") "nil") [])) (forallE (forallE @E262 (forallE @E251 (forallE (app @E106 (bvar 1)) (forallE (app (app @E203 @E205) @E95) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) @E188)) (app (app (app (const (str (str anonymous "VecB") "cons") []) @E188) @E205) (bvar 1))))))) (forallE @E262 (forallE (app @E106 @E95) (app (app @E203 (bvar 1)) @E95))))))
+CL_peelPisW	(envfind @V2)	2	@E261	(some (forallE (forallE @E262 (forallE @E251 (forallE (app @E106 (bvar 1)) (forallE (app (app @E203 @E205) @E95) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) @E188)) (app (app (app (const (str (str anonymous "VecB") "cons") []) @E188) @E205) (bvar 1))))))) (forallE @E262 (forallE (app @E106 @E95) (app (app @E203 (bvar 1)) @E95)))))
+CL_peelPisW	(envfind @V2)	4	@E261	(some (forallE (app @E106 @E95) (app (app @E203 (bvar 1)) @E95)))
+CL_peelPisW	(envfind @V3)	0	@E263	(some @E263)
+CL_peelPisW	(envfind @V3)	1	@E263	(some (const (str anonymous "Chain") []))
+CL_peelPisW	(envfind @V3)	2	@E263	none
+CL_peelPisW	(envfind @V3)	4	@E263	none
+CL_peelPisW	(envfind @V3)	0	@E266	(some @E266)
+CL_peelPisW	(envfind @V3)	1	@E266	none
+CL_peelPisW	(envfind @V3)	2	@E266	none
+CL_peelPisW	(envfind @V3)	4	@E266	none
+CL_peelPisW	(envfind @V3)	0	@E267	(some @E267)
+CL_peelPisW	(envfind @V3)	1	@E267	none
+CL_peelPisW	(envfind @V3)	2	@E267	none
+CL_peelPisW	(envfind @V3)	4	@E267	none
+CL_peelPisW	(envfind @V3)	0	@E270	(some @E270)
+CL_peelPisW	(envfind @V3)	1	@E270	(some (forallE (app @E95 (const (str (str anonymous "Nat") "zero") [])) (forallE (forallE @E262 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))) (forallE @E262 (app @E188 @E95)))))
+CL_peelPisW	(envfind @V3)	2	@E270	(some (forallE (forallE @E262 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))) (forallE @E262 (app @E188 @E95))))
+CL_peelPisW	(envfind @V3)	4	@E270	(some (app @E188 @E95))
+CL_peelPisW	(envfind @V3)	0	@E272	(some @E272)
+CL_peelPisW	(envfind @V3)	1	@E272	(some (forallE (forallE (app (const (str anonymous "PChain") []) @E95) @E275) (forallE (forallE (bvar 1) (forallE (app (const (str anonymous "PChain") []) @E205) (forallE (app @E205 @E95) (app @E188 (app (app (app (const (str (str anonymous "PChain") "mk") []) @E203) @E205) (bvar 1)))))) (forallE (app (const (str anonymous "PChain") []) @E205) (app @E205 @E95)))))
+CL_peelPisW	(envfind @V3)	2	@E272	(some (forallE (forallE (bvar 1) (forallE (app (const (str anonymous "PChain") []) @E205) (forallE (app @E205 @E95) (app @E188 (app (app (app (const (str (str anonymous "PChain") "mk") []) @E203) @E205) (bvar 1)))))) (forallE (app (const (str anonymous "PChain") []) @E205) (app @E205 @E95))))
+CL_peelPisW	(envfind @V3)	4	@E272	(some (app @E205 @E95))
+CL_peelPisW	(envfind @V4)	0	@E275	(some @E275)
+CL_peelPisW	(envfind @V4)	1	@E275	none
+CL_peelPisW	(envfind @V4)	2	@E275	none
+CL_peelPisW	(envfind @V4)	4	@E275	none
+CL_peelPisW	(envfind @V4)	0	@E241	(some @E241)
+CL_peelPisW	(envfind @V4)	1	@E241	(some (forallE @E262 (sort (succ (param (str anonymous "u"))))))
+CL_peelPisW	(envfind @V4)	2	@E241	(some (sort (succ (param (str anonymous "u")))))
+CL_peelPisW	(envfind @V4)	4	@E241	none
+CL_peelPisW	(envfind @V4)	0	@E277	(some @E277)
+CL_peelPisW	(envfind @V4)	1	@E277	none
+CL_peelPisW	(envfind @V4)	2	@E277	none
+CL_peelPisW	(envfind @V4)	4	@E277	none
+CL_peelPisW	(envfind @V4)	0	@E280	(some @E280)
+CL_peelPisW	(envfind @V4)	1	@E280	none
+CL_peelPisW	(envfind @V4)	2	@E280	none
+CL_peelPisW	(envfind @V4)	4	@E280	none
+CL_peelPisW	(envfind @V4)	0	@E282	(some @E282)
+CL_peelPisW	(envfind @V4)	1	@E282	none
+CL_peelPisW	(envfind @V4)	2	@E282	none
+CL_peelPisW	(envfind @V4)	4	@E282	none
+CL_peelPisW	(envfind @V4)	0	@E284	(some @E284)
+CL_peelPisW	(envfind @V4)	1	@E284	(some (forallE @E95 (forallE (forallE (bvar 1) (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E205) (bvar 1)) @E95) @E275)) (forallE (app (app @E95 (bvar 1)) (app (app (const (str (str anonymous "Eq") "refl") [(param (str anonymous "u_1"))]) @E205) (bvar 1))) (forallE @E188 (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95)))))))
+CL_peelPisW	(envfind @V4)	2	@E284	(some (forallE (forallE (bvar 1) (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E205) (bvar 1)) @E95) @E275)) (forallE (app (app @E95 (bvar 1)) (app (app (const (str (str anonymous "Eq") "refl") [(param (str anonymous "u_1"))]) @E205) (bvar 1))) (forallE @E188 (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95))))))
+CL_peelPisW	(envfind @V4)	4	@E284	(some (forallE @E188 (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95))))
+CL_peelPisW	(envfind @V5)	0	@E251	(some @E251)
+CL_peelPisW	(envfind @V5)	1	@E251	none
+CL_peelPisW	(envfind @V5)	2	@E251	none
+CL_peelPisW	(envfind @V5)	4	@E251	none
+CL_peelPisW	(envfind @V5)	0	@E286	(some @E286)
+CL_peelPisW	(envfind @V5)	1	@E286	(some @E262)
+CL_peelPisW	(envfind @V5)	2	@E286	none
+CL_peelPisW	(envfind @V5)	4	@E286	none
+CL_peelPisW	(envfind @V5)	0	@E0	(some @E0)
+CL_peelPisW	(envfind @V5)	1	@E0	(some (forallE @E95 (forallE (bvar 1) @E238)))
+CL_peelPisW	(envfind @V5)	2	@E0	(some (forallE (bvar 1) @E238))
+CL_peelPisW	(envfind @V5)	4	@E0	none
+CL_peelPisW	(envfind @V5)	0	@E288	(some @E288)
+CL_peelPisW	(envfind @V5)	1	@E288	(some (forallE @E262 (forallE (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) (bvar 1)) @E95) @E205)))
+CL_peelPisW	(envfind @V5)	2	@E288	(some (forallE (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) (bvar 1)) @E95) @E205))
+CL_peelPisW	(envfind @V5)	4	@E288	none
+CL_peelPisW	(envfind @V5)	0	@E258	(some @E258)
+CL_peelPisW	(envfind @V5)	1	@E258	(some (forallE (app @E95 (const (str (str anonymous "Bool") "false") [])) (forallE (app (bvar 1) (const (str (str anonymous "Bool") "true") [])) (forallE @E251 (app @E188 @E95)))))
+CL_peelPisW	(envfind @V5)	2	@E258	(some (forallE (app (bvar 1) (const (str (str anonymous "Bool") "true") [])) (forallE @E251 (app @E188 @E95))))
+CL_peelPisW	(envfind @V5)	4	@E258	(some (app @E188 @E95))
+CL_peelPisW	(envfind @V5)	0	@E248	(some @E248)
+CL_peelPisW	(envfind @V5)	1	@E248	none
+CL_peelPisW	(envfind @V5)	2	@E248	none
+CL_peelPisW	(envfind @V5)	4	@E248	none
+CL_peelPisW	(envfind @V6)	0	@E239	(some @E239)
+CL_peelPisW	(envfind @V6)	1	@E239	none
+CL_peelPisW	(envfind @V6)	2	@E239	none
+CL_peelPisW	(envfind @V6)	4	@E239	none
+CL_peelPisW	(envfind @V6)	0	@E293	(some @E293)
+CL_peelPisW	(envfind @V6)	1	@E293	none
+CL_peelPisW	(envfind @V6)	2	@E293	none
+CL_peelPisW	(envfind @V6)	4	@E293	none
+CL_peelPisW	(envfind @V6)	0	@E295	(some @E295)
+CL_peelPisW	(envfind @V6)	1	@E295	none
+CL_peelPisW	(envfind @V6)	2	@E295	none
+CL_peelPisW	(envfind @V6)	4	@E295	none
+CL_peelPisW	(envfind @V6)	0	@E297	(some @E297)
+CL_peelPisW	(envfind @V6)	1	@E297	none
+CL_peelPisW	(envfind @V6)	2	@E297	none
+CL_peelPisW	(envfind @V6)	4	@E297	none
+CL_peelPisW	(envfind @V6)	0	@E244	(some @E244)
+CL_peelPisW	(envfind @V6)	1	@E244	(some (forallE @E95 (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) (bvar 1)) @E95) @E95)))
+CL_peelPisW	(envfind @V6)	2	@E244	(some (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) (bvar 1)) @E95) @E95))
+CL_peelPisW	(envfind @V6)	4	@E244	none
+CL_peelPisW	(envfind @V6)	0	@E248	(some @E248)
+CL_peelPisW	(envfind @V6)	1	@E248	none
+CL_peelPisW	(envfind @V6)	2	@E248	none
+CL_peelPisW	(envfind @V6)	4	@E248	none
+CL_peelPisW	(envfind @V7)	0	@E301	(some @E301)
+CL_peelPisW	(envfind @V7)	1	@E301	none
+CL_peelPisW	(envfind @V7)	2	@E301	none
+CL_peelPisW	(envfind @V7)	4	@E301	none
+CL_peelPisW	(envfind @V7)	0	@E303	(some @E303)
+CL_peelPisW	(envfind @V7)	1	@E303	(some (const (str anonymous "Bar") []))
+CL_peelPisW	(envfind @V7)	2	@E303	none
+CL_peelPisW	(envfind @V7)	4	@E303	none
+CL_peelPisW	(envfind @V7)	0	@E244	(some @E244)
+CL_peelPisW	(envfind @V7)	1	@E244	(some (forallE @E95 (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) (bvar 1)) @E95) @E95)))
+CL_peelPisW	(envfind @V7)	2	@E244	(some (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) (bvar 1)) @E95) @E95))
+CL_peelPisW	(envfind @V7)	4	@E244	none
+CL_peelPisW	(envfind @V7)	0	@E258	(some @E258)
+CL_peelPisW	(envfind @V7)	1	@E258	(some (forallE (app @E95 (const (str (str anonymous "Bool") "false") [])) (forallE (app (bvar 1) (const (str (str anonymous "Bool") "true") [])) (forallE @E251 (app @E188 @E95)))))
+CL_peelPisW	(envfind @V7)	2	@E258	(some (forallE (app (bvar 1) (const (str (str anonymous "Bool") "true") [])) (forallE @E251 (app @E188 @E95))))
+CL_peelPisW	(envfind @V7)	4	@E258	(some (app @E188 @E95))
+CL_peelPisW	(envfind @V7)	0	@E307	(some @E307)
+CL_peelPisW	(envfind @V7)	1	@E307	(some (app (app (app (const (str anonymous "Eq") [(succ zero)]) (forallE (const (str anonymous "Bar") []) (const (str anonymous "W") []))) (app (const (str (str anonymous "W") "mk") []) (app (const (str (str anonymous "W") "w") []) (app @E95 (app (const (str (str anonymous "Bar") "mk") []) (const (str anonymous "trivial") [])))))) @E95))
+CL_peelPisW	(envfind @V7)	2	@E307	none
+CL_peelPisW	(envfind @V7)	4	@E307	none
+CL_peelPisW	(envfind @V7)	0	@E309	(some @E309)
+CL_peelPisW	(envfind @V7)	1	@E309	none
+CL_peelPisW	(envfind @V7)	2	@E309	none
+CL_peelPisW	(envfind @V7)	4	@E309	none
+CL_peelPisW	(envfind @V8)	0	@E311	(some @E311)
+CL_peelPisW	(envfind @V8)	1	@E311	(some (forallE (app (const (str anonymous "P") []) @E95) (bvar 1)))
+CL_peelPisW	(envfind @V8)	2	@E311	(some (bvar 1))
+CL_peelPisW	(envfind @V8)	4	@E311	none
+CL_peelPisW	(envfind @V8)	0	@E313	(some @E313)
+CL_peelPisW	(envfind @V8)	1	@E313	none
+CL_peelPisW	(envfind @V8)	2	@E313	none
+CL_peelPisW	(envfind @V8)	4	@E313	none
+CL_peelPisW	(envfind @V8)	0	@E245	(some @E245)
+CL_peelPisW	(envfind @V8)	1	@E245	(some (forallE @E95 (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u"))]) (bvar 1)) @E95) @E95)))
+CL_peelPisW	(envfind @V8)	2	@E245	(some (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u"))]) (bvar 1)) @E95) @E95))
+CL_peelPisW	(envfind @V8)	4	@E245	none
+CL_peelPisW	(envfind @V8)	0	@E315	(some @E315)
+CL_peelPisW	(envfind @V8)	1	@E315	(some (forallE (app (const (str anonymous "P") []) @E95) (app (app (app (const (str anonymous "Eq") [zero]) (app (const (str anonymous "P") []) (bvar 1))) @E95) (app (app (const (str (str anonymous "P") "mk") []) (bvar 1)) (app (app (const (str (str anonymous "P") "x") []) (bvar 1)) @E95)))))
+CL_peelPisW	(envfind @V8)	2	@E315	(some (app (app (app (const (str anonymous "Eq") [zero]) (app (const (str anonymous "P") []) (bvar 1))) @E95) (app (app (const (str (str anonymous "P") "mk") []) (bvar 1)) (app (app (const (str (str anonymous "P") "x") []) (bvar 1)) @E95))))
+CL_peelPisW	(envfind @V8)	4	@E315	none
+CL_peelPisW	(envfind @V8)	0	@E317	(some @E317)
+CL_peelPisW	(envfind @V8)	1	@E317	(some (forallE (forallE (app (const (str anonymous "P") []) @E95) @E275) (forallE (forallE (bvar 1) (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) @E205) @E95))) (forallE (app (const (str anonymous "P") []) @E205) (app @E205 @E95)))))
+CL_peelPisW	(envfind @V8)	2	@E317	(some (forallE (forallE (bvar 1) (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) @E205) @E95))) (forallE (app (const (str anonymous "P") []) @E205) (app @E205 @E95))))
+CL_peelPisW	(envfind @V8)	4	@E317	(some (app @E205 @E95))
+CL_peelPisW	(envfind @V8)	0	@E284	(some @E284)
+CL_peelPisW	(envfind @V8)	1	@E284	(some (forallE @E95 (forallE (forallE (bvar 1) (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E205) (bvar 1)) @E95) @E275)) (forallE (app (app @E95 (bvar 1)) (app (app (const (str (str anonymous "Eq") "refl") [(param (str anonymous "u_1"))]) @E205) (bvar 1))) (forallE @E188 (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95)))))))
+CL_peelPisW	(envfind @V8)	2	@E284	(some (forallE (forallE (bvar 1) (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E205) (bvar 1)) @E95) @E275)) (forallE (app (app @E95 (bvar 1)) (app (app (const (str (str anonymous "Eq") "refl") [(param (str anonymous "u_1"))]) @E205) (bvar 1))) (forallE @E188 (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95))))))
+CL_peelPisW	(envfind @V8)	4	@E284	(some (forallE @E188 (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95))))
+CL_peelPisW	(envfind @V9)	0	@E0	(some @E0)
+CL_peelPisW	(envfind @V9)	1	@E0	(some (forallE @E95 (forallE (bvar 1) @E238)))
+CL_peelPisW	(envfind @V9)	2	@E0	(some (forallE (bvar 1) @E238))
+CL_peelPisW	(envfind @V9)	4	@E0	none
+CL_peelPisW	(envfind @V9)	0	@E320	(some @E320)
+CL_peelPisW	(envfind @V9)	1	@E320	none
+CL_peelPisW	(envfind @V9)	2	@E320	none
+CL_peelPisW	(envfind @V9)	4	@E320	none
+CL_peelPisW	(envfind @V9)	0	@E322	(some @E322)
+CL_peelPisW	(envfind @V9)	1	@E322	(some (forallE @E2 (app (app (app (const (str anonymous "Eq") [(succ zero)]) @E2) (bvar 1)) @E95)))
+CL_peelPisW	(envfind @V9)	2	@E322	(some (app (app (app (const (str anonymous "Eq") [(succ zero)]) @E2) (bvar 1)) @E95))
+CL_peelPisW	(envfind @V9)	4	@E322	none
+CL_peelPisW	(envfind @V9)	0	@E244	(some @E244)
+CL_peelPisW	(envfind @V9)	1	@E244	(some (forallE @E95 (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) (bvar 1)) @E95) @E95)))
+CL_peelPisW	(envfind @V9)	2	@E244	(some (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) (bvar 1)) @E95) @E95))
+CL_peelPisW	(envfind @V9)	4	@E244	none
+CL_peelPisW	(envfind @V9)	0	@E326	(some @E326)
+CL_peelPisW	(envfind @V9)	1	@E326	(some (forallE (app @E95 (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])) (forallE @E318 (app @E205 @E95))))
+CL_peelPisW	(envfind @V9)	2	@E326	(some (forallE @E318 (app @E205 @E95)))
+CL_peelPisW	(envfind @V9)	4	@E326	none
+CL_peelPisW	(envfind @V10)	0	@E327	(some @E327)
+CL_peelPisW	(envfind @V10)	1	@E327	none
+CL_peelPisW	(envfind @V10)	2	@E327	none
+CL_peelPisW	(envfind @V10)	4	@E327	none
+CL_peelPisW	(envfind @V10)	0	@E0	(some @E0)
+CL_peelPisW	(envfind @V10)	1	@E0	(some (forallE @E95 (forallE (bvar 1) @E238)))
+CL_peelPisW	(envfind @V10)	2	@E0	(some (forallE (bvar 1) @E238))
+CL_peelPisW	(envfind @V10)	4	@E0	none
+CL_peelPisW	(envfind @V10)	0	@E330	(some @E330)
+CL_peelPisW	(envfind @V10)	1	@E330	(some (app (app (app (const (str anonymous "Eq") [(succ zero)]) @E327) (app (const (str (str anonymous "Nat'") "pred") []) (app (const (str (str anonymous "Nat'") "succ") []) @E95))) @E95))
+CL_peelPisW	(envfind @V10)	2	@E330	none
+CL_peelPisW	(envfind @V10)	4	@E330	none
+CL_peelPisW	(envfind @V10)	0	@E332	(some @E332)
+CL_peelPisW	(envfind @V10)	1	@E332	none
+CL_peelPisW	(envfind @V10)	2	@E332	none
+CL_peelPisW	(envfind @V10)	4	@E332	none
+CL_peelPisW	(envfind @V10)	0	@E248	(some @E248)
+CL_peelPisW	(envfind @V10)	1	@E248	none
+CL_peelPisW	(envfind @V10)	2	@E248	none
+CL_peelPisW	(envfind @V10)	4	@E248	none
+CL_peelPisW	(envfind @V10)	0	@E284	(some @E284)
+CL_peelPisW	(envfind @V10)	1	@E284	(some (forallE @E95 (forallE (forallE (bvar 1) (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E205) (bvar 1)) @E95) @E275)) (forallE (app (app @E95 (bvar 1)) (app (app (const (str (str anonymous "Eq") "refl") [(param (str anonymous "u_1"))]) @E205) (bvar 1))) (forallE @E188 (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95)))))))
+CL_peelPisW	(envfind @V10)	2	@E284	(some (forallE (forallE (bvar 1) (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E205) (bvar 1)) @E95) @E275)) (forallE (app (app @E95 (bvar 1)) (app (app (const (str (str anonymous "Eq") "refl") [(param (str anonymous "u_1"))]) @E205) (bvar 1))) (forallE @E188 (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95))))))
+CL_peelPisW	(envfind @V10)	4	@E284	(some (forallE @E188 (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u_1"))]) @E203) @E188) @E95) (app (app @E188 (bvar 1)) @E95))))
+CL_peelPisW	(envfind @V11)	0	@E227	(some @E227)
+CL_peelPisW	(envfind @V11)	1	@E227	(some @E310)
+CL_peelPisW	(envfind @V11)	2	@E227	(some @E238)
+CL_peelPisW	(envfind @V11)	4	@E227	none
+CL_peelPisW	(envfind @V11)	0	@E339	(some @E339)
+CL_peelPisW	(envfind @V11)	1	@E339	none
+CL_peelPisW	(envfind @V11)	2	@E339	none
+CL_peelPisW	(envfind @V11)	4	@E339	none
+CL_peelPisW	(envfind @V11)	0	@E341	(some @E341)
+CL_peelPisW	(envfind @V11)	1	@E341	(some (forallE @E238 (forallE (bvar 1) (forallE (bvar 1) (app (app (const (str anonymous "And") []) @E188) @E205)))))
+CL_peelPisW	(envfind @V11)	2	@E341	(some (forallE (bvar 1) (forallE (bvar 1) (app (app (const (str anonymous "And") []) @E188) @E205))))
+CL_peelPisW	(envfind @V11)	4	@E341	(some (app (app (const (str anonymous "And") []) @E188) @E205))
+CL_peelPisW	(envfind @V11)	0	@E344	(some @E344)
+CL_peelPisW	(envfind @V11)	1	@E344	(some (forallE @E238 (forallE (forallE (app (app (const (str anonymous "And") []) (bvar 1)) @E95) @E275) (forallE (forallE @E205 (forallE @E205 (app @E205 (app (app (app (app (const (str (str anonymous "And") "intro") []) @E203) @E188) (bvar 1)) @E95)))) (forallE (app (app (const (str anonymous "And") []) @E188) @E205) (app @E205 @E95))))))
+CL_peelPisW	(envfind @V11)	2	@E344	(some (forallE (forallE (app (app (const (str anonymous "And") []) (bvar 1)) @E95) @E275) (forallE (forallE @E205 (forallE @E205 (app @E205 (app (app (app (app (const (str (str anonymous "And") "intro") []) @E203) @E188) (bvar 1)) @E95)))) (forallE (app (app (const (str anonymous "And") []) @E188) @E205) (app @E205 @E95)))))
+CL_peelPisW	(envfind @V11)	4	@E344	(some (forallE (app (app (const (str anonymous "And") []) @E188) @E205) (app @E205 @E95)))
+CL_peelPisW	(envfind @V12)	0	@E345	(some @E345)
+CL_peelPisW	(envfind @V12)	1	@E345	none
+CL_peelPisW	(envfind @V12)	2	@E345	none
+CL_peelPisW	(envfind @V12)	4	@E345	none
+CL_peelPisW	(envfind @V12)	0	@E347	(some @E347)
+CL_peelPisW	(envfind @V12)	1	@E347	none
+CL_peelPisW	(envfind @V12)	2	@E347	none
+CL_peelPisW	(envfind @V12)	4	@E347	none
+CL_peelPisW	(envfind @V12)	0	@E350	(some @E350)
+CL_peelPisW	(envfind @V12)	1	@E350	(some (forallE @E239 (forallE @E95 (app (app (const (str anonymous "Term'") []) @E205) (bvar 1)))))
+CL_peelPisW	(envfind @V12)	2	@E350	(some (forallE @E95 (app (app (const (str anonymous "Term'") []) @E205) (bvar 1))))
+CL_peelPisW	(envfind @V12)	4	@E350	none
+CL_peelPisW	(envfind @V12)	0	@E352	(some @E352)
+CL_peelPisW	(envfind @V12)	1	@E352	(some (forallE @E95 (forallE (bvar 1) (forallE (app (app (app (app (const (str anonymous "HEq") [(param (str anonymous "u"))]) @E205) (bvar 1)) @E205) @E95) (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u"))]) @E188) @E205) (bvar 1))))))
+CL_peelPisW	(envfind @V12)	2	@E352	(some (forallE (bvar 1) (forallE (app (app (app (app (const (str anonymous "HEq") [(param (str anonymous "u"))]) @E205) (bvar 1)) @E205) @E95) (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u"))]) @E188) @E205) (bvar 1)))))
+CL_peelPisW	(envfind @V12)	4	@E352	(some (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u"))]) @E188) @E205) (bvar 1)))
+CL_peelPisW	(envfind @V12)	0	@E354	(some @E354)
+CL_peelPisW	(envfind @V12)	1	@E354	none
+CL_peelPisW	(envfind @V12)	2	@E354	none
+CL_peelPisW	(envfind @V12)	4	@E354	none
+CL_peelPisW	(envfind @V12)	0	@E356	(some @E356)
+CL_peelPisW	(envfind @V12)	1	@E356	(some (forallE (forallE @E95 @E239) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E205) (bvar 1)) @E95) (sort (param (str anonymous "u_1"))))) (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E188) @E205) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) @E203) @E188) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E188 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 6)) (bvar 5)) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E203 @E188) @E205))))))))
+CL_peelPisW	(envfind @V12)	2	@E356	(some (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E205) (bvar 1)) @E95) (sort (param (str anonymous "u_1"))))) (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E188) @E205) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) @E203) @E188) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E188 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 6)) (bvar 5)) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E203 @E188) @E205)))))))
+CL_peelPisW	(envfind @V12)	4	@E356	(some (forallE (app (app (app (const (str anonymous "CofixA'") []) @E188) @E205) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) @E203) @E188) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E188 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (bvar 6)) (bvar 5)) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E203 @E188) @E205)))))
+CL_peelPisW	(envfind @V13)	0	@E358	(some @E358)
+CL_peelPisW	(envfind @V13)	1	@E358	(some @E239)
+CL_peelPisW	(envfind @V13)	2	@E358	none
+CL_peelPisW	(envfind @V13)	4	@E358	none
+CL_peelPisW	(envfind @V13)	0	@E360	(some @E360)
+CL_peelPisW	(envfind @V13)	1	@E360	(some (const (str anonymous "TL") []))
+CL_peelPisW	(envfind @V13)	2	@E360	none
+CL_peelPisW	(envfind @V13)	4	@E360	none
+CL_peelPisW	(envfind @V13)	0	@E3	(some @E3)
+CL_peelPisW	(envfind @V13)	1	@E3	none
+CL_peelPisW	(envfind @V13)	2	@E3	none
+CL_peelPisW	(envfind @V13)	4	@E3	none
+CL_peelPisW	(envfind @V13)	0	@E364	(some @E364)
+CL_peelPisW	(envfind @V13)	1	@E364	(some (forallE (forallE (app (const (str anonymous "RL") []) @E95) @E275) (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 1))) @E275) (forallE (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E188)) (forallE (app @E205 @E95) (app @E203 (app (app (app (const (str (str anonymous "RL") "node") []) (bvar 5)) @E205) (bvar 1)))))) (forallE (app (bvar 1) (app @E100 (app (const (str anonymous "RL") []) @E188))) (forallE (forallE (app (const (str anonymous "RL") []) @E203) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 5))) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) (bvar 8))) @E188) @E205)))))) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 5))) (app @E203 @E95))))))))
+CL_peelPisW	(envfind @V13)	2	@E364	(some (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 1))) @E275) (forallE (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E188)) (forallE (app @E205 @E95) (app @E203 (app (app (app (const (str (str anonymous "RL") "node") []) (bvar 5)) @E205) (bvar 1)))))) (forallE (app (bvar 1) (app @E100 (app (const (str anonymous "RL") []) @E188))) (forallE (forallE (app (const (str anonymous "RL") []) @E203) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 5))) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) (bvar 8))) @E188) @E205)))))) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 5))) (app @E203 @E95)))))))
+CL_peelPisW	(envfind @V13)	4	@E364	(some (forallE (app (bvar 1) (app @E100 (app (const (str anonymous "RL") []) @E188))) (forallE (forallE (app (const (str anonymous "RL") []) @E203) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 5))) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) (bvar 8))) @E188) @E205)))))) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (bvar 5))) (app @E203 @E95)))))
+CL_peelPisW	(envfind @V13)	0	@E366	(some @E366)
+CL_peelPisW	(envfind @V13)	1	@E366	none
+CL_peelPisW	(envfind @V13)	2	@E366	none
+CL_peelPisW	(envfind @V13)	4	@E366	none
+CL_peelPisW	(envfind @V13)	0	@E369	(some @E369)
+CL_peelPisW	(envfind @V13)	1	@E369	none
+CL_peelPisW	(envfind @V13)	2	@E369	none
+CL_peelPisW	(envfind @V13)	4	@E369	none
+CL_peelPisW	(envfind @V14)	0	@E2	(some @E2)
+CL_peelPisW	(envfind @V14)	1	@E2	none
+CL_peelPisW	(envfind @V14)	2	@E2	none
+CL_peelPisW	(envfind @V14)	4	@E2	none
+CL_peelPisW	(envfind @V14)	0	@E371	(some @E371)
+CL_peelPisW	(envfind @V14)	1	@E371	(some (forallE @E95 (app (const (str anonymous "Dec") []) (bvar 1))))
+CL_peelPisW	(envfind @V14)	2	@E371	(some (app (const (str anonymous "Dec") []) (bvar 1)))
+CL_peelPisW	(envfind @V14)	4	@E371	none
+CL_peelPisW	(envfind @V14)	0	@E374	(some @E374)
+CL_peelPisW	(envfind @V14)	1	@E374	none
+CL_peelPisW	(envfind @V14)	2	@E374	none
+CL_peelPisW	(envfind @V14)	4	@E374	none
+CL_peelPisW	(envfind @V14)	0	@E270	(some @E270)
+CL_peelPisW	(envfind @V14)	1	@E270	(some (forallE (app @E95 (const (str (str anonymous "Nat") "zero") [])) (forallE (forallE @E262 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))) (forallE @E262 (app @E188 @E95)))))
+CL_peelPisW	(envfind @V14)	2	@E270	(some (forallE (forallE @E262 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))) (forallE @E262 (app @E188 @E95))))
+CL_peelPisW	(envfind @V14)	4	@E270	(some (app @E188 @E95))
+CL_peelPisW	(envfind @V14)	0	@E377	(some @E377)
+CL_peelPisW	(envfind @V14)	1	@E377	(some (forallE (forallE (app (const (str anonymous "Dec") []) @E95) @E275) (forallE (app (const (str anonymous "Dec") []) (bvar 1)) (forallE (forallE (app (const (str anonymous "Not") []) @E205) (app @E205 (app (app (const (str (str anonymous "Dec") "isFalse") []) @E188) @E95))) (forallE (forallE @E188 (app @E188 (app (app (const (str (str anonymous "Dec") "isTrue") []) @E203) @E95))) (app @E188 @E205))))))
+CL_peelPisW	(envfind @V14)	2	@E377	(some (forallE (app (const (str anonymous "Dec") []) (bvar 1)) (forallE (forallE (app (const (str anonymous "Not") []) @E205) (app @E205 (app (app (const (str (str anonymous "Dec") "isFalse") []) @E188) @E95))) (forallE (forallE @E188 (app @E188 (app (app (const (str (str anonymous "Dec") "isTrue") []) @E203) @E95))) (app @E188 @E205)))))
+CL_peelPisW	(envfind @V14)	4	@E377	(some (forallE (forallE @E188 (app @E188 (app (app (const (str (str anonymous "Dec") "isTrue") []) @E203) @E95))) (app @E188 @E205)))
+CL_peelPisW	(envfind @V14)	0	@E379	(some @E379)
+CL_peelPisW	(envfind @V14)	1	@E379	(some (forallE (sort (succ (param (str anonymous "u_2")))) (forallE (forallE (app (app (const (str anonymous "Sum'") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) (bvar 1)) @E95) (sort (param (str anonymous "u_3")))) (forallE (app (app (const (str anonymous "Sum'") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) @E205) (bvar 1)) (forallE (forallE @E188 (app @E205 (app (app (app (const (str (str anonymous "Sum'") "inl") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) @E203) @E188) @E95))) (forallE (forallE @E188 (app @E188 (app (app (app (const (str (str anonymous "Sum'") "inr") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) (bvar 5)) @E203) @E95))) (app @E188 @E205)))))))
+CL_peelPisW	(envfind @V14)	2	@E379	(some (forallE (forallE (app (app (const (str anonymous "Sum'") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) (bvar 1)) @E95) (sort (param (str anonymous "u_3")))) (forallE (app (app (const (str anonymous "Sum'") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) @E205) (bvar 1)) (forallE (forallE @E188 (app @E205 (app (app (app (const (str (str anonymous "Sum'") "inl") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) @E203) @E188) @E95))) (forallE (forallE @E188 (app @E188 (app (app (app (const (str (str anonymous "Sum'") "inr") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) (bvar 5)) @E203) @E95))) (app @E188 @E205))))))
+CL_peelPisW	(envfind @V14)	4	@E379	(some (forallE (forallE @E188 (app @E205 (app (app (app (const (str (str anonymous "Sum'") "inl") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) @E203) @E188) @E95))) (forallE (forallE @E188 (app @E188 (app (app (app (const (str (str anonymous "Sum'") "inr") [(param (str anonymous "u_1")) (param (str anonymous "u_2"))]) (bvar 5)) @E203) @E95))) (app @E188 @E205))))
+CL_peelPisW	(envfind @V15)	0	@E262	(some @E262)
+CL_peelPisW	(envfind @V15)	1	@E262	none
+CL_peelPisW	(envfind @V15)	2	@E262	none
+CL_peelPisW	(envfind @V15)	4	@E262	none
+CL_peelPisW	(envfind @V15)	0	@E382	(some @E382)
+CL_peelPisW	(envfind @V15)	1	@E382	(some (forallE @E238 (forallE @E103 (forallE @E205 @E205))))
+CL_peelPisW	(envfind @V15)	2	@E382	(some (forallE @E103 (forallE @E205 @E205)))
+CL_peelPisW	(envfind @V15)	4	@E382	(some @E205)
+CL_peelPisW	(envfind @V15)	0	@E270	(some @E270)
+CL_peelPisW	(envfind @V15)	1	@E270	(some (forallE (app @E95 (const (str (str anonymous "Nat") "zero") [])) (forallE (forallE @E262 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))) (forallE @E262 (app @E188 @E95)))))
+CL_peelPisW	(envfind @V15)	2	@E270	(some (forallE (forallE @E262 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))) (forallE @E262 (app @E188 @E95))))
+CL_peelPisW	(envfind @V15)	4	@E270	(some (app @E188 @E95))
+CL_peelPisW	(envfind @V15)	0	@E249	(some @E249)
+CL_peelPisW	(envfind @V15)	1	@E249	none
+CL_peelPisW	(envfind @V15)	2	@E249	none
+CL_peelPisW	(envfind @V15)	4	@E249	none
+CL_peelPisW	(envfind @V15)	0	@E386	(some @E386)
+CL_peelPisW	(envfind @V15)	1	@E386	none
+CL_peelPisW	(envfind @V15)	2	@E386	none
+CL_peelPisW	(envfind @V15)	4	@E386	none

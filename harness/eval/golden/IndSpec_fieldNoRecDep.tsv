@@ -1,0 +1,454 @@
+(IndSpec_fieldNoRecDep [] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_bvar 0)))	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_bvar 1)))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_const "Nat" [])))	T
+(IndSpec_fieldNoRecDep [] Field_container)	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_const "Bool" [])))	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_const "P" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] (Field_ordinary (Expr_bvar 0)))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] (Field_ordinary (Expr_bvar 1)))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] (Field_reflexive [] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] (Field_ordinary (Expr_const "Nat" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] Field_container)	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] (Field_ordinary (Expr_const "Bool" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0))] (Field_ordinary (Expr_const "P" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] (Field_ordinary (Expr_bvar 0)))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] (Field_ordinary (Expr_bvar 1)))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] (Field_reflexive [] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] (Field_ordinary (Expr_const "Nat" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] Field_container)	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] (Field_ordinary (Expr_const "Bool" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_ordinary (Expr_bvar 0)); (Field_ordinary (Expr_bvar 1)); (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)])] (Field_ordinary (Expr_const "P" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 0)))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 1)))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_const "Nat" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] Field_container)	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_const "Bool" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [(Expr_app (Expr_app (Expr_bvar 2) (Expr_bvar 0)) (Expr_bvar 1)); (Expr_bvar 2)] [(Expr_bvar 1)]); (Field_ordinary (Expr_app (Expr_bvar 1) (Expr_bvar 0))); (Field_reflexive [] [(Expr_bvar 0)]); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_const "P" [])))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_ordinary (Expr_bvar 0)))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_ordinary (Expr_bvar 1)))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_ordinary (Expr_bvar 2)))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_ordinary (Expr_bvar 3)))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_ordinary (Expr_bvar 0)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_ordinary (Expr_bvar 1)))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_ordinary (Expr_bvar 2)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_ordinary (Expr_bvar 3)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] []))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] []))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_ordinary (Expr_bvar 0)))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_ordinary (Expr_bvar 1)))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_ordinary (Expr_bvar 2)))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_ordinary (Expr_bvar 3)))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_reflexive [] []); (Field_reflexive [] [])] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 0)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 1)))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 2)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 3)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] []))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] []))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] []))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 0)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 1)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 2)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" [])); (Field_reflexive [] []); (Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 3)]))	F
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 0)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 1)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 2)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_ordinary (Expr_bvar 3)))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [(Field_ordinary (Expr_const "Nat" []))] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_bvar 0)))	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_bvar 1)))	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_bvar 2)))	T
+(IndSpec_fieldNoRecDep [] (Field_ordinary (Expr_bvar 3)))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 0); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 1); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 2); (Expr_bvar 3)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 0)] [(Expr_bvar 3)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] []))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 0)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 1)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 2)]))	T
+(IndSpec_fieldNoRecDep [] (Field_reflexive [(Expr_bvar 3); (Expr_bvar 3)] [(Expr_bvar 3)]))	T

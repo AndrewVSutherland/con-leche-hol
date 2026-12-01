@@ -1,0 +1,102 @@
+CL_Verify_pinnedStructT	(str anonymous "Nat")	(tbl [] 0)	(some (const nat []))
+CL_Verify_pinnedStructT	(str anonymous "Nat")	(tbl [] 3)	(some (const nat []))
+CL_Verify_pinnedStructT	(str anonymous "Nat")	(tbl [(pair (str anonymous "u") 0)] 1)	(some (const nat []))
+CL_Verify_pinnedStructT	(str anonymous "Nat")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(some (const nat []))
+CL_Verify_pinnedStructT	(str anonymous "Nat")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(some (const nat []))
+CL_Verify_pinnedStructT	(str anonymous "Nat")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(some (const nat []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "zero")	(tbl [] 0)	(some (const natZero []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "zero")	(tbl [] 3)	(some (const natZero []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "zero")	(tbl [(pair (str anonymous "u") 0)] 1)	(some (const natZero []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "zero")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(some (const natZero []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "zero")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(some (const natZero []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "zero")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(some (const natZero []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "succ")	(tbl [] 0)	(some (const natSucc []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "succ")	(tbl [] 3)	(some (const natSucc []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "succ")	(tbl [(pair (str anonymous "u") 0)] 1)	(some (const natSucc []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "succ")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(some (const natSucc []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "succ")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(some (const natSucc []))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "succ")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(some (const natSucc []))
+CL_Verify_pinnedStructT	(str anonymous "Char")	(tbl [] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "Char")	(tbl [] 3)	none
+CL_Verify_pinnedStructT	(str anonymous "Char")	(tbl [(pair (str anonymous "u") 0)] 1)	none
+CL_Verify_pinnedStructT	(str anonymous "Char")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "Char")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	none
+CL_Verify_pinnedStructT	(str anonymous "Char")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "String")	(tbl [] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "String")	(tbl [] 3)	none
+CL_Verify_pinnedStructT	(str anonymous "String")	(tbl [(pair (str anonymous "u") 0)] 1)	none
+CL_Verify_pinnedStructT	(str anonymous "String")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "String")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	none
+CL_Verify_pinnedStructT	(str anonymous "String")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "List")	(tbl [] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "List")	(tbl [] 3)	none
+CL_Verify_pinnedStructT	(str anonymous "List")	(tbl [(pair (str anonymous "u") 0)] 1)	none
+CL_Verify_pinnedStructT	(str anonymous "List")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "List")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	none
+CL_Verify_pinnedStructT	(str anonymous "List")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "nil")	(tbl [] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "nil")	(tbl [] 3)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "nil")	(tbl [(pair (str anonymous "u") 0)] 1)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "nil")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "nil")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "nil")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "cons")	(tbl [] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "cons")	(tbl [] 3)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "cons")	(tbl [(pair (str anonymous "u") 0)] 1)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "cons")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "cons")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	none
+CL_Verify_pinnedStructT	(str (str anonymous "List") "cons")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "Char") "ofNat")	(tbl [] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "Char") "ofNat")	(tbl [] 3)	none
+CL_Verify_pinnedStructT	(str (str anonymous "Char") "ofNat")	(tbl [(pair (str anonymous "u") 0)] 1)	none
+CL_Verify_pinnedStructT	(str (str anonymous "Char") "ofNat")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "Char") "ofNat")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	none
+CL_Verify_pinnedStructT	(str (str anonymous "Char") "ofNat")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "String") "ofList")	(tbl [] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "String") "ofList")	(tbl [] 3)	none
+CL_Verify_pinnedStructT	(str (str anonymous "String") "ofList")	(tbl [(pair (str anonymous "u") 0)] 1)	none
+CL_Verify_pinnedStructT	(str (str anonymous "String") "ofList")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "String") "ofList")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	none
+CL_Verify_pinnedStructT	(str (str anonymous "String") "ofList")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "Eq")	(tbl [] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "Eq")	(tbl [] 3)	none
+CL_Verify_pinnedStructT	(str anonymous "Eq")	(tbl [(pair (str anonymous "u") 0)] 1)	none
+CL_Verify_pinnedStructT	(str anonymous "Eq")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "Eq")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	none
+CL_Verify_pinnedStructT	(str anonymous "Eq")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "Quot")	(tbl [] 0)	(some (const quot [0]))
+CL_Verify_pinnedStructT	(str anonymous "Quot")	(tbl [] 3)	(some (const quot [3]))
+CL_Verify_pinnedStructT	(str anonymous "Quot")	(tbl [(pair (str anonymous "u") 0)] 1)	(some (const quot [0]))
+CL_Verify_pinnedStructT	(str anonymous "Quot")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(some (const quot [2]))
+CL_Verify_pinnedStructT	(str anonymous "Quot")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(some (const quot [1]))
+CL_Verify_pinnedStructT	(str anonymous "Quot")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(some (const quot [0]))
+CL_Verify_pinnedStructT	(str anonymous "Empty")	(tbl [] 0)	(some (const empty [1]))
+CL_Verify_pinnedStructT	(str anonymous "Empty")	(tbl [] 3)	(some (const empty [1]))
+CL_Verify_pinnedStructT	(str anonymous "Empty")	(tbl [(pair (str anonymous "u") 0)] 1)	(some (const empty [1]))
+CL_Verify_pinnedStructT	(str anonymous "Empty")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(some (const empty [1]))
+CL_Verify_pinnedStructT	(str anonymous "Empty")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(some (const empty [1]))
+CL_Verify_pinnedStructT	(str anonymous "Empty")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(some (const empty [1]))
+CL_Verify_pinnedStructT	(str anonymous "False")	(tbl [] 0)	(some (const empty [0]))
+CL_Verify_pinnedStructT	(str anonymous "False")	(tbl [] 3)	(some (const empty [0]))
+CL_Verify_pinnedStructT	(str anonymous "False")	(tbl [(pair (str anonymous "u") 0)] 1)	(some (const empty [0]))
+CL_Verify_pinnedStructT	(str anonymous "False")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(some (const empty [0]))
+CL_Verify_pinnedStructT	(str anonymous "False")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(some (const empty [0]))
+CL_Verify_pinnedStructT	(str anonymous "False")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(some (const empty [0]))
+CL_Verify_pinnedStructT	(str anonymous "And")	(tbl [] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "And")	(tbl [] 3)	none
+CL_Verify_pinnedStructT	(str anonymous "And")	(tbl [(pair (str anonymous "u") 0)] 1)	none
+CL_Verify_pinnedStructT	(str anonymous "And")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	none
+CL_Verify_pinnedStructT	(str anonymous "And")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	none
+CL_Verify_pinnedStructT	(str anonymous "And")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	none
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "rec")	(tbl [] 0)	(some (const natRec [0]))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "rec")	(tbl [] 3)	(some (const natRec [3]))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "rec")	(tbl [(pair (str anonymous "u") 0)] 1)	(some (const natRec [0]))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "rec")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(some (const natRec [2]))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "rec")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(some (const natRec [1]))
+CL_Verify_pinnedStructT	(str (str anonymous "Nat") "rec")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(some (const natRec [0]))
+CL_Verify_pinnedStructT	(str (str anonymous "Empty") "rec")	(tbl [] 0)	(some (const emptyRec [1 0]))
+CL_Verify_pinnedStructT	(str (str anonymous "Empty") "rec")	(tbl [] 3)	(some (const emptyRec [1 3]))
+CL_Verify_pinnedStructT	(str (str anonymous "Empty") "rec")	(tbl [(pair (str anonymous "u") 0)] 1)	(some (const emptyRec [1 0]))
+CL_Verify_pinnedStructT	(str (str anonymous "Empty") "rec")	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(some (const emptyRec [1 2]))
+CL_Verify_pinnedStructT	(str (str anonymous "Empty") "rec")	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(some (const emptyRec [1 1]))
+CL_Verify_pinnedStructT	(str (str anonymous "Empty") "rec")	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(some (const emptyRec [1 0]))

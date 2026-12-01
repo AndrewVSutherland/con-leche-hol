@@ -1,0 +1,640 @@
+CL_HashMap_getD	(inserts [])	0	0	0
+CL_HashMap_getD	(inserts [])	1	99	99
+CL_HashMap_getD	(inserts [])	2	0	0
+CL_HashMap_getD	(inserts [])	3	99	99
+CL_HashMap_getD	(inserts [])	4	0	0
+CL_HashMap_getD	(inserts [])	5	99	99
+CL_HashMap_getD	(inserts [])	6	0	0
+CL_HashMap_getD	(inserts [(pair 2 32)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 2 32)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 2 32)])	2	99	32
+CL_HashMap_getD	(inserts [(pair 2 32)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 2 32)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 2 32)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 2 32)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 5 61) (pair 1 38)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 5 61) (pair 1 38)])	1	99	38
+CL_HashMap_getD	(inserts [(pair 5 61) (pair 1 38)])	2	0	0
+CL_HashMap_getD	(inserts [(pair 5 61) (pair 1 38)])	3	99	99
+CL_HashMap_getD	(inserts [(pair 5 61) (pair 1 38)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 5 61) (pair 1 38)])	5	99	61
+CL_HashMap_getD	(inserts [(pair 5 61) (pair 1 38)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 4 76) (pair 1 17) (pair 2 30)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 4 76) (pair 1 17) (pair 2 30)])	1	0	17
+CL_HashMap_getD	(inserts [(pair 4 76) (pair 1 17) (pair 2 30)])	2	99	30
+CL_HashMap_getD	(inserts [(pair 4 76) (pair 1 17) (pair 2 30)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 4 76) (pair 1 17) (pair 2 30)])	4	99	76
+CL_HashMap_getD	(inserts [(pair 4 76) (pair 1 17) (pair 2 30)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 4 76) (pair 1 17) (pair 2 30)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 76) (pair 18446744073709551618 36) (pair 18446744073709551617 80) (pair 18446744073709551618 97)])	18446744073709551616	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 76) (pair 18446744073709551618 36) (pair 18446744073709551617 80) (pair 18446744073709551618 97)])	18446744073709551617	99	80
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 76) (pair 18446744073709551618 36) (pair 18446744073709551617 80) (pair 18446744073709551618 97)])	18446744073709551618	0	97
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 76) (pair 18446744073709551618 36) (pair 18446744073709551617 80) (pair 18446744073709551618 97)])	18446744073709551619	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 76) (pair 18446744073709551618 36) (pair 18446744073709551617 80) (pair 18446744073709551618 97)])	18446744073709551620	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 76) (pair 18446744073709551618 36) (pair 18446744073709551617 80) (pair 18446744073709551618 97)])	18446744073709551621	99	76
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 76) (pair 18446744073709551618 36) (pair 18446744073709551617 80) (pair 18446744073709551618 97)])	18446744073709551622	0	0
+CL_HashMap_getD	(inserts [(pair 0 27) (pair 0 9) (pair 2 94) (pair 1 39) (pair 3 29)])	0	99	9
+CL_HashMap_getD	(inserts [(pair 0 27) (pair 0 9) (pair 2 94) (pair 1 39) (pair 3 29)])	1	0	39
+CL_HashMap_getD	(inserts [(pair 0 27) (pair 0 9) (pair 2 94) (pair 1 39) (pair 3 29)])	2	99	94
+CL_HashMap_getD	(inserts [(pair 0 27) (pair 0 9) (pair 2 94) (pair 1 39) (pair 3 29)])	3	0	29
+CL_HashMap_getD	(inserts [(pair 0 27) (pair 0 9) (pair 2 94) (pair 1 39) (pair 3 29)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 0 27) (pair 0 9) (pair 2 94) (pair 1 39) (pair 3 29)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 0 27) (pair 0 9) (pair 2 94) (pair 1 39) (pair 3 29)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 0 76) (pair 5 4) (pair 1 71) (pair 3 66) (pair 1 46) (pair 5 68)])	0	0	76
+CL_HashMap_getD	(inserts [(pair 0 76) (pair 5 4) (pair 1 71) (pair 3 66) (pair 1 46) (pair 5 68)])	1	99	46
+CL_HashMap_getD	(inserts [(pair 0 76) (pair 5 4) (pair 1 71) (pair 3 66) (pair 1 46) (pair 5 68)])	2	0	0
+CL_HashMap_getD	(inserts [(pair 0 76) (pair 5 4) (pair 1 71) (pair 3 66) (pair 1 46) (pair 5 68)])	3	99	66
+CL_HashMap_getD	(inserts [(pair 0 76) (pair 5 4) (pair 1 71) (pair 3 66) (pair 1 46) (pair 5 68)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 0 76) (pair 5 4) (pair 1 71) (pair 3 66) (pair 1 46) (pair 5 68)])	5	99	68
+CL_HashMap_getD	(inserts [(pair 0 76) (pair 5 4) (pair 1 71) (pair 3 66) (pair 1 46) (pair 5 68)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 0 96) (pair 5 93) (pair 2 3) (pair 1 27) (pair 1 41) (pair 0 70) (pair 1 37)])	0	99	70
+CL_HashMap_getD	(inserts [(pair 0 96) (pair 5 93) (pair 2 3) (pair 1 27) (pair 1 41) (pair 0 70) (pair 1 37)])	1	0	37
+CL_HashMap_getD	(inserts [(pair 0 96) (pair 5 93) (pair 2 3) (pair 1 27) (pair 1 41) (pair 0 70) (pair 1 37)])	2	99	3
+CL_HashMap_getD	(inserts [(pair 0 96) (pair 5 93) (pair 2 3) (pair 1 27) (pair 1 41) (pair 0 70) (pair 1 37)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 0 96) (pair 5 93) (pair 2 3) (pair 1 27) (pair 1 41) (pair 0 70) (pair 1 37)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 0 96) (pair 5 93) (pair 2 3) (pair 1 27) (pair 1 41) (pair 0 70) (pair 1 37)])	5	0	93
+CL_HashMap_getD	(inserts [(pair 0 96) (pair 5 93) (pair 2 3) (pair 1 27) (pair 1 41) (pair 0 70) (pair 1 37)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 1 43) (pair 5 67) (pair 3 31) (pair 2 88) (pair 3 23) (pair 5 38) (pair 1 88) (pair 3 24)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 1 43) (pair 5 67) (pair 3 31) (pair 2 88) (pair 3 23) (pair 5 38) (pair 1 88) (pair 3 24)])	1	99	88
+CL_HashMap_getD	(inserts [(pair 1 43) (pair 5 67) (pair 3 31) (pair 2 88) (pair 3 23) (pair 5 38) (pair 1 88) (pair 3 24)])	2	0	88
+CL_HashMap_getD	(inserts [(pair 1 43) (pair 5 67) (pair 3 31) (pair 2 88) (pair 3 23) (pair 5 38) (pair 1 88) (pair 3 24)])	3	99	24
+CL_HashMap_getD	(inserts [(pair 1 43) (pair 5 67) (pair 3 31) (pair 2 88) (pair 3 23) (pair 5 38) (pair 1 88) (pair 3 24)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 1 43) (pair 5 67) (pair 3 31) (pair 2 88) (pair 3 23) (pair 5 38) (pair 1 88) (pair 3 24)])	5	99	38
+CL_HashMap_getD	(inserts [(pair 1 43) (pair 5 67) (pair 3 31) (pair 2 88) (pair 3 23) (pair 5 38) (pair 1 88) (pair 3 24)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 36) (pair 18446744073709551617 33) (pair 18446744073709551621 11) (pair 18446744073709551619 23) (pair 18446744073709551620 28) (pair 18446744073709551616 11) (pair 18446744073709551618 35) (pair 18446744073709551621 78) (pair 18446744073709551616 25)])	18446744073709551616	99	25
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 36) (pair 18446744073709551617 33) (pair 18446744073709551621 11) (pair 18446744073709551619 23) (pair 18446744073709551620 28) (pair 18446744073709551616 11) (pair 18446744073709551618 35) (pair 18446744073709551621 78) (pair 18446744073709551616 25)])	18446744073709551617	0	33
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 36) (pair 18446744073709551617 33) (pair 18446744073709551621 11) (pair 18446744073709551619 23) (pair 18446744073709551620 28) (pair 18446744073709551616 11) (pair 18446744073709551618 35) (pair 18446744073709551621 78) (pair 18446744073709551616 25)])	18446744073709551618	99	35
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 36) (pair 18446744073709551617 33) (pair 18446744073709551621 11) (pair 18446744073709551619 23) (pair 18446744073709551620 28) (pair 18446744073709551616 11) (pair 18446744073709551618 35) (pair 18446744073709551621 78) (pair 18446744073709551616 25)])	18446744073709551619	0	23
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 36) (pair 18446744073709551617 33) (pair 18446744073709551621 11) (pair 18446744073709551619 23) (pair 18446744073709551620 28) (pair 18446744073709551616 11) (pair 18446744073709551618 35) (pair 18446744073709551621 78) (pair 18446744073709551616 25)])	18446744073709551620	99	28
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 36) (pair 18446744073709551617 33) (pair 18446744073709551621 11) (pair 18446744073709551619 23) (pair 18446744073709551620 28) (pair 18446744073709551616 11) (pair 18446744073709551618 35) (pair 18446744073709551621 78) (pair 18446744073709551616 25)])	18446744073709551621	0	78
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 36) (pair 18446744073709551617 33) (pair 18446744073709551621 11) (pair 18446744073709551619 23) (pair 18446744073709551620 28) (pair 18446744073709551616 11) (pair 18446744073709551618 35) (pair 18446744073709551621 78) (pair 18446744073709551616 25)])	18446744073709551622	99	99
+CL_HashMap_getD	(inserts [])	0	0	0
+CL_HashMap_getD	(inserts [])	1	99	99
+CL_HashMap_getD	(inserts [])	2	0	0
+CL_HashMap_getD	(inserts [])	3	99	99
+CL_HashMap_getD	(inserts [])	4	0	0
+CL_HashMap_getD	(inserts [])	5	99	99
+CL_HashMap_getD	(inserts [])	6	0	0
+CL_HashMap_getD	(inserts [(pair 2 64)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 2 64)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 2 64)])	2	99	64
+CL_HashMap_getD	(inserts [(pair 2 64)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 2 64)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 2 64)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 2 64)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 3 2) (pair 3 35)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 3 2) (pair 3 35)])	1	99	99
+CL_HashMap_getD	(inserts [(pair 3 2) (pair 3 35)])	2	0	0
+CL_HashMap_getD	(inserts [(pair 3 2) (pair 3 35)])	3	99	35
+CL_HashMap_getD	(inserts [(pair 3 2) (pair 3 35)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 3 2) (pair 3 35)])	5	99	99
+CL_HashMap_getD	(inserts [(pair 3 2) (pair 3 35)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 4 19) (pair 0 37) (pair 2 39)])	0	99	37
+CL_HashMap_getD	(inserts [(pair 4 19) (pair 0 37) (pair 2 39)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 4 19) (pair 0 37) (pair 2 39)])	2	99	39
+CL_HashMap_getD	(inserts [(pair 4 19) (pair 0 37) (pair 2 39)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 4 19) (pair 0 37) (pair 2 39)])	4	99	19
+CL_HashMap_getD	(inserts [(pair 4 19) (pair 0 37) (pair 2 39)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 4 19) (pair 0 37) (pair 2 39)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551619 64) (pair 18446744073709551619 28) (pair 18446744073709551619 71) (pair 18446744073709551617 77)])	18446744073709551616	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551619 64) (pair 18446744073709551619 28) (pair 18446744073709551619 71) (pair 18446744073709551617 77)])	18446744073709551617	99	77
+CL_HashMap_getD	(inserts [(pair 18446744073709551619 64) (pair 18446744073709551619 28) (pair 18446744073709551619 71) (pair 18446744073709551617 77)])	18446744073709551618	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551619 64) (pair 18446744073709551619 28) (pair 18446744073709551619 71) (pair 18446744073709551617 77)])	18446744073709551619	99	71
+CL_HashMap_getD	(inserts [(pair 18446744073709551619 64) (pair 18446744073709551619 28) (pair 18446744073709551619 71) (pair 18446744073709551617 77)])	18446744073709551620	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551619 64) (pair 18446744073709551619 28) (pair 18446744073709551619 71) (pair 18446744073709551617 77)])	18446744073709551621	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551619 64) (pair 18446744073709551619 28) (pair 18446744073709551619 71) (pair 18446744073709551617 77)])	18446744073709551622	0	0
+CL_HashMap_getD	(inserts [(pair 2 74) (pair 1 12) (pair 1 5) (pair 4 57) (pair 5 17)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 2 74) (pair 1 12) (pair 1 5) (pair 4 57) (pair 5 17)])	1	0	5
+CL_HashMap_getD	(inserts [(pair 2 74) (pair 1 12) (pair 1 5) (pair 4 57) (pair 5 17)])	2	99	74
+CL_HashMap_getD	(inserts [(pair 2 74) (pair 1 12) (pair 1 5) (pair 4 57) (pair 5 17)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 2 74) (pair 1 12) (pair 1 5) (pair 4 57) (pair 5 17)])	4	99	57
+CL_HashMap_getD	(inserts [(pair 2 74) (pair 1 12) (pair 1 5) (pair 4 57) (pair 5 17)])	5	0	17
+CL_HashMap_getD	(inserts [(pair 2 74) (pair 1 12) (pair 1 5) (pair 4 57) (pair 5 17)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 4 49) (pair 2 5) (pair 0 53) (pair 2 13) (pair 5 48) (pair 2 14)])	0	0	53
+CL_HashMap_getD	(inserts [(pair 4 49) (pair 2 5) (pair 0 53) (pair 2 13) (pair 5 48) (pair 2 14)])	1	99	99
+CL_HashMap_getD	(inserts [(pair 4 49) (pair 2 5) (pair 0 53) (pair 2 13) (pair 5 48) (pair 2 14)])	2	0	14
+CL_HashMap_getD	(inserts [(pair 4 49) (pair 2 5) (pair 0 53) (pair 2 13) (pair 5 48) (pair 2 14)])	3	99	99
+CL_HashMap_getD	(inserts [(pair 4 49) (pair 2 5) (pair 0 53) (pair 2 13) (pair 5 48) (pair 2 14)])	4	0	49
+CL_HashMap_getD	(inserts [(pair 4 49) (pair 2 5) (pair 0 53) (pair 2 13) (pair 5 48) (pair 2 14)])	5	99	48
+CL_HashMap_getD	(inserts [(pair 4 49) (pair 2 5) (pair 0 53) (pair 2 13) (pair 5 48) (pair 2 14)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 1 23) (pair 0 4) (pair 3 14) (pair 3 58) (pair 5 41) (pair 5 61) (pair 1 73)])	0	99	4
+CL_HashMap_getD	(inserts [(pair 1 23) (pair 0 4) (pair 3 14) (pair 3 58) (pair 5 41) (pair 5 61) (pair 1 73)])	1	0	73
+CL_HashMap_getD	(inserts [(pair 1 23) (pair 0 4) (pair 3 14) (pair 3 58) (pair 5 41) (pair 5 61) (pair 1 73)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 1 23) (pair 0 4) (pair 3 14) (pair 3 58) (pair 5 41) (pair 5 61) (pair 1 73)])	3	0	58
+CL_HashMap_getD	(inserts [(pair 1 23) (pair 0 4) (pair 3 14) (pair 3 58) (pair 5 41) (pair 5 61) (pair 1 73)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 1 23) (pair 0 4) (pair 3 14) (pair 3 58) (pair 5 41) (pair 5 61) (pair 1 73)])	5	0	61
+CL_HashMap_getD	(inserts [(pair 1 23) (pair 0 4) (pair 3 14) (pair 3 58) (pair 5 41) (pair 5 61) (pair 1 73)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 3 10) (pair 5 12) (pair 1 5) (pair 0 96) (pair 3 31) (pair 3 55) (pair 5 12) (pair 5 44)])	0	0	96
+CL_HashMap_getD	(inserts [(pair 3 10) (pair 5 12) (pair 1 5) (pair 0 96) (pair 3 31) (pair 3 55) (pair 5 12) (pair 5 44)])	1	99	5
+CL_HashMap_getD	(inserts [(pair 3 10) (pair 5 12) (pair 1 5) (pair 0 96) (pair 3 31) (pair 3 55) (pair 5 12) (pair 5 44)])	2	0	0
+CL_HashMap_getD	(inserts [(pair 3 10) (pair 5 12) (pair 1 5) (pair 0 96) (pair 3 31) (pair 3 55) (pair 5 12) (pair 5 44)])	3	99	55
+CL_HashMap_getD	(inserts [(pair 3 10) (pair 5 12) (pair 1 5) (pair 0 96) (pair 3 31) (pair 3 55) (pair 5 12) (pair 5 44)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 3 10) (pair 5 12) (pair 1 5) (pair 0 96) (pair 3 31) (pair 3 55) (pair 5 12) (pair 5 44)])	5	99	44
+CL_HashMap_getD	(inserts [(pair 3 10) (pair 5 12) (pair 1 5) (pair 0 96) (pair 3 31) (pair 3 55) (pair 5 12) (pair 5 44)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 25) (pair 18446744073709551616 66) (pair 18446744073709551619 44) (pair 18446744073709551620 23) (pair 18446744073709551621 85) (pair 18446744073709551619 14) (pair 18446744073709551619 53) (pair 18446744073709551616 99) (pair 18446744073709551617 15)])	18446744073709551616	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 25) (pair 18446744073709551616 66) (pair 18446744073709551619 44) (pair 18446744073709551620 23) (pair 18446744073709551621 85) (pair 18446744073709551619 14) (pair 18446744073709551619 53) (pair 18446744073709551616 99) (pair 18446744073709551617 15)])	18446744073709551617	0	15
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 25) (pair 18446744073709551616 66) (pair 18446744073709551619 44) (pair 18446744073709551620 23) (pair 18446744073709551621 85) (pair 18446744073709551619 14) (pair 18446744073709551619 53) (pair 18446744073709551616 99) (pair 18446744073709551617 15)])	18446744073709551618	99	25
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 25) (pair 18446744073709551616 66) (pair 18446744073709551619 44) (pair 18446744073709551620 23) (pair 18446744073709551621 85) (pair 18446744073709551619 14) (pair 18446744073709551619 53) (pair 18446744073709551616 99) (pair 18446744073709551617 15)])	18446744073709551619	0	53
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 25) (pair 18446744073709551616 66) (pair 18446744073709551619 44) (pair 18446744073709551620 23) (pair 18446744073709551621 85) (pair 18446744073709551619 14) (pair 18446744073709551619 53) (pair 18446744073709551616 99) (pair 18446744073709551617 15)])	18446744073709551620	99	23
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 25) (pair 18446744073709551616 66) (pair 18446744073709551619 44) (pair 18446744073709551620 23) (pair 18446744073709551621 85) (pair 18446744073709551619 14) (pair 18446744073709551619 53) (pair 18446744073709551616 99) (pair 18446744073709551617 15)])	18446744073709551621	0	85
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 25) (pair 18446744073709551616 66) (pair 18446744073709551619 44) (pair 18446744073709551620 23) (pair 18446744073709551621 85) (pair 18446744073709551619 14) (pair 18446744073709551619 53) (pair 18446744073709551616 99) (pair 18446744073709551617 15)])	18446744073709551622	99	99
+CL_HashMap_getD	(inserts [])	0	0	0
+CL_HashMap_getD	(inserts [])	1	99	99
+CL_HashMap_getD	(inserts [])	2	0	0
+CL_HashMap_getD	(inserts [])	3	99	99
+CL_HashMap_getD	(inserts [])	4	0	0
+CL_HashMap_getD	(inserts [])	5	99	99
+CL_HashMap_getD	(inserts [])	6	0	0
+CL_HashMap_getD	(inserts [(pair 0 25)])	0	99	25
+CL_HashMap_getD	(inserts [(pair 0 25)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 0 25)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 0 25)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 0 25)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 0 25)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 0 25)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 2 14) (pair 4 85)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 2 14) (pair 4 85)])	1	99	99
+CL_HashMap_getD	(inserts [(pair 2 14) (pair 4 85)])	2	0	14
+CL_HashMap_getD	(inserts [(pair 2 14) (pair 4 85)])	3	99	99
+CL_HashMap_getD	(inserts [(pair 2 14) (pair 4 85)])	4	0	85
+CL_HashMap_getD	(inserts [(pair 2 14) (pair 4 85)])	5	99	99
+CL_HashMap_getD	(inserts [(pair 2 14) (pair 4 85)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 3 54) (pair 2 30) (pair 3 0)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 3 54) (pair 2 30) (pair 3 0)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 3 54) (pair 2 30) (pair 3 0)])	2	99	30
+CL_HashMap_getD	(inserts [(pair 3 54) (pair 2 30) (pair 3 0)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 3 54) (pair 2 30) (pair 3 0)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 3 54) (pair 2 30) (pair 3 0)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 3 54) (pair 2 30) (pair 3 0)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 64) (pair 18446744073709551616 92) (pair 18446744073709551617 59) (pair 18446744073709551619 6)])	18446744073709551616	0	92
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 64) (pair 18446744073709551616 92) (pair 18446744073709551617 59) (pair 18446744073709551619 6)])	18446744073709551617	99	59
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 64) (pair 18446744073709551616 92) (pair 18446744073709551617 59) (pair 18446744073709551619 6)])	18446744073709551618	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 64) (pair 18446744073709551616 92) (pair 18446744073709551617 59) (pair 18446744073709551619 6)])	18446744073709551619	99	6
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 64) (pair 18446744073709551616 92) (pair 18446744073709551617 59) (pair 18446744073709551619 6)])	18446744073709551620	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 64) (pair 18446744073709551616 92) (pair 18446744073709551617 59) (pair 18446744073709551619 6)])	18446744073709551621	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 64) (pair 18446744073709551616 92) (pair 18446744073709551617 59) (pair 18446744073709551619 6)])	18446744073709551622	0	0
+CL_HashMap_getD	(inserts [(pair 3 93) (pair 2 24) (pair 4 60) (pair 0 25) (pair 4 26)])	0	99	25
+CL_HashMap_getD	(inserts [(pair 3 93) (pair 2 24) (pair 4 60) (pair 0 25) (pair 4 26)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 3 93) (pair 2 24) (pair 4 60) (pair 0 25) (pair 4 26)])	2	99	24
+CL_HashMap_getD	(inserts [(pair 3 93) (pair 2 24) (pair 4 60) (pair 0 25) (pair 4 26)])	3	0	93
+CL_HashMap_getD	(inserts [(pair 3 93) (pair 2 24) (pair 4 60) (pair 0 25) (pair 4 26)])	4	99	26
+CL_HashMap_getD	(inserts [(pair 3 93) (pair 2 24) (pair 4 60) (pair 0 25) (pair 4 26)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 3 93) (pair 2 24) (pair 4 60) (pair 0 25) (pair 4 26)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 4 85) (pair 0 75) (pair 4 35) (pair 3 13) (pair 5 34) (pair 4 30)])	0	0	75
+CL_HashMap_getD	(inserts [(pair 4 85) (pair 0 75) (pair 4 35) (pair 3 13) (pair 5 34) (pair 4 30)])	1	99	99
+CL_HashMap_getD	(inserts [(pair 4 85) (pair 0 75) (pair 4 35) (pair 3 13) (pair 5 34) (pair 4 30)])	2	0	0
+CL_HashMap_getD	(inserts [(pair 4 85) (pair 0 75) (pair 4 35) (pair 3 13) (pair 5 34) (pair 4 30)])	3	99	13
+CL_HashMap_getD	(inserts [(pair 4 85) (pair 0 75) (pair 4 35) (pair 3 13) (pair 5 34) (pair 4 30)])	4	0	30
+CL_HashMap_getD	(inserts [(pair 4 85) (pair 0 75) (pair 4 35) (pair 3 13) (pair 5 34) (pair 4 30)])	5	99	34
+CL_HashMap_getD	(inserts [(pair 4 85) (pair 0 75) (pair 4 35) (pair 3 13) (pair 5 34) (pair 4 30)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 0 10) (pair 1 83) (pair 0 31) (pair 1 95) (pair 4 24) (pair 1 48) (pair 2 86)])	0	99	31
+CL_HashMap_getD	(inserts [(pair 0 10) (pair 1 83) (pair 0 31) (pair 1 95) (pair 4 24) (pair 1 48) (pair 2 86)])	1	0	48
+CL_HashMap_getD	(inserts [(pair 0 10) (pair 1 83) (pair 0 31) (pair 1 95) (pair 4 24) (pair 1 48) (pair 2 86)])	2	99	86
+CL_HashMap_getD	(inserts [(pair 0 10) (pair 1 83) (pair 0 31) (pair 1 95) (pair 4 24) (pair 1 48) (pair 2 86)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 0 10) (pair 1 83) (pair 0 31) (pair 1 95) (pair 4 24) (pair 1 48) (pair 2 86)])	4	99	24
+CL_HashMap_getD	(inserts [(pair 0 10) (pair 1 83) (pair 0 31) (pair 1 95) (pair 4 24) (pair 1 48) (pair 2 86)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 0 10) (pair 1 83) (pair 0 31) (pair 1 95) (pair 4 24) (pair 1 48) (pair 2 86)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 2 6) (pair 2 82) (pair 1 15) (pair 1 35) (pair 1 28) (pair 4 9) (pair 3 48) (pair 5 26)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 2 6) (pair 2 82) (pair 1 15) (pair 1 35) (pair 1 28) (pair 4 9) (pair 3 48) (pair 5 26)])	1	99	28
+CL_HashMap_getD	(inserts [(pair 2 6) (pair 2 82) (pair 1 15) (pair 1 35) (pair 1 28) (pair 4 9) (pair 3 48) (pair 5 26)])	2	0	82
+CL_HashMap_getD	(inserts [(pair 2 6) (pair 2 82) (pair 1 15) (pair 1 35) (pair 1 28) (pair 4 9) (pair 3 48) (pair 5 26)])	3	99	48
+CL_HashMap_getD	(inserts [(pair 2 6) (pair 2 82) (pair 1 15) (pair 1 35) (pair 1 28) (pair 4 9) (pair 3 48) (pair 5 26)])	4	0	9
+CL_HashMap_getD	(inserts [(pair 2 6) (pair 2 82) (pair 1 15) (pair 1 35) (pair 1 28) (pair 4 9) (pair 3 48) (pair 5 26)])	5	99	26
+CL_HashMap_getD	(inserts [(pair 2 6) (pair 2 82) (pair 1 15) (pair 1 35) (pair 1 28) (pair 4 9) (pair 3 48) (pair 5 26)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 99) (pair 18446744073709551617 4) (pair 18446744073709551617 48) (pair 18446744073709551621 37) (pair 18446744073709551616 90) (pair 18446744073709551617 48) (pair 18446744073709551617 99) (pair 18446744073709551619 69) (pair 18446744073709551621 7)])	18446744073709551616	99	90
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 99) (pair 18446744073709551617 4) (pair 18446744073709551617 48) (pair 18446744073709551621 37) (pair 18446744073709551616 90) (pair 18446744073709551617 48) (pair 18446744073709551617 99) (pair 18446744073709551619 69) (pair 18446744073709551621 7)])	18446744073709551617	0	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 99) (pair 18446744073709551617 4) (pair 18446744073709551617 48) (pair 18446744073709551621 37) (pair 18446744073709551616 90) (pair 18446744073709551617 48) (pair 18446744073709551617 99) (pair 18446744073709551619 69) (pair 18446744073709551621 7)])	18446744073709551618	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 99) (pair 18446744073709551617 4) (pair 18446744073709551617 48) (pair 18446744073709551621 37) (pair 18446744073709551616 90) (pair 18446744073709551617 48) (pair 18446744073709551617 99) (pair 18446744073709551619 69) (pair 18446744073709551621 7)])	18446744073709551619	0	69
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 99) (pair 18446744073709551617 4) (pair 18446744073709551617 48) (pair 18446744073709551621 37) (pair 18446744073709551616 90) (pair 18446744073709551617 48) (pair 18446744073709551617 99) (pair 18446744073709551619 69) (pair 18446744073709551621 7)])	18446744073709551620	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 99) (pair 18446744073709551617 4) (pair 18446744073709551617 48) (pair 18446744073709551621 37) (pair 18446744073709551616 90) (pair 18446744073709551617 48) (pair 18446744073709551617 99) (pair 18446744073709551619 69) (pair 18446744073709551621 7)])	18446744073709551621	0	7
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 99) (pair 18446744073709551617 4) (pair 18446744073709551617 48) (pair 18446744073709551621 37) (pair 18446744073709551616 90) (pair 18446744073709551617 48) (pair 18446744073709551617 99) (pair 18446744073709551619 69) (pair 18446744073709551621 7)])	18446744073709551622	99	99
+CL_HashMap_getD	(inserts [])	0	0	0
+CL_HashMap_getD	(inserts [])	1	99	99
+CL_HashMap_getD	(inserts [])	2	0	0
+CL_HashMap_getD	(inserts [])	3	99	99
+CL_HashMap_getD	(inserts [])	4	0	0
+CL_HashMap_getD	(inserts [])	5	99	99
+CL_HashMap_getD	(inserts [])	6	0	0
+CL_HashMap_getD	(inserts [(pair 1 90)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 1 90)])	1	0	90
+CL_HashMap_getD	(inserts [(pair 1 90)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 1 90)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 1 90)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 1 90)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 1 90)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 4 96) (pair 4 0)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 4 96) (pair 4 0)])	1	99	99
+CL_HashMap_getD	(inserts [(pair 4 96) (pair 4 0)])	2	0	0
+CL_HashMap_getD	(inserts [(pair 4 96) (pair 4 0)])	3	99	99
+CL_HashMap_getD	(inserts [(pair 4 96) (pair 4 0)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 4 96) (pair 4 0)])	5	99	99
+CL_HashMap_getD	(inserts [(pair 4 96) (pair 4 0)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 4 1) (pair 0 30) (pair 0 66)])	0	99	66
+CL_HashMap_getD	(inserts [(pair 4 1) (pair 0 30) (pair 0 66)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 4 1) (pair 0 30) (pair 0 66)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 4 1) (pair 0 30) (pair 0 66)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 4 1) (pair 0 30) (pair 0 66)])	4	99	1
+CL_HashMap_getD	(inserts [(pair 4 1) (pair 0 30) (pair 0 66)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 4 1) (pair 0 30) (pair 0 66)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 95) (pair 18446744073709551621 46) (pair 18446744073709551617 2) (pair 18446744073709551620 3)])	18446744073709551616	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 95) (pair 18446744073709551621 46) (pair 18446744073709551617 2) (pair 18446744073709551620 3)])	18446744073709551617	99	2
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 95) (pair 18446744073709551621 46) (pair 18446744073709551617 2) (pair 18446744073709551620 3)])	18446744073709551618	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 95) (pair 18446744073709551621 46) (pair 18446744073709551617 2) (pair 18446744073709551620 3)])	18446744073709551619	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 95) (pair 18446744073709551621 46) (pair 18446744073709551617 2) (pair 18446744073709551620 3)])	18446744073709551620	0	3
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 95) (pair 18446744073709551621 46) (pair 18446744073709551617 2) (pair 18446744073709551620 3)])	18446744073709551621	99	46
+CL_HashMap_getD	(inserts [(pair 18446744073709551620 95) (pair 18446744073709551621 46) (pair 18446744073709551617 2) (pair 18446744073709551620 3)])	18446744073709551622	0	0
+CL_HashMap_getD	(inserts [(pair 4 3) (pair 5 92) (pair 2 38) (pair 1 16) (pair 1 72)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 4 3) (pair 5 92) (pair 2 38) (pair 1 16) (pair 1 72)])	1	0	72
+CL_HashMap_getD	(inserts [(pair 4 3) (pair 5 92) (pair 2 38) (pair 1 16) (pair 1 72)])	2	99	38
+CL_HashMap_getD	(inserts [(pair 4 3) (pair 5 92) (pair 2 38) (pair 1 16) (pair 1 72)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 4 3) (pair 5 92) (pair 2 38) (pair 1 16) (pair 1 72)])	4	99	3
+CL_HashMap_getD	(inserts [(pair 4 3) (pair 5 92) (pair 2 38) (pair 1 16) (pair 1 72)])	5	0	92
+CL_HashMap_getD	(inserts [(pair 4 3) (pair 5 92) (pair 2 38) (pair 1 16) (pair 1 72)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 3 99) (pair 4 49) (pair 4 87) (pair 2 95) (pair 1 9) (pair 2 34)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 3 99) (pair 4 49) (pair 4 87) (pair 2 95) (pair 1 9) (pair 2 34)])	1	99	9
+CL_HashMap_getD	(inserts [(pair 3 99) (pair 4 49) (pair 4 87) (pair 2 95) (pair 1 9) (pair 2 34)])	2	0	34
+CL_HashMap_getD	(inserts [(pair 3 99) (pair 4 49) (pair 4 87) (pair 2 95) (pair 1 9) (pair 2 34)])	3	99	99
+CL_HashMap_getD	(inserts [(pair 3 99) (pair 4 49) (pair 4 87) (pair 2 95) (pair 1 9) (pair 2 34)])	4	0	87
+CL_HashMap_getD	(inserts [(pair 3 99) (pair 4 49) (pair 4 87) (pair 2 95) (pair 1 9) (pair 2 34)])	5	99	99
+CL_HashMap_getD	(inserts [(pair 3 99) (pair 4 49) (pair 4 87) (pair 2 95) (pair 1 9) (pair 2 34)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 3 31) (pair 1 80) (pair 5 28) (pair 4 4) (pair 1 25) (pair 1 87) (pair 5 40)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 3 31) (pair 1 80) (pair 5 28) (pair 4 4) (pair 1 25) (pair 1 87) (pair 5 40)])	1	0	87
+CL_HashMap_getD	(inserts [(pair 3 31) (pair 1 80) (pair 5 28) (pair 4 4) (pair 1 25) (pair 1 87) (pair 5 40)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 3 31) (pair 1 80) (pair 5 28) (pair 4 4) (pair 1 25) (pair 1 87) (pair 5 40)])	3	0	31
+CL_HashMap_getD	(inserts [(pair 3 31) (pair 1 80) (pair 5 28) (pair 4 4) (pair 1 25) (pair 1 87) (pair 5 40)])	4	99	4
+CL_HashMap_getD	(inserts [(pair 3 31) (pair 1 80) (pair 5 28) (pair 4 4) (pair 1 25) (pair 1 87) (pair 5 40)])	5	0	40
+CL_HashMap_getD	(inserts [(pair 3 31) (pair 1 80) (pair 5 28) (pair 4 4) (pair 1 25) (pair 1 87) (pair 5 40)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 5 32) (pair 1 91) (pair 5 1) (pair 2 71) (pair 2 49) (pair 0 91) (pair 3 71) (pair 0 51)])	0	0	51
+CL_HashMap_getD	(inserts [(pair 5 32) (pair 1 91) (pair 5 1) (pair 2 71) (pair 2 49) (pair 0 91) (pair 3 71) (pair 0 51)])	1	99	91
+CL_HashMap_getD	(inserts [(pair 5 32) (pair 1 91) (pair 5 1) (pair 2 71) (pair 2 49) (pair 0 91) (pair 3 71) (pair 0 51)])	2	0	49
+CL_HashMap_getD	(inserts [(pair 5 32) (pair 1 91) (pair 5 1) (pair 2 71) (pair 2 49) (pair 0 91) (pair 3 71) (pair 0 51)])	3	99	71
+CL_HashMap_getD	(inserts [(pair 5 32) (pair 1 91) (pair 5 1) (pair 2 71) (pair 2 49) (pair 0 91) (pair 3 71) (pair 0 51)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 5 32) (pair 1 91) (pair 5 1) (pair 2 71) (pair 2 49) (pair 0 91) (pair 3 71) (pair 0 51)])	5	99	1
+CL_HashMap_getD	(inserts [(pair 5 32) (pair 1 91) (pair 5 1) (pair 2 71) (pair 2 49) (pair 0 91) (pair 3 71) (pair 0 51)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 80) (pair 18446744073709551621 47) (pair 18446744073709551617 18) (pair 18446744073709551620 52) (pair 18446744073709551616 43) (pair 18446744073709551617 48) (pair 18446744073709551617 73) (pair 18446744073709551619 33) (pair 18446744073709551621 57)])	18446744073709551616	99	43
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 80) (pair 18446744073709551621 47) (pair 18446744073709551617 18) (pair 18446744073709551620 52) (pair 18446744073709551616 43) (pair 18446744073709551617 48) (pair 18446744073709551617 73) (pair 18446744073709551619 33) (pair 18446744073709551621 57)])	18446744073709551617	0	73
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 80) (pair 18446744073709551621 47) (pair 18446744073709551617 18) (pair 18446744073709551620 52) (pair 18446744073709551616 43) (pair 18446744073709551617 48) (pair 18446744073709551617 73) (pair 18446744073709551619 33) (pair 18446744073709551621 57)])	18446744073709551618	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 80) (pair 18446744073709551621 47) (pair 18446744073709551617 18) (pair 18446744073709551620 52) (pair 18446744073709551616 43) (pair 18446744073709551617 48) (pair 18446744073709551617 73) (pair 18446744073709551619 33) (pair 18446744073709551621 57)])	18446744073709551619	0	33
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 80) (pair 18446744073709551621 47) (pair 18446744073709551617 18) (pair 18446744073709551620 52) (pair 18446744073709551616 43) (pair 18446744073709551617 48) (pair 18446744073709551617 73) (pair 18446744073709551619 33) (pair 18446744073709551621 57)])	18446744073709551620	99	52
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 80) (pair 18446744073709551621 47) (pair 18446744073709551617 18) (pair 18446744073709551620 52) (pair 18446744073709551616 43) (pair 18446744073709551617 48) (pair 18446744073709551617 73) (pair 18446744073709551619 33) (pair 18446744073709551621 57)])	18446744073709551621	0	57
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 80) (pair 18446744073709551621 47) (pair 18446744073709551617 18) (pair 18446744073709551620 52) (pair 18446744073709551616 43) (pair 18446744073709551617 48) (pair 18446744073709551617 73) (pair 18446744073709551619 33) (pair 18446744073709551621 57)])	18446744073709551622	99	99
+CL_HashMap_getD	(inserts [])	0	0	0
+CL_HashMap_getD	(inserts [])	1	99	99
+CL_HashMap_getD	(inserts [])	2	0	0
+CL_HashMap_getD	(inserts [])	3	99	99
+CL_HashMap_getD	(inserts [])	4	0	0
+CL_HashMap_getD	(inserts [])	5	99	99
+CL_HashMap_getD	(inserts [])	6	0	0
+CL_HashMap_getD	(inserts [(pair 3 10)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 3 10)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 3 10)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 3 10)])	3	0	10
+CL_HashMap_getD	(inserts [(pair 3 10)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 3 10)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 3 10)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 1 98) (pair 5 51)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 1 98) (pair 5 51)])	1	99	98
+CL_HashMap_getD	(inserts [(pair 1 98) (pair 5 51)])	2	0	0
+CL_HashMap_getD	(inserts [(pair 1 98) (pair 5 51)])	3	99	99
+CL_HashMap_getD	(inserts [(pair 1 98) (pair 5 51)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 1 98) (pair 5 51)])	5	99	51
+CL_HashMap_getD	(inserts [(pair 1 98) (pair 5 51)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 2 17) (pair 1 21) (pair 4 85)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 2 17) (pair 1 21) (pair 4 85)])	1	0	21
+CL_HashMap_getD	(inserts [(pair 2 17) (pair 1 21) (pair 4 85)])	2	99	17
+CL_HashMap_getD	(inserts [(pair 2 17) (pair 1 21) (pair 4 85)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 2 17) (pair 1 21) (pair 4 85)])	4	99	85
+CL_HashMap_getD	(inserts [(pair 2 17) (pair 1 21) (pair 4 85)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 2 17) (pair 1 21) (pair 4 85)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551617 13) (pair 18446744073709551619 29) (pair 18446744073709551618 43)])	18446744073709551616	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551617 13) (pair 18446744073709551619 29) (pair 18446744073709551618 43)])	18446744073709551617	99	13
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551617 13) (pair 18446744073709551619 29) (pair 18446744073709551618 43)])	18446744073709551618	0	43
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551617 13) (pair 18446744073709551619 29) (pair 18446744073709551618 43)])	18446744073709551619	99	29
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551617 13) (pair 18446744073709551619 29) (pair 18446744073709551618 43)])	18446744073709551620	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551617 13) (pair 18446744073709551619 29) (pair 18446744073709551618 43)])	18446744073709551621	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551617 13) (pair 18446744073709551619 29) (pair 18446744073709551618 43)])	18446744073709551622	0	0
+CL_HashMap_getD	(inserts [(pair 5 37) (pair 0 95) (pair 1 24) (pair 2 60) (pair 3 18)])	0	99	95
+CL_HashMap_getD	(inserts [(pair 5 37) (pair 0 95) (pair 1 24) (pair 2 60) (pair 3 18)])	1	0	24
+CL_HashMap_getD	(inserts [(pair 5 37) (pair 0 95) (pair 1 24) (pair 2 60) (pair 3 18)])	2	99	60
+CL_HashMap_getD	(inserts [(pair 5 37) (pair 0 95) (pair 1 24) (pair 2 60) (pair 3 18)])	3	0	18
+CL_HashMap_getD	(inserts [(pair 5 37) (pair 0 95) (pair 1 24) (pair 2 60) (pair 3 18)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 5 37) (pair 0 95) (pair 1 24) (pair 2 60) (pair 3 18)])	5	0	37
+CL_HashMap_getD	(inserts [(pair 5 37) (pair 0 95) (pair 1 24) (pair 2 60) (pair 3 18)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 5 70) (pair 2 19) (pair 2 41) (pair 4 30) (pair 3 95) (pair 3 76)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 5 70) (pair 2 19) (pair 2 41) (pair 4 30) (pair 3 95) (pair 3 76)])	1	99	99
+CL_HashMap_getD	(inserts [(pair 5 70) (pair 2 19) (pair 2 41) (pair 4 30) (pair 3 95) (pair 3 76)])	2	0	41
+CL_HashMap_getD	(inserts [(pair 5 70) (pair 2 19) (pair 2 41) (pair 4 30) (pair 3 95) (pair 3 76)])	3	99	76
+CL_HashMap_getD	(inserts [(pair 5 70) (pair 2 19) (pair 2 41) (pair 4 30) (pair 3 95) (pair 3 76)])	4	0	30
+CL_HashMap_getD	(inserts [(pair 5 70) (pair 2 19) (pair 2 41) (pair 4 30) (pair 3 95) (pair 3 76)])	5	99	70
+CL_HashMap_getD	(inserts [(pair 5 70) (pair 2 19) (pair 2 41) (pair 4 30) (pair 3 95) (pair 3 76)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 5 56) (pair 3 98) (pair 5 7) (pair 4 62) (pair 4 44) (pair 5 76) (pair 4 77)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 5 56) (pair 3 98) (pair 5 7) (pair 4 62) (pair 4 44) (pair 5 76) (pair 4 77)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 5 56) (pair 3 98) (pair 5 7) (pair 4 62) (pair 4 44) (pair 5 76) (pair 4 77)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 5 56) (pair 3 98) (pair 5 7) (pair 4 62) (pair 4 44) (pair 5 76) (pair 4 77)])	3	0	98
+CL_HashMap_getD	(inserts [(pair 5 56) (pair 3 98) (pair 5 7) (pair 4 62) (pair 4 44) (pair 5 76) (pair 4 77)])	4	99	77
+CL_HashMap_getD	(inserts [(pair 5 56) (pair 3 98) (pair 5 7) (pair 4 62) (pair 4 44) (pair 5 76) (pair 4 77)])	5	0	76
+CL_HashMap_getD	(inserts [(pair 5 56) (pair 3 98) (pair 5 7) (pair 4 62) (pair 4 44) (pair 5 76) (pair 4 77)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 1 26) (pair 1 82) (pair 0 71) (pair 3 54) (pair 2 80) (pair 1 59) (pair 4 57) (pair 5 98)])	0	0	71
+CL_HashMap_getD	(inserts [(pair 1 26) (pair 1 82) (pair 0 71) (pair 3 54) (pair 2 80) (pair 1 59) (pair 4 57) (pair 5 98)])	1	99	59
+CL_HashMap_getD	(inserts [(pair 1 26) (pair 1 82) (pair 0 71) (pair 3 54) (pair 2 80) (pair 1 59) (pair 4 57) (pair 5 98)])	2	0	80
+CL_HashMap_getD	(inserts [(pair 1 26) (pair 1 82) (pair 0 71) (pair 3 54) (pair 2 80) (pair 1 59) (pair 4 57) (pair 5 98)])	3	99	54
+CL_HashMap_getD	(inserts [(pair 1 26) (pair 1 82) (pair 0 71) (pair 3 54) (pair 2 80) (pair 1 59) (pair 4 57) (pair 5 98)])	4	0	57
+CL_HashMap_getD	(inserts [(pair 1 26) (pair 1 82) (pair 0 71) (pair 3 54) (pair 2 80) (pair 1 59) (pair 4 57) (pair 5 98)])	5	99	98
+CL_HashMap_getD	(inserts [(pair 1 26) (pair 1 82) (pair 0 71) (pair 3 54) (pair 2 80) (pair 1 59) (pair 4 57) (pair 5 98)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 70) (pair 18446744073709551617 61) (pair 18446744073709551620 52) (pair 18446744073709551620 47) (pair 18446744073709551620 58) (pair 18446744073709551619 28) (pair 18446744073709551617 62) (pair 18446744073709551617 38) (pair 18446744073709551616 69)])	18446744073709551616	99	69
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 70) (pair 18446744073709551617 61) (pair 18446744073709551620 52) (pair 18446744073709551620 47) (pair 18446744073709551620 58) (pair 18446744073709551619 28) (pair 18446744073709551617 62) (pair 18446744073709551617 38) (pair 18446744073709551616 69)])	18446744073709551617	0	38
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 70) (pair 18446744073709551617 61) (pair 18446744073709551620 52) (pair 18446744073709551620 47) (pair 18446744073709551620 58) (pair 18446744073709551619 28) (pair 18446744073709551617 62) (pair 18446744073709551617 38) (pair 18446744073709551616 69)])	18446744073709551618	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 70) (pair 18446744073709551617 61) (pair 18446744073709551620 52) (pair 18446744073709551620 47) (pair 18446744073709551620 58) (pair 18446744073709551619 28) (pair 18446744073709551617 62) (pair 18446744073709551617 38) (pair 18446744073709551616 69)])	18446744073709551619	0	28
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 70) (pair 18446744073709551617 61) (pair 18446744073709551620 52) (pair 18446744073709551620 47) (pair 18446744073709551620 58) (pair 18446744073709551619 28) (pair 18446744073709551617 62) (pair 18446744073709551617 38) (pair 18446744073709551616 69)])	18446744073709551620	99	58
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 70) (pair 18446744073709551617 61) (pair 18446744073709551620 52) (pair 18446744073709551620 47) (pair 18446744073709551620 58) (pair 18446744073709551619 28) (pair 18446744073709551617 62) (pair 18446744073709551617 38) (pair 18446744073709551616 69)])	18446744073709551621	0	70
+CL_HashMap_getD	(inserts [(pair 18446744073709551621 70) (pair 18446744073709551617 61) (pair 18446744073709551620 52) (pair 18446744073709551620 47) (pair 18446744073709551620 58) (pair 18446744073709551619 28) (pair 18446744073709551617 62) (pair 18446744073709551617 38) (pair 18446744073709551616 69)])	18446744073709551622	99	99
+CL_HashMap_getD	(inserts [])	0	0	0
+CL_HashMap_getD	(inserts [])	1	99	99
+CL_HashMap_getD	(inserts [])	2	0	0
+CL_HashMap_getD	(inserts [])	3	99	99
+CL_HashMap_getD	(inserts [])	4	0	0
+CL_HashMap_getD	(inserts [])	5	99	99
+CL_HashMap_getD	(inserts [])	6	0	0
+CL_HashMap_getD	(inserts [(pair 2 66)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 2 66)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 2 66)])	2	99	66
+CL_HashMap_getD	(inserts [(pair 2 66)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 2 66)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 2 66)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 2 66)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 3 81) (pair 2 72)])	0	0	0
+CL_HashMap_getD	(inserts [(pair 3 81) (pair 2 72)])	1	99	99
+CL_HashMap_getD	(inserts [(pair 3 81) (pair 2 72)])	2	0	72
+CL_HashMap_getD	(inserts [(pair 3 81) (pair 2 72)])	3	99	81
+CL_HashMap_getD	(inserts [(pair 3 81) (pair 2 72)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 3 81) (pair 2 72)])	5	99	99
+CL_HashMap_getD	(inserts [(pair 3 81) (pair 2 72)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 2 5) (pair 0 51) (pair 3 88)])	0	99	51
+CL_HashMap_getD	(inserts [(pair 2 5) (pair 0 51) (pair 3 88)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 2 5) (pair 0 51) (pair 3 88)])	2	99	5
+CL_HashMap_getD	(inserts [(pair 2 5) (pair 0 51) (pair 3 88)])	3	0	88
+CL_HashMap_getD	(inserts [(pair 2 5) (pair 0 51) (pair 3 88)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 2 5) (pair 0 51) (pair 3 88)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 2 5) (pair 0 51) (pair 3 88)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 25) (pair 18446744073709551618 13) (pair 18446744073709551619 62) (pair 18446744073709551618 66)])	18446744073709551616	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 25) (pair 18446744073709551618 13) (pair 18446744073709551619 62) (pair 18446744073709551618 66)])	18446744073709551617	99	25
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 25) (pair 18446744073709551618 13) (pair 18446744073709551619 62) (pair 18446744073709551618 66)])	18446744073709551618	0	66
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 25) (pair 18446744073709551618 13) (pair 18446744073709551619 62) (pair 18446744073709551618 66)])	18446744073709551619	99	62
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 25) (pair 18446744073709551618 13) (pair 18446744073709551619 62) (pair 18446744073709551618 66)])	18446744073709551620	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 25) (pair 18446744073709551618 13) (pair 18446744073709551619 62) (pair 18446744073709551618 66)])	18446744073709551621	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 25) (pair 18446744073709551618 13) (pair 18446744073709551619 62) (pair 18446744073709551618 66)])	18446744073709551622	0	0
+CL_HashMap_getD	(inserts [(pair 4 37) (pair 0 9) (pair 1 18) (pair 0 23) (pair 5 44)])	0	99	23
+CL_HashMap_getD	(inserts [(pair 4 37) (pair 0 9) (pair 1 18) (pair 0 23) (pair 5 44)])	1	0	18
+CL_HashMap_getD	(inserts [(pair 4 37) (pair 0 9) (pair 1 18) (pair 0 23) (pair 5 44)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 4 37) (pair 0 9) (pair 1 18) (pair 0 23) (pair 5 44)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 4 37) (pair 0 9) (pair 1 18) (pair 0 23) (pair 5 44)])	4	99	37
+CL_HashMap_getD	(inserts [(pair 4 37) (pair 0 9) (pair 1 18) (pair 0 23) (pair 5 44)])	5	0	44
+CL_HashMap_getD	(inserts [(pair 4 37) (pair 0 9) (pair 1 18) (pair 0 23) (pair 5 44)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 5 75) (pair 0 40) (pair 1 45) (pair 5 46) (pair 5 77) (pair 5 71)])	0	0	40
+CL_HashMap_getD	(inserts [(pair 5 75) (pair 0 40) (pair 1 45) (pair 5 46) (pair 5 77) (pair 5 71)])	1	99	45
+CL_HashMap_getD	(inserts [(pair 5 75) (pair 0 40) (pair 1 45) (pair 5 46) (pair 5 77) (pair 5 71)])	2	0	0
+CL_HashMap_getD	(inserts [(pair 5 75) (pair 0 40) (pair 1 45) (pair 5 46) (pair 5 77) (pair 5 71)])	3	99	99
+CL_HashMap_getD	(inserts [(pair 5 75) (pair 0 40) (pair 1 45) (pair 5 46) (pair 5 77) (pair 5 71)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 5 75) (pair 0 40) (pair 1 45) (pair 5 46) (pair 5 77) (pair 5 71)])	5	99	71
+CL_HashMap_getD	(inserts [(pair 5 75) (pair 0 40) (pair 1 45) (pair 5 46) (pair 5 77) (pair 5 71)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 3 96) (pair 2 67) (pair 0 33) (pair 2 99) (pair 5 51) (pair 5 6) (pair 3 86)])	0	99	33
+CL_HashMap_getD	(inserts [(pair 3 96) (pair 2 67) (pair 0 33) (pair 2 99) (pair 5 51) (pair 5 6) (pair 3 86)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 3 96) (pair 2 67) (pair 0 33) (pair 2 99) (pair 5 51) (pair 5 6) (pair 3 86)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 3 96) (pair 2 67) (pair 0 33) (pair 2 99) (pair 5 51) (pair 5 6) (pair 3 86)])	3	0	86
+CL_HashMap_getD	(inserts [(pair 3 96) (pair 2 67) (pair 0 33) (pair 2 99) (pair 5 51) (pair 5 6) (pair 3 86)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 3 96) (pair 2 67) (pair 0 33) (pair 2 99) (pair 5 51) (pair 5 6) (pair 3 86)])	5	0	6
+CL_HashMap_getD	(inserts [(pair 3 96) (pair 2 67) (pair 0 33) (pair 2 99) (pair 5 51) (pair 5 6) (pair 3 86)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 1 22) (pair 2 38) (pair 5 29) (pair 4 27) (pair 2 67) (pair 0 10) (pair 3 23) (pair 1 80)])	0	0	10
+CL_HashMap_getD	(inserts [(pair 1 22) (pair 2 38) (pair 5 29) (pair 4 27) (pair 2 67) (pair 0 10) (pair 3 23) (pair 1 80)])	1	99	80
+CL_HashMap_getD	(inserts [(pair 1 22) (pair 2 38) (pair 5 29) (pair 4 27) (pair 2 67) (pair 0 10) (pair 3 23) (pair 1 80)])	2	0	67
+CL_HashMap_getD	(inserts [(pair 1 22) (pair 2 38) (pair 5 29) (pair 4 27) (pair 2 67) (pair 0 10) (pair 3 23) (pair 1 80)])	3	99	23
+CL_HashMap_getD	(inserts [(pair 1 22) (pair 2 38) (pair 5 29) (pair 4 27) (pair 2 67) (pair 0 10) (pair 3 23) (pair 1 80)])	4	0	27
+CL_HashMap_getD	(inserts [(pair 1 22) (pair 2 38) (pair 5 29) (pair 4 27) (pair 2 67) (pair 0 10) (pair 3 23) (pair 1 80)])	5	99	29
+CL_HashMap_getD	(inserts [(pair 1 22) (pair 2 38) (pair 5 29) (pair 4 27) (pair 2 67) (pair 0 10) (pair 3 23) (pair 1 80)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551616 47) (pair 18446744073709551621 37) (pair 18446744073709551616 82) (pair 18446744073709551617 17) (pair 18446744073709551618 17) (pair 18446744073709551620 80) (pair 18446744073709551619 24) (pair 18446744073709551621 88)])	18446744073709551616	99	82
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551616 47) (pair 18446744073709551621 37) (pair 18446744073709551616 82) (pair 18446744073709551617 17) (pair 18446744073709551618 17) (pair 18446744073709551620 80) (pair 18446744073709551619 24) (pair 18446744073709551621 88)])	18446744073709551617	0	17
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551616 47) (pair 18446744073709551621 37) (pair 18446744073709551616 82) (pair 18446744073709551617 17) (pair 18446744073709551618 17) (pair 18446744073709551620 80) (pair 18446744073709551619 24) (pair 18446744073709551621 88)])	18446744073709551618	99	17
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551616 47) (pair 18446744073709551621 37) (pair 18446744073709551616 82) (pair 18446744073709551617 17) (pair 18446744073709551618 17) (pair 18446744073709551620 80) (pair 18446744073709551619 24) (pair 18446744073709551621 88)])	18446744073709551619	0	24
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551616 47) (pair 18446744073709551621 37) (pair 18446744073709551616 82) (pair 18446744073709551617 17) (pair 18446744073709551618 17) (pair 18446744073709551620 80) (pair 18446744073709551619 24) (pair 18446744073709551621 88)])	18446744073709551620	99	80
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551616 47) (pair 18446744073709551621 37) (pair 18446744073709551616 82) (pair 18446744073709551617 17) (pair 18446744073709551618 17) (pair 18446744073709551620 80) (pair 18446744073709551619 24) (pair 18446744073709551621 88)])	18446744073709551621	0	88
+CL_HashMap_getD	(inserts [(pair 18446744073709551618 87) (pair 18446744073709551616 47) (pair 18446744073709551621 37) (pair 18446744073709551616 82) (pair 18446744073709551617 17) (pair 18446744073709551618 17) (pair 18446744073709551620 80) (pair 18446744073709551619 24) (pair 18446744073709551621 88)])	18446744073709551622	99	99
+CL_HashMap_getD	(inserts [])	0	0	0
+CL_HashMap_getD	(inserts [])	1	99	99
+CL_HashMap_getD	(inserts [])	2	0	0
+CL_HashMap_getD	(inserts [])	3	99	99
+CL_HashMap_getD	(inserts [])	4	0	0
+CL_HashMap_getD	(inserts [])	5	99	99
+CL_HashMap_getD	(inserts [])	6	0	0
+CL_HashMap_getD	(inserts [(pair 5 18)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 5 18)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 5 18)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 5 18)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 5 18)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 5 18)])	5	0	18
+CL_HashMap_getD	(inserts [(pair 5 18)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 0 58) (pair 3 64)])	0	0	58
+CL_HashMap_getD	(inserts [(pair 0 58) (pair 3 64)])	1	99	99
+CL_HashMap_getD	(inserts [(pair 0 58) (pair 3 64)])	2	0	0
+CL_HashMap_getD	(inserts [(pair 0 58) (pair 3 64)])	3	99	64
+CL_HashMap_getD	(inserts [(pair 0 58) (pair 3 64)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 0 58) (pair 3 64)])	5	99	99
+CL_HashMap_getD	(inserts [(pair 0 58) (pair 3 64)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 1 35) (pair 4 56) (pair 1 58)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 1 35) (pair 4 56) (pair 1 58)])	1	0	58
+CL_HashMap_getD	(inserts [(pair 1 35) (pair 4 56) (pair 1 58)])	2	99	99
+CL_HashMap_getD	(inserts [(pair 1 35) (pair 4 56) (pair 1 58)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 1 35) (pair 4 56) (pair 1 58)])	4	99	56
+CL_HashMap_getD	(inserts [(pair 1 35) (pair 4 56) (pair 1 58)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 1 35) (pair 4 56) (pair 1 58)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 21) (pair 18446744073709551617 72) (pair 18446744073709551620 97) (pair 18446744073709551616 29)])	18446744073709551616	0	29
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 21) (pair 18446744073709551617 72) (pair 18446744073709551620 97) (pair 18446744073709551616 29)])	18446744073709551617	99	72
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 21) (pair 18446744073709551617 72) (pair 18446744073709551620 97) (pair 18446744073709551616 29)])	18446744073709551618	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 21) (pair 18446744073709551617 72) (pair 18446744073709551620 97) (pair 18446744073709551616 29)])	18446744073709551619	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 21) (pair 18446744073709551617 72) (pair 18446744073709551620 97) (pair 18446744073709551616 29)])	18446744073709551620	0	97
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 21) (pair 18446744073709551617 72) (pair 18446744073709551620 97) (pair 18446744073709551616 29)])	18446744073709551621	99	99
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 21) (pair 18446744073709551617 72) (pair 18446744073709551620 97) (pair 18446744073709551616 29)])	18446744073709551622	0	0
+CL_HashMap_getD	(inserts [(pair 3 84) (pair 5 87) (pair 5 61) (pair 2 11) (pair 5 45)])	0	99	99
+CL_HashMap_getD	(inserts [(pair 3 84) (pair 5 87) (pair 5 61) (pair 2 11) (pair 5 45)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 3 84) (pair 5 87) (pair 5 61) (pair 2 11) (pair 5 45)])	2	99	11
+CL_HashMap_getD	(inserts [(pair 3 84) (pair 5 87) (pair 5 61) (pair 2 11) (pair 5 45)])	3	0	84
+CL_HashMap_getD	(inserts [(pair 3 84) (pair 5 87) (pair 5 61) (pair 2 11) (pair 5 45)])	4	99	99
+CL_HashMap_getD	(inserts [(pair 3 84) (pair 5 87) (pair 5 61) (pair 2 11) (pair 5 45)])	5	0	45
+CL_HashMap_getD	(inserts [(pair 3 84) (pair 5 87) (pair 5 61) (pair 2 11) (pair 5 45)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 4 55) (pair 2 23) (pair 0 10) (pair 5 14) (pair 5 76) (pair 0 36)])	0	0	36
+CL_HashMap_getD	(inserts [(pair 4 55) (pair 2 23) (pair 0 10) (pair 5 14) (pair 5 76) (pair 0 36)])	1	99	99
+CL_HashMap_getD	(inserts [(pair 4 55) (pair 2 23) (pair 0 10) (pair 5 14) (pair 5 76) (pair 0 36)])	2	0	23
+CL_HashMap_getD	(inserts [(pair 4 55) (pair 2 23) (pair 0 10) (pair 5 14) (pair 5 76) (pair 0 36)])	3	99	99
+CL_HashMap_getD	(inserts [(pair 4 55) (pair 2 23) (pair 0 10) (pair 5 14) (pair 5 76) (pair 0 36)])	4	0	55
+CL_HashMap_getD	(inserts [(pair 4 55) (pair 2 23) (pair 0 10) (pair 5 14) (pair 5 76) (pair 0 36)])	5	99	76
+CL_HashMap_getD	(inserts [(pair 4 55) (pair 2 23) (pair 0 10) (pair 5 14) (pair 5 76) (pair 0 36)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 0 39) (pair 2 48) (pair 4 60) (pair 0 12) (pair 0 43) (pair 4 37) (pair 4 39)])	0	99	43
+CL_HashMap_getD	(inserts [(pair 0 39) (pair 2 48) (pair 4 60) (pair 0 12) (pair 0 43) (pair 4 37) (pair 4 39)])	1	0	0
+CL_HashMap_getD	(inserts [(pair 0 39) (pair 2 48) (pair 4 60) (pair 0 12) (pair 0 43) (pair 4 37) (pair 4 39)])	2	99	48
+CL_HashMap_getD	(inserts [(pair 0 39) (pair 2 48) (pair 4 60) (pair 0 12) (pair 0 43) (pair 4 37) (pair 4 39)])	3	0	0
+CL_HashMap_getD	(inserts [(pair 0 39) (pair 2 48) (pair 4 60) (pair 0 12) (pair 0 43) (pair 4 37) (pair 4 39)])	4	99	39
+CL_HashMap_getD	(inserts [(pair 0 39) (pair 2 48) (pair 4 60) (pair 0 12) (pair 0 43) (pair 4 37) (pair 4 39)])	5	0	0
+CL_HashMap_getD	(inserts [(pair 0 39) (pair 2 48) (pair 4 60) (pair 0 12) (pair 0 43) (pair 4 37) (pair 4 39)])	6	99	99
+CL_HashMap_getD	(inserts [(pair 2 91) (pair 5 24) (pair 0 88) (pair 0 65) (pair 1 8) (pair 3 95) (pair 2 92) (pair 2 65)])	0	0	65
+CL_HashMap_getD	(inserts [(pair 2 91) (pair 5 24) (pair 0 88) (pair 0 65) (pair 1 8) (pair 3 95) (pair 2 92) (pair 2 65)])	1	99	8
+CL_HashMap_getD	(inserts [(pair 2 91) (pair 5 24) (pair 0 88) (pair 0 65) (pair 1 8) (pair 3 95) (pair 2 92) (pair 2 65)])	2	0	65
+CL_HashMap_getD	(inserts [(pair 2 91) (pair 5 24) (pair 0 88) (pair 0 65) (pair 1 8) (pair 3 95) (pair 2 92) (pair 2 65)])	3	99	95
+CL_HashMap_getD	(inserts [(pair 2 91) (pair 5 24) (pair 0 88) (pair 0 65) (pair 1 8) (pair 3 95) (pair 2 92) (pair 2 65)])	4	0	0
+CL_HashMap_getD	(inserts [(pair 2 91) (pair 5 24) (pair 0 88) (pair 0 65) (pair 1 8) (pair 3 95) (pair 2 92) (pair 2 65)])	5	99	24
+CL_HashMap_getD	(inserts [(pair 2 91) (pair 5 24) (pair 0 88) (pair 0 65) (pair 1 8) (pair 3 95) (pair 2 92) (pair 2 65)])	6	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 62) (pair 18446744073709551620 53) (pair 18446744073709551619 17) (pair 18446744073709551616 84) (pair 18446744073709551616 38) (pair 18446744073709551617 47) (pair 18446744073709551616 86) (pair 18446744073709551618 47) (pair 18446744073709551619 63)])	18446744073709551616	99	86
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 62) (pair 18446744073709551620 53) (pair 18446744073709551619 17) (pair 18446744073709551616 84) (pair 18446744073709551616 38) (pair 18446744073709551617 47) (pair 18446744073709551616 86) (pair 18446744073709551618 47) (pair 18446744073709551619 63)])	18446744073709551617	0	47
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 62) (pair 18446744073709551620 53) (pair 18446744073709551619 17) (pair 18446744073709551616 84) (pair 18446744073709551616 38) (pair 18446744073709551617 47) (pair 18446744073709551616 86) (pair 18446744073709551618 47) (pair 18446744073709551619 63)])	18446744073709551618	99	47
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 62) (pair 18446744073709551620 53) (pair 18446744073709551619 17) (pair 18446744073709551616 84) (pair 18446744073709551616 38) (pair 18446744073709551617 47) (pair 18446744073709551616 86) (pair 18446744073709551618 47) (pair 18446744073709551619 63)])	18446744073709551619	0	63
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 62) (pair 18446744073709551620 53) (pair 18446744073709551619 17) (pair 18446744073709551616 84) (pair 18446744073709551616 38) (pair 18446744073709551617 47) (pair 18446744073709551616 86) (pair 18446744073709551618 47) (pair 18446744073709551619 63)])	18446744073709551620	99	53
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 62) (pair 18446744073709551620 53) (pair 18446744073709551619 17) (pair 18446744073709551616 84) (pair 18446744073709551616 38) (pair 18446744073709551617 47) (pair 18446744073709551616 86) (pair 18446744073709551618 47) (pair 18446744073709551619 63)])	18446744073709551621	0	0
+CL_HashMap_getD	(inserts [(pair 18446744073709551617 62) (pair 18446744073709551620 53) (pair 18446744073709551619 17) (pair 18446744073709551616 84) (pair 18446744073709551616 38) (pair 18446744073709551617 47) (pair 18446744073709551616 86) (pair 18446744073709551618 47) (pair 18446744073709551619 63)])	18446744073709551622	99	99
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	anonymous	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(num (str anonymous "a") 3)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous (s 955))	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous "")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(num (str anonymous "a") 4) (str anonymous "")])])	(str anonymous "a")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(num (str anonymous "a") 4) (str anonymous "")])])	(str (str anonymous "a") "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(num (str anonymous "a") 4) (str anonymous "")])])	(num (str anonymous "a") 4)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(num (str anonymous "a") 4) (str anonymous "")])])	(num anonymous 0)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(num (str anonymous "a") 4) (str anonymous "")])])	(str (num (str anonymous "a") 3) "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") []) (pair (num (str anonymous "a") 3) [(num anonymous 0) (num (str anonymous "a") 3)])])	(str anonymous "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") []) (pair (num (str anonymous "a") 3) [(num anonymous 0) (num (str anonymous "a") 3)])])	(num (str anonymous "a") 3)	[(str anonymous "b")]	[(num anonymous 0) (num (str anonymous "a") 3)]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") []) (pair (num (str anonymous "a") 3) [(num anonymous 0) (num (str anonymous "a") 3)])])	(str anonymous (s 955))	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") []) (pair (num (str anonymous "a") 3) [(num anonymous 0) (num (str anonymous "a") 3)])])	(str anonymous "")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") []) (pair (num (str anonymous "a") 3) [(num anonymous 0) (num (str anonymous "a") 3)])])	anonymous	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous (s 955))]) (pair anonymous [(num anonymous 0)]) (pair (num anonymous 0) [(str anonymous "")])])	(str (str anonymous "a") "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous (s 955))]) (pair anonymous [(num anonymous 0)]) (pair (num anonymous 0) [(str anonymous "")])])	(num (str anonymous "a") 4)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous (s 955))]) (pair anonymous [(num anonymous 0)]) (pair (num anonymous 0) [(str anonymous "")])])	(num anonymous 0)	[]	[(str anonymous "")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous (s 955))]) (pair anonymous [(num anonymous 0)]) (pair (num anonymous 0) [(str anonymous "")])])	(str (num (str anonymous "a") 3) "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous (s 955))]) (pair anonymous [(num anonymous 0)]) (pair (num anonymous 0) [(str anonymous "")])])	(str anonymous "a")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (num (str anonymous "a") 3) [(str anonymous "b")]) (pair (num anonymous 0) [anonymous (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	(num (str anonymous "a") 3)	[]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (num (str anonymous "a") 3) [(str anonymous "b")]) (pair (num anonymous 0) [anonymous (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	(str anonymous (s 955))	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (num (str anonymous "a") 3) [(str anonymous "b")]) (pair (num anonymous 0) [anonymous (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	(str anonymous "")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (num (str anonymous "a") 3) [(str anonymous "b")]) (pair (num anonymous 0) [anonymous (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	anonymous	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (num (str anonymous "a") 3) [(str anonymous "b")]) (pair (num anonymous 0) [anonymous (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	(str anonymous "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4)]) (pair (str anonymous "b") [(num (str anonymous "a") 4)]) (pair (str anonymous (s 955)) [(str anonymous (s 955)) (num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "b") anonymous]) (pair (str anonymous "") [(num (str anonymous "a") 4)])])	(num (str anonymous "a") 4)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4)]) (pair (str anonymous "b") [(num (str anonymous "a") 4)]) (pair (str anonymous (s 955)) [(str anonymous (s 955)) (num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "b") anonymous]) (pair (str anonymous "") [(num (str anonymous "a") 4)])])	(num anonymous 0)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4)]) (pair (str anonymous "b") [(num (str anonymous "a") 4)]) (pair (str anonymous (s 955)) [(str anonymous (s 955)) (num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "b") anonymous]) (pair (str anonymous "") [(num (str anonymous "a") 4)])])	(str (num (str anonymous "a") 3) "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4)]) (pair (str anonymous "b") [(num (str anonymous "a") 4)]) (pair (str anonymous (s 955)) [(str anonymous (s 955)) (num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "b") anonymous]) (pair (str anonymous "") [(num (str anonymous "a") 4)])])	(str anonymous "a")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4)]) (pair (str anonymous "b") [(num (str anonymous "a") 4)]) (pair (str anonymous (s 955)) [(str anonymous (s 955)) (num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "b") anonymous]) (pair (str anonymous "") [(num (str anonymous "a") 4)])])	(str (str anonymous "a") "b")	[]	[(num (str anonymous "a") 4)]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(str (num (str anonymous "a") 3) "b") (str anonymous (s 955))]) (pair (num (str anonymous "a") 3) []) (pair anonymous [(str anonymous (s 955))]) (pair (num (str anonymous "a") 4) [(str anonymous "")]) (pair (str (str anonymous "a") "b") [(str anonymous "b")]) (pair (num (str anonymous "a") 3) [(str (num (str anonymous "a") 3) "b") (str (str anonymous "a") "b")])])	(str anonymous (s 955))	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(str (num (str anonymous "a") 3) "b") (str anonymous (s 955))]) (pair (num (str anonymous "a") 3) []) (pair anonymous [(str anonymous (s 955))]) (pair (num (str anonymous "a") 4) [(str anonymous "")]) (pair (str (str anonymous "a") "b") [(str anonymous "b")]) (pair (num (str anonymous "a") 3) [(str (num (str anonymous "a") 3) "b") (str (str anonymous "a") "b")])])	(str anonymous "")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(str (num (str anonymous "a") 3) "b") (str anonymous (s 955))]) (pair (num (str anonymous "a") 3) []) (pair anonymous [(str anonymous (s 955))]) (pair (num (str anonymous "a") 4) [(str anonymous "")]) (pair (str (str anonymous "a") "b") [(str anonymous "b")]) (pair (num (str anonymous "a") 3) [(str (num (str anonymous "a") 3) "b") (str (str anonymous "a") "b")])])	anonymous	[]	[(str anonymous (s 955))]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(str (num (str anonymous "a") 3) "b") (str anonymous (s 955))]) (pair (num (str anonymous "a") 3) []) (pair anonymous [(str anonymous (s 955))]) (pair (num (str anonymous "a") 4) [(str anonymous "")]) (pair (str (str anonymous "a") "b") [(str anonymous "b")]) (pair (num (str anonymous "a") 3) [(str (num (str anonymous "a") 3) "b") (str (str anonymous "a") "b")])])	(str anonymous "b")	[(str anonymous "b")]	[(str (num (str anonymous "a") 3) "b") (str anonymous (s 955))]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(str (num (str anonymous "a") 3) "b") (str anonymous (s 955))]) (pair (num (str anonymous "a") 3) []) (pair anonymous [(str anonymous (s 955))]) (pair (num (str anonymous "a") 4) [(str anonymous "")]) (pair (str (str anonymous "a") "b") [(str anonymous "b")]) (pair (num (str anonymous "a") 3) [(str (num (str anonymous "a") 3) "b") (str (str anonymous "a") "b")])])	(num (str anonymous "a") 3)	[]	[(str (num (str anonymous "a") 3) "b") (str (str anonymous "a") "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(num anonymous 0)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str (num (str anonymous "a") 3) "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous "a")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str (str anonymous "a") "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(num (str anonymous "a") 4)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(num anonymous 0) (num (str anonymous "a") 3)])])	(str anonymous "")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(num anonymous 0) (num (str anonymous "a") 3)])])	anonymous	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(num anonymous 0) (num (str anonymous "a") 3)])])	(str anonymous "b")	[]	[(num anonymous 0) (num (str anonymous "a") 3)]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(num anonymous 0) (num (str anonymous "a") 3)])])	(num (str anonymous "a") 3)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "b") [(num anonymous 0) (num (str anonymous "a") 3)])])	(str anonymous (s 955))	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) [(num anonymous 0) anonymous]) (pair (str anonymous "a") [(str anonymous "")])])	(str (num (str anonymous "a") 3) "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) [(num anonymous 0) anonymous]) (pair (str anonymous "a") [(str anonymous "")])])	(str anonymous "a")	[(str anonymous "b")]	[(str anonymous "")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) [(num anonymous 0) anonymous]) (pair (str anonymous "a") [(str anonymous "")])])	(str (str anonymous "a") "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) [(num anonymous 0) anonymous]) (pair (str anonymous "a") [(str anonymous "")])])	(num (str anonymous "a") 4)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) [(num anonymous 0) anonymous]) (pair (str anonymous "a") [(str anonymous "")])])	(num anonymous 0)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(str anonymous "b") (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str (num (str anonymous "a") 3) "b") [(num (str anonymous "a") 3) (str anonymous "a")])])	anonymous	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(str anonymous "b") (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str (num (str anonymous "a") 3) "b") [(num (str anonymous "a") 3) (str anonymous "a")])])	(str anonymous "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(str anonymous "b") (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str (num (str anonymous "a") 3) "b") [(num (str anonymous "a") 3) (str anonymous "a")])])	(num (str anonymous "a") 3)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(str anonymous "b") (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str (num (str anonymous "a") 3) "b") [(num (str anonymous "a") 3) (str anonymous "a")])])	(str anonymous (s 955))	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 3) [(str anonymous "b") (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str (num (str anonymous "a") 3) "b") [(num (str anonymous "a") 3) (str anonymous "a")])])	(str anonymous "")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "") (str anonymous "a")]) (pair (str anonymous "") [anonymous (num (str anonymous "a") 3)]) (pair (str anonymous "") [(num anonymous 0)])])	(str anonymous "a")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "") (str anonymous "a")]) (pair (str anonymous "") [anonymous (num (str anonymous "a") 3)]) (pair (str anonymous "") [(num anonymous 0)])])	(str (str anonymous "a") "b")	[(str anonymous "b")]	[(num anonymous 0)]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "") (str anonymous "a")]) (pair (str anonymous "") [anonymous (num (str anonymous "a") 3)]) (pair (str anonymous "") [(num anonymous 0)])])	(num (str anonymous "a") 4)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "") (str anonymous "a")]) (pair (str anonymous "") [anonymous (num (str anonymous "a") 3)]) (pair (str anonymous "") [(num anonymous 0)])])	(num anonymous 0)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(num anonymous 0)]) (pair (str anonymous "b") [(str anonymous "") (str anonymous "a")]) (pair (str anonymous "") [anonymous (num (str anonymous "a") 3)]) (pair (str anonymous "") [(num anonymous 0)])])	(str (num (str anonymous "a") 3) "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous "b") [(str (str anonymous "a") "b") (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4) (num (str anonymous "a") 4)])])	(str anonymous "b")	[]	[(str (str anonymous "a") "b") (num anonymous 0)]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous "b") [(str (str anonymous "a") "b") (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4) (num (str anonymous "a") 4)])])	(num (str anonymous "a") 3)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous "b") [(str (str anonymous "a") "b") (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4) (num (str anonymous "a") 4)])])	(str anonymous (s 955))	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous "b") [(str (str anonymous "a") "b") (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4) (num (str anonymous "a") 4)])])	(str anonymous "")	[(str anonymous "b")]	[(str (num (str anonymous "a") 3) "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous "b") [(str (str anonymous "a") "b") (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (num (str anonymous "a") 3) "b") []) (pair (str (str anonymous "a") "b") [(num (str anonymous "a") 4) (num (str anonymous "a") 4)])])	anonymous	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) []) (pair (num (str anonymous "a") 3) [(str anonymous "a") (str anonymous "a")]) (pair anonymous [(num anonymous 0) (num (str anonymous "a") 3)]) (pair anonymous [(str anonymous (s 955)) (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") [anonymous]) (pair (num (str anonymous "a") 4) [(str anonymous "b")])])	(str (str anonymous "a") "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) []) (pair (num (str anonymous "a") 3) [(str anonymous "a") (str anonymous "a")]) (pair anonymous [(num anonymous 0) (num (str anonymous "a") 3)]) (pair anonymous [(str anonymous (s 955)) (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") [anonymous]) (pair (num (str anonymous "a") 4) [(str anonymous "b")])])	(num (str anonymous "a") 4)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) []) (pair (num (str anonymous "a") 3) [(str anonymous "a") (str anonymous "a")]) (pair anonymous [(num anonymous 0) (num (str anonymous "a") 3)]) (pair anonymous [(str anonymous (s 955)) (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") [anonymous]) (pair (num (str anonymous "a") 4) [(str anonymous "b")])])	(num anonymous 0)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) []) (pair (num (str anonymous "a") 3) [(str anonymous "a") (str anonymous "a")]) (pair anonymous [(num anonymous 0) (num (str anonymous "a") 3)]) (pair anonymous [(str anonymous (s 955)) (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") [anonymous]) (pair (num (str anonymous "a") 4) [(str anonymous "b")])])	(str (num (str anonymous "a") 3) "b")	[(str anonymous "b")]	[anonymous]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous (s 955)) []) (pair (num (str anonymous "a") 3) [(str anonymous "a") (str anonymous "a")]) (pair anonymous [(num anonymous 0) (num (str anonymous "a") 3)]) (pair anonymous [(str anonymous (s 955)) (num anonymous 0)]) (pair (str (num (str anonymous "a") 3) "b") [anonymous]) (pair (num (str anonymous "a") 4) [(str anonymous "b")])])	(str anonymous "a")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(num (str anonymous "a") 3)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous (s 955))	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous "")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	anonymous	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [])])	(num (str anonymous "a") 4)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [])])	(num anonymous 0)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [])])	(str (num (str anonymous "a") 3) "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [])])	(str anonymous "a")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "") [])])	(str (str anonymous "a") "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(num (str anonymous "a") 3)]) (pair (str anonymous (s 955)) [])])	(str anonymous (s 955))	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(num (str anonymous "a") 3)]) (pair (str anonymous (s 955)) [])])	(str anonymous "")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(num (str anonymous "a") 3)]) (pair (str anonymous (s 955)) [])])	anonymous	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(num (str anonymous "a") 3)]) (pair (str anonymous (s 955)) [])])	(str anonymous "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(num (str anonymous "a") 3)]) (pair (str anonymous (s 955)) [])])	(num (str anonymous "a") 3)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(num anonymous 0) (num (str anonymous "a") 3)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (num (str anonymous "a") 4) [anonymous (str (str anonymous "a") "b")])])	(num anonymous 0)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(num anonymous 0) (num (str anonymous "a") 3)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (num (str anonymous "a") 4) [anonymous (str (str anonymous "a") "b")])])	(str (num (str anonymous "a") 3) "b")	[(str anonymous "b")]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(num anonymous 0) (num (str anonymous "a") 3)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (num (str anonymous "a") 4) [anonymous (str (str anonymous "a") "b")])])	(str anonymous "a")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(num anonymous 0) (num (str anonymous "a") 3)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (num (str anonymous "a") 4) [anonymous (str (str anonymous "a") "b")])])	(str (str anonymous "a") "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(num anonymous 0) (num (str anonymous "a") 3)]) (pair (str (num (str anonymous "a") 3) "b") []) (pair (num (str anonymous "a") 4) [anonymous (str (str anonymous "a") "b")])])	(num (str anonymous "a") 4)	[]	[anonymous (str (str anonymous "a") "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous "b") (num (str anonymous "a") 4)]) (pair (num (str anonymous "a") 4) []) (pair (num (str anonymous "a") 4) [(num anonymous 0) (str anonymous "b")]) (pair (str anonymous (s 955)) [(num (str anonymous "a") 4)])])	(str anonymous "")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous "b") (num (str anonymous "a") 4)]) (pair (num (str anonymous "a") 4) []) (pair (num (str anonymous "a") 4) [(num anonymous 0) (str anonymous "b")]) (pair (str anonymous (s 955)) [(num (str anonymous "a") 4)])])	anonymous	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous "b") (num (str anonymous "a") 4)]) (pair (num (str anonymous "a") 4) []) (pair (num (str anonymous "a") 4) [(num anonymous 0) (str anonymous "b")]) (pair (str anonymous (s 955)) [(num (str anonymous "a") 4)])])	(str anonymous "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous "b") (num (str anonymous "a") 4)]) (pair (num (str anonymous "a") 4) []) (pair (num (str anonymous "a") 4) [(num anonymous 0) (str anonymous "b")]) (pair (str anonymous (s 955)) [(num (str anonymous "a") 4)])])	(num (str anonymous "a") 3)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num anonymous 0) [(str anonymous "b") (num (str anonymous "a") 4)]) (pair (num (str anonymous "a") 4) []) (pair (num (str anonymous "a") 4) [(num anonymous 0) (str anonymous "b")]) (pair (str anonymous (s 955)) [(num (str anonymous "a") 4)])])	(str anonymous (s 955))	[]	[(num (str anonymous "a") 4)]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (str (str anonymous "a") "b") []) (pair (num (str anonymous "a") 3) []) (pair (num (str anonymous "a") 3) [(str anonymous "b")])])	(str (num (str anonymous "a") 3) "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (str (str anonymous "a") "b") []) (pair (num (str anonymous "a") 3) []) (pair (num (str anonymous "a") 3) [(str anonymous "b")])])	(str anonymous "a")	[(str anonymous "b")]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (str (str anonymous "a") "b") []) (pair (num (str anonymous "a") 3) []) (pair (num (str anonymous "a") 3) [(str anonymous "b")])])	(str (str anonymous "a") "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (str (str anonymous "a") "b") []) (pair (num (str anonymous "a") 3) []) (pair (num (str anonymous "a") 3) [(str anonymous "b")])])	(num (str anonymous "a") 4)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (str (str anonymous "a") "b") []) (pair (num (str anonymous "a") 3) []) (pair (num (str anonymous "a") 3) [(str anonymous "b")])])	(num anonymous 0)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") []) (pair (str anonymous "") [(str anonymous "b")]) (pair (str anonymous "b") [(str anonymous (s 955)) (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str anonymous "b") []) (pair (num (str anonymous "a") 4) [])])	anonymous	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") []) (pair (str anonymous "") [(str anonymous "b")]) (pair (str anonymous "b") [(str anonymous (s 955)) (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str anonymous "b") []) (pair (num (str anonymous "a") 4) [])])	(str anonymous "b")	[(str anonymous "b")]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") []) (pair (str anonymous "") [(str anonymous "b")]) (pair (str anonymous "b") [(str anonymous (s 955)) (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str anonymous "b") []) (pair (num (str anonymous "a") 4) [])])	(num (str anonymous "a") 3)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") []) (pair (str anonymous "") [(str anonymous "b")]) (pair (str anonymous "b") [(str anonymous (s 955)) (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str anonymous "b") []) (pair (num (str anonymous "a") 4) [])])	(str anonymous (s 955))	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") []) (pair (str anonymous "") [(str anonymous "b")]) (pair (str anonymous "b") [(str anonymous (s 955)) (str anonymous "b")]) (pair (num (str anonymous "a") 3) []) (pair (str anonymous "b") []) (pair (num (str anonymous "a") 4) [])])	(str anonymous "")	[]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous "a")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str (str anonymous "a") "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(num (str anonymous "a") 4)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(num anonymous 0)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str (num (str anonymous "a") 3) "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(str anonymous (s 955)) (str (str anonymous "a") "b")])])	(str anonymous "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(str anonymous (s 955)) (str (str anonymous "a") "b")])])	(num (str anonymous "a") 3)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(str anonymous (s 955)) (str (str anonymous "a") "b")])])	(str anonymous (s 955))	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(str anonymous (s 955)) (str (str anonymous "a") "b")])])	(str anonymous "")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (num (str anonymous "a") 4) [(str anonymous (s 955)) (str (str anonymous "a") "b")])])	anonymous	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 4)]) (pair (str (str anonymous "a") "b") [])])	(str (str anonymous "a") "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 4)]) (pair (str (str anonymous "a") "b") [])])	(num (str anonymous "a") 4)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 4)]) (pair (str (str anonymous "a") "b") [])])	(num anonymous 0)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 4)]) (pair (str (str anonymous "a") "b") [])])	(str (num (str anonymous "a") 3) "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 4)]) (pair (str (str anonymous "a") "b") [])])	(str anonymous "a")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 3)]) (pair (str (str anonymous "a") "b") [(num anonymous 0) (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	(num (str anonymous "a") 3)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 3)]) (pair (str (str anonymous "a") "b") [(num anonymous 0) (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	(str anonymous (s 955))	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 3)]) (pair (str (str anonymous "a") "b") [(num anonymous 0) (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	(str anonymous "")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 3)]) (pair (str (str anonymous "a") "b") [(num anonymous 0) (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	anonymous	[(str anonymous "b")]	[(num (str anonymous "a") 3)]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair anonymous [(num (str anonymous "a") 3)]) (pair (str (str anonymous "a") "b") [(num anonymous 0) (num (str anonymous "a") 4)]) (pair (str (num (str anonymous "a") 3) "b") [])])	(str anonymous "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous (s 955)) [anonymous]) (pair (str anonymous "a") []) (pair (num (str anonymous "a") 3) [])])	(num (str anonymous "a") 4)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous (s 955)) [anonymous]) (pair (str anonymous "a") []) (pair (num (str anonymous "a") 3) [])])	(num anonymous 0)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous (s 955)) [anonymous]) (pair (str anonymous "a") []) (pair (num (str anonymous "a") 3) [])])	(str (num (str anonymous "a") 3) "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous (s 955)) [anonymous]) (pair (str anonymous "a") []) (pair (num (str anonymous "a") 3) [])])	(str anonymous "a")	[(str anonymous "b")]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (str anonymous "a") "b") [(str (num (str anonymous "a") 3) "b")]) (pair (str anonymous (s 955)) [anonymous]) (pair (str anonymous "a") []) (pair (num (str anonymous "a") 3) [])])	(str (str anonymous "a") "b")	[]	[(str (num (str anonymous "a") 3) "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") [anonymous (str (str anonymous "a") "b")]) (pair (str anonymous "b") []) (pair anonymous []) (pair (str anonymous "") [(str anonymous "a")]) (pair (str anonymous "a") [(num (str anonymous "a") 3) (str anonymous (s 955))])])	(str anonymous (s 955))	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") [anonymous (str (str anonymous "a") "b")]) (pair (str anonymous "b") []) (pair anonymous []) (pair (str anonymous "") [(str anonymous "a")]) (pair (str anonymous "a") [(num (str anonymous "a") 3) (str anonymous (s 955))])])	(str anonymous "")	[(str anonymous "b")]	[(str anonymous "a")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") [anonymous (str (str anonymous "a") "b")]) (pair (str anonymous "b") []) (pair anonymous []) (pair (str anonymous "") [(str anonymous "a")]) (pair (str anonymous "a") [(num (str anonymous "a") 3) (str anonymous (s 955))])])	anonymous	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") [anonymous (str (str anonymous "a") "b")]) (pair (str anonymous "b") []) (pair anonymous []) (pair (str anonymous "") [(str anonymous "a")]) (pair (str anonymous "a") [(num (str anonymous "a") 3) (str anonymous (s 955))])])	(str anonymous "b")	[(str anonymous "b")]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str anonymous "a") [anonymous (str (str anonymous "a") "b")]) (pair (str anonymous "b") []) (pair anonymous []) (pair (str anonymous "") [(str anonymous "a")]) (pair (str anonymous "a") [(num (str anonymous "a") 3) (str anonymous (s 955))])])	(num (str anonymous "a") 3)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (num anonymous 0) []) (pair anonymous []) (pair anonymous []) (pair (num anonymous 0) [])])	(num anonymous 0)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (num anonymous 0) []) (pair anonymous []) (pair anonymous []) (pair (num anonymous 0) [])])	(str (num (str anonymous "a") 3) "b")	[(str anonymous "b")]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (num anonymous 0) []) (pair anonymous []) (pair anonymous []) (pair (num anonymous 0) [])])	(str anonymous "a")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (num anonymous 0) []) (pair anonymous []) (pair anonymous []) (pair (num anonymous 0) [])])	(str (str anonymous "a") "b")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") []) (pair (str anonymous "a") []) (pair (num anonymous 0) []) (pair anonymous []) (pair anonymous []) (pair (num anonymous 0) [])])	(num (str anonymous "a") 4)	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous "")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	anonymous	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(num (str anonymous "a") 3)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [])	(str anonymous (s 955))	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") [anonymous])])	(str (num (str anonymous "a") 3) "b")	[]	[anonymous]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") [anonymous])])	(str anonymous "a")	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") [anonymous])])	(str (str anonymous "a") "b")	[]	[]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") [anonymous])])	(num (str anonymous "a") 4)	[(str anonymous "b")]	[(str anonymous "b")]
+CL_HashMap_getD:(CL_Name |-> CL_Name list) -> CL_Name -> CL_Name list -> CL_Name list	(inserts [(pair (str (num (str anonymous "a") 3) "b") [anonymous])])	(num anonymous 0)	[]	[]

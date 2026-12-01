@@ -1,0 +1,5 @@
+(ConstInfo_valueQ <| lparams := []; type := (Expr_const "Nat" []); kind := ConstKind_assumed |>)	none
+(ConstInfo_valueQ <| lparams := []; type := (Expr_const "Nat" []); kind := (ConstKind_defn (Expr_const "Nat" [])) |>)	(some (const "Nat" []))
+(ConstInfo_valueQ <| lparams := []; type := (Expr_const "Nat" []); kind := (ConstKind_ctor "I" 1 2) |>)	none
+(ConstInfo_valueQ <| lparams := []; type := (Expr_const "Nat" []); kind := (ConstKind_recursor 1 2 3 4 []) |>)	none
+(ConstInfo_valueQ <| lparams := []; type := (Expr_const "Nat" []); kind := (ConstKind_induct 0 0 [] <| toIndBase := <| name := "U"; lparams := []; params := []; indices := []; sort := Level_zero; ctors := [<| name := "c"; fields := [Field_container; (Field_ordinary (Expr_const "Nat" []))]; idx := [] |>]; recName := "U.rec"; large := T; elim := "u" |>; nest := NONE |>) |>)	none

@@ -1,0 +1,6 @@
+Array.emptyWithCapacity	0	[]
+Array.emptyWithCapacity	1	[]
+Array.emptyWithCapacity	2	[]
+Array.emptyWithCapacity	5	[]
+Array.emptyWithCapacity	16	[]
+Array.emptyWithCapacity	1000	[]

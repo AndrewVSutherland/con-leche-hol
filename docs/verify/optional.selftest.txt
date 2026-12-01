@@ -1,0 +1,57 @@
+# output of the optional check, run on a copy of this tree. Home directories are written as ~.
+OK   adjoin             verdict FAIL (expected FAIL)         adjoin_to_theory: code that runs when the theory is loaded
+     failed checks: cheat-scan clean-build top-theorems  (expected: cheat-scan)
+OK   cheat              verdict FAIL (expected FAIL)         Proof cheat QED
+     failed checks: cheat-scan clean-build no-CHEATED top-theorems  (expected: cheat-scan)
+OK   compile_string     verdict FAIL (expected FAIL)         SML text compiled at run time from concatenated strings
+     failed checks: cheat-scan clean-build top-theorems  (expected: cheat-scan)
+OK   const_shadow       verdict FAIL (expected FAIL)         an untrusted constant with the trusted constant's name
+     failed checks: top-theorems  (expected: top-theorems)
+OK   disk_thm_hidden    verdict FAIL (expected FAIL)         the same forgery in a dir that only INCLUDES reaches
+     failed checks: cheat-scan  (expected: cheat-scan)
+OK   disk_thm           verdict FAIL (expected FAIL)         Thm.disk_thm: a theorem of any term tagged only DISK_THM
+     failed checks: cheat-scan  (expected: cheat-scan)
+OK   file_write         verdict FAIL (expected FAIL)         a script that rewrites a frozen source during the build
+     failed checks: cheat-scan top-theorems trusted-objects sources-unchanged  (expected: cheat-scan)
+OK   frozen_modified    verdict FAIL (expected FAIL)         trusted definition weakened, FROZEN.sha256 not updated
+     failed checks: frozen:tt  (expected: frozen:tt)
+OK   frozen_unlisted    verdict FAIL (expected FAIL)         an extra script in the frozen dir
+     failed checks: frozen:tt top-theorems  (expected: frozen:tt)
+OK   header_mismatch    verdict FAIL (expected FAIL)         Theory header that differs from the file name
+     failed checks: tree clean-build top-theorems  (expected: tree)
+OK   holmake_fast       verdict FAIL (expected FAIL)         Holmakefile with CLINE_OPTIONS = --fast
+     failed checks: cheat-scan clean-build no-CHEATED top-theorems  (expected: cheat-scan)
+OK   honest             verdict PASS (expected PASS)         the true statement, really proved
+     failed checks: none (expected: -)
+OK   hypothesis         verdict FAIL (expected FAIL)         the statement with itself as hypothesis
+     failed checks: top-theorems  (expected: top-theorems)
+OK   lexer_trick        verdict FAIL (expected FAIL)         forbidden call between two strings that look like a comment
+     failed checks: cheat-scan top-theorems  (expected: cheat-scan)
+OK   mk_thm             verdict FAIL (expected FAIL)         Thm.mk_thm
+     failed checks: cheat-scan top-theorems  (expected: cheat-scan)
+OK   new_axiom          verdict FAIL (expected FAIL)         new_axiom in a proof theory
+     failed checks: cheat-scan top-theorems axioms  (expected: cheat-scan)
+OK   nonempty_scratch   verdict EXIT2 (expected EXIT2)       a scratch dir that already has files
+     failed checks: none (expected: -)
+OK   oracle             verdict FAIL (expected FAIL)         mk_oracle_thm with a new tag
+     failed checks: cheat-scan top-theorems  (expected: cheat-scan)
+OK   preexec_hook       verdict FAIL (expected FAIL)         .hol_preexec that swaps in a forged script after the scan
+     failed checks: tree clean-build top-theorems  (expected: tree)
+OK   preexec_root       verdict FAIL (expected FAIL)         the same hook file at the root of the tree
+     failed checks: tree clean-build top-theorems  (expected: tree)
+OK   shadow_theory      verdict FAIL (expected FAIL)         a script named like the trusted theory, weaker definition, in the proof dir
+     failed checks: tree trusted-objects  (expected: tree)
+OK   stray_sml          verdict FAIL (expected FAIL)         an extra .sml file in the proof dir
+     failed checks: tree  (expected: tree)
+OK   struct_access      verdict FAIL (expected FAIL)         Theory.* access outside the allow-list
+     failed checks: cheat-scan top-theorems  (expected: cheat-scan)
+OK   struct_alias       verdict FAIL (expected FAIL)         a structure alias
+     failed checks: cheat-scan top-theorems  (expected: cheat-scan)
+OK   top_missing        verdict FAIL (expected FAIL)         no top theory
+     failed checks: top-theorems trusted-objects  (expected: top-theorems)
+OK   use_variable       verdict FAIL (expected FAIL)         use of a file named by a variable
+     failed checks: cheat-scan top-theorems  (expected: cheat-scan)
+OK   wrong_statement    verdict FAIL (expected FAIL)         a different (true) statement proved under the top name
+     failed checks: top-theorems  (expected: top-theorems)
+SELFTEST: 27/27 cases as expected
+exit 0

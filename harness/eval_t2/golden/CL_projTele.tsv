@@ -1,0 +1,240 @@
+CL_projTele	0	@E0	@E0
+CL_projTele	0	@E6	@E6
+CL_projTele	0	@E12	@E12
+CL_projTele	0	@E19	@E19
+CL_projTele	0	@E25	@E25
+CL_projTele	0	@E32	@E32
+CL_projTele	0	@E38	@E38
+CL_projTele	0	@E45	@E45
+CL_projTele	0	@E51	@E51
+CL_projTele	0	@E58	@E58
+CL_projTele	0	@E64	@E64
+CL_projTele	0	@E71	@E71
+CL_projTele	0	@E77	@E77
+CL_projTele	0	@E84	@E84
+CL_projTele	0	@E90	@E90
+CL_projTele	0	@E97	@E97
+CL_projTele	0	@E103	@E103
+CL_projTele	0	@E110	@E110
+CL_projTele	0	@E116	@E116
+CL_projTele	0	@E123	@E123
+CL_projTele	0	@E129	@E129
+CL_projTele	0	@E136	@E136
+CL_projTele	0	@E142	@E142
+CL_projTele	0	@E149	@E149
+CL_projTele	0	@E155	@E155
+CL_projTele	0	@E162	@E162
+CL_projTele	0	@E168	@E168
+CL_projTele	0	@E175	@E175
+CL_projTele	0	@E181	@E181
+CL_projTele	0	@E188	@E188
+CL_projTele	0	@E194	@E194
+CL_projTele	0	@E200	@E200
+CL_projTele	0	@E207	@E207
+CL_projTele	0	@E213	@E213
+CL_projTele	0	@E220	@E220
+CL_projTele	0	@E226	@E226
+CL_projTele	0	@E233	@E233
+CL_projTele	0	@E239	@E239
+CL_projTele	0	@E246	@E246
+CL_projTele	0	@E252	@E252
+CL_projTele	0	@E259	@E259
+CL_projTele	0	@E265	@E265
+CL_projTele	0	@E272	@E272
+CL_projTele	0	@E278	@E278
+CL_projTele	0	@E285	@E285
+CL_projTele	0	@E291	@E291
+CL_projTele	0	@E298	@E298
+CL_projTele	0	@E304	@E304
+CL_projTele	0	@E311	@E311
+CL_projTele	0	@E317	@E317
+CL_projTele	0	@E324	@E324
+CL_projTele	0	@E330	@E330
+CL_projTele	0	@E337	@E337
+CL_projTele	0	@E343	@E343
+CL_projTele	0	@E350	@E350
+CL_projTele	0	@E356	@E356
+CL_projTele	0	@E363	@E363
+CL_projTele	0	@E369	@E369
+CL_projTele	0	@E376	@E376
+CL_projTele	0	@E382	@E382
+CL_projTele	1	@E0	(forallE @E238 @E0)
+CL_projTele	1	@E6	(forallE @E238 @E6)
+CL_projTele	1	@E12	(forallE @E238 @E12)
+CL_projTele	1	@E19	(forallE @E238 @E19)
+CL_projTele	1	@E25	(forallE @E238 @E25)
+CL_projTele	1	@E32	(forallE @E238 @E32)
+CL_projTele	1	@E38	(forallE @E238 @E38)
+CL_projTele	1	@E45	(forallE @E238 @E45)
+CL_projTele	1	@E51	(forallE @E238 @E51)
+CL_projTele	1	@E58	(forallE @E238 @E58)
+CL_projTele	1	@E64	(forallE @E238 @E64)
+CL_projTele	1	@E71	(forallE @E238 @E71)
+CL_projTele	1	@E77	(forallE @E238 @E77)
+CL_projTele	1	@E84	(forallE @E238 @E84)
+CL_projTele	1	@E90	(forallE @E238 @E90)
+CL_projTele	1	@E97	(forallE @E238 @E97)
+CL_projTele	1	@E103	(forallE @E238 @E103)
+CL_projTele	1	@E110	(forallE @E238 @E110)
+CL_projTele	1	@E116	(forallE @E238 @E116)
+CL_projTele	1	@E123	(forallE @E238 @E123)
+CL_projTele	1	@E129	(forallE @E238 @E129)
+CL_projTele	1	@E136	(forallE @E238 @E136)
+CL_projTele	1	@E142	(forallE @E238 @E142)
+CL_projTele	1	@E149	(forallE @E238 @E149)
+CL_projTele	1	@E155	(forallE @E238 @E155)
+CL_projTele	1	@E162	(forallE @E238 @E162)
+CL_projTele	1	@E168	(forallE @E238 @E168)
+CL_projTele	1	@E175	(forallE @E238 @E175)
+CL_projTele	1	@E181	(forallE @E238 @E181)
+CL_projTele	1	@E188	(forallE @E238 @E188)
+CL_projTele	1	@E194	(forallE @E238 @E194)
+CL_projTele	1	@E200	(forallE @E238 @E200)
+CL_projTele	1	@E207	(forallE @E238 @E207)
+CL_projTele	1	@E213	(forallE @E238 @E213)
+CL_projTele	1	@E220	(forallE @E238 @E220)
+CL_projTele	1	@E226	(forallE @E238 @E226)
+CL_projTele	1	@E233	(forallE @E238 @E233)
+CL_projTele	1	@E239	(forallE @E238 @E239)
+CL_projTele	1	@E246	(forallE @E238 @E246)
+CL_projTele	1	@E252	(forallE @E238 @E252)
+CL_projTele	1	@E259	(forallE @E238 @E259)
+CL_projTele	1	@E265	(forallE @E238 @E265)
+CL_projTele	1	@E272	(forallE @E238 @E272)
+CL_projTele	1	@E278	(forallE @E238 @E278)
+CL_projTele	1	@E285	(forallE @E238 @E285)
+CL_projTele	1	@E291	(forallE @E238 @E291)
+CL_projTele	1	@E298	(forallE @E238 @E298)
+CL_projTele	1	@E304	(forallE @E238 @E304)
+CL_projTele	1	@E311	(forallE @E238 @E311)
+CL_projTele	1	@E317	(forallE @E238 @E317)
+CL_projTele	1	@E324	(forallE @E238 @E324)
+CL_projTele	1	@E330	(forallE @E238 @E330)
+CL_projTele	1	@E337	(forallE @E238 @E337)
+CL_projTele	1	@E343	(forallE @E238 @E343)
+CL_projTele	1	@E350	(forallE @E238 @E350)
+CL_projTele	1	@E356	(forallE @E238 @E356)
+CL_projTele	1	@E363	(forallE @E238 @E363)
+CL_projTele	1	@E369	(forallE @E238 @E369)
+CL_projTele	1	@E376	(forallE @E238 @E376)
+CL_projTele	1	@E382	(forallE @E238 @E382)
+CL_projTele	2	@E0	(forallE @E238 (forallE @E238 @E0))
+CL_projTele	2	@E6	(forallE @E238 (forallE @E238 @E6))
+CL_projTele	2	@E12	(forallE @E238 (forallE @E238 @E12))
+CL_projTele	2	@E19	(forallE @E238 (forallE @E238 @E19))
+CL_projTele	2	@E25	(forallE @E238 (forallE @E238 @E25))
+CL_projTele	2	@E32	(forallE @E238 (forallE @E238 @E32))
+CL_projTele	2	@E38	(forallE @E238 (forallE @E238 @E38))
+CL_projTele	2	@E45	(forallE @E238 (forallE @E238 @E45))
+CL_projTele	2	@E51	(forallE @E238 (forallE @E238 @E51))
+CL_projTele	2	@E58	(forallE @E238 (forallE @E238 @E58))
+CL_projTele	2	@E64	(forallE @E238 (forallE @E238 @E64))
+CL_projTele	2	@E71	(forallE @E238 (forallE @E238 @E71))
+CL_projTele	2	@E77	(forallE @E238 (forallE @E238 @E77))
+CL_projTele	2	@E84	(forallE @E238 (forallE @E238 @E84))
+CL_projTele	2	@E90	(forallE @E238 (forallE @E238 @E90))
+CL_projTele	2	@E97	(forallE @E238 (forallE @E238 @E97))
+CL_projTele	2	@E103	(forallE @E238 (forallE @E238 @E103))
+CL_projTele	2	@E110	(forallE @E238 (forallE @E238 @E110))
+CL_projTele	2	@E116	(forallE @E238 (forallE @E238 @E116))
+CL_projTele	2	@E123	(forallE @E238 (forallE @E238 @E123))
+CL_projTele	2	@E129	(forallE @E238 (forallE @E238 @E129))
+CL_projTele	2	@E136	(forallE @E238 (forallE @E238 @E136))
+CL_projTele	2	@E142	(forallE @E238 (forallE @E238 @E142))
+CL_projTele	2	@E149	(forallE @E238 (forallE @E238 @E149))
+CL_projTele	2	@E155	(forallE @E238 (forallE @E238 @E155))
+CL_projTele	2	@E162	(forallE @E238 (forallE @E238 @E162))
+CL_projTele	2	@E168	(forallE @E238 (forallE @E238 @E168))
+CL_projTele	2	@E175	(forallE @E238 (forallE @E238 @E175))
+CL_projTele	2	@E181	(forallE @E238 (forallE @E238 @E181))
+CL_projTele	2	@E188	(forallE @E238 (forallE @E238 @E188))
+CL_projTele	2	@E194	(forallE @E238 (forallE @E238 @E194))
+CL_projTele	2	@E200	(forallE @E238 (forallE @E238 @E200))
+CL_projTele	2	@E207	(forallE @E238 (forallE @E238 @E207))
+CL_projTele	2	@E213	(forallE @E238 (forallE @E238 @E213))
+CL_projTele	2	@E220	(forallE @E238 (forallE @E238 @E220))
+CL_projTele	2	@E226	(forallE @E238 (forallE @E238 @E226))
+CL_projTele	2	@E233	(forallE @E238 (forallE @E238 @E233))
+CL_projTele	2	@E239	(forallE @E238 (forallE @E238 @E239))
+CL_projTele	2	@E246	(forallE @E238 (forallE @E238 @E246))
+CL_projTele	2	@E252	(forallE @E238 (forallE @E238 @E252))
+CL_projTele	2	@E259	(forallE @E238 (forallE @E238 @E259))
+CL_projTele	2	@E265	(forallE @E238 (forallE @E238 @E265))
+CL_projTele	2	@E272	(forallE @E238 (forallE @E238 @E272))
+CL_projTele	2	@E278	(forallE @E238 (forallE @E238 @E278))
+CL_projTele	2	@E285	(forallE @E238 (forallE @E238 @E285))
+CL_projTele	2	@E291	(forallE @E238 (forallE @E238 @E291))
+CL_projTele	2	@E298	(forallE @E238 (forallE @E238 @E298))
+CL_projTele	2	@E304	(forallE @E238 (forallE @E238 @E304))
+CL_projTele	2	@E311	(forallE @E238 (forallE @E238 @E311))
+CL_projTele	2	@E317	(forallE @E238 (forallE @E238 @E317))
+CL_projTele	2	@E324	(forallE @E238 (forallE @E238 @E324))
+CL_projTele	2	@E330	(forallE @E238 (forallE @E238 @E330))
+CL_projTele	2	@E337	(forallE @E238 (forallE @E238 @E337))
+CL_projTele	2	@E343	(forallE @E238 (forallE @E238 @E343))
+CL_projTele	2	@E350	(forallE @E238 (forallE @E238 @E350))
+CL_projTele	2	@E356	(forallE @E238 (forallE @E238 @E356))
+CL_projTele	2	@E363	(forallE @E238 (forallE @E238 @E363))
+CL_projTele	2	@E369	(forallE @E238 (forallE @E238 @E369))
+CL_projTele	2	@E376	(forallE @E238 (forallE @E238 @E376))
+CL_projTele	2	@E382	(forallE @E238 (forallE @E238 @E382))
+CL_projTele	3	@E0	(forallE @E238 (forallE @E238 (forallE @E238 @E0)))
+CL_projTele	3	@E6	(forallE @E238 (forallE @E238 (forallE @E238 @E6)))
+CL_projTele	3	@E12	(forallE @E238 (forallE @E238 (forallE @E238 @E12)))
+CL_projTele	3	@E19	(forallE @E238 (forallE @E238 (forallE @E238 @E19)))
+CL_projTele	3	@E25	(forallE @E238 (forallE @E238 (forallE @E238 @E25)))
+CL_projTele	3	@E32	(forallE @E238 (forallE @E238 (forallE @E238 @E32)))
+CL_projTele	3	@E38	(forallE @E238 (forallE @E238 (forallE @E238 @E38)))
+CL_projTele	3	@E45	(forallE @E238 (forallE @E238 (forallE @E238 @E45)))
+CL_projTele	3	@E51	(forallE @E238 (forallE @E238 (forallE @E238 @E51)))
+CL_projTele	3	@E58	(forallE @E238 (forallE @E238 (forallE @E238 @E58)))
+CL_projTele	3	@E64	(forallE @E238 (forallE @E238 (forallE @E238 @E64)))
+CL_projTele	3	@E71	(forallE @E238 (forallE @E238 (forallE @E238 @E71)))
+CL_projTele	3	@E77	(forallE @E238 (forallE @E238 (forallE @E238 @E77)))
+CL_projTele	3	@E84	(forallE @E238 (forallE @E238 (forallE @E238 @E84)))
+CL_projTele	3	@E90	(forallE @E238 (forallE @E238 (forallE @E238 @E90)))
+CL_projTele	3	@E97	(forallE @E238 (forallE @E238 (forallE @E238 @E97)))
+CL_projTele	3	@E103	(forallE @E238 (forallE @E238 (forallE @E238 @E103)))
+CL_projTele	3	@E110	(forallE @E238 (forallE @E238 (forallE @E238 @E110)))
+CL_projTele	3	@E116	(forallE @E238 (forallE @E238 (forallE @E238 @E116)))
+CL_projTele	3	@E123	(forallE @E238 (forallE @E238 (forallE @E238 @E123)))
+CL_projTele	3	@E129	(forallE @E238 (forallE @E238 (forallE @E238 @E129)))
+CL_projTele	3	@E136	(forallE @E238 (forallE @E238 (forallE @E238 @E136)))
+CL_projTele	3	@E142	(forallE @E238 (forallE @E238 (forallE @E238 @E142)))
+CL_projTele	3	@E149	(forallE @E238 (forallE @E238 (forallE @E238 @E149)))
+CL_projTele	3	@E155	(forallE @E238 (forallE @E238 (forallE @E238 @E155)))
+CL_projTele	3	@E162	(forallE @E238 (forallE @E238 (forallE @E238 @E162)))
+CL_projTele	3	@E168	(forallE @E238 (forallE @E238 (forallE @E238 @E168)))
+CL_projTele	3	@E175	(forallE @E238 (forallE @E238 (forallE @E238 @E175)))
+CL_projTele	3	@E181	(forallE @E238 (forallE @E238 (forallE @E238 @E181)))
+CL_projTele	3	@E188	(forallE @E238 (forallE @E238 (forallE @E238 @E188)))
+CL_projTele	3	@E194	(forallE @E238 (forallE @E238 (forallE @E238 @E194)))
+CL_projTele	3	@E200	(forallE @E238 (forallE @E238 (forallE @E238 @E200)))
+CL_projTele	3	@E207	(forallE @E238 (forallE @E238 (forallE @E238 @E207)))
+CL_projTele	3	@E213	(forallE @E238 (forallE @E238 (forallE @E238 @E213)))
+CL_projTele	3	@E220	(forallE @E238 (forallE @E238 (forallE @E238 @E220)))
+CL_projTele	3	@E226	(forallE @E238 (forallE @E238 (forallE @E238 @E226)))
+CL_projTele	3	@E233	(forallE @E238 (forallE @E238 (forallE @E238 @E233)))
+CL_projTele	3	@E239	(forallE @E238 (forallE @E238 (forallE @E238 @E239)))
+CL_projTele	3	@E246	(forallE @E238 (forallE @E238 (forallE @E238 @E246)))
+CL_projTele	3	@E252	(forallE @E238 (forallE @E238 (forallE @E238 @E252)))
+CL_projTele	3	@E259	(forallE @E238 (forallE @E238 (forallE @E238 @E259)))
+CL_projTele	3	@E265	(forallE @E238 (forallE @E238 (forallE @E238 @E265)))
+CL_projTele	3	@E272	(forallE @E238 (forallE @E238 (forallE @E238 @E272)))
+CL_projTele	3	@E278	(forallE @E238 (forallE @E238 (forallE @E238 @E278)))
+CL_projTele	3	@E285	(forallE @E238 (forallE @E238 (forallE @E238 @E285)))
+CL_projTele	3	@E291	(forallE @E238 (forallE @E238 (forallE @E238 @E291)))
+CL_projTele	3	@E298	(forallE @E238 (forallE @E238 (forallE @E238 @E298)))
+CL_projTele	3	@E304	(forallE @E238 (forallE @E238 (forallE @E238 @E304)))
+CL_projTele	3	@E311	(forallE @E238 (forallE @E238 (forallE @E238 @E311)))
+CL_projTele	3	@E317	(forallE @E238 (forallE @E238 (forallE @E238 @E317)))
+CL_projTele	3	@E324	(forallE @E238 (forallE @E238 (forallE @E238 @E324)))
+CL_projTele	3	@E330	(forallE @E238 (forallE @E238 (forallE @E238 @E330)))
+CL_projTele	3	@E337	(forallE @E238 (forallE @E238 (forallE @E238 @E337)))
+CL_projTele	3	@E343	(forallE @E238 (forallE @E238 (forallE @E238 @E343)))
+CL_projTele	3	@E350	(forallE @E238 (forallE @E238 (forallE @E238 @E350)))
+CL_projTele	3	@E356	(forallE @E238 (forallE @E238 (forallE @E238 @E356)))
+CL_projTele	3	@E363	(forallE @E238 (forallE @E238 (forallE @E238 @E363)))
+CL_projTele	3	@E369	(forallE @E238 (forallE @E238 (forallE @E238 @E369)))
+CL_projTele	3	@E376	(forallE @E238 (forallE @E238 (forallE @E238 @E376)))
+CL_projTele	3	@E382	(forallE @E238 (forallE @E238 (forallE @E238 @E382)))

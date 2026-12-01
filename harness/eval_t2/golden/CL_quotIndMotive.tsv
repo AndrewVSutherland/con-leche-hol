@@ -1,0 +1,1 @@
+CL_quotIndMotive	(forallE (app (app (const (str anonymous "Quot") [(param (str anonymous "u"))]) (bvar 1)) @E95) @E238)

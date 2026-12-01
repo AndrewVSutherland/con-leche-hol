@@ -1,0 +1,420 @@
+CL_Level_leqCore	0	zero	zero	-1	none
+CL_Level_leqCore	0	zero	(succ (succ zero))	0	none
+CL_Level_leqCore	0	zero	(succ (param (str anonymous "u")))	2	none
+CL_Level_leqCore	0	zero	(max zero (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	0	zero	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	none
+CL_Level_leqCore	0	zero	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	none
+CL_Level_leqCore	0	zero	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	none
+CL_Level_leqCore	0	zero	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	0	zero	(param (str anonymous (s 945)))	2	none
+CL_Level_leqCore	0	(succ (succ zero))	zero	0	none
+CL_Level_leqCore	0	(succ (succ zero))	(succ (succ zero))	2	none
+CL_Level_leqCore	0	(succ (succ zero))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	0	(succ (succ zero))	(max zero (param (str anonymous "u")))	0	none
+CL_Level_leqCore	0	(succ (succ zero))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	none
+CL_Level_leqCore	0	(succ (succ zero))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	0	(succ (succ zero))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	none
+CL_Level_leqCore	0	(succ (succ zero))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	0	(succ (succ zero))	(param (str anonymous "u_1"))	-1	none
+CL_Level_leqCore	0	(succ (param (str anonymous "u")))	zero	2	none
+CL_Level_leqCore	0	(succ (param (str anonymous "u")))	(succ (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	0	(succ (param (str anonymous "u")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	none
+CL_Level_leqCore	0	(succ (param (str anonymous "u")))	(max zero (param (str anonymous "u")))	2	none
+CL_Level_leqCore	0	(succ (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	0	(succ (param (str anonymous "u")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	0	(succ (param (str anonymous "u")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	none
+CL_Level_leqCore	0	(succ (param (str anonymous "u")))	(param (str anonymous (s 945)))	-1	none
+CL_Level_leqCore	0	(succ (param (str anonymous "u")))	(param (str anonymous "u_1"))	0	none
+CL_Level_leqCore	0	(max (param (str anonymous "v")) (param (str anonymous "u")))	(succ (succ zero))	-1	none
+CL_Level_leqCore	0	(max (param (str anonymous "v")) (param (str anonymous "u")))	(succ (param (str anonymous "u")))	0	none
+CL_Level_leqCore	0	(max (param (str anonymous "v")) (param (str anonymous "u")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	none
+CL_Level_leqCore	0	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	none
+CL_Level_leqCore	0	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	0	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	0	(max (param (str anonymous "v")) (param (str anonymous "u")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	0	(max (param (str anonymous "v")) (param (str anonymous "u")))	(param (str anonymous (s 945)))	0	none
+CL_Level_leqCore	0	(max zero (param (str anonymous "u")))	zero	-1	none
+CL_Level_leqCore	0	(max zero (param (str anonymous "u")))	(succ (succ zero))	0	none
+CL_Level_leqCore	0	(max zero (param (str anonymous "u")))	(succ (param (str anonymous "u")))	2	none
+CL_Level_leqCore	0	(max zero (param (str anonymous "u")))	(max zero (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	0	(max zero (param (str anonymous "u")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	none
+CL_Level_leqCore	0	(max zero (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	none
+CL_Level_leqCore	0	(max zero (param (str anonymous "u")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	none
+CL_Level_leqCore	0	(max zero (param (str anonymous "u")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	0	(max zero (param (str anonymous "u")))	(param (str anonymous (s 945)))	2	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (param (str anonymous "v")))	zero	0	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(succ (succ zero))	2	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max zero (param (str anonymous "u")))	0	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(param (str anonymous "u_1"))	-1	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	zero	2	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(succ (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max zero (param (str anonymous "u")))	2	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(param (str anonymous (s 945)))	-1	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(param (str anonymous "u_1"))	0	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (succ zero))	-1	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (param (str anonymous "u")))	0	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	0	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(param (str anonymous (s 945)))	0	none
+CL_Level_leqCore	0	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	zero	-1	none
+CL_Level_leqCore	0	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(succ (succ zero))	0	none
+CL_Level_leqCore	0	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(succ (param (str anonymous "u")))	2	none
+CL_Level_leqCore	0	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max zero (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	0	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	none
+CL_Level_leqCore	0	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	none
+CL_Level_leqCore	0	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	none
+CL_Level_leqCore	0	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	0	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(param (str anonymous (s 945)))	2	none
+CL_Level_leqCore	0	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	zero	0	none
+CL_Level_leqCore	0	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (succ zero))	2	none
+CL_Level_leqCore	0	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	0	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max zero (param (str anonymous "u")))	0	none
+CL_Level_leqCore	0	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	none
+CL_Level_leqCore	0	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	0	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	none
+CL_Level_leqCore	0	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	0	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(param (str anonymous "u_1"))	-1	none
+CL_Level_leqCore	0	(param (str anonymous (s 945)))	zero	2	none
+CL_Level_leqCore	0	(param (str anonymous (s 945)))	(succ (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	0	(param (str anonymous (s 945)))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	none
+CL_Level_leqCore	0	(param (str anonymous (s 945)))	(max zero (param (str anonymous "u")))	2	none
+CL_Level_leqCore	0	(param (str anonymous (s 945)))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	0	(param (str anonymous (s 945)))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	0	(param (str anonymous (s 945)))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	none
+CL_Level_leqCore	0	(param (str anonymous (s 945)))	(param (str anonymous (s 945)))	-1	none
+CL_Level_leqCore	0	(param (str anonymous (s 945)))	(param (str anonymous "u_1"))	0	none
+CL_Level_leqCore	0	(param (str anonymous "u_1"))	(succ (succ zero))	-1	none
+CL_Level_leqCore	0	(param (str anonymous "u_1"))	(succ (param (str anonymous "u")))	0	none
+CL_Level_leqCore	0	(param (str anonymous "u_1"))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	none
+CL_Level_leqCore	0	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	none
+CL_Level_leqCore	0	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	0	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	0	(param (str anonymous "u_1"))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	0	(param (str anonymous "u_1"))	(param (str anonymous (s 945)))	0	none
+CL_Level_leqCore	1	zero	zero	-1	(some F)
+CL_Level_leqCore	1	zero	(succ (succ zero))	0	(some T)
+CL_Level_leqCore	1	zero	(succ (param (str anonymous "u")))	2	(some T)
+CL_Level_leqCore	1	zero	(max zero (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	1	zero	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	(some T)
+CL_Level_leqCore	1	zero	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	(some T)
+CL_Level_leqCore	1	zero	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	none
+CL_Level_leqCore	1	zero	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some T)
+CL_Level_leqCore	1	zero	(param (str anonymous (s 945)))	2	(some T)
+CL_Level_leqCore	1	(succ (succ zero))	zero	0	none
+CL_Level_leqCore	1	(succ (succ zero))	(succ (succ zero))	2	none
+CL_Level_leqCore	1	(succ (succ zero))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	1	(succ (succ zero))	(max zero (param (str anonymous "u")))	0	none
+CL_Level_leqCore	1	(succ (succ zero))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	none
+CL_Level_leqCore	1	(succ (succ zero))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	1	(succ (succ zero))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	none
+CL_Level_leqCore	1	(succ (succ zero))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	1	(succ (succ zero))	(param (str anonymous "u_1"))	-1	none
+CL_Level_leqCore	1	(succ (param (str anonymous "u")))	zero	2	none
+CL_Level_leqCore	1	(succ (param (str anonymous "u")))	(succ (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	1	(succ (param (str anonymous "u")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	none
+CL_Level_leqCore	1	(succ (param (str anonymous "u")))	(max zero (param (str anonymous "u")))	2	none
+CL_Level_leqCore	1	(succ (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	1	(succ (param (str anonymous "u")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	1	(succ (param (str anonymous "u")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	none
+CL_Level_leqCore	1	(succ (param (str anonymous "u")))	(param (str anonymous (s 945)))	-1	none
+CL_Level_leqCore	1	(succ (param (str anonymous "u")))	(param (str anonymous "u_1"))	0	none
+CL_Level_leqCore	1	(max (param (str anonymous "v")) (param (str anonymous "u")))	(succ (succ zero))	-1	none
+CL_Level_leqCore	1	(max (param (str anonymous "v")) (param (str anonymous "u")))	(succ (param (str anonymous "u")))	0	none
+CL_Level_leqCore	1	(max (param (str anonymous "v")) (param (str anonymous "u")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	none
+CL_Level_leqCore	1	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	none
+CL_Level_leqCore	1	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	1	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	1	(max (param (str anonymous "v")) (param (str anonymous "u")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	1	(max (param (str anonymous "v")) (param (str anonymous "u")))	(param (str anonymous (s 945)))	0	none
+CL_Level_leqCore	1	(max zero (param (str anonymous "u")))	zero	-1	(some F)
+CL_Level_leqCore	1	(max zero (param (str anonymous "u")))	(succ (succ zero))	0	none
+CL_Level_leqCore	1	(max zero (param (str anonymous "u")))	(succ (param (str anonymous "u")))	2	none
+CL_Level_leqCore	1	(max zero (param (str anonymous "u")))	(max zero (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	1	(max zero (param (str anonymous "u")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	none
+CL_Level_leqCore	1	(max zero (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	none
+CL_Level_leqCore	1	(max zero (param (str anonymous "u")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	none
+CL_Level_leqCore	1	(max zero (param (str anonymous "u")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	1	(max zero (param (str anonymous "u")))	(param (str anonymous (s 945)))	2	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (param (str anonymous "v")))	zero	0	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(succ (succ zero))	2	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max zero (param (str anonymous "u")))	0	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	(some T)
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(param (str anonymous "u_1"))	-1	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	zero	2	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(succ (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max zero (param (str anonymous "u")))	2	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(param (str anonymous (s 945)))	-1	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(param (str anonymous "u_1"))	0	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (succ zero))	-1	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (param (str anonymous "u")))	0	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some T)
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	1	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(param (str anonymous (s 945)))	0	none
+CL_Level_leqCore	1	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	zero	-1	(some F)
+CL_Level_leqCore	1	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(succ (succ zero))	0	none
+CL_Level_leqCore	1	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(succ (param (str anonymous "u")))	2	none
+CL_Level_leqCore	1	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max zero (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	1	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	none
+CL_Level_leqCore	1	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	none
+CL_Level_leqCore	1	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	none
+CL_Level_leqCore	1	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	1	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(param (str anonymous (s 945)))	2	none
+CL_Level_leqCore	1	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	zero	0	none
+CL_Level_leqCore	1	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (succ zero))	2	none
+CL_Level_leqCore	1	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	1	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max zero (param (str anonymous "u")))	0	none
+CL_Level_leqCore	1	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	none
+CL_Level_leqCore	1	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	1	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	none
+CL_Level_leqCore	1	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	1	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(param (str anonymous "u_1"))	-1	none
+CL_Level_leqCore	1	(param (str anonymous (s 945)))	zero	2	(some F)
+CL_Level_leqCore	1	(param (str anonymous (s 945)))	(succ (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	1	(param (str anonymous (s 945)))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	none
+CL_Level_leqCore	1	(param (str anonymous (s 945)))	(max zero (param (str anonymous "u")))	2	none
+CL_Level_leqCore	1	(param (str anonymous (s 945)))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	1	(param (str anonymous (s 945)))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	1	(param (str anonymous (s 945)))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	none
+CL_Level_leqCore	1	(param (str anonymous (s 945)))	(param (str anonymous (s 945)))	-1	(some F)
+CL_Level_leqCore	1	(param (str anonymous (s 945)))	(param (str anonymous "u_1"))	0	(some F)
+CL_Level_leqCore	1	(param (str anonymous "u_1"))	(succ (succ zero))	-1	none
+CL_Level_leqCore	1	(param (str anonymous "u_1"))	(succ (param (str anonymous "u")))	0	none
+CL_Level_leqCore	1	(param (str anonymous "u_1"))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	none
+CL_Level_leqCore	1	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	none
+CL_Level_leqCore	1	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	1	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	1	(param (str anonymous "u_1"))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	1	(param (str anonymous "u_1"))	(param (str anonymous (s 945)))	0	(some F)
+CL_Level_leqCore	5	zero	zero	-1	(some F)
+CL_Level_leqCore	5	zero	(succ (succ zero))	0	(some T)
+CL_Level_leqCore	5	zero	(succ (param (str anonymous "u")))	2	(some T)
+CL_Level_leqCore	5	zero	(max zero (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	5	zero	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	(some T)
+CL_Level_leqCore	5	zero	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	(some T)
+CL_Level_leqCore	5	zero	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	(some F)
+CL_Level_leqCore	5	zero	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some T)
+CL_Level_leqCore	5	zero	(param (str anonymous (s 945)))	2	(some T)
+CL_Level_leqCore	5	(succ (succ zero))	zero	0	(some F)
+CL_Level_leqCore	5	(succ (succ zero))	(succ (succ zero))	2	(some T)
+CL_Level_leqCore	5	(succ (succ zero))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	5	(succ (succ zero))	(max zero (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	5	(succ (succ zero))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	(some T)
+CL_Level_leqCore	5	(succ (succ zero))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	none
+CL_Level_leqCore	5	(succ (succ zero))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	(some F)
+CL_Level_leqCore	5	(succ (succ zero))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some T)
+CL_Level_leqCore	5	(succ (succ zero))	(param (str anonymous "u_1"))	-1	(some F)
+CL_Level_leqCore	5	(succ (param (str anonymous "u")))	zero	2	(some F)
+CL_Level_leqCore	5	(succ (param (str anonymous "u")))	(succ (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	5	(succ (param (str anonymous "u")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	5	(succ (param (str anonymous "u")))	(max zero (param (str anonymous "u")))	2	(some T)
+CL_Level_leqCore	5	(succ (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	5	(succ (param (str anonymous "u")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some F)
+CL_Level_leqCore	5	(succ (param (str anonymous "u")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	none
+CL_Level_leqCore	5	(succ (param (str anonymous "u")))	(param (str anonymous (s 945)))	-1	(some F)
+CL_Level_leqCore	5	(succ (param (str anonymous "u")))	(param (str anonymous "u_1"))	0	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "v")) (param (str anonymous "u")))	(succ (succ zero))	-1	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "v")) (param (str anonymous "u")))	(succ (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "v")) (param (str anonymous "u")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	(some T)
+CL_Level_leqCore	5	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	5	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	5	(max (param (str anonymous "v")) (param (str anonymous "u")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "v")) (param (str anonymous "u")))	(param (str anonymous (s 945)))	0	(some F)
+CL_Level_leqCore	5	(max zero (param (str anonymous "u")))	zero	-1	(some F)
+CL_Level_leqCore	5	(max zero (param (str anonymous "u")))	(succ (succ zero))	0	(some F)
+CL_Level_leqCore	5	(max zero (param (str anonymous "u")))	(succ (param (str anonymous "u")))	2	(some T)
+CL_Level_leqCore	5	(max zero (param (str anonymous "u")))	(max zero (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	5	(max zero (param (str anonymous "u")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	(some F)
+CL_Level_leqCore	5	(max zero (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	none
+CL_Level_leqCore	5	(max zero (param (str anonymous "u")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	(some F)
+CL_Level_leqCore	5	(max zero (param (str anonymous "u")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some T)
+CL_Level_leqCore	5	(max zero (param (str anonymous "u")))	(param (str anonymous (s 945)))	2	(some F)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (param (str anonymous "v")))	zero	0	(some F)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(succ (succ zero))	2	(some F)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max zero (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	(some T)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(param (str anonymous "u_1"))	-1	(some F)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	zero	2	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(succ (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max zero (param (str anonymous "u")))	2	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(param (str anonymous (s 945)))	-1	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(param (str anonymous "u_1"))	0	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (succ zero))	-1	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (param (str anonymous "u")))	0	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	(some F)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some T)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	5	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(param (str anonymous (s 945)))	0	(some F)
+CL_Level_leqCore	5	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	zero	-1	(some F)
+CL_Level_leqCore	5	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(succ (succ zero))	0	none
+CL_Level_leqCore	5	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(succ (param (str anonymous "u")))	2	none
+CL_Level_leqCore	5	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max zero (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	5	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	none
+CL_Level_leqCore	5	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	none
+CL_Level_leqCore	5	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	(some F)
+CL_Level_leqCore	5	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	5	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(param (str anonymous (s 945)))	2	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	zero	0	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (succ zero))	2	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max zero (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	5	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	none
+CL_Level_leqCore	5	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some T)
+CL_Level_leqCore	5	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(param (str anonymous "u_1"))	-1	(some F)
+CL_Level_leqCore	5	(param (str anonymous (s 945)))	zero	2	(some F)
+CL_Level_leqCore	5	(param (str anonymous (s 945)))	(succ (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	5	(param (str anonymous (s 945)))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	5	(param (str anonymous (s 945)))	(max zero (param (str anonymous "u")))	2	(some F)
+CL_Level_leqCore	5	(param (str anonymous (s 945)))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	5	(param (str anonymous (s 945)))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some F)
+CL_Level_leqCore	5	(param (str anonymous (s 945)))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	(some F)
+CL_Level_leqCore	5	(param (str anonymous (s 945)))	(param (str anonymous (s 945)))	-1	(some F)
+CL_Level_leqCore	5	(param (str anonymous (s 945)))	(param (str anonymous "u_1"))	0	(some F)
+CL_Level_leqCore	5	(param (str anonymous "u_1"))	(succ (succ zero))	-1	(some F)
+CL_Level_leqCore	5	(param (str anonymous "u_1"))	(succ (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	5	(param (str anonymous "u_1"))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	(some F)
+CL_Level_leqCore	5	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	(some F)
+CL_Level_leqCore	5	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	5	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some F)
+CL_Level_leqCore	5	(param (str anonymous "u_1"))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	5	(param (str anonymous "u_1"))	(param (str anonymous (s 945)))	0	(some F)
+CL_Level_leqCore	10000	zero	zero	-1	(some F)
+CL_Level_leqCore	10000	zero	(succ (succ zero))	0	(some T)
+CL_Level_leqCore	10000	zero	(succ (param (str anonymous "u")))	2	(some T)
+CL_Level_leqCore	10000	zero	(max zero (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	10000	zero	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	(some T)
+CL_Level_leqCore	10000	zero	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	(some T)
+CL_Level_leqCore	10000	zero	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	(some F)
+CL_Level_leqCore	10000	zero	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some T)
+CL_Level_leqCore	10000	zero	(param (str anonymous (s 945)))	2	(some T)
+CL_Level_leqCore	10000	(succ (succ zero))	zero	0	(some F)
+CL_Level_leqCore	10000	(succ (succ zero))	(succ (succ zero))	2	(some T)
+CL_Level_leqCore	10000	(succ (succ zero))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	10000	(succ (succ zero))	(max zero (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	10000	(succ (succ zero))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	(some T)
+CL_Level_leqCore	10000	(succ (succ zero))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	10000	(succ (succ zero))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	(some F)
+CL_Level_leqCore	10000	(succ (succ zero))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some T)
+CL_Level_leqCore	10000	(succ (succ zero))	(param (str anonymous "u_1"))	-1	(some F)
+CL_Level_leqCore	10000	(succ (param (str anonymous "u")))	zero	2	(some F)
+CL_Level_leqCore	10000	(succ (param (str anonymous "u")))	(succ (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	10000	(succ (param (str anonymous "u")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	10000	(succ (param (str anonymous "u")))	(max zero (param (str anonymous "u")))	2	(some T)
+CL_Level_leqCore	10000	(succ (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	10000	(succ (param (str anonymous "u")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some F)
+CL_Level_leqCore	10000	(succ (param (str anonymous "u")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	(some T)
+CL_Level_leqCore	10000	(succ (param (str anonymous "u")))	(param (str anonymous (s 945)))	-1	(some F)
+CL_Level_leqCore	10000	(succ (param (str anonymous "u")))	(param (str anonymous "u_1"))	0	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "v")) (param (str anonymous "u")))	(succ (succ zero))	-1	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "v")) (param (str anonymous "u")))	(succ (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "v")) (param (str anonymous "u")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	(some T)
+CL_Level_leqCore	10000	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	10000	(max (param (str anonymous "v")) (param (str anonymous "u")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "v")) (param (str anonymous "u")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "v")) (param (str anonymous "u")))	(param (str anonymous (s 945)))	0	(some F)
+CL_Level_leqCore	10000	(max zero (param (str anonymous "u")))	zero	-1	(some F)
+CL_Level_leqCore	10000	(max zero (param (str anonymous "u")))	(succ (succ zero))	0	(some F)
+CL_Level_leqCore	10000	(max zero (param (str anonymous "u")))	(succ (param (str anonymous "u")))	2	(some T)
+CL_Level_leqCore	10000	(max zero (param (str anonymous "u")))	(max zero (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	10000	(max zero (param (str anonymous "u")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	(some F)
+CL_Level_leqCore	10000	(max zero (param (str anonymous "u")))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	none
+CL_Level_leqCore	10000	(max zero (param (str anonymous "u")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	(some F)
+CL_Level_leqCore	10000	(max zero (param (str anonymous "u")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some T)
+CL_Level_leqCore	10000	(max zero (param (str anonymous "u")))	(param (str anonymous (s 945)))	2	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (param (str anonymous "v")))	zero	0	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(succ (succ zero))	2	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max zero (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	(some T)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	(some T)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some T)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (param (str anonymous "v")))	(param (str anonymous "u_1"))	-1	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	zero	2	none
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(succ (param (str anonymous "u")))	-1	none
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	none
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max zero (param (str anonymous "u")))	2	none
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	none
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	none
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(param (str anonymous (s 945)))	-1	none
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	(param (str anonymous "u_1"))	0	none
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (succ zero))	-1	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some T)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	10000	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(param (str anonymous (s 945)))	0	(some F)
+CL_Level_leqCore	10000	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	zero	-1	(some F)
+CL_Level_leqCore	10000	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(succ (succ zero))	0	(some F)
+CL_Level_leqCore	10000	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(succ (param (str anonymous "u")))	2	(some F)
+CL_Level_leqCore	10000	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max zero (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	10000	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0	(some F)
+CL_Level_leqCore	10000	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2	(some T)
+CL_Level_leqCore	10000	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	-1	(some F)
+CL_Level_leqCore	10000	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some T)
+CL_Level_leqCore	10000	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	(param (str anonymous (s 945)))	2	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	zero	0	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(succ (succ zero))	2	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "v")) (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max zero (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	2	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0	(some F)
+CL_Level_leqCore	10000	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some T)
+CL_Level_leqCore	10000	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	(param (str anonymous "u_1"))	-1	(some F)
+CL_Level_leqCore	10000	(param (str anonymous (s 945)))	zero	2	(some F)
+CL_Level_leqCore	10000	(param (str anonymous (s 945)))	(succ (param (str anonymous "u")))	-1	(some F)
+CL_Level_leqCore	10000	(param (str anonymous (s 945)))	(max (param (str anonymous "v")) (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	10000	(param (str anonymous (s 945)))	(max zero (param (str anonymous "u")))	2	(some F)
+CL_Level_leqCore	10000	(param (str anonymous (s 945)))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	-1	none
+CL_Level_leqCore	10000	(param (str anonymous (s 945)))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0	(some F)
+CL_Level_leqCore	10000	(param (str anonymous (s 945)))	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2	(some F)
+CL_Level_leqCore	10000	(param (str anonymous (s 945)))	(param (str anonymous (s 945)))	-1	(some F)
+CL_Level_leqCore	10000	(param (str anonymous (s 945)))	(param (str anonymous "u_1"))	0	(some F)
+CL_Level_leqCore	10000	(param (str anonymous "u_1"))	(succ (succ zero))	-1	(some F)
+CL_Level_leqCore	10000	(param (str anonymous "u_1"))	(succ (param (str anonymous "u")))	0	(some F)
+CL_Level_leqCore	10000	(param (str anonymous "u_1"))	(max (param (str anonymous "v")) (param (str anonymous "u")))	2	(some F)
+CL_Level_leqCore	10000	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (param (str anonymous "v")))	-1	(some F)
+CL_Level_leqCore	10000	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	0	none
+CL_Level_leqCore	10000	(param (str anonymous "u_1"))	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2	(some F)
+CL_Level_leqCore	10000	(param (str anonymous "u_1"))	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	-1	(some F)
+CL_Level_leqCore	10000	(param (str anonymous "u_1"))	(param (str anonymous (s 945)))	0	(some F)

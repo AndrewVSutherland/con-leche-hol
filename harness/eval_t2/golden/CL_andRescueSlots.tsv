@@ -1,0 +1,336 @@
+CL_andRescueSlots	@V0	(str anonymous "And")	0	F
+CL_andRescueSlots	@V0	(str anonymous "And")	1	F
+CL_andRescueSlots	@V0	(str anonymous "And")	2	F
+CL_andRescueSlots	@V0	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V0	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V0	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V0	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V0	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V0	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V0	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V0	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V0	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V0	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V0	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V0	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V0	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V0	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V0	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V0	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V0	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V0	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V1	(str anonymous "And")	0	F
+CL_andRescueSlots	@V1	(str anonymous "And")	1	F
+CL_andRescueSlots	@V1	(str anonymous "And")	2	F
+CL_andRescueSlots	@V1	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V1	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V1	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V1	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V1	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V1	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V1	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V1	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V1	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V1	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V1	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V1	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V1	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V1	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V1	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V1	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V1	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V1	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V2	(str anonymous "And")	0	F
+CL_andRescueSlots	@V2	(str anonymous "And")	1	F
+CL_andRescueSlots	@V2	(str anonymous "And")	2	F
+CL_andRescueSlots	@V2	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V2	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V2	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V2	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V2	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V2	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V2	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V2	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V2	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V2	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V2	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V2	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V2	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V2	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V2	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V2	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V2	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V2	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V3	(str anonymous "And")	0	F
+CL_andRescueSlots	@V3	(str anonymous "And")	1	F
+CL_andRescueSlots	@V3	(str anonymous "And")	2	F
+CL_andRescueSlots	@V3	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V3	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V3	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V3	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V3	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V3	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V3	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V3	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V3	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V3	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V3	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V3	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V3	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V3	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V3	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V3	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V3	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V3	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V4	(str anonymous "And")	0	F
+CL_andRescueSlots	@V4	(str anonymous "And")	1	F
+CL_andRescueSlots	@V4	(str anonymous "And")	2	F
+CL_andRescueSlots	@V4	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V4	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V4	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V4	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V4	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V4	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V4	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V4	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V4	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V4	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V4	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V4	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V4	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V4	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V4	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V4	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V4	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V4	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V5	(str anonymous "And")	0	F
+CL_andRescueSlots	@V5	(str anonymous "And")	1	F
+CL_andRescueSlots	@V5	(str anonymous "And")	2	F
+CL_andRescueSlots	@V5	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V5	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V5	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V5	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V5	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V5	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V5	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V5	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V5	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V5	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V5	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V5	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V5	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V5	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V5	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V5	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V5	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V5	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V6	(str anonymous "And")	0	F
+CL_andRescueSlots	@V6	(str anonymous "And")	1	F
+CL_andRescueSlots	@V6	(str anonymous "And")	2	F
+CL_andRescueSlots	@V6	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V6	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V6	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V6	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V6	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V6	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V6	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V6	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V6	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V6	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V6	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V6	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V6	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V6	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V6	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V6	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V6	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V6	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V7	(str anonymous "And")	0	F
+CL_andRescueSlots	@V7	(str anonymous "And")	1	F
+CL_andRescueSlots	@V7	(str anonymous "And")	2	F
+CL_andRescueSlots	@V7	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V7	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V7	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V7	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V7	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V7	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V7	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V7	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V7	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V7	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V7	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V7	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V7	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V7	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V7	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V7	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V7	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V7	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V8	(str anonymous "And")	0	F
+CL_andRescueSlots	@V8	(str anonymous "And")	1	F
+CL_andRescueSlots	@V8	(str anonymous "And")	2	F
+CL_andRescueSlots	@V8	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V8	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V8	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V8	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V8	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V8	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V8	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V8	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V8	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V8	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V8	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V8	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V8	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V8	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V8	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V8	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V8	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V8	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V9	(str anonymous "And")	0	F
+CL_andRescueSlots	@V9	(str anonymous "And")	1	F
+CL_andRescueSlots	@V9	(str anonymous "And")	2	F
+CL_andRescueSlots	@V9	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V9	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V9	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V9	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V9	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V9	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V9	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V9	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V9	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V9	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V9	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V9	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V9	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V9	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V9	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V9	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V9	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V9	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V10	(str anonymous "And")	0	F
+CL_andRescueSlots	@V10	(str anonymous "And")	1	F
+CL_andRescueSlots	@V10	(str anonymous "And")	2	F
+CL_andRescueSlots	@V10	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V10	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V10	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V10	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V10	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V10	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V10	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V10	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V10	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V10	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V10	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V10	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V10	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V10	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V10	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V10	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V10	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V10	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V11	(str anonymous "And")	0	F
+CL_andRescueSlots	@V11	(str anonymous "And")	1	F
+CL_andRescueSlots	@V11	(str anonymous "And")	2	F
+CL_andRescueSlots	@V11	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V11	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V11	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V11	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V11	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V11	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V11	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V11	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V11	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V11	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V11	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V11	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V11	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V11	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V11	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V11	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V11	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V11	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V12	(str anonymous "And")	0	F
+CL_andRescueSlots	@V12	(str anonymous "And")	1	F
+CL_andRescueSlots	@V12	(str anonymous "And")	2	F
+CL_andRescueSlots	@V12	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V12	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V12	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V12	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V12	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V12	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V12	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V12	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V12	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V12	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V12	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V12	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V12	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V12	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V12	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V12	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V12	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V12	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V13	(str anonymous "And")	0	F
+CL_andRescueSlots	@V13	(str anonymous "And")	1	F
+CL_andRescueSlots	@V13	(str anonymous "And")	2	F
+CL_andRescueSlots	@V13	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V13	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V13	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V13	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V13	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V13	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V13	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V13	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V13	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V13	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V13	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V13	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V13	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V13	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V13	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V13	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V13	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V13	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V14	(str anonymous "And")	0	F
+CL_andRescueSlots	@V14	(str anonymous "And")	1	F
+CL_andRescueSlots	@V14	(str anonymous "And")	2	F
+CL_andRescueSlots	@V14	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V14	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V14	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V14	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V14	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V14	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V14	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V14	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V14	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V14	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V14	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V14	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V14	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V14	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V14	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V14	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V14	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V14	(str (str anonymous "Nat") "succ")	2	F
+CL_andRescueSlots	@V15	(str anonymous "And")	0	F
+CL_andRescueSlots	@V15	(str anonymous "And")	1	F
+CL_andRescueSlots	@V15	(str anonymous "And")	2	F
+CL_andRescueSlots	@V15	(str (str anonymous "PropPair") "intro")	0	F
+CL_andRescueSlots	@V15	(str (str anonymous "PropPair") "intro")	1	F
+CL_andRescueSlots	@V15	(str (str anonymous "PropPair") "intro")	2	F
+CL_andRescueSlots	@V15	(str (str anonymous "Bool") "true")	0	F
+CL_andRescueSlots	@V15	(str (str anonymous "Bool") "true")	1	F
+CL_andRescueSlots	@V15	(str (str anonymous "Bool") "true")	2	F
+CL_andRescueSlots	@V15	(str (str anonymous "Bool") "false")	0	F
+CL_andRescueSlots	@V15	(str (str anonymous "Bool") "false")	1	F
+CL_andRescueSlots	@V15	(str (str anonymous "Bool") "false")	2	F
+CL_andRescueSlots	@V15	(str (str anonymous "And") "intro")	0	F
+CL_andRescueSlots	@V15	(str (str anonymous "And") "intro")	1	F
+CL_andRescueSlots	@V15	(str (str anonymous "And") "intro")	2	T
+CL_andRescueSlots	@V15	(str (str anonymous "Quot") "mk")	0	F
+CL_andRescueSlots	@V15	(str (str anonymous "Quot") "mk")	1	F
+CL_andRescueSlots	@V15	(str (str anonymous "Quot") "mk")	2	F
+CL_andRescueSlots	@V15	(str (str anonymous "Nat") "succ")	0	F
+CL_andRescueSlots	@V15	(str (str anonymous "Nat") "succ")	1	F
+CL_andRescueSlots	@V15	(str (str anonymous "Nat") "succ")	2	F

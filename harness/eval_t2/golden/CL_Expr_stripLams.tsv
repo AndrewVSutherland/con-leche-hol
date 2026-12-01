@@ -1,0 +1,420 @@
+CL_Expr_stripLams	0	@E0	(some (pair [] @E0))
+CL_Expr_stripLams	0	@E4	(some (pair [] @E4))
+CL_Expr_stripLams	0	@E9	(some (pair [] @E9))
+CL_Expr_stripLams	0	@E13	(some (pair [] @E13))
+CL_Expr_stripLams	0	@E18	(some (pair [] @E18))
+CL_Expr_stripLams	0	@E23	(some (pair [] @E23))
+CL_Expr_stripLams	0	@E27	(some (pair [] @E27))
+CL_Expr_stripLams	0	@E32	(some (pair [] @E32))
+CL_Expr_stripLams	0	@E37	(some (pair [] @E37))
+CL_Expr_stripLams	0	@E41	(some (pair [] @E41))
+CL_Expr_stripLams	0	@E46	(some (pair [] @E46))
+CL_Expr_stripLams	0	@E50	(some (pair [] @E50))
+CL_Expr_stripLams	0	@E55	(some (pair [] @E55))
+CL_Expr_stripLams	0	@E60	(some (pair [] @E60))
+CL_Expr_stripLams	0	@E64	(some (pair [] @E64))
+CL_Expr_stripLams	0	@E69	(some (pair [] @E69))
+CL_Expr_stripLams	0	@E74	(some (pair [] @E74))
+CL_Expr_stripLams	0	@E78	(some (pair [] @E78))
+CL_Expr_stripLams	0	@E83	(some (pair [] @E83))
+CL_Expr_stripLams	0	@E87	(some (pair [] @E87))
+CL_Expr_stripLams	0	@E92	(some (pair [] @E92))
+CL_Expr_stripLams	0	@E97	(some (pair [] @E97))
+CL_Expr_stripLams	0	@E101	(some (pair [] @E101))
+CL_Expr_stripLams	0	@E106	(some (pair [] @E106))
+CL_Expr_stripLams	0	@E111	(some (pair [] @E111))
+CL_Expr_stripLams	0	@E115	(some (pair [] @E115))
+CL_Expr_stripLams	0	@E120	(some (pair [] @E120))
+CL_Expr_stripLams	0	@E125	(some (pair [] @E125))
+CL_Expr_stripLams	0	@E129	(some (pair [] @E129))
+CL_Expr_stripLams	0	@E134	(some (pair [] @E134))
+CL_Expr_stripLams	0	@E138	(some (pair [] @E138))
+CL_Expr_stripLams	0	@E143	(some (pair [] @E143))
+CL_Expr_stripLams	0	@E148	(some (pair [] @E148))
+CL_Expr_stripLams	0	@E152	(some (pair [] @E152))
+CL_Expr_stripLams	0	@E157	(some (pair [] @E157))
+CL_Expr_stripLams	0	@E162	(some (pair [] @E162))
+CL_Expr_stripLams	0	@E166	(some (pair [] @E166))
+CL_Expr_stripLams	0	@E171	(some (pair [] @E171))
+CL_Expr_stripLams	0	@E175	(some (pair [] @E175))
+CL_Expr_stripLams	0	@E180	(some (pair [] @E180))
+CL_Expr_stripLams	0	@E185	(some (pair [] @E185))
+CL_Expr_stripLams	0	@E189	(some (pair [] @E189))
+CL_Expr_stripLams	0	@E194	(some (pair [] @E194))
+CL_Expr_stripLams	0	@E199	(some (pair [] @E199))
+CL_Expr_stripLams	0	@E203	(some (pair [] @E203))
+CL_Expr_stripLams	0	@E208	(some (pair [] @E208))
+CL_Expr_stripLams	0	@E213	(some (pair [] @E213))
+CL_Expr_stripLams	0	@E217	(some (pair [] @E217))
+CL_Expr_stripLams	0	@E222	(some (pair [] @E222))
+CL_Expr_stripLams	0	@E226	(some (pair [] @E226))
+CL_Expr_stripLams	0	@E231	(some (pair [] @E231))
+CL_Expr_stripLams	0	@E236	(some (pair [] @E236))
+CL_Expr_stripLams	0	@E240	(some (pair [] @E240))
+CL_Expr_stripLams	0	@E245	(some (pair [] @E245))
+CL_Expr_stripLams	0	@E250	(some (pair [] @E250))
+CL_Expr_stripLams	0	@E254	(some (pair [] @E254))
+CL_Expr_stripLams	0	@E259	(some (pair [] @E259))
+CL_Expr_stripLams	0	@E263	(some (pair [] @E263))
+CL_Expr_stripLams	0	@E268	(some (pair [] @E268))
+CL_Expr_stripLams	0	@E273	(some (pair [] @E273))
+CL_Expr_stripLams	0	@E277	(some (pair [] @E277))
+CL_Expr_stripLams	0	@E282	(some (pair [] @E282))
+CL_Expr_stripLams	0	@E287	(some (pair [] @E287))
+CL_Expr_stripLams	0	@E291	(some (pair [] @E291))
+CL_Expr_stripLams	0	@E296	(some (pair [] @E296))
+CL_Expr_stripLams	0	@E301	(some (pair [] @E301))
+CL_Expr_stripLams	0	@E305	(some (pair [] @E305))
+CL_Expr_stripLams	0	@E310	(some (pair [] @E310))
+CL_Expr_stripLams	0	@E314	(some (pair [] @E314))
+CL_Expr_stripLams	0	@E319	(some (pair [] @E319))
+CL_Expr_stripLams	0	@E324	(some (pair [] @E324))
+CL_Expr_stripLams	0	@E328	(some (pair [] @E328))
+CL_Expr_stripLams	0	@E333	(some (pair [] @E333))
+CL_Expr_stripLams	0	@E338	(some (pair [] @E338))
+CL_Expr_stripLams	0	@E342	(some (pair [] @E342))
+CL_Expr_stripLams	0	@E347	(some (pair [] @E347))
+CL_Expr_stripLams	0	@E351	(some (pair [] @E351))
+CL_Expr_stripLams	0	@E356	(some (pair [] @E356))
+CL_Expr_stripLams	0	@E361	(some (pair [] @E361))
+CL_Expr_stripLams	0	@E365	(some (pair [] @E365))
+CL_Expr_stripLams	0	@E370	(some (pair [] @E370))
+CL_Expr_stripLams	0	@E375	(some (pair [] @E375))
+CL_Expr_stripLams	0	@E379	(some (pair [] @E379))
+CL_Expr_stripLams	0	@E384	(some (pair [] @E384))
+CL_Expr_stripLams	1	@E0	none
+CL_Expr_stripLams	1	@E4	(some (pair [(sort (succ (param (str anonymous "u"))))] (lam (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) @E95) (sort (param (str anonymous "u_1")))) (lam (app (const (str anonymous "List") [(param (str anonymous "u"))]) (bvar 1)) (lam (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) @E205) (forallE (app (app (app (const (str (str anonymous "List") "below") [(param (str anonymous "u_1")) (param (str anonymous "u"))]) @E188) @E205) @E95) (app @E188 (bvar 1)))) (proj (str anonymous "PProd") 0 (app (app (app (app (const (str (str (str anonymous "List") "brecOn") "go") [(param (str anonymous "u_1")) (param (str anonymous "u"))]) @E188) @E205) (bvar 1)) @E95)))))))
+CL_Expr_stripLams	1	@E9	none
+CL_Expr_stripLams	1	@E13	(some (pair [(forallE (const (str anonymous "AT") []) @E275)] (lam (forallE (app (const (str anonymous "List") [zero]) (const (str anonymous "AT") [])) @E275) (lam (app (bvar 1) (const (str (str anonymous "AT") "leaf") [])) (lam (forallE (app (const (str anonymous "K") []) (app (const (str anonymous "List") [zero]) (const (str anonymous "AT") []))) (app @E188 (app (const (str (str anonymous "AT") "mk") []) @E95))) (lam (app @E205 (app @E100 (const (str anonymous "AT") []))) (lam (forallE (const (str anonymous "AT") []) (forallE (app (const (str anonymous "List") [zero]) (const (str anonymous "AT") [])) (forallE (app (bvar 6) (bvar 1)) (forallE (app (bvar 6) (bvar 1)) (app (bvar 7) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (const (str anonymous "AT") [])) @E188) @E205)))))) @E188)))))))
+CL_Expr_stripLams	1	@E18	none
+CL_Expr_stripLams	1	@E23	none
+CL_Expr_stripLams	1	@E27	(some (pair [@E238] (lam @E238 (lam @E103 (lam @E205 (app (app (app (app (app (app (const (str (str anonymous "MyEq") "rec") [zero (succ zero)]) @E238) @E188) (lam @E238 (lam (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) @E203) @E95) (bvar 1)))) @E95) @E205) (bvar 1)))))))
+CL_Expr_stripLams	1	@E32	none
+CL_Expr_stripLams	1	@E37	none
+CL_Expr_stripLams	1	@E41	none
+CL_Expr_stripLams	1	@E46	(some (pair [@E239] (lam @E239 (lam (app (app (app (const (str (str (str (str anonymous "J") "_model") "_impl") "aux") []) (bvar 1)) @E95) (app (app (const (num (str (str (str (str anonymous "J") "_model") "_impl") "tag") 2) []) (bvar 1)) @E95)) (app (app (app (app (const (str (str (str (str anonymous "J") "_model") "_impl") "packUnpack") []) @E205) (bvar 1)) (app (app (const (num (str (str (str (str anonymous "J") "_model") "_impl") "tag") 2) []) @E205) (bvar 1))) @E95)))))
+CL_Expr_stripLams	1	@E50	(some (pair [@E262] (lam (app (const (str anonymous "WideRel") []) @E95) (proj (str anonymous "WideRel") 127 @E95))))
+CL_Expr_stripLams	1	@E55	none
+CL_Expr_stripLams	1	@E60	none
+CL_Expr_stripLams	1	@E64	none
+CL_Expr_stripLams	1	@E69	none
+CL_Expr_stripLams	1	@E74	none
+CL_Expr_stripLams	1	@E78	(some (pair [(forallE @E292 @E275)] (lam (forallE (const (str anonymous "T") []) @E275) (lam (app (bvar 1) @E291) (lam (forallE (app (app (const (str anonymous "Const") []) @E262) (forallE @E292 (forallE @E292 (forallE (app (app (const (str anonymous "P") []) @E292) (bvar 1)) @E102)))) (app @E205 (app @E111 @E95))) (lam (app (app (const (str anonymous "Const") []) @E262) (forallE @E292 (forallE @E292 (forallE (app (app (const (str anonymous "P") []) @E292) (bvar 1)) @E102)))) (app (bvar 1) @E95)))))))
+CL_Expr_stripLams	1	@E83	(some (pair [@E239] (lam (forallE (app (const (str (str anonymous "InModelNested") "Tree") []) @E95) @E275) (lam (app (const (str (str anonymous "InModelNested") "Tree") []) (bvar 1)) (lam (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E188)) (app @E188 (app (app (app (const (str (str (str anonymous "InModelNested") "Tree") "node") []) @E203) (bvar 1)) @E95)))) (app (app (app (app @E129 (lam @E188 (lam (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E203)) (lam @E318 (app (app @E188 @E205) (bvar 1)))))) (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])) (lam (app (const (str (str anonymous "InModelNested") "Tree") []) @E188) (lam (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E203)) (lam (app @E203 (bvar 1)) (lam @E318 (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])))))) (bvar 1)))))))
+CL_Expr_stripLams	1	@E87	(some (pair [(forallE (const (str anonymous "P2") []) @E275)] (lam (forallE (app (app (const (str anonymous "P2D") []) @E262) (lam @E262 (const (str anonymous "P2") []))) @E275) (lam (forallE (app (app (const (str anonymous "P2D") []) @E262) (lam @E262 (const (str anonymous "P2") []))) (forallE (app (bvar 1) @E95) (app @E188 (app (const (str (str anonymous "P2") "mk") []) (bvar 1))))) (lam (app (bvar 1) (app (app (const (str (str anonymous "P2D") "leaf") []) @E262) (lam @E262 (const (str anonymous "P2") [])))) (lam (forallE @E262 (forallE (app (lam @E262 (const (str anonymous "P2") [])) @E95) (forallE (app (app (const (str anonymous "P2D") []) @E262) (lam @E262 (const (str anonymous "P2") []))) (forallE (app (bvar 6) (bvar 1)) (forallE (app (bvar 6) (bvar 1)) (app (bvar 7) (app (app (app (app (app (const (str (str anonymous "P2D") "node") []) @E262) (lam @E262 (const (str anonymous "P2") []))) @E203) @E188) @E205))))))) (bvar 1)))))))
+CL_Expr_stripLams	1	@E92	none
+CL_Expr_stripLams	1	@E97	none
+CL_Expr_stripLams	1	@E101	none
+CL_Expr_stripLams	1	@E106	none
+CL_Expr_stripLams	1	@E111	none
+CL_Expr_stripLams	1	@E115	none
+CL_Expr_stripLams	1	@E120	none
+CL_Expr_stripLams	1	@E125	none
+CL_Expr_stripLams	1	@E129	none
+CL_Expr_stripLams	1	@E134	none
+CL_Expr_stripLams	1	@E138	none
+CL_Expr_stripLams	1	@E143	none
+CL_Expr_stripLams	1	@E148	none
+CL_Expr_stripLams	1	@E152	none
+CL_Expr_stripLams	1	@E157	none
+CL_Expr_stripLams	1	@E162	none
+CL_Expr_stripLams	1	@E166	none
+CL_Expr_stripLams	1	@E171	none
+CL_Expr_stripLams	1	@E175	none
+CL_Expr_stripLams	1	@E180	none
+CL_Expr_stripLams	1	@E185	(some (pair [(letE (fvar 2 @E188) (const (str anonymous "Nat") [zero zero]) (sort (succ (succ zero))))] (const (num (str anonymous "x") 3) [(max (imax (param (str anonymous "v")) zero) (param (str anonymous "u"))) zero])))
+CL_Expr_stripLams	1	@E189	none
+CL_Expr_stripLams	1	@E194	none
+CL_Expr_stripLams	1	@E199	none
+CL_Expr_stripLams	1	@E203	none
+CL_Expr_stripLams	1	@E208	none
+CL_Expr_stripLams	1	@E213	(some (pair [@E238] (lam @E238 @E95)))
+CL_Expr_stripLams	1	@E217	none
+CL_Expr_stripLams	1	@E222	none
+CL_Expr_stripLams	1	@E226	none
+CL_Expr_stripLams	1	@E231	(some (pair [@E238] (lam @E238 (lam (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95) (proj (str anonymous "PropPair") 0 @E95)))))
+CL_Expr_stripLams	1	@E236	none
+CL_Expr_stripLams	1	@E240	none
+CL_Expr_stripLams	1	@E245	none
+CL_Expr_stripLams	1	@E250	(some (pair [@E238] (lam @E238 (lam (forallE (app (app (const (str anonymous "And") []) (bvar 1)) @E95) @E275) (lam (forallE @E205 (forallE @E205 (app @E205 (app (app (app (app (const (str (str anonymous "And") "intro") []) @E203) @E188) (bvar 1)) @E95)))) (lam @E188 (lam @E188 (app (app @E205 (bvar 1)) @E95))))))))
+CL_Expr_stripLams	1	@E254	none
+CL_Expr_stripLams	1	@E259	(some (pair [@E36] (app (app (app (app (app (const (str (str anonymous "VecB") "rec") [(succ zero)]) (lam @E262 (lam (app @E106 @E95) @E251))) (const (str (str anonymous "Bool") "true") [])) (lam @E262 (lam @E251 (lam (app @E106 (bvar 1)) (lam @E251 @E205))))) (app (const (str (str anonymous "Nat") "succ") []) (app (const (str (str anonymous "Nat") "succ") []) (const (str (str anonymous "Nat") "zero") [])))) @E95)))
+CL_Expr_stripLams	1	@E263	none
+CL_Expr_stripLams	1	@E268	none
+CL_Expr_stripLams	1	@E273	none
+CL_Expr_stripLams	1	@E277	none
+CL_Expr_stripLams	1	@E282	(some (pair [(forallE @E262 @E275)] (lam @E262 (app (app (app (app (const (str (str anonymous "Nat") "rec") [(succ (max (succ zero) (param (str anonymous "u"))))]) (lam @E262 (sort (max (succ zero) (param (str anonymous "u")))))) (const (str anonymous "PUnit") [(max (succ zero) (param (str anonymous "u")))])) (lam @E262 (lam (sort (max (succ zero) (param (str anonymous "u")))) (app (app (const (str anonymous "PProd") [(param (str anonymous "u")) (max (succ zero) (param (str anonymous "u")))]) (app @E188 (bvar 1))) @E95)))) @E95))))
+CL_Expr_stripLams	1	@E287	(some (pair [(const (str anonymous "S") [])] (proj (str anonymous "S") 0 @E95)))
+CL_Expr_stripLams	1	@E291	none
+CL_Expr_stripLams	1	@E296	none
+CL_Expr_stripLams	1	@E301	none
+CL_Expr_stripLams	1	@E305	none
+CL_Expr_stripLams	1	@E310	none
+CL_Expr_stripLams	1	@E314	(some (pair [@E238] (lam (app (const (str anonymous "P") []) @E95) (app (app (const (str anonymous "rfl") [zero]) (app (const (str anonymous "P") []) (bvar 1))) @E95))))
+CL_Expr_stripLams	1	@E319	(some (pair [(const (str anonymous "PUnit") [zero])] (lam (const (str anonymous "PUnit") [zero]) (app (app (const (str anonymous "rfl") [zero]) (const (str anonymous "PUnit") [zero])) (bvar 1)))))
+CL_Expr_stripLams	1	@E324	none
+CL_Expr_stripLams	1	@E328	none
+CL_Expr_stripLams	1	@E333	(some (pair [(forallE @E327 @E275)] (lam (app @E95 (const (str (str anonymous "Nat'") "zero") [])) (lam (forallE @E327 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat'") "succ") []) (bvar 1))))) (bvar 1)))))
+CL_Expr_stripLams	1	@E338	none
+CL_Expr_stripLams	1	@E342	none
+CL_Expr_stripLams	1	@E347	none
+CL_Expr_stripLams	1	@E351	none
+CL_Expr_stripLams	1	@E356	none
+CL_Expr_stripLams	1	@E361	none
+CL_Expr_stripLams	1	@E365	none
+CL_Expr_stripLams	1	@E370	none
+CL_Expr_stripLams	1	@E375	(some (pair [(sort (succ (param (str anonymous "u"))))] (lam @E95 (lam (bvar 1) (app (app (const (str anonymous "rfl") [(succ (param (str anonymous "u")))]) @E205) (app (app (app (const (str (str anonymous "Opt") "getD") [(param (str anonymous "u"))]) @E205) (app (app (const (str (str anonymous "Opt") "some") [(param (str anonymous "u"))]) @E205) (bvar 1))) @E95))))))
+CL_Expr_stripLams	1	@E379	none
+CL_Expr_stripLams	1	@E384	(some (pair [@E262] (app (app (const (str (str anonymous "MyEq") "refl") [(succ zero)]) @E262) (app (app (app (app (app (app (const (str (str anonymous "MyEq") "rec") [(succ zero) (succ zero)]) @E262) @E95) (lam @E262 (lam (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E262) (bvar 1)) @E95) @E262))) (const (str (str anonymous "Nat") "zero") [])) @E95) (app (app (const (str (str anonymous "MyEq") "refl") [(succ zero)]) @E262) @E95)))))
+CL_Expr_stripLams	2	@E0	none
+CL_Expr_stripLams	2	@E4	(some (pair [(sort (succ (param (str anonymous "u")))) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) @E95) (sort (param (str anonymous "u_1"))))] (lam (app (const (str anonymous "List") [(param (str anonymous "u"))]) (bvar 1)) (lam (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) @E205) (forallE (app (app (app (const (str (str anonymous "List") "below") [(param (str anonymous "u_1")) (param (str anonymous "u"))]) @E188) @E205) @E95) (app @E188 (bvar 1)))) (proj (str anonymous "PProd") 0 (app (app (app (app (const (str (str (str anonymous "List") "brecOn") "go") [(param (str anonymous "u_1")) (param (str anonymous "u"))]) @E188) @E205) (bvar 1)) @E95))))))
+CL_Expr_stripLams	2	@E9	none
+CL_Expr_stripLams	2	@E13	(some (pair [(forallE (const (str anonymous "AT") []) @E275) (forallE (app (const (str anonymous "List") [zero]) (const (str anonymous "AT") [])) @E275)] (lam (app (bvar 1) (const (str (str anonymous "AT") "leaf") [])) (lam (forallE (app (const (str anonymous "K") []) (app (const (str anonymous "List") [zero]) (const (str anonymous "AT") []))) (app @E188 (app (const (str (str anonymous "AT") "mk") []) @E95))) (lam (app @E205 (app @E100 (const (str anonymous "AT") []))) (lam (forallE (const (str anonymous "AT") []) (forallE (app (const (str anonymous "List") [zero]) (const (str anonymous "AT") [])) (forallE (app (bvar 6) (bvar 1)) (forallE (app (bvar 6) (bvar 1)) (app (bvar 7) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (const (str anonymous "AT") [])) @E188) @E205)))))) @E188))))))
+CL_Expr_stripLams	2	@E18	none
+CL_Expr_stripLams	2	@E23	none
+CL_Expr_stripLams	2	@E27	(some (pair [@E238 @E238] (lam @E103 (lam @E205 (app (app (app (app (app (app (const (str (str anonymous "MyEq") "rec") [zero (succ zero)]) @E238) @E188) (lam @E238 (lam (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) @E203) @E95) (bvar 1)))) @E95) @E205) (bvar 1))))))
+CL_Expr_stripLams	2	@E32	none
+CL_Expr_stripLams	2	@E37	none
+CL_Expr_stripLams	2	@E41	none
+CL_Expr_stripLams	2	@E46	(some (pair [@E239 @E239] (lam (app (app (app (const (str (str (str (str anonymous "J") "_model") "_impl") "aux") []) (bvar 1)) @E95) (app (app (const (num (str (str (str (str anonymous "J") "_model") "_impl") "tag") 2) []) (bvar 1)) @E95)) (app (app (app (app (const (str (str (str (str anonymous "J") "_model") "_impl") "packUnpack") []) @E205) (bvar 1)) (app (app (const (num (str (str (str (str anonymous "J") "_model") "_impl") "tag") 2) []) @E205) (bvar 1))) @E95))))
+CL_Expr_stripLams	2	@E50	(some (pair [@E262 (app (const (str anonymous "WideRel") []) @E95)] (proj (str anonymous "WideRel") 127 @E95)))
+CL_Expr_stripLams	2	@E55	none
+CL_Expr_stripLams	2	@E60	none
+CL_Expr_stripLams	2	@E64	none
+CL_Expr_stripLams	2	@E69	none
+CL_Expr_stripLams	2	@E74	none
+CL_Expr_stripLams	2	@E78	(some (pair [(forallE @E292 @E275) (forallE (const (str anonymous "T") []) @E275)] (lam (app (bvar 1) @E291) (lam (forallE (app (app (const (str anonymous "Const") []) @E262) (forallE @E292 (forallE @E292 (forallE (app (app (const (str anonymous "P") []) @E292) (bvar 1)) @E102)))) (app @E205 (app @E111 @E95))) (lam (app (app (const (str anonymous "Const") []) @E262) (forallE @E292 (forallE @E292 (forallE (app (app (const (str anonymous "P") []) @E292) (bvar 1)) @E102)))) (app (bvar 1) @E95))))))
+CL_Expr_stripLams	2	@E83	(some (pair [@E239 (forallE (app (const (str (str anonymous "InModelNested") "Tree") []) @E95) @E275)] (lam (app (const (str (str anonymous "InModelNested") "Tree") []) (bvar 1)) (lam (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E188)) (app @E188 (app (app (app (const (str (str (str anonymous "InModelNested") "Tree") "node") []) @E203) (bvar 1)) @E95)))) (app (app (app (app @E129 (lam @E188 (lam (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E203)) (lam @E318 (app (app @E188 @E205) (bvar 1)))))) (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])) (lam (app (const (str (str anonymous "InModelNested") "Tree") []) @E188) (lam (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E203)) (lam (app @E203 (bvar 1)) (lam @E318 (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])))))) (bvar 1))))))
+CL_Expr_stripLams	2	@E87	(some (pair [(forallE (const (str anonymous "P2") []) @E275) (forallE (app (app (const (str anonymous "P2D") []) @E262) (lam @E262 (const (str anonymous "P2") []))) @E275)] (lam (forallE (app (app (const (str anonymous "P2D") []) @E262) (lam @E262 (const (str anonymous "P2") []))) (forallE (app (bvar 1) @E95) (app @E188 (app (const (str (str anonymous "P2") "mk") []) (bvar 1))))) (lam (app (bvar 1) (app (app (const (str (str anonymous "P2D") "leaf") []) @E262) (lam @E262 (const (str anonymous "P2") [])))) (lam (forallE @E262 (forallE (app (lam @E262 (const (str anonymous "P2") [])) @E95) (forallE (app (app (const (str anonymous "P2D") []) @E262) (lam @E262 (const (str anonymous "P2") []))) (forallE (app (bvar 6) (bvar 1)) (forallE (app (bvar 6) (bvar 1)) (app (bvar 7) (app (app (app (app (app (const (str (str anonymous "P2D") "node") []) @E262) (lam @E262 (const (str anonymous "P2") []))) @E203) @E188) @E205))))))) (bvar 1))))))
+CL_Expr_stripLams	2	@E92	none
+CL_Expr_stripLams	2	@E97	none
+CL_Expr_stripLams	2	@E101	none
+CL_Expr_stripLams	2	@E106	none
+CL_Expr_stripLams	2	@E111	none
+CL_Expr_stripLams	2	@E115	none
+CL_Expr_stripLams	2	@E120	none
+CL_Expr_stripLams	2	@E125	none
+CL_Expr_stripLams	2	@E129	none
+CL_Expr_stripLams	2	@E134	none
+CL_Expr_stripLams	2	@E138	none
+CL_Expr_stripLams	2	@E143	none
+CL_Expr_stripLams	2	@E148	none
+CL_Expr_stripLams	2	@E152	none
+CL_Expr_stripLams	2	@E157	none
+CL_Expr_stripLams	2	@E162	none
+CL_Expr_stripLams	2	@E166	none
+CL_Expr_stripLams	2	@E171	none
+CL_Expr_stripLams	2	@E175	none
+CL_Expr_stripLams	2	@E180	none
+CL_Expr_stripLams	2	@E185	none
+CL_Expr_stripLams	2	@E189	none
+CL_Expr_stripLams	2	@E194	none
+CL_Expr_stripLams	2	@E199	none
+CL_Expr_stripLams	2	@E203	none
+CL_Expr_stripLams	2	@E208	none
+CL_Expr_stripLams	2	@E213	(some (pair [@E238 @E238] @E95))
+CL_Expr_stripLams	2	@E217	none
+CL_Expr_stripLams	2	@E222	none
+CL_Expr_stripLams	2	@E226	none
+CL_Expr_stripLams	2	@E231	(some (pair [@E238 @E238] (lam (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95) (proj (str anonymous "PropPair") 0 @E95))))
+CL_Expr_stripLams	2	@E236	none
+CL_Expr_stripLams	2	@E240	none
+CL_Expr_stripLams	2	@E245	none
+CL_Expr_stripLams	2	@E250	(some (pair [@E238 @E238] (lam (forallE (app (app (const (str anonymous "And") []) (bvar 1)) @E95) @E275) (lam (forallE @E205 (forallE @E205 (app @E205 (app (app (app (app (const (str (str anonymous "And") "intro") []) @E203) @E188) (bvar 1)) @E95)))) (lam @E188 (lam @E188 (app (app @E205 (bvar 1)) @E95)))))))
+CL_Expr_stripLams	2	@E254	none
+CL_Expr_stripLams	2	@E259	none
+CL_Expr_stripLams	2	@E263	none
+CL_Expr_stripLams	2	@E268	none
+CL_Expr_stripLams	2	@E273	none
+CL_Expr_stripLams	2	@E277	none
+CL_Expr_stripLams	2	@E282	(some (pair [(forallE @E262 @E275) @E262] (app (app (app (app (const (str (str anonymous "Nat") "rec") [(succ (max (succ zero) (param (str anonymous "u"))))]) (lam @E262 (sort (max (succ zero) (param (str anonymous "u")))))) (const (str anonymous "PUnit") [(max (succ zero) (param (str anonymous "u")))])) (lam @E262 (lam (sort (max (succ zero) (param (str anonymous "u")))) (app (app (const (str anonymous "PProd") [(param (str anonymous "u")) (max (succ zero) (param (str anonymous "u")))]) (app @E188 (bvar 1))) @E95)))) @E95)))
+CL_Expr_stripLams	2	@E287	none
+CL_Expr_stripLams	2	@E291	none
+CL_Expr_stripLams	2	@E296	none
+CL_Expr_stripLams	2	@E301	none
+CL_Expr_stripLams	2	@E305	none
+CL_Expr_stripLams	2	@E310	none
+CL_Expr_stripLams	2	@E314	(some (pair [@E238 (app (const (str anonymous "P") []) @E95)] (app (app (const (str anonymous "rfl") [zero]) (app (const (str anonymous "P") []) (bvar 1))) @E95)))
+CL_Expr_stripLams	2	@E319	(some (pair [(const (str anonymous "PUnit") [zero]) (const (str anonymous "PUnit") [zero])] (app (app (const (str anonymous "rfl") [zero]) (const (str anonymous "PUnit") [zero])) (bvar 1))))
+CL_Expr_stripLams	2	@E324	none
+CL_Expr_stripLams	2	@E328	none
+CL_Expr_stripLams	2	@E333	(some (pair [(forallE @E327 @E275) (app @E95 (const (str (str anonymous "Nat'") "zero") []))] (lam (forallE @E327 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat'") "succ") []) (bvar 1))))) (bvar 1))))
+CL_Expr_stripLams	2	@E338	none
+CL_Expr_stripLams	2	@E342	none
+CL_Expr_stripLams	2	@E347	none
+CL_Expr_stripLams	2	@E351	none
+CL_Expr_stripLams	2	@E356	none
+CL_Expr_stripLams	2	@E361	none
+CL_Expr_stripLams	2	@E365	none
+CL_Expr_stripLams	2	@E370	none
+CL_Expr_stripLams	2	@E375	(some (pair [(sort (succ (param (str anonymous "u")))) @E95] (lam (bvar 1) (app (app (const (str anonymous "rfl") [(succ (param (str anonymous "u")))]) @E205) (app (app (app (const (str (str anonymous "Opt") "getD") [(param (str anonymous "u"))]) @E205) (app (app (const (str (str anonymous "Opt") "some") [(param (str anonymous "u"))]) @E205) (bvar 1))) @E95)))))
+CL_Expr_stripLams	2	@E379	none
+CL_Expr_stripLams	2	@E384	none
+CL_Expr_stripLams	3	@E0	none
+CL_Expr_stripLams	3	@E4	(some (pair [(sort (succ (param (str anonymous "u")))) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) @E95) (sort (param (str anonymous "u_1")))) (app (const (str anonymous "List") [(param (str anonymous "u"))]) (bvar 1))] (lam (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) @E205) (forallE (app (app (app (const (str (str anonymous "List") "below") [(param (str anonymous "u_1")) (param (str anonymous "u"))]) @E188) @E205) @E95) (app @E188 (bvar 1)))) (proj (str anonymous "PProd") 0 (app (app (app (app (const (str (str (str anonymous "List") "brecOn") "go") [(param (str anonymous "u_1")) (param (str anonymous "u"))]) @E188) @E205) (bvar 1)) @E95)))))
+CL_Expr_stripLams	3	@E9	none
+CL_Expr_stripLams	3	@E13	(some (pair [(forallE (const (str anonymous "AT") []) @E275) (forallE (app (const (str anonymous "List") [zero]) (const (str anonymous "AT") [])) @E275) (app (bvar 1) (const (str (str anonymous "AT") "leaf") []))] (lam (forallE (app (const (str anonymous "K") []) (app (const (str anonymous "List") [zero]) (const (str anonymous "AT") []))) (app @E188 (app (const (str (str anonymous "AT") "mk") []) @E95))) (lam (app @E205 (app @E100 (const (str anonymous "AT") []))) (lam (forallE (const (str anonymous "AT") []) (forallE (app (const (str anonymous "List") [zero]) (const (str anonymous "AT") [])) (forallE (app (bvar 6) (bvar 1)) (forallE (app (bvar 6) (bvar 1)) (app (bvar 7) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (const (str anonymous "AT") [])) @E188) @E205)))))) @E188)))))
+CL_Expr_stripLams	3	@E18	none
+CL_Expr_stripLams	3	@E23	none
+CL_Expr_stripLams	3	@E27	(some (pair [@E238 @E238 @E103] (lam @E205 (app (app (app (app (app (app (const (str (str anonymous "MyEq") "rec") [zero (succ zero)]) @E238) @E188) (lam @E238 (lam (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) @E203) @E95) (bvar 1)))) @E95) @E205) (bvar 1)))))
+CL_Expr_stripLams	3	@E32	none
+CL_Expr_stripLams	3	@E37	none
+CL_Expr_stripLams	3	@E41	none
+CL_Expr_stripLams	3	@E46	(some (pair [@E239 @E239 (app (app (app (const (str (str (str (str anonymous "J") "_model") "_impl") "aux") []) (bvar 1)) @E95) (app (app (const (num (str (str (str (str anonymous "J") "_model") "_impl") "tag") 2) []) (bvar 1)) @E95))] (app (app (app (app (const (str (str (str (str anonymous "J") "_model") "_impl") "packUnpack") []) @E205) (bvar 1)) (app (app (const (num (str (str (str (str anonymous "J") "_model") "_impl") "tag") 2) []) @E205) (bvar 1))) @E95)))
+CL_Expr_stripLams	3	@E50	none
+CL_Expr_stripLams	3	@E55	none
+CL_Expr_stripLams	3	@E60	none
+CL_Expr_stripLams	3	@E64	none
+CL_Expr_stripLams	3	@E69	none
+CL_Expr_stripLams	3	@E74	none
+CL_Expr_stripLams	3	@E78	(some (pair [(forallE @E292 @E275) (forallE (const (str anonymous "T") []) @E275) (app (bvar 1) @E291)] (lam (forallE (app (app (const (str anonymous "Const") []) @E262) (forallE @E292 (forallE @E292 (forallE (app (app (const (str anonymous "P") []) @E292) (bvar 1)) @E102)))) (app @E205 (app @E111 @E95))) (lam (app (app (const (str anonymous "Const") []) @E262) (forallE @E292 (forallE @E292 (forallE (app (app (const (str anonymous "P") []) @E292) (bvar 1)) @E102)))) (app (bvar 1) @E95)))))
+CL_Expr_stripLams	3	@E83	(some (pair [@E239 (forallE (app (const (str (str anonymous "InModelNested") "Tree") []) @E95) @E275) (app (const (str (str anonymous "InModelNested") "Tree") []) (bvar 1))] (lam (forallE @E205 (forallE (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E188)) (app @E188 (app (app (app (const (str (str (str anonymous "InModelNested") "Tree") "node") []) @E203) (bvar 1)) @E95)))) (app (app (app (app @E129 (lam @E188 (lam (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E203)) (lam @E318 (app (app @E188 @E205) (bvar 1)))))) (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])) (lam (app (const (str (str anonymous "InModelNested") "Tree") []) @E188) (lam (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) @E203)) (lam (app @E203 (bvar 1)) (lam @E318 (const (str (str anonymous "PUnit") "unit") [(param (str anonymous "u"))])))))) (bvar 1)))))
+CL_Expr_stripLams	3	@E87	(some (pair [(forallE (const (str anonymous "P2") []) @E275) (forallE (app (app (const (str anonymous "P2D") []) @E262) (lam @E262 (const (str anonymous "P2") []))) @E275) (forallE (app (app (const (str anonymous "P2D") []) @E262) (lam @E262 (const (str anonymous "P2") []))) (forallE (app (bvar 1) @E95) (app @E188 (app (const (str (str anonymous "P2") "mk") []) (bvar 1)))))] (lam (app (bvar 1) (app (app (const (str (str anonymous "P2D") "leaf") []) @E262) (lam @E262 (const (str anonymous "P2") [])))) (lam (forallE @E262 (forallE (app (lam @E262 (const (str anonymous "P2") [])) @E95) (forallE (app (app (const (str anonymous "P2D") []) @E262) (lam @E262 (const (str anonymous "P2") []))) (forallE (app (bvar 6) (bvar 1)) (forallE (app (bvar 6) (bvar 1)) (app (bvar 7) (app (app (app (app (app (const (str (str anonymous "P2D") "node") []) @E262) (lam @E262 (const (str anonymous "P2") []))) @E203) @E188) @E205))))))) (bvar 1)))))
+CL_Expr_stripLams	3	@E92	none
+CL_Expr_stripLams	3	@E97	none
+CL_Expr_stripLams	3	@E101	none
+CL_Expr_stripLams	3	@E106	none
+CL_Expr_stripLams	3	@E111	none
+CL_Expr_stripLams	3	@E115	none
+CL_Expr_stripLams	3	@E120	none
+CL_Expr_stripLams	3	@E125	none
+CL_Expr_stripLams	3	@E129	none
+CL_Expr_stripLams	3	@E134	none
+CL_Expr_stripLams	3	@E138	none
+CL_Expr_stripLams	3	@E143	none
+CL_Expr_stripLams	3	@E148	none
+CL_Expr_stripLams	3	@E152	none
+CL_Expr_stripLams	3	@E157	none
+CL_Expr_stripLams	3	@E162	none
+CL_Expr_stripLams	3	@E166	none
+CL_Expr_stripLams	3	@E171	none
+CL_Expr_stripLams	3	@E175	none
+CL_Expr_stripLams	3	@E180	none
+CL_Expr_stripLams	3	@E185	none
+CL_Expr_stripLams	3	@E189	none
+CL_Expr_stripLams	3	@E194	none
+CL_Expr_stripLams	3	@E199	none
+CL_Expr_stripLams	3	@E203	none
+CL_Expr_stripLams	3	@E208	none
+CL_Expr_stripLams	3	@E213	none
+CL_Expr_stripLams	3	@E217	none
+CL_Expr_stripLams	3	@E222	none
+CL_Expr_stripLams	3	@E226	none
+CL_Expr_stripLams	3	@E231	(some (pair [@E238 @E238 (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95)] (proj (str anonymous "PropPair") 0 @E95)))
+CL_Expr_stripLams	3	@E236	none
+CL_Expr_stripLams	3	@E240	none
+CL_Expr_stripLams	3	@E245	none
+CL_Expr_stripLams	3	@E250	(some (pair [@E238 @E238 (forallE (app (app (const (str anonymous "And") []) (bvar 1)) @E95) @E275)] (lam (forallE @E205 (forallE @E205 (app @E205 (app (app (app (app (const (str (str anonymous "And") "intro") []) @E203) @E188) (bvar 1)) @E95)))) (lam @E188 (lam @E188 (app (app @E205 (bvar 1)) @E95))))))
+CL_Expr_stripLams	3	@E254	none
+CL_Expr_stripLams	3	@E259	none
+CL_Expr_stripLams	3	@E263	none
+CL_Expr_stripLams	3	@E268	none
+CL_Expr_stripLams	3	@E273	none
+CL_Expr_stripLams	3	@E277	none
+CL_Expr_stripLams	3	@E282	none
+CL_Expr_stripLams	3	@E287	none
+CL_Expr_stripLams	3	@E291	none
+CL_Expr_stripLams	3	@E296	none
+CL_Expr_stripLams	3	@E301	none
+CL_Expr_stripLams	3	@E305	none
+CL_Expr_stripLams	3	@E310	none
+CL_Expr_stripLams	3	@E314	none
+CL_Expr_stripLams	3	@E319	none
+CL_Expr_stripLams	3	@E324	none
+CL_Expr_stripLams	3	@E328	none
+CL_Expr_stripLams	3	@E333	(some (pair [(forallE @E327 @E275) (app @E95 (const (str (str anonymous "Nat'") "zero") [])) (forallE @E327 (forallE (app @E205 @E95) (app @E188 (app (const (str (str anonymous "Nat'") "succ") []) (bvar 1)))))] (bvar 1)))
+CL_Expr_stripLams	3	@E338	none
+CL_Expr_stripLams	3	@E342	none
+CL_Expr_stripLams	3	@E347	none
+CL_Expr_stripLams	3	@E351	none
+CL_Expr_stripLams	3	@E356	none
+CL_Expr_stripLams	3	@E361	none
+CL_Expr_stripLams	3	@E365	none
+CL_Expr_stripLams	3	@E370	none
+CL_Expr_stripLams	3	@E375	(some (pair [(sort (succ (param (str anonymous "u")))) @E95 (bvar 1)] (app (app (const (str anonymous "rfl") [(succ (param (str anonymous "u")))]) @E205) (app (app (app (const (str (str anonymous "Opt") "getD") [(param (str anonymous "u"))]) @E205) (app (app (const (str (str anonymous "Opt") "some") [(param (str anonymous "u"))]) @E205) (bvar 1))) @E95))))
+CL_Expr_stripLams	3	@E379	none
+CL_Expr_stripLams	3	@E384	none
+CL_Expr_stripLams	8	@E0	none
+CL_Expr_stripLams	8	@E4	none
+CL_Expr_stripLams	8	@E9	none
+CL_Expr_stripLams	8	@E13	none
+CL_Expr_stripLams	8	@E18	none
+CL_Expr_stripLams	8	@E23	none
+CL_Expr_stripLams	8	@E27	none
+CL_Expr_stripLams	8	@E32	none
+CL_Expr_stripLams	8	@E37	none
+CL_Expr_stripLams	8	@E41	none
+CL_Expr_stripLams	8	@E46	none
+CL_Expr_stripLams	8	@E50	none
+CL_Expr_stripLams	8	@E55	none
+CL_Expr_stripLams	8	@E60	none
+CL_Expr_stripLams	8	@E64	none
+CL_Expr_stripLams	8	@E69	none
+CL_Expr_stripLams	8	@E74	none
+CL_Expr_stripLams	8	@E78	none
+CL_Expr_stripLams	8	@E83	none
+CL_Expr_stripLams	8	@E87	none
+CL_Expr_stripLams	8	@E92	none
+CL_Expr_stripLams	8	@E97	none
+CL_Expr_stripLams	8	@E101	none
+CL_Expr_stripLams	8	@E106	none
+CL_Expr_stripLams	8	@E111	none
+CL_Expr_stripLams	8	@E115	none
+CL_Expr_stripLams	8	@E120	none
+CL_Expr_stripLams	8	@E125	none
+CL_Expr_stripLams	8	@E129	none
+CL_Expr_stripLams	8	@E134	none
+CL_Expr_stripLams	8	@E138	none
+CL_Expr_stripLams	8	@E143	none
+CL_Expr_stripLams	8	@E148	none
+CL_Expr_stripLams	8	@E152	none
+CL_Expr_stripLams	8	@E157	none
+CL_Expr_stripLams	8	@E162	none
+CL_Expr_stripLams	8	@E166	none
+CL_Expr_stripLams	8	@E171	none
+CL_Expr_stripLams	8	@E175	none
+CL_Expr_stripLams	8	@E180	none
+CL_Expr_stripLams	8	@E185	none
+CL_Expr_stripLams	8	@E189	none
+CL_Expr_stripLams	8	@E194	none
+CL_Expr_stripLams	8	@E199	none
+CL_Expr_stripLams	8	@E203	none
+CL_Expr_stripLams	8	@E208	none
+CL_Expr_stripLams	8	@E213	none
+CL_Expr_stripLams	8	@E217	none
+CL_Expr_stripLams	8	@E222	none
+CL_Expr_stripLams	8	@E226	none
+CL_Expr_stripLams	8	@E231	none
+CL_Expr_stripLams	8	@E236	none
+CL_Expr_stripLams	8	@E240	none
+CL_Expr_stripLams	8	@E245	none
+CL_Expr_stripLams	8	@E250	none
+CL_Expr_stripLams	8	@E254	none
+CL_Expr_stripLams	8	@E259	none
+CL_Expr_stripLams	8	@E263	none
+CL_Expr_stripLams	8	@E268	none
+CL_Expr_stripLams	8	@E273	none
+CL_Expr_stripLams	8	@E277	none
+CL_Expr_stripLams	8	@E282	none
+CL_Expr_stripLams	8	@E287	none
+CL_Expr_stripLams	8	@E291	none
+CL_Expr_stripLams	8	@E296	none
+CL_Expr_stripLams	8	@E301	none
+CL_Expr_stripLams	8	@E305	none
+CL_Expr_stripLams	8	@E310	none
+CL_Expr_stripLams	8	@E314	none
+CL_Expr_stripLams	8	@E319	none
+CL_Expr_stripLams	8	@E324	none
+CL_Expr_stripLams	8	@E328	none
+CL_Expr_stripLams	8	@E333	none
+CL_Expr_stripLams	8	@E338	none
+CL_Expr_stripLams	8	@E342	none
+CL_Expr_stripLams	8	@E347	none
+CL_Expr_stripLams	8	@E351	none
+CL_Expr_stripLams	8	@E356	none
+CL_Expr_stripLams	8	@E361	none
+CL_Expr_stripLams	8	@E365	none
+CL_Expr_stripLams	8	@E370	none
+CL_Expr_stripLams	8	@E375	none
+CL_Expr_stripLams	8	@E379	none
+CL_Expr_stripLams	8	@E384	none

@@ -1,0 +1,423 @@
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 26)) (pair 1 none) (pair 2 (some 20))] (some 5))	[]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 29)) (pair 2 (some 21))] none)	[]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 42)) (pair 2 (some 12))] (some 53))	[0]	(some 53)
+CL_List_findSomeQ	(tbl [(pair 0 (some 19)) (pair 2 none)] none)	[0]	(some 19)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 26))	[1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 19))	[1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 0)) (pair 2 none)] (some 2))	[1]	(some 0)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 52)) (pair 1 none) (pair 2 none)] (some 26))	[2]	none
+CL_List_findSomeQ	(tbl [] none)	[0 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 46)) (pair 2 none)] none)	[0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 20)) (pair 2 (some 21))] none)	[0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 33))	[1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 33))] none)	[1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 6)) (pair 1 none)] (some 5))	[1 0]	(some 6)
+CL_List_findSomeQ	(tbl [] none)	[2 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 16)) (pair 1 none) (pair 2 (some 59))] none)	[2 0]	(some 59)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 9)) (pair 2 (some 17))] none)	[0 1]	(some 9)
+CL_List_findSomeQ	(tbl [(pair 1 none)] none)	[0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 17)) (pair 2 none)] none)	[2 1]	(some 17)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[2 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 35)) (pair 2 (some 11))] (some 54))	[0 2]	(some 11)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 41))] none)	[0 2]	(some 41)
+CL_List_findSomeQ	(tbl [(pair 0 (some 6)) (pair 2 none)] none)	[1 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 30))] none)	[2 2]	(some 30)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 41)) (pair 2 none)] (some 12))	[2 2]	none
+CL_List_findSomeQ	(tbl [(pair 2 none)] none)	[0 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[0 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 26))	[0 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 7)) (pair 1 none)] (some 44))	[1 0 0]	(some 7)
+CL_List_findSomeQ	(tbl [(pair 0 (some 15)) (pair 1 none) (pair 2 none)] none)	[1 0 0]	(some 15)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 56))] none)	[1 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 34))] (some 47))	[2 0 0]	(some 47)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 58))	[2 0 0]	(some 58)
+CL_List_findSomeQ	(tbl [(pair 0 (some 4)) (pair 1 none)] none)	[2 0 0]	(some 4)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 43))] none)	[0 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 40)) (pair 1 none)] (some 17))	[0 1 0]	(some 40)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[0 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 6))	[1 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[1 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 4))] none)	[2 1 0]	(some 4)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[2 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 35))] none)	[2 1 0]	(some 35)
+CL_List_findSomeQ	(tbl [(pair 0 none)] none)	[0 2 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 6)) (pair 2 none)] (some 48))	[0 2 0]	(some 6)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 9))] (some 54))	[0 2 0]	(some 54)
+CL_List_findSomeQ	(tbl [(pair 1 (some 35)) (pair 2 (some 23))] none)	[1 2 0]	(some 35)
+CL_List_findSomeQ	(tbl [(pair 0 (some 52)) (pair 1 none) (pair 2 none)] none)	[1 2 0]	(some 52)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 28))] none)	[1 2 0]	(some 28)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[2 2 0]	none
+CL_List_findSomeQ	(tbl [] none)	[2 2 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 2 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 3))	[0 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 8)) (pair 1 none) (pair 2 none)] none)	[0 0 1]	(some 8)
+CL_List_findSomeQ	(tbl [(pair 1 (some 53)) (pair 2 none)] none)	[0 0 1]	(some 53)
+CL_List_findSomeQ	(tbl [(pair 0 (some 22)) (pair 1 none)] (some 0))	[1 0 1]	(some 22)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 19))] none)	[1 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 2 (some 32))] none)	[2 0 1]	(some 32)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 20))] none)	[2 0 1]	(some 20)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 51)) (pair 2 none)] none)	[0 1 1]	(some 51)
+CL_List_findSomeQ	(tbl [(pair 0 (some 50)) (pair 1 none)] (some 54))	[0 1 1]	(some 50)
+CL_List_findSomeQ	(tbl [(pair 1 (some 26))] (some 28))	[0 1 1]	(some 28)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 35))] none)	[1 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 54))] none)	[1 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 41)) (pair 2 none)] none)	[1 1 1]	(some 41)
+CL_List_findSomeQ	(tbl [(pair 2 (some 14))] (some 12))	[2 1 1]	(some 14)
+CL_List_findSomeQ	(tbl [(pair 0 none)] (some 14))	[2 1 1]	(some 14)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 22))] none)	[0 2 1]	(some 22)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 42))] none)	[0 2 1]	(some 42)
+CL_List_findSomeQ	(tbl [(pair 1 (some 21)) (pair 2 none)] none)	[1 2 1]	(some 21)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 11))] (some 31))	[1 2 1]	(some 11)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 2 none)] none)	[1 2 1]	(some 3)
+CL_List_findSomeQ	(tbl [(pair 1 (some 17)) (pair 2 (some 34))] (some 33))	[2 2 1]	(some 34)
+CL_List_findSomeQ	(tbl [(pair 0 (some 45)) (pair 1 none)] (some 8))	[2 2 1]	(some 8)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 55))] none)	[2 2 1]	(some 55)
+CL_List_findSomeQ	(tbl [(pair 0 (some 45)) (pair 1 none) (pair 2 none)] (some 4))	[0 0 2]	(some 45)
+CL_List_findSomeQ	(tbl [(pair 0 (some 14)) (pair 1 (some 2))] (some 20))	[0 0 2]	(some 14)
+CL_List_findSomeQ	(tbl [(pair 0 none)] none)	[0 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[1 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 57)) (pair 2 none)] none)	[1 0 2]	(some 57)
+CL_List_findSomeQ	(tbl [(pair 1 none)] none)	[1 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 44))] none)	[2 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 10))] (some 4))	[2 0 2]	(some 4)
+CL_List_findSomeQ	(tbl [(pair 2 none)] (some 38))	[2 0 2]	(some 38)
+CL_List_findSomeQ	(tbl [(pair 2 none)] none)	[0 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 54))] none)	[0 1 2]	(some 54)
+CL_List_findSomeQ	(tbl [(pair 0 (some 5)) (pair 1 none) (pair 2 none)] none)	[0 1 2]	(some 5)
+CL_List_findSomeQ	(tbl [(pair 1 (some 38)) (pair 2 (some 48))] none)	[1 1 2]	(some 38)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 11))	[1 1 2]	(some 11)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 50))] none)	[1 1 2]	(some 50)
+CL_List_findSomeQ	(tbl [(pair 0 (some 46))] (some 25))	[2 1 2]	(some 25)
+CL_List_findSomeQ	(tbl [(pair 0 (some 31)) (pair 1 (some 52)) (pair 2 none)] none)	[2 1 2]	(some 52)
+CL_List_findSomeQ	(tbl [(pair 0 (some 48)) (pair 1 (some 55)) (pair 2 (some 11))] (some 15))	[2 1 2]	(some 11)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 39)) (pair 1 none)] none)	[0 2 2]	(some 39)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 20)) (pair 2 none)] (some 26))	[1 2 2]	(some 20)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 2 none)] none)	[1 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 39)) (pair 1 (some 50)) (pair 2 (some 44))] none)	[2 2 2]	(some 44)
+CL_List_findSomeQ	(tbl [(pair 1 (some 19)) (pair 2 none)] none)	[2 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 36)) (pair 2 none)] none)	[2 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 1))] none)	[0 0 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[0 0 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 57)) (pair 1 none)] none)	[0 0 0 0]	(some 57)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 8)) (pair 2 none)] (some 45))	[1 0 0 0]	(some 8)
+CL_List_findSomeQ	(tbl [(pair 0 (some 36)) (pair 1 none) (pair 2 none)] none)	[1 0 0 0]	(some 36)
+CL_List_findSomeQ	(tbl [(pair 1 (some 44)) (pair 2 none)] none)	[1 0 0 0]	(some 44)
+CL_List_findSomeQ	(tbl [(pair 0 (some 17)) (pair 1 none) (pair 2 none)] none)	[2 0 0 0]	(some 17)
+CL_List_findSomeQ	(tbl [(pair 0 (some 1)) (pair 2 none)] none)	[2 0 0 0]	(some 1)
+CL_List_findSomeQ	(tbl [(pair 2 none)] none)	[2 0 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 45)) (pair 2 none)] (some 10))	[0 1 0 0]	(some 45)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 44))] none)	[0 1 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 46)) (pair 1 (some 50)) (pair 2 none)] none)	[0 1 0 0]	(some 46)
+CL_List_findSomeQ	(tbl [(pair 0 (some 10)) (pair 1 (some 19)) (pair 2 (some 27))] none)	[1 1 0 0]	(some 19)
+CL_List_findSomeQ	(tbl [(pair 0 (some 44)) (pair 1 none) (pair 2 none)] none)	[1 1 0 0]	(some 44)
+CL_List_findSomeQ	(tbl [(pair 2 none)] none)	[1 1 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 46)) (pair 2 (some 36))] none)	[2 1 0 0]	(some 36)
+CL_List_findSomeQ	(tbl [(pair 0 (some 12)) (pair 1 (some 21))] (some 8))	[2 1 0 0]	(some 8)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 1 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 25))] none)	[0 2 0 0]	(some 25)
+CL_List_findSomeQ	(tbl [(pair 1 (some 48)) (pair 2 none)] none)	[0 2 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 12))] (some 51))	[0 2 0 0]	(some 51)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 46))] none)	[1 2 0 0]	(some 46)
+CL_List_findSomeQ	(tbl [(pair 0 (some 17)) (pair 1 (some 59)) (pair 2 none)] none)	[1 2 0 0]	(some 59)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 2 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 21)) (pair 1 none) (pair 2 (some 44))] none)	[2 2 0 0]	(some 44)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 20))] none)	[2 2 0 0]	(some 20)
+CL_List_findSomeQ	(tbl [(pair 2 none)] (some 31))	[2 2 0 0]	(some 31)
+CL_List_findSomeQ	(tbl [(pair 1 (some 59)) (pair 2 none)] none)	[0 0 1 0]	(some 59)
+CL_List_findSomeQ	(tbl [] none)	[0 0 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 2 none)] none)	[0 0 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 24)) (pair 2 (some 29))] none)	[1 0 1 0]	(some 24)
+CL_List_findSomeQ	(tbl [(pair 2 none)] (some 37))	[1 0 1 0]	(some 37)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 0 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 0 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 18)) (pair 2 none)] none)	[2 0 1 0]	(some 18)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 49))	[2 0 1 0]	(some 49)
+CL_List_findSomeQ	(tbl [(pair 1 none)] none)	[0 1 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 38))	[0 1 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 7)) (pair 2 none)] (some 38))	[0 1 1 0]	(some 38)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[1 1 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] (some 19))	[1 1 1 0]	(some 19)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[1 1 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 23)) (pair 2 none)] none)	[2 1 1 0]	(some 23)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 55))] none)	[2 1 1 0]	(some 55)
+CL_List_findSomeQ	(tbl [(pair 0 (some 5)) (pair 1 none) (pair 2 none)] (some 41))	[2 1 1 0]	(some 5)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 2 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none)] (some 37))	[0 2 1 0]	(some 37)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 48))] none)	[0 2 1 0]	(some 48)
+CL_List_findSomeQ	(tbl [(pair 0 (some 40)) (pair 1 (some 26)) (pair 2 none)] none)	[1 2 1 0]	(some 26)
+CL_List_findSomeQ	(tbl [(pair 0 none)] none)	[1 2 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 20))] (some 28))	[1 2 1 0]	(some 20)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 42)) (pair 2 none)] none)	[2 2 1 0]	(some 42)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 2 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[2 2 1 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 52)) (pair 1 (some 31))] none)	[0 0 2 0]	(some 52)
+CL_List_findSomeQ	(tbl [(pair 1 (some 2)) (pair 2 none)] none)	[0 0 2 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] (some 7))	[0 0 2 0]	(some 7)
+CL_List_findSomeQ	(tbl [(pair 0 (some 24)) (pair 1 none)] (some 50))	[1 0 2 0]	(some 24)
+CL_List_findSomeQ	(tbl [(pair 2 none)] (some 13))	[1 0 2 0]	(some 13)
+CL_List_findSomeQ	(tbl [(pair 1 (some 28)) (pair 2 (some 29))] (some 56))	[1 0 2 0]	(some 28)
+CL_List_findSomeQ	(tbl [(pair 0 (some 39)) (pair 1 (some 2))] (some 12))	[2 0 2 0]	(some 12)
+CL_List_findSomeQ	(tbl [(pair 0 none)] (some 1))	[2 0 2 0]	(some 1)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[2 0 2 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 16))] none)	[0 1 2 0]	(some 16)
+CL_List_findSomeQ	(tbl [(pair 0 (some 37)) (pair 1 none) (pair 2 none)] none)	[0 1 2 0]	(some 37)
+CL_List_findSomeQ	(tbl [(pair 0 (some 36)) (pair 1 none) (pair 2 none)] none)	[0 1 2 0]	(some 36)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 45))] none)	[1 1 2 0]	(some 45)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 27)) (pair 2 (some 59))] none)	[1 1 2 0]	(some 27)
+CL_List_findSomeQ	(tbl [(pair 0 (some 40))] (some 52))	[1 1 2 0]	(some 52)
+CL_List_findSomeQ	(tbl [] none)	[2 1 2 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] (some 17))	[2 1 2 0]	(some 17)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] (some 57))	[2 1 2 0]	(some 57)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 46))] none)	[0 2 2 0]	(some 46)
+CL_List_findSomeQ	(tbl [(pair 0 (some 4)) (pair 1 none) (pair 2 (some 51))] (some 19))	[0 2 2 0]	(some 4)
+CL_List_findSomeQ	(tbl [] none)	[0 2 2 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 39))] none)	[1 2 2 0]	(some 39)
+CL_List_findSomeQ	(tbl [(pair 0 (some 17)) (pair 1 (some 27)) (pair 2 none)] none)	[1 2 2 0]	(some 27)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 27))] none)	[1 2 2 0]	(some 27)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 47))] none)	[2 2 2 0]	(some 47)
+CL_List_findSomeQ	(tbl [(pair 1 (some 31)) (pair 2 none)] (some 56))	[2 2 2 0]	(some 56)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[2 2 2 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 0 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[0 0 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[0 0 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 14))] (some 30))	[1 0 0 1]	(some 14)
+CL_List_findSomeQ	(tbl [(pair 0 (some 28)) (pair 1 (some 45)) (pair 2 (some 9))] none)	[1 0 0 1]	(some 45)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 39))] none)	[1 0 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 none)] none)	[2 0 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 42))	[2 0 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 0 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 2 (some 16))] none)	[0 1 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 15)) (pair 2 none)] (some 33))	[0 1 0 1]	(some 15)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 39))] none)	[0 1 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 40)) (pair 2 none)] none)	[1 1 0 1]	(some 40)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 6)) (pair 2 none)] none)	[1 1 0 1]	(some 6)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 37))] (some 52))	[1 1 0 1]	(some 37)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 39))] none)	[2 1 0 1]	(some 39)
+CL_List_findSomeQ	(tbl [(pair 0 none)] none)	[2 1 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 36)) (pair 2 none)] none)	[2 1 0 1]	(some 36)
+CL_List_findSomeQ	(tbl [(pair 1 (some 37))] (some 52))	[0 2 0 1]	(some 52)
+CL_List_findSomeQ	(tbl [(pair 0 (some 7)) (pair 1 (some 7)) (pair 2 (some 40))] (some 37))	[0 2 0 1]	(some 7)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 22))] none)	[0 2 0 1]	(some 22)
+CL_List_findSomeQ	(tbl [(pair 0 (some 46)) (pair 1 (some 30)) (pair 2 (some 58))] none)	[1 2 0 1]	(some 30)
+CL_List_findSomeQ	(tbl [(pair 0 (some 59)) (pair 1 none) (pair 2 (some 35))] none)	[1 2 0 1]	(some 35)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 2 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[2 2 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 4))	[2 2 0 1]	(some 4)
+CL_List_findSomeQ	(tbl [(pair 0 (some 6)) (pair 1 none)] (some 28))	[2 2 0 1]	(some 28)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] (some 12))	[0 0 1 1]	(some 12)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[0 0 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 24)) (pair 1 none)] none)	[0 0 1 1]	(some 24)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 7))	[1 0 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 20)) (pair 1 none) (pair 2 (some 43))] none)	[1 0 1 1]	(some 20)
+CL_List_findSomeQ	(tbl [(pair 1 none)] none)	[1 0 1 1]	none
+CL_List_findSomeQ	(tbl [] none)	[2 0 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 46)) (pair 1 none) (pair 2 (some 41))] (some 28))	[2 0 1 1]	(some 41)
+CL_List_findSomeQ	(tbl [(pair 0 (some 40)) (pair 1 none) (pair 2 (some 12))] none)	[2 0 1 1]	(some 12)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 21))	[0 1 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 35)) (pair 2 none)] (some 36))	[0 1 1 1]	(some 35)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[0 1 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 12)) (pair 1 none) (pair 2 none)] (some 41))	[1 1 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] (some 38))	[1 1 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 29)) (pair 1 (some 44)) (pair 2 none)] none)	[1 1 1 1]	(some 44)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 31))	[2 1 1 1]	(some 31)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 47)) (pair 2 (some 47))] (some 19))	[2 1 1 1]	(some 47)
+CL_List_findSomeQ	(tbl [(pair 1 (some 0)) (pair 2 (some 50))] none)	[2 1 1 1]	(some 50)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 2 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 45))	[0 2 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none)] (some 29))	[0 2 1 1]	(some 29)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[1 2 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 none)] none)	[1 2 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 2 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 38))] none)	[2 2 1 1]	(some 38)
+CL_List_findSomeQ	(tbl [(pair 0 (some 6)) (pair 1 none) (pair 2 (some 51))] none)	[2 2 1 1]	(some 51)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 2 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[0 0 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 2 (some 45))] none)	[0 0 2 1]	(some 45)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 0 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 41)) (pair 2 none)] (some 14))	[1 0 2 1]	(some 41)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[1 0 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 48))] none)	[1 0 2 1]	(some 48)
+CL_List_findSomeQ	(tbl [(pair 0 (some 9)) (pair 1 (some 28)) (pair 2 none)] (some 1))	[2 0 2 1]	(some 9)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 27)) (pair 2 (some 7))] (some 42))	[2 0 2 1]	(some 7)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 22))] (some 32))	[2 0 2 1]	(some 22)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 6))] (some 41))	[0 1 2 1]	(some 6)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 35))] none)	[0 1 2 1]	(some 35)
+CL_List_findSomeQ	(tbl [(pair 0 (some 18)) (pair 1 none) (pair 2 none)] none)	[0 1 2 1]	(some 18)
+CL_List_findSomeQ	(tbl [(pair 0 none)] (some 16))	[1 1 2 1]	(some 16)
+CL_List_findSomeQ	(tbl [(pair 0 (some 49)) (pair 1 none) (pair 2 (some 38))] (some 21))	[1 1 2 1]	(some 38)
+CL_List_findSomeQ	(tbl [(pair 0 (some 33)) (pair 2 none)] (some 25))	[1 1 2 1]	(some 25)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 1 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 50)) (pair 2 none)] none)	[2 1 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 59))	[2 1 2 1]	(some 59)
+CL_List_findSomeQ	(tbl [(pair 0 (some 34)) (pair 1 none) (pair 2 none)] none)	[0 2 2 1]	(some 34)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 42))] none)	[0 2 2 1]	(some 42)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 45))] none)	[0 2 2 1]	(some 45)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 14))] none)	[1 2 2 1]	(some 14)
+CL_List_findSomeQ	(tbl [(pair 1 (some 57)) (pair 2 none)] none)	[1 2 2 1]	(some 57)
+CL_List_findSomeQ	(tbl [(pair 1 (some 55))] (some 39))	[1 2 2 1]	(some 55)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 11))] none)	[2 2 2 1]	(some 11)
+CL_List_findSomeQ	(tbl [(pair 0 (some 11)) (pair 2 none)] (some 37))	[2 2 2 1]	(some 37)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 3))] none)	[2 2 2 1]	(some 3)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 21))] (some 1))	[0 0 0 2]	(some 1)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] (some 30))	[0 0 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 57))] none)	[0 0 0 2]	(some 57)
+CL_List_findSomeQ	(tbl [(pair 0 (some 53)) (pair 1 none) (pair 2 none)] (some 58))	[1 0 0 2]	(some 53)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[1 0 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] (some 38))	[1 0 0 2]	(some 38)
+CL_List_findSomeQ	(tbl [(pair 2 none)] (some 39))	[2 0 0 2]	(some 39)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] (some 5))	[2 0 0 2]	(some 5)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] (some 17))	[2 0 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[0 1 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 38))	[0 1 0 2]	(some 38)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[0 1 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 36)) (pair 2 (some 54))] none)	[1 1 0 2]	(some 36)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[1 1 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] (some 30))	[1 1 0 2]	(some 30)
+CL_List_findSomeQ	(tbl [(pair 0 (some 0)) (pair 1 none)] none)	[2 1 0 2]	(some 0)
+CL_List_findSomeQ	(tbl [(pair 2 (some 0))] (some 44))	[2 1 0 2]	(some 0)
+CL_List_findSomeQ	(tbl [] none)	[2 1 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] (some 58))	[0 2 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 55)) (pair 2 none)] none)	[0 2 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 2 none)] (some 22))	[0 2 0 2]	(some 22)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] (some 16))	[1 2 0 2]	(some 16)
+CL_List_findSomeQ	(tbl [(pair 0 (some 16)) (pair 1 (some 52)) (pair 2 (some 25))] (some 38))	[1 2 0 2]	(some 52)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[1 2 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 28)) (pair 1 none) (pair 2 none)] none)	[2 2 0 2]	(some 28)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] (some 2))	[2 2 0 2]	(some 2)
+CL_List_findSomeQ	(tbl [(pair 0 (some 32)) (pair 1 none)] none)	[2 2 0 2]	(some 32)
+CL_List_findSomeQ	(tbl [(pair 0 (some 30)) (pair 1 none) (pair 2 none)] none)	[0 0 1 2]	(some 30)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 3)) (pair 2 none)] (some 44))	[0 0 1 2]	(some 3)
+CL_List_findSomeQ	(tbl [(pair 0 (some 17)) (pair 1 (some 39))] none)	[0 0 1 2]	(some 17)
+CL_List_findSomeQ	(tbl [(pair 0 (some 32)) (pair 1 none)] none)	[1 0 1 2]	(some 32)
+CL_List_findSomeQ	(tbl [(pair 0 (some 6)) (pair 1 none) (pair 2 (some 9))] none)	[1 0 1 2]	(some 6)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 30))	[1 0 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 5)) (pair 2 (some 0))] (some 44))	[2 0 1 2]	(some 0)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 57)) (pair 2 none)] none)	[2 0 1 2]	(some 57)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[2 0 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] (some 53))	[0 1 1 2]	(some 53)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 1 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 18))] (some 30))	[0 1 1 2]	(some 18)
+CL_List_findSomeQ	(tbl [(pair 0 (some 54)) (pair 1 none) (pair 2 (some 21))] (some 7))	[1 1 1 2]	(some 21)
+CL_List_findSomeQ	(tbl [(pair 1 (some 37))] none)	[1 1 1 2]	(some 37)
+CL_List_findSomeQ	(tbl [(pair 0 (some 10)) (pair 1 none) (pair 2 none)] (some 5))	[1 1 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 49)) (pair 2 none)] none)	[2 1 1 2]	(some 49)
+CL_List_findSomeQ	(tbl [(pair 2 (some 8))] none)	[2 1 1 2]	(some 8)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 1 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none)] none)	[0 2 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 58))] none)	[0 2 1 2]	(some 58)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 50))] none)	[0 2 1 2]	(some 50)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 2 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 10)) (pair 2 (some 29))] none)	[1 2 1 2]	(some 10)
+CL_List_findSomeQ	(tbl [(pair 0 (some 50)) (pair 1 (some 32)) (pair 2 none)] none)	[1 2 1 2]	(some 32)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 2 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 46)) (pair 2 none)] none)	[2 2 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] (some 51))	[2 2 1 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[0 0 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[0 0 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 36))] none)	[0 0 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 40)) (pair 2 none)] none)	[1 0 2 2]	(some 40)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[1 0 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 2 (some 57))] (some 20))	[1 0 2 2]	(some 20)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[2 0 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 2 none)] none)	[2 0 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 14))] none)	[2 0 2 2]	(some 14)
+CL_List_findSomeQ	(tbl [(pair 0 (some 8)) (pair 1 none) (pair 2 none)] (some 26))	[0 1 2 2]	(some 8)
+CL_List_findSomeQ	(tbl [(pair 2 (some 3))] none)	[0 1 2 2]	(some 3)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 11))] none)	[0 1 2 2]	(some 11)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 1 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] none)	[1 1 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 20)) (pair 1 none) (pair 2 none)] none)	[1 1 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[2 1 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 (some 17)) (pair 1 (some 51)) (pair 2 (some 58))] none)	[2 1 2 2]	(some 58)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[2 1 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[0 2 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 2)) (pair 2 (some 6))] (some 35))	[0 2 2 2]	(some 6)
+CL_List_findSomeQ	(tbl [(pair 0 (some 24)) (pair 1 none)] none)	[0 2 2 2]	(some 24)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[1 2 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 42)) (pair 2 (some 28))] none)	[1 2 2 2]	(some 42)
+CL_List_findSomeQ	(tbl [(pair 0 (some 58)) (pair 1 (some 0)) (pair 2 (some 58))] none)	[1 2 2 2]	(some 0)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[2 2 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 8)) (pair 2 none)] none)	[2 2 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 9))	[2 2 2 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 18)) (pair 3 none)] none)	[0 3 3 4 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] (some 52))	[2 4 2 2 3 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[1 4 1 2 1 1 3]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 3 none) (pair 4 none)] none)	[2 2 0 0 0 1 4 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 39)) (pair 3 (some 43)) (pair 4 none)] (some 1))	[2 0 2 3 2 0 3 2 3]	(some 39)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 (some 47)) (pair 4 (some 22))] none)	[1 1 0 0 1 3 1 3 4 1]	(some 47)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 (some 18)) (pair 4 none)] none)	[2 2 0 1 3 2 1 3 3 2 0]	(some 18)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none) (pair 3 none)] none)	[0 4 0 4 3 4 0 4 2 2 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 28)) (pair 3 none)] none)	[1 1 0 1 0]	(some 28)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 3 none)] none)	[2 3 0 1 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 2 none) (pair 3 none) (pair 4 none)] none)	[3 2 4 0 4 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 3 none) (pair 4 none)] none)	[0 1 4 3 4 0 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 3 none) (pair 4 none)] none)	[2 1 0 2 0 0 1 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 3 none) (pair 4 none)] (some 8))	[2 1 2 1 1 0 1 2 0 4]	(some 8)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 3 (some 15)) (pair 4 none)] none)	[2 2 1 4 2 4 2 4 3 4 4]	(some 15)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 (some 14))] none)	[1 1 4 4 1 1 3 1 2 1 0 3]	(some 14)
+CL_List_findSomeQ	(tbl [(pair 0 (some 5)) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 (some 59))] (some 0))	[0 1 4 3 1]	(some 5)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none)] none)	[0 3 0 2 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 (some 25))] none)	[4 1 0 3 1 1 3]	(some 25)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[2 4 0 4 1 4 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[1 4 3 1 1 4 4 3 0]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[2 2 3 0 2 2 1 1 0 0]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[1 4 1 2 0 4 1 3 1 2 3]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 25)) (pair 3 none) (pair 4 none)] none)	[1 4 3 3 2 1 2 2 4 0 2 1]	(some 25)
+CL_List_findSomeQ	(tbl [(pair 2 (some 54)) (pair 3 none) (pair 4 (some 49))] none)	[0 4 1 2 3]	(some 49)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 3)) (pair 4 none)] none)	[0 4 0 0 4 3]	none
+CL_List_findSomeQ	(tbl [] none)	[1 3 4 4 1 4 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 3 none) (pair 4 none)] (some 36))	[3 0 1 2 2 0 4 1]	(some 36)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none) (pair 3 (some 27)) (pair 4 none)] (some 0))	[2 0 2 1 3 4 0 3 4]	(some 0)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 1)) (pair 4 none)] none)	[2 2 3 2 2 2 0 0 0 0]	(some 1)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 1)) (pair 3 none) (pair 4 none)] none)	[4 0 2 2 2 0 4 2 1 4 1]	(some 1)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[2 4 4 0 2 0 4 2 1 1 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none)] (some 0))	[2 4 0 0 2]	(some 0)
+CL_List_findSomeQ	(tbl [(pair 0 (some 26)) (pair 1 none) (pair 2 (some 16)) (pair 3 none)] none)	[3 4 4 2 2 4]	(some 16)
+CL_List_findSomeQ	(tbl [(pair 0 (some 41)) (pair 1 (some 48)) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[3 3 2 4 1 0 2]	(some 48)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none) (pair 4 none)] none)	[2 0 4 0 0 0 0 3]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[2 0 2 3 3 1 3 0 2]	none
+CL_List_findSomeQ	(tbl [(pair 1 (some 4)) (pair 2 (some 32)) (pair 3 none)] none)	[2 1 1 2 1 0 4 0 2 3]	(some 32)
+CL_List_findSomeQ	(tbl [(pair 1 (some 5)) (pair 2 (some 27)) (pair 3 (some 38)) (pair 4 none)] (some 15))	[1 4 1 4 1 3 2 2 1 0 2]	(some 5)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none) (pair 3 none) (pair 4 (some 55))] none)	[4 2 4 0 4 4 1 3 3 0 3 0]	(some 55)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none) (pair 3 none) (pair 4 none)] (some 42))	[3 0 2 4 3]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[3 1 2 0 4 2]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 29)) (pair 2 none) (pair 3 none)] none)	[1 1 4 0 0 1 0]	(some 29)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 2 none)] none)	[1 0 2 1 1 2 1 3]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[3 3 0 2 3 3 0 1 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 3 none)] none)	[2 4 1 4 0 2 4 0 0 4]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 3 (some 59)) (pair 4 (some 33))] none)	[0 1 4 0 0 3 4 4 3 0 1]	(some 33)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none)] none)	[2 2 0 1 0 1 1 1 0 4 0 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[4 0 1 2 3]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[1 0 3 1 2 4]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none) (pair 3 none) (pair 4 (some 41))] none)	[1 0 2 3 1 3 1]	none
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 none) (pair 3 none)] none)	[0 3 1 1 3 2 1 3]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 46)) (pair 2 none) (pair 4 none)] none)	[0 2 3 1 4 0 3 1 2]	(some 46)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 3 none) (pair 4 none)] none)	[0 2 3 3 4 4 1 3 2 1]	none
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 59)) (pair 3 (some 46)) (pair 4 none)] none)	[3 2 1 0 1 4 4 0 4 3 3]	(some 46)
+CL_List_findSomeQ	(tbl [(pair 0 (some 4)) (pair 4 none)] none)	[1 0 2 4 0 1 3 0 1 0 1 1]	(some 4)
+CL_List_findSomeQ	(tbl [(pair 1 none) (pair 2 (some 41)) (pair 3 none) (pair 4 none)] none)	[4 1 1 3 2]	(some 41)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 23)) (pair 2 (some 20)) (pair 3 (some 19))] none)	[2 1 0 2 1 1]	(some 20)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 (some 36)) (pair 2 none) (pair 3 none) (pair 4 (some 3))] none)	[4 0 3 1 3 2 2]	(some 3)
+CL_List_findSomeQ	(tbl [(pair 0 none) (pair 1 none) (pair 4 none)] none)	[1 2 0 4 1 4 4 3]	none

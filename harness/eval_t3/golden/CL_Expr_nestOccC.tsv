@@ -1,0 +1,420 @@
+CL_Expr_nestOccC	[]	0	1	@E0	F
+CL_Expr_nestOccC	[]	2	0	@E0	F
+CL_Expr_nestOccC	[]	1	2	@E1	F
+CL_Expr_nestOccC	[]	0	3	@E2	F
+CL_Expr_nestOccC	[]	0	1	@E3	F
+CL_Expr_nestOccC	[(str anonymous "List") (str (str anonymous "List") "below") (str anonymous "PProd")]	2	0	@E4	T
+CL_Expr_nestOccC	[(str anonymous "Mod") (str (str anonymous "Mod") "mk")]	1	2	@E5	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "LE") "le") (str anonymous "instLENat")]	0	3	@E6	T
+CL_Expr_nestOccC	[(str anonymous "List") (str anonymous "Char") (str (str anonymous "String") "ofByteArray")]	0	1	@E7	T
+CL_Expr_nestOccC	[(str anonymous "C") (str anonymous "F") (str anonymous "Nat")]	0	1	@E8	T
+CL_Expr_nestOccC	[(str anonymous "CB")]	2	0	@E9	T
+CL_Expr_nestOccC	[(str anonymous "List")]	1	2	@E10	T
+CL_Expr_nestOccC	[(str anonymous "GT")]	0	3	@E11	T
+CL_Expr_nestOccC	[(str anonymous "RPin")]	0	1	@E12	T
+CL_Expr_nestOccC	[]	2	0	@E12	F
+CL_Expr_nestOccC	[]	1	2	@E13	F
+CL_Expr_nestOccC	[]	0	3	@E14	F
+CL_Expr_nestOccC	[]	0	1	@E15	F
+CL_Expr_nestOccC	[]	0	1	@E16	F
+CL_Expr_nestOccC	[(str anonymous "Decidable") (str (str anonymous "Decidable") "isTrue") (str anonymous "Not")]	2	0	@E17	T
+CL_Expr_nestOccC	[(str anonymous "c68")]	1	2	@E18	T
+CL_Expr_nestOccC	[(str anonymous "c150")]	0	3	@E19	T
+CL_Expr_nestOccC	[(str anonymous "c232")]	0	1	@E20	T
+CL_Expr_nestOccC	[(str anonymous "d13")]	2	0	@E21	T
+CL_Expr_nestOccC	[(str anonymous "d95")]	1	2	@E22	T
+CL_Expr_nestOccC	[(str anonymous "d177")]	0	3	@E23	T
+CL_Expr_nestOccC	[(str anonymous "d259")]	0	1	@E24	T
+CL_Expr_nestOccC	[(str anonymous "Ev")]	0	1	@E25	T
+CL_Expr_nestOccC	[]	2	0	@E25	F
+CL_Expr_nestOccC	[]	1	2	@E26	F
+CL_Expr_nestOccC	[]	0	3	@E27	F
+CL_Expr_nestOccC	[]	0	1	@E28	F
+CL_Expr_nestOccC	[(str anonymous "Or'") (str anonymous "Not") (str (str anonymous "Or'") "elim")]	2	0	@E29	T
+CL_Expr_nestOccC	[(str anonymous "delta") (str anonymous "omega")]	1	2	@E30	T
+CL_Expr_nestOccC	[(str anonymous "Int") (str (str anonymous "Int") "rec") (str anonymous "Bool")]	0	3	@E31	T
+CL_Expr_nestOccC	[(str anonymous "S") (str anonymous "Nat") (str (str anonymous "S") "mk")]	0	3	@E32	T
+CL_Expr_nestOccC	[(str anonymous "SR") (str anonymous "Eq")]	0	1	@E33	T
+CL_Expr_nestOccC	[(str anonymous "T18")]	2	0	@E34	T
+CL_Expr_nestOccC	[(str anonymous "Id'")]	1	2	@E35	T
+CL_Expr_nestOccC	[(str anonymous "VecB")]	0	3	@E36	T
+CL_Expr_nestOccC	[(str (str anonymous "InModelMutual") "A")]	0	1	@E37	T
+CL_Expr_nestOccC	[]	2	0	@E37	F
+CL_Expr_nestOccC	[]	1	2	@E38	F
+CL_Expr_nestOccC	[]	0	3	@E39	F
+CL_Expr_nestOccC	[]	0	3	@E40	F
+CL_Expr_nestOccC	[]	0	1	@E41	F
+CL_Expr_nestOccC	[(str anonymous "rfl") (str anonymous "Nat") (str (str anonymous "Nat") "add")]	2	0	@E42	T
+CL_Expr_nestOccC	[(str anonymous "eq_false") (str anonymous "And") (str anonymous "False")]	1	2	@E43	T
+CL_Expr_nestOccC	[(str anonymous "L") (str (str anonymous "L") "nil") (str (str anonymous "L") "cons")]	0	3	@E44	T
+CL_Expr_nestOccC	[(str anonymous "P2D")]	0	1	@E45	T
+CL_Expr_nestOccC	[(str (str (str (str anonymous "J") "_model") "_impl") "aux")]	2	0	@E46	T
+CL_Expr_nestOccC	[(str anonymous "P")]	1	2	@E47	T
+CL_Expr_nestOccC	[(str (str anonymous "Acc") "intro")]	0	3	@E48	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	3	@E49	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	1	@E50	T
+CL_Expr_nestOccC	[]	2	0	@E50	F
+CL_Expr_nestOccC	[]	1	2	@E51	F
+CL_Expr_nestOccC	[]	0	3	@E52	F
+CL_Expr_nestOccC	[]	0	1	@E53	F
+CL_Expr_nestOccC	[(str anonymous "T") (str (str anonymous "T") "mk")]	2	0	@E54	T
+CL_Expr_nestOccC	[(str anonymous "Bool") (str anonymous "BoolWrap")]	1	2	@E55	T
+CL_Expr_nestOccC	[(str anonymous "c369")]	0	3	@E56	T
+CL_Expr_nestOccC	[(str anonymous "c451")]	0	3	@E57	T
+CL_Expr_nestOccC	[(str anonymous "c532")]	0	1	@E58	T
+CL_Expr_nestOccC	[(str anonymous "c614")]	2	0	@E59	T
+CL_Expr_nestOccC	[(str anonymous "c696")]	1	2	@E60	T
+CL_Expr_nestOccC	[(str anonymous "c778")]	0	3	@E61	T
+CL_Expr_nestOccC	[(str anonymous "c859")]	0	1	@E62	T
+CL_Expr_nestOccC	[]	2	0	@E62	F
+CL_Expr_nestOccC	[]	1	2	@E63	F
+CL_Expr_nestOccC	[]	1	2	@E64	F
+CL_Expr_nestOccC	[]	0	3	@E65	F
+CL_Expr_nestOccC	[]	0	1	@E66	F
+CL_Expr_nestOccC	[(str anonymous "c1268")]	2	0	@E67	T
+CL_Expr_nestOccC	[(str anonymous "c1350")]	1	2	@E68	T
+CL_Expr_nestOccC	[(str anonymous "c1432")]	0	3	@E69	T
+CL_Expr_nestOccC	[(str anonymous "Acc'") (str (str anonymous "Acc'") "intro")]	0	1	@E70	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	2	0	@E71	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	1	2	@E72	T
+CL_Expr_nestOccC	[(str anonymous "R")]	1	2	@E73	T
+CL_Expr_nestOccC	[(str anonymous "RR")]	0	3	@E74	T
+CL_Expr_nestOccC	[(str anonymous "T")]	0	1	@E75	T
+CL_Expr_nestOccC	[]	2	0	@E75	F
+CL_Expr_nestOccC	[]	1	2	@E76	F
+CL_Expr_nestOccC	[]	0	3	@E77	F
+CL_Expr_nestOccC	[]	0	1	@E78	F
+CL_Expr_nestOccC	[(str anonymous "Lam'") (str (str anonymous "Lam'") "halt") (str anonymous "Bool")]	2	0	@E79	T
+CL_Expr_nestOccC	[(str anonymous "Int") (str anonymous "Nat") (str (str anonymous "Int") "rec")]	1	2	@E80	T
+CL_Expr_nestOccC	[(str anonymous "T") (str anonymous "K") (str (str anonymous "T") "base")]	1	2	@E81	T
+CL_Expr_nestOccC	[(str (str anonymous "InModelGroups") "H") (str (str anonymous "InModelGroups") "TT") (str anonymous "List")]	0	3	@E82	T
+CL_Expr_nestOccC	[(str (str anonymous "InModelNested") "Tree") (str anonymous "List") (str (str (str anonymous "InModelNested") "Tree") "node")]	0	1	@E83	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	2	0	@E84	T
+CL_Expr_nestOccC	[(str anonymous "Decidable")]	1	2	@E85	T
+CL_Expr_nestOccC	[(str anonymous "P3")]	0	3	@E86	T
+CL_Expr_nestOccC	[(str anonymous "P2")]	0	1	@E87	T
+CL_Expr_nestOccC	[]	2	0	@E87	F
+CL_Expr_nestOccC	[]	1	2	@E88	F
+CL_Expr_nestOccC	[]	1	2	@E89	F
+CL_Expr_nestOccC	[]	0	3	@E90	F
+CL_Expr_nestOccC	[]	0	1	@E91	F
+CL_Expr_nestOccC	[(str anonymous "Nat") (str anonymous "WideRel") (str anonymous "Eq")]	2	0	@E92	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str anonymous "T") (str anonymous "Vec")]	1	2	@E93	T
+CL_Expr_nestOccC	[(str anonymous "T") (str anonymous "List") (str anonymous "Prod")]	0	3	@E94	T
+CL_Expr_nestOccC	[]	0	1	@E95	F
+CL_Expr_nestOccC	[(str anonymous "List")]	2	0	@E96	T
+CL_Expr_nestOccC	[(str (str anonymous "Mod") "mk")]	2	0	@E97	T
+CL_Expr_nestOccC	[(str anonymous "F")]	1	2	@E98	T
+CL_Expr_nestOccC	[(str anonymous "CB")]	0	3	@E99	T
+CL_Expr_nestOccC	[(str (str anonymous "List") "nil")]	0	1	@E100	T
+CL_Expr_nestOccC	[]	2	0	@E100	F
+CL_Expr_nestOccC	[]	1	2	@E101	F
+CL_Expr_nestOccC	[]	0	3	@E102	F
+CL_Expr_nestOccC	[]	0	1	@E103	F
+CL_Expr_nestOccC	[(str anonymous "absurd")]	2	0	@E104	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "Int") "rec") (str anonymous "Int")]	2	0	@E105	T
+CL_Expr_nestOccC	[(str anonymous "VecB")]	1	2	@E106	T
+CL_Expr_nestOccC	[(str (str anonymous "OfNat") "ofNat") (str anonymous "Nat")]	0	3	@E107	T
+CL_Expr_nestOccC	[(str anonymous "instOfNatNat")]	0	1	@E108	T
+CL_Expr_nestOccC	[(str (str anonymous "L") "nil")]	2	0	@E109	T
+CL_Expr_nestOccC	[(str anonymous "Bool")]	1	2	@E110	T
+CL_Expr_nestOccC	[(str (str anonymous "T") "mk")]	0	3	@E111	T
+CL_Expr_nestOccC	[(str (str (str anonymous "Lean") "SourceInfo") "synthetic")]	0	1	@E112	T
+CL_Expr_nestOccC	[]	2	0	@E112	F
+CL_Expr_nestOccC	[]	2	0	@E113	F
+CL_Expr_nestOccC	[]	1	2	@E114	F
+CL_Expr_nestOccC	[]	0	3	@E115	F
+CL_Expr_nestOccC	[]	0	1	@E116	F
+CL_Expr_nestOccC	[(str (str anonymous "LT") "lt") (str anonymous "Nat") (str anonymous "instLTNat")]	2	0	@E117	T
+CL_Expr_nestOccC	[(str (str anonymous "R") "rec_1")]	1	2	@E118	T
+CL_Expr_nestOccC	[]	0	3	@E119	F
+CL_Expr_nestOccC	[(str (str anonymous "List") "cons") (str anonymous "RR")]	0	1	@E120	T
+CL_Expr_nestOccC	[(str anonymous "UC1")]	2	0	@E121	T
+CL_Expr_nestOccC	[(str (str anonymous "UC1") "mk")]	2	0	@E122	T
+CL_Expr_nestOccC	[(str (str anonymous "MB") "mk")]	1	2	@E123	T
+CL_Expr_nestOccC	[(str (str anonymous "Lam'") "write")]	0	3	@E124	T
+CL_Expr_nestOccC	[(str anonymous "Lam'")]	0	1	@E125	T
+CL_Expr_nestOccC	[]	2	0	@E125	F
+CL_Expr_nestOccC	[]	1	2	@E126	F
+CL_Expr_nestOccC	[]	0	3	@E127	F
+CL_Expr_nestOccC	[]	0	1	@E128	F
+CL_Expr_nestOccC	[]	0	1	@E129	F
+CL_Expr_nestOccC	[(str (str anonymous "Nat") "below") (str anonymous "Nat") (str (str anonymous "LT") "lt")]	2	0	@E130	T
+CL_Expr_nestOccC	[(str (str anonymous "Nat") "decLe")]	1	2	@E131	T
+CL_Expr_nestOccC	[(str anonymous "Not") (str anonymous "False") (str (str anonymous "Eq") "refl")]	0	3	@E132	T
+CL_Expr_nestOccC	[(str anonymous "Eq")]	0	1	@E133	T
+CL_Expr_nestOccC	[(str (str anonymous "List") "cons")]	2	0	@E134	T
+CL_Expr_nestOccC	[(str (str anonymous "P3") "mk")]	1	2	@E135	T
+CL_Expr_nestOccC	[(str (str anonymous "P25V") "cons")]	0	3	@E136	T
+CL_Expr_nestOccC	[(str anonymous "Pair")]	0	1	@E137	T
+CL_Expr_nestOccC	[(num (str (str (str (str anonymous "J") "_model") "_impl") "tag") 2)]	0	1	@E138	T
+CL_Expr_nestOccC	[]	2	0	@E138	F
+CL_Expr_nestOccC	[]	1	2	@E139	F
+CL_Expr_nestOccC	[]	0	3	@E140	F
+CL_Expr_nestOccC	[]	0	1	@E141	F
+CL_Expr_nestOccC	[(str (str anonymous "Prod") "mk") (str anonymous "T")]	2	0	@E142	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "Bool") "true") (str (str anonymous "True") "intro")]	1	2	@E143	T
+CL_Expr_nestOccC	[(str (str anonymous "Bool") "true") (str (str anonymous "Nat") "zero")]	0	3	@E144	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "Bool") "true") (str (str anonymous "Nat") "zero")]	0	1	@E145	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "Bool") "true")]	0	1	@E146	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	2	0	@E147	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	1	2	@E148	T
+CL_Expr_nestOccC	[(str anonymous "Prod")]	0	3	@E149	T
+CL_Expr_nestOccC	[(str anonymous "E")]	0	1	@E150	T
+CL_Expr_nestOccC	[]	2	0	@E150	F
+CL_Expr_nestOccC	[]	1	2	@E151	F
+CL_Expr_nestOccC	[]	0	3	@E152	F
+CL_Expr_nestOccC	[]	0	1	@E153	F
+CL_Expr_nestOccC	[]	0	1	@E154	F
+CL_Expr_nestOccC	[]	2	0	@E155	F
+CL_Expr_nestOccC	[(str anonymous "f")]	1	2	@E156	T
+CL_Expr_nestOccC	[(str anonymous "f")]	0	3	@E157	F
+CL_Expr_nestOccC	[(str anonymous "f")]	0	1	@E158	T
+CL_Expr_nestOccC	[(str (str anonymous "A") "b")]	2	0	@E159	T
+CL_Expr_nestOccC	[(str (str anonymous "A") "b")]	1	2	@E160	F
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	3	@E161	T
+CL_Expr_nestOccC	[(str (str anonymous "A") "b")]	0	3	@E162	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	1	@E163	T
+CL_Expr_nestOccC	[]	2	0	@E163	F
+CL_Expr_nestOccC	[]	1	2	@E164	F
+CL_Expr_nestOccC	[]	0	3	@E165	F
+CL_Expr_nestOccC	[]	0	1	@E166	F
+CL_Expr_nestOccC	[(num (str anonymous "x") 3) (str anonymous "Nat") (str anonymous "f")]	2	0	@E167	T
+CL_Expr_nestOccC	[(str anonymous "f") (num (str anonymous "x") 3)]	1	2	@E168	T
+CL_Expr_nestOccC	[(num (str anonymous "x") 3)]	0	3	@E169	F
+CL_Expr_nestOccC	[(str anonymous "Nat") (num (str anonymous "x") 3)]	0	3	@E170	T
+CL_Expr_nestOccC	[]	0	1	@E171	F
+CL_Expr_nestOccC	[(str (str anonymous "A") "b")]	2	0	@E172	T
+CL_Expr_nestOccC	[]	1	2	@E173	F
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	3	@E174	T
+CL_Expr_nestOccC	[]	0	1	@E175	F
+CL_Expr_nestOccC	[]	2	0	@E175	F
+CL_Expr_nestOccC	[]	1	2	@E176	F
+CL_Expr_nestOccC	[]	0	3	@E177	T
+CL_Expr_nestOccC	[]	0	3	@E178	F
+CL_Expr_nestOccC	[]	0	1	@E179	F
+CL_Expr_nestOccC	[(str (str anonymous "A") "b") (str anonymous "Nat") (str anonymous "f")]	2	0	@E180	T
+CL_Expr_nestOccC	[]	1	2	@E181	T
+CL_Expr_nestOccC	[(num (str anonymous "x") 3)]	0	3	@E182	F
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "A") "b")]	0	1	@E183	T
+CL_Expr_nestOccC	[]	2	0	@E184	F
+CL_Expr_nestOccC	[(str anonymous "Nat")]	1	2	@E185	T
+CL_Expr_nestOccC	[]	0	3	@E186	F
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	3	@E187	T
+CL_Expr_nestOccC	[]	0	1	@E188	F
+CL_Expr_nestOccC	[]	2	0	@E188	F
+CL_Expr_nestOccC	[]	1	2	@E189	F
+CL_Expr_nestOccC	[]	0	3	@E190	F
+CL_Expr_nestOccC	[]	0	1	@E191	F
+CL_Expr_nestOccC	[]	2	0	@E192	F
+CL_Expr_nestOccC	[(num (str anonymous "x") 3) (str (str anonymous "A") "b") (str anonymous "f")]	1	2	@E193	T
+CL_Expr_nestOccC	[(str (str anonymous "A") "b")]	1	2	@E194	T
+CL_Expr_nestOccC	[(num (str anonymous "x") 3)]	0	3	@E195	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (num (str anonymous "x") 3) (str anonymous "f")]	0	1	@E196	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	2	0	@E197	T
+CL_Expr_nestOccC	[]	1	2	@E198	F
+CL_Expr_nestOccC	[]	0	3	@E199	F
+CL_Expr_nestOccC	[]	0	1	@E200	F
+CL_Expr_nestOccC	[]	2	0	@E200	F
+CL_Expr_nestOccC	[]	1	2	@E201	F
+CL_Expr_nestOccC	[]	1	2	@E202	T
+CL_Expr_nestOccC	[]	0	3	@E203	F
+CL_Expr_nestOccC	[]	0	1	@E204	T
+CL_Expr_nestOccC	[]	2	0	@E205	F
+CL_Expr_nestOccC	[]	1	2	@E206	F
+CL_Expr_nestOccC	[(str anonymous "f")]	0	3	@E207	T
+CL_Expr_nestOccC	[(str (str anonymous "A") "b") (str anonymous "Nat") (str anonymous "f")]	0	1	@E208	T
+CL_Expr_nestOccC	[]	2	0	@E209	F
+CL_Expr_nestOccC	[]	1	2	@E210	F
+CL_Expr_nestOccC	[]	1	2	@E211	F
+CL_Expr_nestOccC	[]	0	3	@E212	F
+CL_Expr_nestOccC	[]	0	1	@E213	F
+CL_Expr_nestOccC	[]	2	0	@E213	F
+CL_Expr_nestOccC	[]	1	2	@E214	F
+CL_Expr_nestOccC	[]	0	3	@E215	F
+CL_Expr_nestOccC	[]	0	1	@E216	F
+CL_Expr_nestOccC	[]	2	0	@E217	F
+CL_Expr_nestOccC	[]	1	2	@E218	F
+CL_Expr_nestOccC	[]	1	2	@E219	F
+CL_Expr_nestOccC	[(str anonymous "Nat.succ")]	0	3	@E220	T
+CL_Expr_nestOccC	[(str (str anonymous "Nat") "succ")]	0	1	@E221	T
+CL_Expr_nestOccC	[(str (str anonymous "Nat") "add")]	2	0	@E222	T
+CL_Expr_nestOccC	[(str anonymous "P")]	1	2	@E223	F
+CL_Expr_nestOccC	[]	0	3	@E224	F
+CL_Expr_nestOccC	[]	0	1	@E225	F
+CL_Expr_nestOccC	[]	2	0	@E225	F
+CL_Expr_nestOccC	[]	2	0	@E226	F
+CL_Expr_nestOccC	[]	1	2	@E227	F
+CL_Expr_nestOccC	[]	0	3	@E228	F
+CL_Expr_nestOccC	[]	0	1	@E229	F
+CL_Expr_nestOccC	[(str anonymous "PropPair")]	2	0	@E230	T
+CL_Expr_nestOccC	[(str anonymous "PropPair")]	1	2	@E231	T
+CL_Expr_nestOccC	[(str anonymous "PropPair")]	0	3	@E232	T
+CL_Expr_nestOccC	[(str anonymous "PropPair")]	0	1	@E233	T
+CL_Expr_nestOccC	[(str anonymous "PropPair")]	2	0	@E234	T
+CL_Expr_nestOccC	[(str anonymous "PropPair")]	2	0	@E235	T
+CL_Expr_nestOccC	[(str anonymous "PropPair")]	1	2	@E236	T
+CL_Expr_nestOccC	[(str anonymous "PropPair")]	0	3	@E237	T
+CL_Expr_nestOccC	[]	0	1	@E238	F
+CL_Expr_nestOccC	[]	2	0	@E238	F
+CL_Expr_nestOccC	[]	1	2	@E239	F
+CL_Expr_nestOccC	[]	0	3	@E240	F
+CL_Expr_nestOccC	[]	0	1	@E241	F
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "OfNat") "mk")]	2	0	@E242	T
+CL_Expr_nestOccC	[(str anonymous "True") (str (str anonymous "True") "intro")]	2	0	@E243	T
+CL_Expr_nestOccC	[(str anonymous "Eq")]	1	2	@E244	T
+CL_Expr_nestOccC	[(str anonymous "Eq")]	0	3	@E245	T
+CL_Expr_nestOccC	[(str anonymous "True") (str (str anonymous "True") "intro")]	0	1	@E246	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	2	0	@E247	T
+CL_Expr_nestOccC	[(str anonymous "Eq")]	1	2	@E248	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	3	@E249	T
+CL_Expr_nestOccC	[(str anonymous "And")]	0	1	@E250	T
+CL_Expr_nestOccC	[]	2	0	@E250	F
+CL_Expr_nestOccC	[]	2	0	@E251	F
+CL_Expr_nestOccC	[]	1	2	@E252	F
+CL_Expr_nestOccC	[]	0	3	@E253	F
+CL_Expr_nestOccC	[]	0	1	@E254	F
+CL_Expr_nestOccC	[(str anonymous "Even") (str (str anonymous "Nat") "succ") (str (str anonymous "Nat") "zero")]	2	0	@E255	T
+CL_Expr_nestOccC	[(str anonymous "Bool") (str (str anonymous "Bool") "false") (str (str anonymous "Bool") "true")]	1	2	@E256	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str anonymous "Bool") (str anonymous "VecB")]	0	3	@E257	T
+CL_Expr_nestOccC	[(str anonymous "Bool") (str (str anonymous "Bool") "false") (str (str anonymous "Bool") "true")]	0	1	@E258	T
+CL_Expr_nestOccC	[(str anonymous "VecB") (str (str anonymous "Nat") "succ") (str (str anonymous "Nat") "zero")]	0	1	@E259	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	2	0	@E260	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	1	2	@E261	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	3	@E262	T
+CL_Expr_nestOccC	[(str anonymous "Chain")]	0	1	@E263	T
+CL_Expr_nestOccC	[]	2	0	@E263	F
+CL_Expr_nestOccC	[]	1	2	@E264	F
+CL_Expr_nestOccC	[]	0	3	@E265	F
+CL_Expr_nestOccC	[]	0	1	@E266	F
+CL_Expr_nestOccC	[]	0	1	@E267	F
+CL_Expr_nestOccC	[(str anonymous "Dep") (str (str anonymous "Dep") "a")]	2	0	@E268	T
+CL_Expr_nestOccC	[(str anonymous "Dep")]	1	2	@E269	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "Nat") "zero") (str (str anonymous "Nat") "succ")]	0	3	@E270	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str anonymous "OfNat") (str (str anonymous "OfNat") "mk")]	0	1	@E271	T
+CL_Expr_nestOccC	[(str anonymous "PChain")]	2	0	@E272	T
+CL_Expr_nestOccC	[(str anonymous "Chain")]	1	2	@E273	T
+CL_Expr_nestOccC	[(str anonymous "PChain")]	0	3	@E274	T
+CL_Expr_nestOccC	[]	0	1	@E275	F
+CL_Expr_nestOccC	[]	0	1	@E276	F
+CL_Expr_nestOccC	[]	2	0	@E276	F
+CL_Expr_nestOccC	[]	1	2	@E277	F
+CL_Expr_nestOccC	[]	0	3	@E278	F
+CL_Expr_nestOccC	[]	0	1	@E279	F
+CL_Expr_nestOccC	[(str anonymous "outParam") (str anonymous "HMul")]	2	0	@E280	T
+CL_Expr_nestOccC	[(str anonymous "outParam") (str anonymous "HMul")]	1	2	@E281	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "Nat") "rec") (str anonymous "PUnit")]	0	3	@E282	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "Nat") "below") (str anonymous "PProd")]	0	1	@E283	T
+CL_Expr_nestOccC	[(str anonymous "Eq") (str (str anonymous "Eq") "refl")]	0	1	@E284	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	2	0	@E285	T
+CL_Expr_nestOccC	[(str anonymous "S")]	1	2	@E286	T
+CL_Expr_nestOccC	[(str anonymous "S")]	0	3	@E287	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	1	@E288	T
+CL_Expr_nestOccC	[]	2	0	@E288	F
+CL_Expr_nestOccC	[]	1	2	@E289	F
+CL_Expr_nestOccC	[]	0	3	@E290	F
+CL_Expr_nestOccC	[]	0	3	@E291	F
+CL_Expr_nestOccC	[]	0	1	@E292	F
+CL_Expr_nestOccC	[(str anonymous "V")]	2	0	@E293	T
+CL_Expr_nestOccC	[(str (str anonymous "V") "v")]	1	2	@E294	T
+CL_Expr_nestOccC	[(str (str anonymous "Eq") "refl") (str anonymous "U") (str (str anonymous "U") "mk")]	0	3	@E295	T
+CL_Expr_nestOccC	[(str anonymous "Eq") (str anonymous "U") (str (str anonymous "U") "mk")]	0	1	@E296	T
+CL_Expr_nestOccC	[(str anonymous "Eq")]	2	0	@E297	T
+CL_Expr_nestOccC	[(str anonymous "V")]	1	2	@E298	T
+CL_Expr_nestOccC	[(str anonymous "V")]	0	3	@E299	T
+CL_Expr_nestOccC	[(str anonymous "U")]	0	3	@E300	T
+CL_Expr_nestOccC	[(str anonymous "True")]	0	1	@E301	T
+CL_Expr_nestOccC	[]	2	0	@E301	F
+CL_Expr_nestOccC	[]	1	2	@E302	F
+CL_Expr_nestOccC	[]	0	3	@E303	F
+CL_Expr_nestOccC	[]	0	1	@E304	F
+CL_Expr_nestOccC	[(str anonymous "True") (str anonymous "Q") (str anonymous "Eq")]	2	0	@E305	T
+CL_Expr_nestOccC	[(str anonymous "True") (str anonymous "T") (str anonymous "Eq")]	1	2	@E306	T
+CL_Expr_nestOccC	[(str anonymous "Bar") (str anonymous "W") (str anonymous "Eq")]	0	3	@E307	T
+CL_Expr_nestOccC	[(str anonymous "True") (str anonymous "T") (str anonymous "Eq")]	0	3	@E308	T
+CL_Expr_nestOccC	[(str anonymous "W") (str anonymous "Bool") (str anonymous "Bar")]	0	1	@E309	T
+CL_Expr_nestOccC	[]	2	0	@E310	F
+CL_Expr_nestOccC	[(str anonymous "P")]	1	2	@E311	T
+CL_Expr_nestOccC	[(str anonymous "P")]	0	3	@E312	T
+CL_Expr_nestOccC	[(str anonymous "P")]	0	1	@E313	T
+CL_Expr_nestOccC	[]	2	0	@E313	F
+CL_Expr_nestOccC	[]	1	2	@E314	F
+CL_Expr_nestOccC	[]	0	3	@E315	F
+CL_Expr_nestOccC	[]	0	3	@E316	F
+CL_Expr_nestOccC	[]	0	1	@E317	F
+CL_Expr_nestOccC	[(str anonymous "PUnit")]	2	0	@E318	T
+CL_Expr_nestOccC	[(str anonymous "PUnit") (str anonymous "rfl")]	1	2	@E319	T
+CL_Expr_nestOccC	[(str anonymous "PUnit") (str (str anonymous "PUnit") "unit")]	0	3	@E320	T
+CL_Expr_nestOccC	[(str anonymous "PUnit") (str anonymous "rfl")]	0	1	@E321	T
+CL_Expr_nestOccC	[(str anonymous "PUnit")]	2	0	@E322	T
+CL_Expr_nestOccC	[(str anonymous "PUnit")]	1	2	@E323	T
+CL_Expr_nestOccC	[(str anonymous "PUnit")]	1	2	@E324	T
+CL_Expr_nestOccC	[(str anonymous "PUnit")]	0	3	@E325	T
+CL_Expr_nestOccC	[(str anonymous "PUnit")]	0	1	@E326	T
+CL_Expr_nestOccC	[]	2	0	@E326	F
+CL_Expr_nestOccC	[]	1	2	@E327	F
+CL_Expr_nestOccC	[]	0	3	@E328	F
+CL_Expr_nestOccC	[]	0	1	@E329	F
+CL_Expr_nestOccC	[(str anonymous "Nat'") (str anonymous "Eq") (str (str anonymous "Nat'") "pred")]	2	0	@E330	T
+CL_Expr_nestOccC	[(str anonymous "Nat'") (str anonymous "rfl") (str (str anonymous "Nat'") "add")]	1	2	@E331	T
+CL_Expr_nestOccC	[(str anonymous "Nat'") (str (str anonymous "Nat'") "rec") (str (str anonymous "Nat'") "zero")]	1	2	@E332	T
+CL_Expr_nestOccC	[(str anonymous "Nat'") (str (str anonymous "Nat'") "zero") (str (str anonymous "Nat'") "succ")]	0	3	@E333	T
+CL_Expr_nestOccC	[(str anonymous "Nat'") (str anonymous "Eq") (str (str anonymous "Nat'") "add")]	0	1	@E334	T
+CL_Expr_nestOccC	[(str anonymous "List'")]	2	0	@E335	T
+CL_Expr_nestOccC	[(str anonymous "List'")]	1	2	@E336	T
+CL_Expr_nestOccC	[(str anonymous "And")]	0	3	@E337	T
+CL_Expr_nestOccC	[(str anonymous "And")]	0	1	@E338	T
+CL_Expr_nestOccC	[]	2	0	@E338	F
+CL_Expr_nestOccC	[]	1	2	@E339	F
+CL_Expr_nestOccC	[]	1	2	@E340	F
+CL_Expr_nestOccC	[]	0	3	@E341	F
+CL_Expr_nestOccC	[]	0	1	@E342	F
+CL_Expr_nestOccC	[(str anonymous "And") (str (str anonymous "And") "intro") (str (str anonymous "And") "right")]	2	0	@E343	T
+CL_Expr_nestOccC	[(str anonymous "And") (str (str anonymous "And") "intro")]	1	2	@E344	T
+CL_Expr_nestOccC	[(str anonymous "Unit")]	0	3	@E345	T
+CL_Expr_nestOccC	[(str anonymous "LT") (str anonymous "Nat")]	0	1	@E346	T
+CL_Expr_nestOccC	[(str (str anonymous "Add") "mk")]	2	0	@E347	T
+CL_Expr_nestOccC	[(str anonymous "LT")]	1	2	@E348	T
+CL_Expr_nestOccC	[(str anonymous "LT")]	1	2	@E349	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	3	@E350	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	1	@E351	T
+CL_Expr_nestOccC	[]	2	0	@E351	F
+CL_Expr_nestOccC	[]	1	2	@E352	F
+CL_Expr_nestOccC	[]	0	3	@E353	F
+CL_Expr_nestOccC	[]	0	1	@E354	F
+CL_Expr_nestOccC	[(str anonymous "Nat") (str anonymous "Term'") (str (str anonymous "Term'") "var")]	2	0	@E355	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str anonymous "CofixA'") (str (str anonymous "OfNat") "ofNat")]	2	0	@E356	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str anonymous "Term'") (str (str anonymous "Term'") "var")]	1	2	@E357	T
+CL_Expr_nestOccC	[]	0	3	@E358	F
+CL_Expr_nestOccC	[(str anonymous "List")]	0	1	@E359	T
+CL_Expr_nestOccC	[(str anonymous "List")]	2	0	@E360	T
+CL_Expr_nestOccC	[(str anonymous "List")]	1	2	@E361	T
+CL_Expr_nestOccC	[(str anonymous "List")]	0	3	@E362	T
+CL_Expr_nestOccC	[(str anonymous "RL")]	0	1	@E363	T
+CL_Expr_nestOccC	[]	2	0	@E363	F
+CL_Expr_nestOccC	[]	2	0	@E364	F
+CL_Expr_nestOccC	[]	1	2	@E365	F
+CL_Expr_nestOccC	[]	0	3	@E366	F
+CL_Expr_nestOccC	[]	0	1	@E367	F
+CL_Expr_nestOccC	[(str anonymous "RL") (str anonymous "List") (str (str anonymous "RL") "node")]	2	0	@E368	T
+CL_Expr_nestOccC	[(str anonymous "TL") (str anonymous "List") (str anonymous "RL")]	1	2	@E369	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	0	3	@E370	T
+CL_Expr_nestOccC	[(str anonymous "Dec")]	0	1	@E371	T
+CL_Expr_nestOccC	[(str anonymous "Not")]	2	0	@E372	T
+CL_Expr_nestOccC	[(str anonymous "Sum'")]	2	0	@E373	T
+CL_Expr_nestOccC	[(str anonymous "rfl")]	1	2	@E374	T
+CL_Expr_nestOccC	[(str anonymous "rfl")]	0	3	@E375	T
+CL_Expr_nestOccC	[(str anonymous "rfl")]	0	1	@E376	T
+CL_Expr_nestOccC	[]	2	0	@E376	F
+CL_Expr_nestOccC	[]	1	2	@E377	F
+CL_Expr_nestOccC	[]	0	3	@E378	F
+CL_Expr_nestOccC	[]	0	1	@E379	F
+CL_Expr_nestOccC	[]	2	0	@E380	F
+CL_Expr_nestOccC	[(str anonymous "MyEq")]	2	0	@E381	T
+CL_Expr_nestOccC	[(str anonymous "MyEq")]	1	2	@E382	T
+CL_Expr_nestOccC	[(str anonymous "MyEq")]	0	3	@E383	T
+CL_Expr_nestOccC	[(str anonymous "Nat") (str (str anonymous "MyEq") "refl") (str (str anonymous "MyEq") "rec")]	0	1	@E384	T
+CL_Expr_nestOccC	[(str anonymous "Nat")]	2	0	@E385	T
+CL_Expr_nestOccC	[(str anonymous "MyEq")]	1	2	@E386	T
+CL_Expr_nestOccC	[(str anonymous "MyEq")]	0	3	@E387	T
+CL_Expr_nestOccC	[(str anonymous "MyEq")]	0	1	@E388	T

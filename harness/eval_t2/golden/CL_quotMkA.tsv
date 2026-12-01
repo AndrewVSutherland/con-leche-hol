@@ -1,0 +1,1 @@
+CL_quotMkA	(ctorInfo (rec (str (str anonymous "Quot") "mk") [(str anonymous "u")] (forallE @E275 (forallE (forallE @E95 (forallE (bvar 1) @E238)) (forallE (bvar 1) (app (app (const (str anonymous "Quot") [(param (str anonymous "u"))]) @E205) (bvar 1)))))) 2 1 (str anonymous "Quot"))

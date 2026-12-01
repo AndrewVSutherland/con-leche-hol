@@ -1,0 +1,24 @@
+CL_PropWhen_bindZ	(pwtbl [] never)	never	never
+CL_PropWhen_bindZ	(pwtbl [] never)	(ifAllZero [])	(ifAllZero [])
+CL_PropWhen_bindZ	(pwtbl [] never)	(ifAllZero [(str anonymous "u")])	never
+CL_PropWhen_bindZ	(pwtbl [] never)	(ifAllZero [(str anonymous "u") (str anonymous "v")])	never
+CL_PropWhen_bindZ	(pwtbl [] never)	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	never
+CL_PropWhen_bindZ	(pwtbl [] never)	(ifAllZero [(str anonymous "w")])	never
+CL_PropWhen_bindZ	(pwtbl [] (ifAllZero [(str anonymous "u")]))	never	never
+CL_PropWhen_bindZ	(pwtbl [] (ifAllZero [(str anonymous "u")]))	(ifAllZero [])	(ifAllZero [])
+CL_PropWhen_bindZ	(pwtbl [] (ifAllZero [(str anonymous "u")]))	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u")])
+CL_PropWhen_bindZ	(pwtbl [] (ifAllZero [(str anonymous "u")]))	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "u")])
+CL_PropWhen_bindZ	(pwtbl [] (ifAllZero [(str anonymous "u")]))	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "u") (str anonymous "u") (str anonymous "u")])
+CL_PropWhen_bindZ	(pwtbl [] (ifAllZero [(str anonymous "u")]))	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "u")])
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	never	never
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	(ifAllZero [])	(ifAllZero [])
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	(ifAllZero [(str anonymous "u")])	never
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	(ifAllZero [(str anonymous "u") (str anonymous "v")])	never
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	never
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") never)] (ifAllZero []))	(ifAllZero [(str anonymous "w")])	(ifAllZero [])
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	never	never
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	(ifAllZero [])	(ifAllZero [])
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "v")])
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "v") (str anonymous "w") (str anonymous "u")])
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	never
+CL_PropWhen_bindZ	(pwtbl [(pair (str anonymous "u") (ifAllZero [(str anonymous "v")])) (pair (str anonymous "v") (ifAllZero [(str anonymous "w") (str anonymous "u")]))] never)	(ifAllZero [(str anonymous "w")])	never

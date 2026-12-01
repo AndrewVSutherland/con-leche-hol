@@ -1,0 +1,240 @@
+CL_piResidual	@E0	[]	(some @E0)
+CL_piResidual	@E0	[@E95]	(some (forallE @E95 (forallE @E95 @E238)))
+CL_piResidual	@E0	[@E238 (bvar 1)]	(some @E310)
+CL_piResidual	@E0	[(lit (natVal 1)) @E95 @E205]	(some @E238)
+CL_piResidual	@E6	[]	(some @E6)
+CL_piResidual	@E6	[@E95]	(some (forallE @E262 (forallE (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) @E95) @E95) (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) @E95) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))))))
+CL_piResidual	@E6	[@E238 (bvar 1)]	(some (forallE (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) @E238) (bvar 1)) (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) @E238) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1)))))
+CL_piResidual	@E6	[(lit (natVal 1)) @E95 @E205]	(some (app (app (app (app (const (str (str anonymous "LE") "le") [zero]) @E262) (const (str anonymous "instLENat") [])) (lit (natVal 1))) (app (const (str (str anonymous "Nat") "succ") []) @E205)))
+CL_piResidual	@E12	[]	(some @E12)
+CL_piResidual	@E12	[@E95]	none
+CL_piResidual	@E12	[@E238 (bvar 1)]	none
+CL_piResidual	@E12	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E19	[]	(some @E19)
+CL_piResidual	@E19	[@E95]	none
+CL_piResidual	@E19	[@E238 (bvar 1)]	none
+CL_piResidual	@E19	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E25	[]	(some @E25)
+CL_piResidual	@E25	[@E95]	none
+CL_piResidual	@E25	[@E238 (bvar 1)]	none
+CL_piResidual	@E25	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E32	[]	(some @E32)
+CL_piResidual	@E32	[@E95]	(some (forallE (forallE @E262 (app @E95 (app (const (str (str anonymous "S") "mk") []) @E95))) (forallE (const (str anonymous "S") []) (app @E95 @E95))))
+CL_piResidual	@E32	[@E238 (bvar 1)]	(some (forallE (const (str anonymous "S") []) (app @E238 @E95)))
+CL_piResidual	@E32	[(lit (natVal 1)) @E95 @E205]	(some (app (lit (natVal 1)) @E205))
+CL_piResidual	@E38	[]	(some @E38)
+CL_piResidual	@E38	[@E95]	(some @E262)
+CL_piResidual	@E38	[@E238 (bvar 1)]	none
+CL_piResidual	@E38	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E45	[]	(some @E45)
+CL_piResidual	@E45	[@E95]	(some (forallE (forallE @E95 @E239) (forallE @E95 (forallE (app (bvar 1) @E95) (forallE (app (app (const (str anonymous "P2D") []) @E95) @E205) (app (app (const (str anonymous "P2D") []) @E95) @E188))))))
+CL_piResidual	@E45	[@E238 (bvar 1)]	(some (forallE @E238 (forallE (app (bvar 1) @E95) (forallE (app (app (const (str anonymous "P2D") []) @E238) (bvar 1)) (app (app (const (str anonymous "P2D") []) @E238) (bvar 1))))))
+CL_piResidual	@E45	[(lit (natVal 1)) @E95 @E205]	(some (forallE (app @E205 @E205) (forallE (app (app (const (str anonymous "P2D") []) (lit (natVal 1))) @E95) (app (app (const (str anonymous "P2D") []) (lit (natVal 1))) @E95))))
+CL_piResidual	@E51	[]	(some @E51)
+CL_piResidual	@E51	[@E95]	(some (forallE (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (sort (param (str anonymous "u_1")))) (forallE (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 1) @E95) (app @E95 (app (const (str (str anonymous "T") "mk") [(param (str anonymous "u"))]) (bvar 1))))) (forallE (app (bvar 1) (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))]))) (forallE (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app @E95 (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) @E188) @E205)))))) (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (app @E95 @E95)))))))
+CL_piResidual	@E51	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (bvar 1) @E95) (app @E238 (app (const (str (str anonymous "T") "mk") [(param (str anonymous "u"))]) (bvar 1))))) (forallE (app (bvar 1) (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))]))) (forallE (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app @E238 (bvar 1)) (forallE (app (bvar 1) (bvar 1)) (app (bvar 1) (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) @E188) @E205)))))) (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (app @E238 @E95))))))
+CL_piResidual	@E51	[(lit (natVal 1)) @E95 @E205]	(some (forallE (app @E205 (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))]))) (forallE (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) (forallE (app (lit (natVal 1)) (bvar 1)) (forallE (app @E95 (bvar 1)) (app @E95 (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) (const (str anonymous "T") [(param (str anonymous "u"))])) @E188) @E205)))))) (forallE (const (str anonymous "T") [(param (str anonymous "u"))]) (app (lit (natVal 1)) @E95)))))
+CL_piResidual	@E58	[]	(some @E58)
+CL_piResidual	@E58	[@E95]	none
+CL_piResidual	@E58	[@E238 (bvar 1)]	none
+CL_piResidual	@E58	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E64	[]	(some @E64)
+CL_piResidual	@E64	[@E95]	none
+CL_piResidual	@E64	[@E238 (bvar 1)]	none
+CL_piResidual	@E64	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E71	[]	(some @E71)
+CL_piResidual	@E71	[@E95]	none
+CL_piResidual	@E71	[@E238 (bvar 1)]	none
+CL_piResidual	@E71	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E77	[]	(some @E77)
+CL_piResidual	@E77	[@E95]	none
+CL_piResidual	@E77	[@E238 (bvar 1)]	none
+CL_piResidual	@E77	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E84	[]	(some @E84)
+CL_piResidual	@E84	[@E95]	none
+CL_piResidual	@E84	[@E238 (bvar 1)]	none
+CL_piResidual	@E84	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E90	[]	(some @E90)
+CL_piResidual	@E90	[@E95]	(some (forallE (forallE (app (const (str anonymous "J") []) @E95) @E275) (forallE (forallE (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) @E95)) @E275) (forallE (forallE (forallE @E262 (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) @E95))) (forallE (forallE @E262 (app @E205 (app (bvar 1) @E95))) (app @E188 (app (app (const (str (str anonymous "J") "node") []) @E95) (bvar 1))))) (forallE (forallE (app (const (str anonymous "J") []) @E95) (forallE (app @E188 @E95) (app @E188 (app (app @E139 (app (const (str anonymous "J") []) @E95)) (bvar 1))))) (forallE (app (const (str anonymous "J") []) @E95) (app @E203 @E95)))))))
+CL_piResidual	@E90	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) @E238)) @E275) (forallE (forallE (forallE @E262 (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) @E238))) (forallE (forallE @E262 (app @E205 (app (bvar 1) @E95))) (app (bvar 1) (app (app (const (str (str anonymous "J") "node") []) @E238) (bvar 1))))) (forallE (forallE (app (const (str anonymous "J") []) @E238) (forallE (app (bvar 1) @E95) (app @E188 (app (app @E139 (app (const (str anonymous "J") []) @E238)) (bvar 1))))) (forallE (app (const (str anonymous "J") []) @E238) (app (bvar 1) @E95))))))
+CL_piResidual	@E90	[(lit (natVal 1)) @E95 @E205]	(some (forallE (forallE (forallE @E262 (app (const (str anonymous "Box") []) (app (const (str anonymous "J") []) (lit (natVal 1))))) (forallE (forallE @E262 (app @E205 (app (bvar 1) @E95))) (app @E95 (app (app (const (str (str anonymous "J") "node") []) (lit (natVal 1))) (bvar 1))))) (forallE (forallE (app (const (str anonymous "J") []) (lit (natVal 1))) (forallE (app @E95 @E95) (app @E205 (app (app @E139 (app (const (str anonymous "J") []) (lit (natVal 1)))) (bvar 1))))) (forallE (app (const (str anonymous "J") []) (lit (natVal 1))) (app @E95 @E95)))))
+CL_piResidual	@E97	[]	(some @E97)
+CL_piResidual	@E97	[@E95]	none
+CL_piResidual	@E97	[@E238 (bvar 1)]	none
+CL_piResidual	@E97	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E103	[]	(some @E103)
+CL_piResidual	@E103	[@E95]	none
+CL_piResidual	@E103	[@E238 (bvar 1)]	none
+CL_piResidual	@E103	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E110	[]	(some @E110)
+CL_piResidual	@E110	[@E95]	none
+CL_piResidual	@E110	[@E238 (bvar 1)]	none
+CL_piResidual	@E110	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E116	[]	(some @E116)
+CL_piResidual	@E116	[@E95]	none
+CL_piResidual	@E116	[@E238 (bvar 1)]	none
+CL_piResidual	@E116	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E123	[]	(some @E123)
+CL_piResidual	@E123	[@E95]	none
+CL_piResidual	@E123	[@E238 (bvar 1)]	none
+CL_piResidual	@E123	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E129	[]	(some @E129)
+CL_piResidual	@E129	[@E95]	none
+CL_piResidual	@E129	[@E238 (bvar 1)]	none
+CL_piResidual	@E129	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E136	[]	(some @E136)
+CL_piResidual	@E136	[@E95]	none
+CL_piResidual	@E136	[@E238 (bvar 1)]	none
+CL_piResidual	@E136	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E142	[]	(some @E142)
+CL_piResidual	@E142	[@E95]	none
+CL_piResidual	@E142	[@E238 (bvar 1)]	none
+CL_piResidual	@E142	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E149	[]	(some @E149)
+CL_piResidual	@E149	[@E95]	none
+CL_piResidual	@E149	[@E238 (bvar 1)]	none
+CL_piResidual	@E149	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E155	[]	(some @E155)
+CL_piResidual	@E155	[@E95]	none
+CL_piResidual	@E155	[@E238 (bvar 1)]	none
+CL_piResidual	@E155	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E162	[]	(some @E162)
+CL_piResidual	@E162	[@E95]	none
+CL_piResidual	@E162	[@E238 (bvar 1)]	none
+CL_piResidual	@E162	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E168	[]	(some @E168)
+CL_piResidual	@E168	[@E95]	none
+CL_piResidual	@E168	[@E238 (bvar 1)]	none
+CL_piResidual	@E168	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E175	[]	(some @E175)
+CL_piResidual	@E175	[@E95]	none
+CL_piResidual	@E175	[@E238 (bvar 1)]	none
+CL_piResidual	@E175	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E181	[]	(some @E181)
+CL_piResidual	@E181	[@E95]	(some (fvar 1 @E238))
+CL_piResidual	@E181	[@E238 (bvar 1)]	none
+CL_piResidual	@E181	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E188	[]	(some @E188)
+CL_piResidual	@E188	[@E95]	none
+CL_piResidual	@E188	[@E238 (bvar 1)]	none
+CL_piResidual	@E188	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E194	[]	(some @E194)
+CL_piResidual	@E194	[@E95]	none
+CL_piResidual	@E194	[@E238 (bvar 1)]	none
+CL_piResidual	@E194	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E200	[]	(some @E200)
+CL_piResidual	@E200	[@E95]	none
+CL_piResidual	@E200	[@E238 (bvar 1)]	none
+CL_piResidual	@E200	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E207	[]	(some @E207)
+CL_piResidual	@E207	[@E95]	none
+CL_piResidual	@E207	[@E238 (bvar 1)]	none
+CL_piResidual	@E207	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E213	[]	(some @E213)
+CL_piResidual	@E213	[@E95]	none
+CL_piResidual	@E213	[@E238 (bvar 1)]	none
+CL_piResidual	@E213	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E220	[]	(some @E220)
+CL_piResidual	@E220	[@E95]	none
+CL_piResidual	@E220	[@E238 (bvar 1)]	none
+CL_piResidual	@E220	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E226	[]	(some @E226)
+CL_piResidual	@E226	[@E95]	none
+CL_piResidual	@E226	[@E238 (bvar 1)]	none
+CL_piResidual	@E226	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E233	[]	(some @E233)
+CL_piResidual	@E233	[@E95]	(some (forallE @E238 (forallE (app (app (const (str anonymous "PropPair") []) @E95) @E95) (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E95))))
+CL_piResidual	@E233	[@E238 (bvar 1)]	(some (forallE (app (app (const (str anonymous "PropPair") []) @E238) (bvar 1)) (app (app (const (str anonymous "PropPair") []) (bvar 1)) @E238)))
+CL_piResidual	@E233	[(lit (natVal 1)) @E95 @E205]	(some (app (app (const (str anonymous "PropPair") []) @E205) (lit (natVal 1))))
+CL_piResidual	@E239	[]	(some @E239)
+CL_piResidual	@E239	[@E95]	none
+CL_piResidual	@E239	[@E238 (bvar 1)]	none
+CL_piResidual	@E239	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E246	[]	(some @E246)
+CL_piResidual	@E246	[@E95]	(some (forallE (app @E95 @E240) (forallE @E301 (app @E95 @E95))))
+CL_piResidual	@E246	[@E238 (bvar 1)]	(some (forallE @E301 (app @E238 @E95)))
+CL_piResidual	@E246	[(lit (natVal 1)) @E95 @E205]	(some (app (lit (natVal 1)) @E205))
+CL_piResidual	@E252	[]	(some @E252)
+CL_piResidual	@E252	[@E95]	(some @E238)
+CL_piResidual	@E252	[@E238 (bvar 1)]	none
+CL_piResidual	@E252	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E259	[]	(some @E259)
+CL_piResidual	@E259	[@E95]	none
+CL_piResidual	@E259	[@E238 (bvar 1)]	none
+CL_piResidual	@E259	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E265	[]	(some @E265)
+CL_piResidual	@E265	[@E95]	(some (forallE (app (const (str anonymous "PChain") []) @E95) @E95))
+CL_piResidual	@E265	[@E238 (bvar 1)]	(some @E238)
+CL_piResidual	@E265	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E272	[]	(some @E272)
+CL_piResidual	@E272	[@E95]	(some (forallE (forallE (app (const (str anonymous "PChain") []) @E95) @E275) (forallE (forallE @E95 (forallE (app (const (str anonymous "PChain") []) @E95) (forallE (app @E205 @E95) (app @E188 (app (app (app (const (str (str anonymous "PChain") "mk") []) @E95) @E205) (bvar 1)))))) (forallE (app (const (str anonymous "PChain") []) @E95) (app @E205 @E95)))))
+CL_piResidual	@E272	[@E238 (bvar 1)]	(some (forallE (forallE @E238 (forallE (app (const (str anonymous "PChain") []) @E238) (forallE (app (bvar 1) @E95) (app (bvar 1) (app (app (app (const (str (str anonymous "PChain") "mk") []) @E238) @E205) (bvar 1)))))) (forallE (app (const (str anonymous "PChain") []) @E238) (app (bvar 1) @E95))))
+CL_piResidual	@E272	[(lit (natVal 1)) @E95 @E205]	(some (forallE (app (const (str anonymous "PChain") []) (lit (natVal 1))) (app @E95 @E95)))
+CL_piResidual	@E278	[]	(some @E278)
+CL_piResidual	@E278	[@E95]	(some (forallE @E262 (forallE @E95 (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) @E95) (bvar 1)))))
+CL_piResidual	@E278	[@E238 (bvar 1)]	(some (forallE @E238 (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) @E238) (bvar 1))))
+CL_piResidual	@E278	[(lit (natVal 1)) @E95 @E205]	(some (app (app (const (str anonymous "OfNat") [(param (str anonymous "u"))]) (lit (natVal 1))) @E205))
+CL_piResidual	@E285	[]	(some @E285)
+CL_piResidual	@E285	[@E95]	none
+CL_piResidual	@E285	[@E238 (bvar 1)]	none
+CL_piResidual	@E285	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E291	[]	(some @E291)
+CL_piResidual	@E291	[@E95]	none
+CL_piResidual	@E291	[@E238 (bvar 1)]	none
+CL_piResidual	@E291	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E298	[]	(some @E298)
+CL_piResidual	@E298	[@E95]	none
+CL_piResidual	@E298	[@E238 (bvar 1)]	none
+CL_piResidual	@E298	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E304	[]	(some @E304)
+CL_piResidual	@E304	[@E95]	(some (forallE (const (str anonymous "Bar") []) (const (str anonymous "W") [])))
+CL_piResidual	@E304	[@E238 (bvar 1)]	(some (const (str anonymous "W") []))
+CL_piResidual	@E304	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E311	[]	(some @E311)
+CL_piResidual	@E311	[@E95]	(some (forallE (app (const (str anonymous "P") []) @E95) @E95))
+CL_piResidual	@E311	[@E238 (bvar 1)]	(some @E238)
+CL_piResidual	@E311	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E317	[]	(some @E317)
+CL_piResidual	@E317	[@E95]	(some (forallE (forallE (app (const (str anonymous "P") []) @E95) @E275) (forallE (forallE @E95 (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) @E95) @E95))) (forallE (app (const (str anonymous "P") []) @E95) (app @E205 @E95)))))
+CL_piResidual	@E317	[@E238 (bvar 1)]	(some (forallE (forallE @E238 (app (bvar 1) (app (app (const (str (str anonymous "P") "mk") []) @E238) @E95))) (forallE (app (const (str anonymous "P") []) @E238) (app (bvar 1) @E95))))
+CL_piResidual	@E317	[(lit (natVal 1)) @E95 @E205]	(some (forallE (app (const (str anonymous "P") []) (lit (natVal 1))) (app @E95 @E95)))
+CL_piResidual	@E324	[]	(some @E324)
+CL_piResidual	@E324	[@E95]	(some (forallE (const (str anonymous "PUnit") [(succ (succ zero))]) (app (app (app (const (str anonymous "Eq") [(succ (succ zero))]) (const (str anonymous "PUnit") [(succ (succ zero))])) @E95) @E95)))
+CL_piResidual	@E324	[@E238 (bvar 1)]	(some (app (app (app (const (str anonymous "Eq") [(succ (succ zero))]) (const (str anonymous "PUnit") [(succ (succ zero))])) @E238) (bvar 1)))
+CL_piResidual	@E324	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E330	[]	(some @E330)
+CL_piResidual	@E330	[@E95]	(some (app (app (app (const (str anonymous "Eq") [(succ zero)]) @E327) (app (const (str (str anonymous "Nat'") "pred") []) (app (const (str (str anonymous "Nat'") "succ") []) @E95))) @E95))
+CL_piResidual	@E330	[@E238 (bvar 1)]	none
+CL_piResidual	@E330	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E337	[]	(some @E337)
+CL_piResidual	@E337	[@E95]	(some (forallE @E238 (forallE (app (app (const (str anonymous "And") []) @E95) @E95) (bvar 1))))
+CL_piResidual	@E337	[@E238 (bvar 1)]	(some (forallE (app (app (const (str anonymous "And") []) @E238) (bvar 1)) (bvar 1)))
+CL_piResidual	@E337	[(lit (natVal 1)) @E95 @E205]	(some @E205)
+CL_piResidual	@E343	[]	(some @E343)
+CL_piResidual	@E343	[@E95]	none
+CL_piResidual	@E343	[@E238 (bvar 1)]	none
+CL_piResidual	@E343	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E350	[]	(some @E350)
+CL_piResidual	@E350	[@E95]	(some (forallE @E239 (forallE @E95 (app (app (const (str anonymous "Term'") []) @E95) (bvar 1)))))
+CL_piResidual	@E350	[@E238 (bvar 1)]	(some (forallE (bvar 1) (app (app (const (str anonymous "Term'") []) @E238) (bvar 1))))
+CL_piResidual	@E350	[(lit (natVal 1)) @E95 @E205]	(some (app (app (const (str anonymous "Term'") []) (lit (natVal 1))) @E205))
+CL_piResidual	@E356	[]	(some @E356)
+CL_piResidual	@E356	[@E95]	(some (forallE (forallE @E95 @E239) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E95) (bvar 1)) @E95) (sort (param (str anonymous "u_1"))))) (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E95) @E205) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) @E95) @E188) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E188 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E95) (bvar 5)) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E203 @E188) @E205))))))))
+CL_piResidual	@E356	[@E238 (bvar 1)]	(some (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E238) (bvar 1)) @E95) (sort (param (str anonymous "u_1"))))) (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E238) (bvar 1)) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) @E238) (bvar 1)) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E188 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) @E238) (bvar 1)) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app (bvar 5) (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E203 @E188) @E205)))))))
+CL_piResidual	@E356	[(lit (natVal 1)) @E95 @E205]	(some (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (lit (natVal 1))) @E95) @E95) (forallE (forallE (app (app (app (const (str anonymous "CofixA'") []) (lit (natVal 1))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) (app (app @E205 (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) @E215) (app (const (str anonymous "instOfNatNat") []) @E215))) @E95)) (forallE (forallE @E262 (forallE (app (app (app (const (str anonymous "CofixA'") []) (lit (natVal 1))) @E95) (app (app (app (app (app (app (const (str (str anonymous "HAdd") "hAdd") [zero zero zero]) @E262) @E262) @E262) (app (app (const (str anonymous "instHAdd") [zero]) @E262) (const (str anonymous "instAddNat") []))) @E95) (app (app (app (const (str (str anonymous "OfNat") "ofNat") [zero]) @E262) (lit (natVal 1))) (app (const (str anonymous "instOfNatNat") []) (lit (natVal 1)))))) (app (app @E205 (app (const (str (str anonymous "Nat") "succ") []) (bvar 1))) @E95))) (app (app @E205 @E188) @E205))))))
+CL_piResidual	@E363	[]	(some @E363)
+CL_piResidual	@E363	[@E95]	(some (forallE (forallE (app (const (str anonymous "RL") []) @E95) @E275) (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E95)) @E275) (forallE (forallE @E95 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E95)) (forallE (app @E205 @E95) (app @E203 (app (app (app (const (str (str anonymous "RL") "node") []) @E95) @E205) (bvar 1)))))) (forallE (app (bvar 1) (app @E100 (app (const (str anonymous "RL") []) @E95))) (forallE (forallE (app (const (str anonymous "RL") []) @E95) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E95)) (forallE (app (bvar 5) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) @E95)) @E188) @E205)))))) (forallE (app (const (str anonymous "RL") []) @E95) (app (bvar 5) @E95))))))))
+CL_piResidual	@E363	[@E238 (bvar 1)]	(some (forallE (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) @E275) (forallE (forallE @E238 (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) (forallE (app @E205 @E95) (app (bvar 1) (app (app (app (const (str (str anonymous "RL") "node") []) @E238) @E205) (bvar 1)))))) (forallE (app (bvar 1) (app @E100 (app (const (str anonymous "RL") []) @E238))) (forallE (forallE (app (const (str anonymous "RL") []) @E238) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) @E238)) (forallE (app (bvar 1) (bvar 1)) (forallE (app (bvar 5) (bvar 1)) (app (bvar 6) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) @E238)) @E188) @E205)))))) (forallE (app (const (str anonymous "RL") []) @E238) (app (bvar 1) @E95)))))))
+CL_piResidual	@E363	[(lit (natVal 1)) @E95 @E205]	(some (forallE (forallE (lit (natVal 1)) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (lit (natVal 1)))) (forallE (app @E205 @E95) (app @E95 (app (app (app (const (str (str anonymous "RL") "node") []) (lit (natVal 1))) @E205) (bvar 1)))))) (forallE (app @E205 (app @E100 (app (const (str anonymous "RL") []) (lit (natVal 1))))) (forallE (forallE (app (const (str anonymous "RL") []) (lit (natVal 1))) (forallE (app (const (str anonymous "List") [zero]) (app (const (str anonymous "RL") []) (lit (natVal 1)))) (forallE (app @E95 (bvar 1)) (forallE (app @E205 (bvar 1)) (app @E205 (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RL") []) (lit (natVal 1)))) @E188) @E205)))))) (forallE (app (const (str anonymous "RL") []) (lit (natVal 1))) (app @E95 @E95))))))
+CL_piResidual	@E369	[]	(some @E369)
+CL_piResidual	@E369	[@E95]	none
+CL_piResidual	@E369	[@E238 (bvar 1)]	none
+CL_piResidual	@E369	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E376	[]	(some @E376)
+CL_piResidual	@E376	[@E95]	none
+CL_piResidual	@E376	[@E238 (bvar 1)]	none
+CL_piResidual	@E376	[(lit (natVal 1)) @E95 @E205]	none
+CL_piResidual	@E382	[]	(some @E382)
+CL_piResidual	@E382	[@E95]	(some (forallE @E238 (forallE (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) @E95) @E95) (forallE @E95 @E205))))
+CL_piResidual	@E382	[@E238 (bvar 1)]	(some (forallE (app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) @E238) (bvar 1)) (forallE @E238 (bvar 1))))
+CL_piResidual	@E382	[(lit (natVal 1)) @E95 @E205]	(some (forallE (lit (natVal 1)) @E95))

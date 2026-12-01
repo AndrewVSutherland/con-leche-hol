@@ -1,0 +1,99 @@
+CL_Term_Term_peelPis	(bvar 0)	[]	(some (bvar 0))
+CL_Term_Term_peelPis	(bvar 0)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(bvar 0)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(sort 0)	[]	(some (sort 0))
+CL_Term_Term_peelPis	(sort 0)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(sort 0)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	prf	[]	(some prf)
+CL_Term_Term_peelPis	prf	[(bvar 0)]	none
+CL_Term_Term_peelPis	prf	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(const nat [])	[]	(some (const nat []))
+CL_Term_Term_peelPis	(const nat [])	[(bvar 0)]	none
+CL_Term_Term_peelPis	(const nat [])	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(app (bvar 0) (bvar 2))	[]	(some (app (bvar 0) (bvar 2)))
+CL_Term_Term_peelPis	(app (bvar 0) (bvar 2))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(app (bvar 0) (bvar 2))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(lam (sort 1) (bvar 0))	[]	(some (lam (sort 1) (bvar 0)))
+CL_Term_Term_peelPis	(lam (sort 1) (bvar 0))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(lam (sort 1) (bvar 0))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(bvar 40000)	[]	(some (bvar 40000))
+CL_Term_Term_peelPis	(bvar 40000)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(bvar 40000)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(bvar 2)	[]	(some (bvar 2))
+CL_Term_Term_peelPis	(bvar 2)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(bvar 2)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(sort 1)	[]	(some (sort 1))
+CL_Term_Term_peelPis	(sort 1)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(sort 1)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(const nat [1 1])	[]	(some (const nat [1 1]))
+CL_Term_Term_peelPis	(const nat [1 1])	[(bvar 0)]	none
+CL_Term_Term_peelPis	(const nat [1 1])	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(app (sort 2) (eqE (app (const punit [2 1]) (lam (bvar 0) (sort 1))) (app (eqE (sort 1) prf) (eqE (sort 2) prf))))	[]	(some (app (sort 2) (eqE (app (const punit [2 1]) (lam (bvar 0) (sort 1))) (app (eqE (sort 1) prf) (eqE (sort 2) prf)))))
+CL_Term_Term_peelPis	(app (sort 2) (eqE (app (const punit [2 1]) (lam (bvar 0) (sort 1))) (app (eqE (sort 1) prf) (eqE (sort 2) prf))))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(app (sort 2) (eqE (app (const punit [2 1]) (lam (bvar 0) (sort 1))) (app (eqE (sort 1) prf) (eqE (sort 2) prf))))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(app (bvar 3) (sort 1))	[]	(some (app (bvar 3) (sort 1)))
+CL_Term_Term_peelPis	(app (bvar 3) (sort 1))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(app (bvar 3) (sort 1))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(eqE (const nat [2 1]) (eqE (bvar 0) prf))	[]	(some (eqE (const nat [2 1]) (eqE (bvar 0) prf)))
+CL_Term_Term_peelPis	(eqE (const nat [2 1]) (eqE (bvar 0) prf))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(eqE (const nat [2 1]) (eqE (bvar 0) prf))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(snd (bvar 0))	[]	(some (snd (bvar 0)))
+CL_Term_Term_peelPis	(snd (bvar 0))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(snd (bvar 0))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(lam (bvar 0) (bvar 1))	[]	(some (lam (bvar 0) (bvar 1)))
+CL_Term_Term_peelPis	(lam (bvar 0) (bvar 1))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(lam (bvar 0) (bvar 1))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(app (sort 2) prf)	[]	(some (app (sort 2) prf))
+CL_Term_Term_peelPis	(app (sort 2) prf)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(app (sort 2) prf)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(bvar 4)	[]	(some (bvar 4))
+CL_Term_Term_peelPis	(bvar 4)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(bvar 4)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(fst (sort 2))	[]	(some (fst (sort 2)))
+CL_Term_Term_peelPis	(fst (sort 2))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(fst (sort 2))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(sort 2)	[]	(some (sort 2))
+CL_Term_Term_peelPis	(sort 2)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(sort 2)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(snd prf)	[]	(some (snd prf))
+CL_Term_Term_peelPis	(snd prf)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(snd prf)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(eqE (letE (sort 0) prf) (app (bvar 0) (sort 0)))	[]	(some (eqE (letE (sort 0) prf) (app (bvar 0) (sort 0))))
+CL_Term_Term_peelPis	(eqE (letE (sort 0) prf) (app (bvar 0) (sort 0)))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(eqE (letE (sort 0) prf) (app (bvar 0) (sort 0)))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(pi (eqE (pi prf (sort 0)) (letE prf (sort 2))) (eqE (bvar 4) (letE prf (sort 2))))	[]	(some (pi (eqE (pi prf (sort 0)) (letE prf (sort 2))) (eqE (bvar 4) (letE prf (sort 2)))))
+CL_Term_Term_peelPis	(pi (eqE (pi prf (sort 0)) (letE prf (sort 2))) (eqE (bvar 4) (letE prf (sort 2))))	[(bvar 0)]	(some (eqE (bvar 3) (letE prf (sort 2))))
+CL_Term_Term_peelPis	(pi (eqE (pi prf (sort 0)) (letE prf (sort 2))) (eqE (bvar 4) (letE prf (sort 2))))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(app (sort 3) (eqE (lam (app (sort 1) (bvar 2)) (app (sort 1) (sort 1))) (letE (app (sort 2) (bvar 3)) (fst (bvar 0)))))	[]	(some (app (sort 3) (eqE (lam (app (sort 1) (bvar 2)) (app (sort 1) (sort 1))) (letE (app (sort 2) (bvar 3)) (fst (bvar 0))))))
+CL_Term_Term_peelPis	(app (sort 3) (eqE (lam (app (sort 1) (bvar 2)) (app (sort 1) (sort 1))) (letE (app (sort 2) (bvar 3)) (fst (bvar 0)))))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(app (sort 3) (eqE (lam (app (sort 1) (bvar 2)) (app (sort 1) (sort 1))) (letE (app (sort 2) (bvar 3)) (fst (bvar 0)))))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(pi prf (sort 1))	[]	(some (pi prf (sort 1)))
+CL_Term_Term_peelPis	(pi prf (sort 1))	[(bvar 0)]	(some (sort 1))
+CL_Term_Term_peelPis	(pi prf (sort 1))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(pi (letE (sort 2) (bvar 0)) (fst (bvar 1)))	[]	(some (pi (letE (sort 2) (bvar 0)) (fst (bvar 1))))
+CL_Term_Term_peelPis	(pi (letE (sort 2) (bvar 0)) (fst (bvar 1)))	[(bvar 0)]	(some (fst (bvar 0)))
+CL_Term_Term_peelPis	(pi (letE (sort 2) (bvar 0)) (fst (bvar 1)))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(sort 3)	[]	(some (sort 3))
+CL_Term_Term_peelPis	(sort 3)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(sort 3)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(snd (letE (snd (fst (sort 1))) (lam (letE (bvar 1) (bvar 3)) (const natZero [0 1]))))	[]	(some (snd (letE (snd (fst (sort 1))) (lam (letE (bvar 1) (bvar 3)) (const natZero [0 1])))))
+CL_Term_Term_peelPis	(snd (letE (snd (fst (sort 1))) (lam (letE (bvar 1) (bvar 3)) (const natZero [0 1]))))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(snd (letE (snd (fst (sort 1))) (lam (letE (bvar 1) (bvar 3)) (const natZero [0 1]))))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(lam (sort 1) (sort 1))	[]	(some (lam (sort 1) (sort 1)))
+CL_Term_Term_peelPis	(lam (sort 1) (sort 1))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(lam (sort 1) (sort 1))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(app (eqE prf (bvar 1)) (snd (bvar 0)))	[]	(some (app (eqE prf (bvar 1)) (snd (bvar 0))))
+CL_Term_Term_peelPis	(app (eqE prf (bvar 1)) (snd (bvar 0)))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(app (eqE prf (bvar 1)) (snd (bvar 0)))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(pi (app (fst prf) (app (bvar 2) (sort 2))) (snd (eqE prf prf)))	[]	(some (pi (app (fst prf) (app (bvar 2) (sort 2))) (snd (eqE prf prf))))
+CL_Term_Term_peelPis	(pi (app (fst prf) (app (bvar 2) (sort 2))) (snd (eqE prf prf)))	[(bvar 0)]	(some (snd (eqE prf prf)))
+CL_Term_Term_peelPis	(pi (app (fst prf) (app (bvar 2) (sort 2))) (snd (eqE prf prf)))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(sort 0)	[]	(some (sort 0))
+CL_Term_Term_peelPis	(sort 0)	[(bvar 0)]	none
+CL_Term_Term_peelPis	(sort 0)	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(app prf (sort 0))	[]	(some (app prf (sort 0)))
+CL_Term_Term_peelPis	(app prf (sort 0))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(app prf (sort 0))	[(bvar 0) (sort 1)]	none
+CL_Term_Term_peelPis	(app (const natRec [1 1]) (app (sort 2) prf))	[]	(some (app (const natRec [1 1]) (app (sort 2) prf)))
+CL_Term_Term_peelPis	(app (const natRec [1 1]) (app (sort 2) prf))	[(bvar 0)]	none
+CL_Term_Term_peelPis	(app (const natRec [1 1]) (app (sort 2) prf))	[(bvar 0) (sort 1)]	none

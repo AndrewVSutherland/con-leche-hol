@@ -1,0 +1,420 @@
+CL_Name_beq	anonymous	anonymous	T
+CL_Name_beq	anonymous	(num (str anonymous "x") 3)	F
+CL_Name_beq	anonymous	(str (str anonymous "List") "below")	F
+CL_Name_beq	anonymous	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	anonymous	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	anonymous	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	anonymous	(str (str anonymous "V") "v")	F
+CL_Name_beq	anonymous	(str anonymous "tProp")	F
+CL_Name_beq	anonymous	(str (str anonymous "And") "swap")	F
+CL_Name_beq	anonymous	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	anonymous	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str anonymous "v")	(str anonymous "v")	T
+CL_Name_beq	(str anonymous "v")	(str anonymous "And")	F
+CL_Name_beq	(str anonymous "v")	(str anonymous "instLENat")	F
+CL_Name_beq	(str anonymous "v")	(str anonymous "trivial")	F
+CL_Name_beq	(str anonymous "v")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str anonymous "v")	(str anonymous "t2")	F
+CL_Name_beq	(str anonymous "v")	(str anonymous "W")	F
+CL_Name_beq	(str anonymous "v")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str anonymous "v")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str anonymous "v")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	anonymous	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "Nat") "succ")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str anonymous "v")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str anonymous "And")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str anonymous "instLENat")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str anonymous "trivial")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str anonymous "t2")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str anonymous "W")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(num (str anonymous "x") 3)	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	anonymous	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(str anonymous "tProp")	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (num (str anonymous "A") 7) "m")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str anonymous "And")	(str anonymous "v")	F
+CL_Name_beq	(str anonymous "And")	(str anonymous "And")	T
+CL_Name_beq	(str anonymous "And")	(str anonymous "instLENat")	F
+CL_Name_beq	(str anonymous "And")	(str anonymous "trivial")	F
+CL_Name_beq	(str anonymous "And")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str anonymous "And")	(str anonymous "t2")	F
+CL_Name_beq	(str anonymous "And")	(str anonymous "W")	F
+CL_Name_beq	(str anonymous "And")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str anonymous "And")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str anonymous "And")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str anonymous "List")	anonymous	F
+CL_Name_beq	(str anonymous "List")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str anonymous "List")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str anonymous "List")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str anonymous "List")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str anonymous "List")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str anonymous "List")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str anonymous "List")	(str anonymous "tProp")	F
+CL_Name_beq	(str anonymous "List")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str anonymous "List")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str anonymous "List")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "List") "below")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str anonymous "Mod")	anonymous	F
+CL_Name_beq	(str anonymous "Mod")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str anonymous "Mod")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str anonymous "Mod")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str anonymous "Mod")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str anonymous "Mod")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str anonymous "Mod")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str anonymous "Mod")	(str anonymous "tProp")	F
+CL_Name_beq	(str anonymous "Mod")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str anonymous "Mod")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str anonymous "Mod")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str anonymous "instLENat")	(str anonymous "v")	F
+CL_Name_beq	(str anonymous "instLENat")	(str anonymous "And")	F
+CL_Name_beq	(str anonymous "instLENat")	(str anonymous "instLENat")	T
+CL_Name_beq	(str anonymous "instLENat")	(str anonymous "trivial")	F
+CL_Name_beq	(str anonymous "instLENat")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str anonymous "instLENat")	(str anonymous "t2")	F
+CL_Name_beq	(str anonymous "instLENat")	(str anonymous "W")	F
+CL_Name_beq	(str anonymous "instLENat")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str anonymous "instLENat")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str anonymous "instLENat")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	anonymous	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "PropPair") "first")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "PropPair") "rec")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str anonymous "rfl")	anonymous	F
+CL_Name_beq	(str anonymous "rfl")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str anonymous "rfl")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str anonymous "rfl")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str anonymous "rfl")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str anonymous "rfl")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str anonymous "rfl")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str anonymous "rfl")	(str anonymous "tProp")	F
+CL_Name_beq	(str anonymous "rfl")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str anonymous "rfl")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str anonymous "rfl")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str anonymous "trivial")	(str anonymous "v")	F
+CL_Name_beq	(str anonymous "trivial")	(str anonymous "And")	F
+CL_Name_beq	(str anonymous "trivial")	(str anonymous "instLENat")	F
+CL_Name_beq	(str anonymous "trivial")	(str anonymous "trivial")	T
+CL_Name_beq	(str anonymous "trivial")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str anonymous "trivial")	(str anonymous "t2")	F
+CL_Name_beq	(str anonymous "trivial")	(str anonymous "W")	F
+CL_Name_beq	(str anonymous "trivial")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str anonymous "trivial")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str anonymous "trivial")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "Even") "four")	anonymous	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "Even") "four")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "Even") "zero")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	anonymous	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "PChain") "use")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str (str anonymous "PChain") "rec")	T
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "PChain") "rec")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str anonymous "t4")	anonymous	F
+CL_Name_beq	(str anonymous "t4")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str anonymous "t4")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str anonymous "t4")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str anonymous "t4")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str anonymous "t4")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str anonymous "t4")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str anonymous "t4")	(str anonymous "tProp")	F
+CL_Name_beq	(str anonymous "t4")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str anonymous "t4")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str anonymous "t4")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "Nat") "add")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str anonymous "t2")	anonymous	F
+CL_Name_beq	(str anonymous "t2")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str anonymous "t2")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str anonymous "t2")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str anonymous "t2")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str anonymous "t2")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str anonymous "t2")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str anonymous "t2")	(str anonymous "tProp")	F
+CL_Name_beq	(str anonymous "t2")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str anonymous "t2")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str anonymous "t2")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str anonymous "ax")	(str anonymous "v")	F
+CL_Name_beq	(str anonymous "ax")	(str anonymous "And")	F
+CL_Name_beq	(str anonymous "ax")	(str anonymous "instLENat")	F
+CL_Name_beq	(str anonymous "ax")	(str anonymous "trivial")	F
+CL_Name_beq	(str anonymous "ax")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str anonymous "ax")	(str anonymous "t2")	F
+CL_Name_beq	(str anonymous "ax")	(str anonymous "W")	F
+CL_Name_beq	(str anonymous "ax")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str anonymous "ax")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str anonymous "ax")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "V") "v")	anonymous	F
+CL_Name_beq	(str (str anonymous "V") "v")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "V") "v")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "V") "v")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "V") "v")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "V") "v")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "V") "v")	(str (str anonymous "V") "v")	T
+CL_Name_beq	(str (str anonymous "V") "v")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "V") "v")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "V") "v")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "V") "v")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "W") "w")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str anonymous "W")	anonymous	F
+CL_Name_beq	(str anonymous "W")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str anonymous "W")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str anonymous "W")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str anonymous "W")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str anonymous "W")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str anonymous "W")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str anonymous "W")	(str anonymous "tProp")	F
+CL_Name_beq	(str anonymous "W")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str anonymous "W")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str anonymous "W")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "P") "rec")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str anonymous "tProp")	anonymous	F
+CL_Name_beq	(str anonymous "tProp")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str anonymous "tProp")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str anonymous "tProp")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str anonymous "tProp")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str anonymous "tProp")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str anonymous "tProp")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str anonymous "tProp")	(str anonymous "tProp")	T
+CL_Name_beq	(str anonymous "tProp")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str anonymous "tProp")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str anonymous "tProp")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str anonymous "t1")	(str anonymous "v")	F
+CL_Name_beq	(str anonymous "t1")	(str anonymous "And")	F
+CL_Name_beq	(str anonymous "t1")	(str anonymous "instLENat")	F
+CL_Name_beq	(str anonymous "t1")	(str anonymous "trivial")	F
+CL_Name_beq	(str anonymous "t1")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str anonymous "t1")	(str anonymous "t2")	F
+CL_Name_beq	(str anonymous "t1")	(str anonymous "W")	F
+CL_Name_beq	(str anonymous "t1")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str anonymous "t1")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str anonymous "t1")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	anonymous	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "List'") "map_cons")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "List'") "append_cons")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "And") "swap")	anonymous	F
+CL_Name_beq	(str (str anonymous "And") "swap")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "And") "swap")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "And") "swap")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "And") "swap")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "And") "swap")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "And") "swap")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "And") "swap")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "And") "swap")	(str (str anonymous "And") "swap")	T
+CL_Name_beq	(str (str anonymous "And") "swap")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "And") "swap")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "Bool") "rec")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	anonymous	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim_halt")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "Lam'") "elim")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	anonymous	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(str (str anonymous "TL") "rec_1")	T
+CL_Name_beq	(str (str anonymous "TL") "rec_1")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "TL") "node")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	anonymous	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "Dec") "decide_false")	(str (str anonymous "MyEq") "mp")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "Dec") "casesOn")	(str (str anonymous "Dec") "decide_false")	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	anonymous	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(num (str anonymous "x") 3)	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(str (str anonymous "List") "below")	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(str (str anonymous "PropPair") "rec")	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(str (str anonymous "Even") "zero")	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(str (str anonymous "Nat") "add")	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(str (str anonymous "V") "v")	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(str anonymous "tProp")	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(str (str anonymous "And") "swap")	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(str (str anonymous "TL") "rec_1")	F
+CL_Name_beq	(str (str anonymous "MyEq") "mp")	(str (str anonymous "MyEq") "mp")	T
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str anonymous "v")	F
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str anonymous "And")	F
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str anonymous "instLENat")	F
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str anonymous "trivial")	F
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str (str anonymous "PChain") "rec")	F
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str anonymous "t2")	F
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str anonymous "W")	F
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str (str anonymous "List'") "map_cons")	F
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str (str anonymous "Lam'") "elim_halt")	F
+CL_Name_beq	(str (str anonymous "MyEq") "cast")	(str (str anonymous "Dec") "decide_false")	F

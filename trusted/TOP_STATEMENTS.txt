@@ -1,0 +1,54 @@
+# Top statements of the port, as HOL4 terms over the trusted theories (trusted/FragT_*, Frag_Prelude).
+# Format: a line `== NAME` starts a statement; the term follows up to the next `==`; lines starting with `#` are comments.
+# harness/trusted_checks.sml parses every term with the trusted theories loaded (closed, of type bool).
+#
+# PRIMARY (T1).  Lean: Fragment.model_exists  whitepaper/Fragment/Main.lean:43-50
+#   theorem model_exists (V : Type u) [IndLib V] [LevelOracle] {ds : List Decl} (h : Checks Env.empty ds) :
+#       ∃ M : Name → List Nat → V, IsModel V M (constantsOf ds)
+== model_exists
+!(L : 'V lib) (lo : oracle) (ds : Decl list).
+  IndLib L /\ LevelOracle lo /\ Checks lo Env_empty ds ==>
+  ?(M : Name -> num list -> 'V). IsModel L M (constantsOf ds)
+
+# SECONDARY (corollaries of Main.lean; not part of T1's trusted closure).
+# They mention `IndSpec.falseSpec name recName elim` (Consistency.lean:41-42), which is not a trusted definition;
+# it is written out here as the record it denotes:  ⟨⟨name, [], [], [], .zero, [], recName, true, elim⟩, none⟩.
+#
+# Lean: Fragment.IsModel.no_false  whitepaper/Fragment/Main.lean:52-69   ([IndLib V], no oracle)
+== IsModel_no_false
+!(L : 'V lib) (M : Name -> num list -> 'V) (CC : Name -> ConstInfo -> bool)
+  (name : Name) (recName : Name) (elim : Name) (t : Name) (ci : ConstInfo).
+  IndLib L /\ IsModel L M CC /\
+  CC recName
+    (IndSpec_recInfo
+       <| toIndBase := <| name := name ; lparams := [] ; params := [] ; indices := [] ; sort := Level_zero ;
+                          ctors := [] ; recName := recName ; large := T ; elim := elim |> ;
+          nest := NONE |>) /\
+  CC t ci /\ ci.type = Expr_const name [] ==>
+  F
+
+# Lean: Fragment.no_false_constant  whitepaper/Fragment/Main.lean:71-82
+== no_false_constant
+!(L : 'V lib) (lo : oracle) (ds : Decl list)
+  (name : Name) (recName : Name) (elim : Name) (t : Name) (ci : ConstInfo).
+  IndLib L /\ LevelOracle lo /\ Checks lo Env_empty ds /\
+  constantsOf ds recName
+    (IndSpec_recInfo
+       <| toIndBase := <| name := name ; lparams := [] ; params := [] ; indices := [] ; sort := Level_zero ;
+                          ctors := [] ; recName := recName ; large := T ; elim := elim |> ;
+          nest := NONE |>) /\
+  constantsOf ds t ci /\ ci.type = Expr_const name [] ==>
+  F
+
+# Lean: Fragment.no_empty_prop_inhabitant  whitepaper/Fragment/Main.lean:84-95
+# NOT LITERAL: Lean's `applyAll ds Env.empty` (Modular.lean:229-231, `applyAll (d :: ds) E = applyAll ds (d.apply E)`,
+# not a trusted definition) is written as the left fold it equals.
+== no_empty_prop_inhabitant
+!(L : 'V lib) (lo : oracle) (ds : Decl list) (name : Name) (recName : Name) (elim : Name) (e : Expr).
+  IndLib L /\ LevelOracle lo /\ Checks lo Env_empty ds /\
+  Env_findQ (FOLDL (\E d. Decl_apply d E) Env_empty ds) recName =
+    SOME (IndSpec_recInfo
+       <| toIndBase := <| name := name ; lparams := [] ; params := [] ; indices := [] ; sort := Level_zero ;
+                          ctors := [] ; recName := recName ; large := T ; elim := elim |> ;
+          nest := NONE |>) ==>
+  ~ Infer lo (FOLDL (\E d. Decl_apply d E) Env_empty ds) [] e (Expr_const name [])

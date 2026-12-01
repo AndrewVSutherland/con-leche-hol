@@ -1,0 +1,25 @@
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [] []	T
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [] [Level_zero]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [] [(Level_succ Level_zero); (Level_param "w")]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [] [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [] [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [Level_zero] []	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [Level_zero] [Level_zero]	T
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [Level_zero] [(Level_succ Level_zero); (Level_param "w")]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [Level_zero] [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [Level_zero] [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_succ Level_zero); (Level_param "w")] []	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_succ Level_zero); (Level_param "w")] [Level_zero]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_succ Level_zero); (Level_param "w")] [(Level_succ Level_zero); (Level_param "w")]	T
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_succ Level_zero); (Level_param "w")] [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_succ Level_zero); (Level_param "w")] [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))] []	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))] [Level_zero]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))] [(Level_succ Level_zero); (Level_param "w")]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))] [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))]	T
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))] [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)] []	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)] [Level_zero]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)] [(Level_succ Level_zero); (Level_param "w")]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)] [(Level_param "v"); Level_zero; (Level_succ (Level_param "u"))]	F
+Level_eqList <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)] [(Level_max (Level_param "w") Level_zero); (Level_succ Level_zero)]	T

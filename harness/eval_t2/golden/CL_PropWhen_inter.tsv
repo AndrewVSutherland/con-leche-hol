@@ -1,0 +1,36 @@
+CL_PropWhen_inter	never	never	never
+CL_PropWhen_inter	never	(ifAllZero [])	never
+CL_PropWhen_inter	never	(ifAllZero [(str anonymous "u")])	never
+CL_PropWhen_inter	never	(ifAllZero [(str anonymous "u") (str anonymous "v")])	never
+CL_PropWhen_inter	never	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	never
+CL_PropWhen_inter	never	(ifAllZero [(str anonymous "w")])	never
+CL_PropWhen_inter	(ifAllZero [])	never	never
+CL_PropWhen_inter	(ifAllZero [])	(ifAllZero [])	(ifAllZero [])
+CL_PropWhen_inter	(ifAllZero [])	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u")])
+CL_PropWhen_inter	(ifAllZero [])	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])
+CL_PropWhen_inter	(ifAllZero [])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [])	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u")])	never	never
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u")])	(ifAllZero [])	(ifAllZero [(str anonymous "u")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u") (str anonymous "u")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "u") (str anonymous "v")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "u") (str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "u") (str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u") (str anonymous "v")])	never	never
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [])	(ifAllZero [(str anonymous "u") (str anonymous "v")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "u") (str anonymous "v") (str anonymous "u")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "u") (str anonymous "v") (str anonymous "u") (str anonymous "v")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "u") (str anonymous "v") (str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "u") (str anonymous "v") (str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	never	never
+CL_PropWhen_inter	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w") (str anonymous "u")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w") (str anonymous "u") (str anonymous "v")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w") (str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w") (str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "w")])	never	never
+CL_PropWhen_inter	(ifAllZero [(str anonymous "w")])	(ifAllZero [])	(ifAllZero [(str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "u")])	(ifAllZero [(str anonymous "w") (str anonymous "u")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "u") (str anonymous "v")])	(ifAllZero [(str anonymous "w") (str anonymous "u") (str anonymous "v")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	(ifAllZero [(str anonymous "w") (str anonymous "v") (str anonymous "u") (str anonymous "w")])
+CL_PropWhen_inter	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w")])	(ifAllZero [(str anonymous "w") (str anonymous "w")])

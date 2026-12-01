@@ -1,0 +1,8 @@
+Option.isNone	none	T
+Option.isNone	(some 0)	F
+Option.isNone	(some 1)	F
+Option.isNone	(some 2)	F
+Option.isNone	(some 3)	F
+Option.isNone	(some 5)	F
+Option.isNone	(some 7)	F
+Option.isNone	(some 18446744073709551616)	F

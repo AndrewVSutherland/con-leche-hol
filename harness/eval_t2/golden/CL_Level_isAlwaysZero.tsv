@@ -1,0 +1,32 @@
+CL_Level_isAlwaysZero	zero	T
+CL_Level_isAlwaysZero	(succ zero)	F
+CL_Level_isAlwaysZero	(succ (succ zero))	F
+CL_Level_isAlwaysZero	(param (str anonymous "u"))	F
+CL_Level_isAlwaysZero	(param (str anonymous "v"))	F
+CL_Level_isAlwaysZero	(succ (param (str anonymous "u")))	F
+CL_Level_isAlwaysZero	(succ (succ (param (str anonymous "v"))))	F
+CL_Level_isAlwaysZero	(max (param (str anonymous "u")) (param (str anonymous "v")))	F
+CL_Level_isAlwaysZero	(max (param (str anonymous "v")) (param (str anonymous "u")))	F
+CL_Level_isAlwaysZero	(max (param (str anonymous "u")) zero)	F
+CL_Level_isAlwaysZero	(max zero (param (str anonymous "u")))	F
+CL_Level_isAlwaysZero	(max (succ (param (str anonymous "u"))) (param (str anonymous "u")))	F
+CL_Level_isAlwaysZero	(max (param (str anonymous "u")) (succ (param (str anonymous "u"))))	F
+CL_Level_isAlwaysZero	(imax (param (str anonymous "u")) (param (str anonymous "v")))	F
+CL_Level_isAlwaysZero	(imax (param (str anonymous "u")) zero)	T
+CL_Level_isAlwaysZero	(imax zero (param (str anonymous "u")))	F
+CL_Level_isAlwaysZero	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	F
+CL_Level_isAlwaysZero	(imax (succ (param (str anonymous "u"))) zero)	T
+CL_Level_isAlwaysZero	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	F
+CL_Level_isAlwaysZero	(imax (max (param (str anonymous "u")) (param (str anonymous "v"))) (param (str anonymous "w")))	F
+CL_Level_isAlwaysZero	(imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w"))))	F
+CL_Level_isAlwaysZero	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	F
+CL_Level_isAlwaysZero	(succ (imax (param (str anonymous "u")) (param (str anonymous "v"))))	F
+CL_Level_isAlwaysZero	(max (succ zero) (succ (param (str anonymous "u"))))	F
+CL_Level_isAlwaysZero	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	F
+CL_Level_isAlwaysZero	(imax (imax (param (str anonymous "u")) (param (str anonymous "v"))) (param (str anonymous "w")))	F
+CL_Level_isAlwaysZero	(param (str anonymous (s 945)))	F
+CL_Level_isAlwaysZero	(max (param (str anonymous "w")) (succ (succ zero)))	F
+CL_Level_isAlwaysZero	(imax (succ zero) (param (str anonymous "u")))	F
+CL_Level_isAlwaysZero	(param (str anonymous "u_1"))	F
+CL_Level_isAlwaysZero	(param (str anonymous "w"))	F
+CL_Level_isAlwaysZero	(max (succ zero) (param (str anonymous "u")))	F

@@ -1,0 +1,96 @@
+Level_eval (valOf ["u"; "v"] [1; 2]) Level_zero	0
+Level_eval (valOf [] []) Level_zero	0
+Level_eval (valOf ["w"; "u"] [3]) Level_zero	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_succ Level_zero)	1
+Level_eval (valOf [] []) (Level_succ Level_zero)	1
+Level_eval (valOf ["w"; "u"] [3]) (Level_succ Level_zero)	1
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "u")	1
+Level_eval (valOf [] []) (Level_param "u")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "u")	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_max (Level_param "u") (Level_param "v"))	2
+Level_eval (valOf [] []) (Level_max (Level_param "u") (Level_param "v"))	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_max (Level_param "u") (Level_param "v"))	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_imax (Level_param "u") Level_zero)	0
+Level_eval (valOf [] []) (Level_imax (Level_param "u") Level_zero)	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_imax (Level_param "u") Level_zero)	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_imax Level_zero (Level_param "v"))	2
+Level_eval (valOf [] []) (Level_imax Level_zero (Level_param "v"))	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_imax Level_zero (Level_param "v"))	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_succ (Level_max (Level_succ Level_zero) (Level_param "w")))	2
+Level_eval (valOf [] []) (Level_succ (Level_max (Level_succ Level_zero) (Level_param "w")))	2
+Level_eval (valOf ["w"; "u"] [3]) (Level_succ (Level_max (Level_succ Level_zero) (Level_param "w")))	4
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_imax (Level_param "u") (Level_succ (Level_param "v")))	3
+Level_eval (valOf [] []) (Level_imax (Level_param "u") (Level_succ (Level_param "v")))	1
+Level_eval (valOf ["w"; "u"] [3]) (Level_imax (Level_param "u") (Level_succ (Level_param "v")))	1
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "w")	0
+Level_eval (valOf [] []) (Level_param "w")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "w")	3
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "w")	0
+Level_eval (valOf [] []) (Level_param "w")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "w")	3
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_imax (Level_param "w") (Level_succ Level_zero))	1
+Level_eval (valOf [] []) (Level_imax (Level_param "w") (Level_succ Level_zero))	1
+Level_eval (valOf ["w"; "u"] [3]) (Level_imax (Level_param "w") (Level_succ Level_zero))	3
+Level_eval (valOf ["u"; "v"] [1; 2]) Level_zero	0
+Level_eval (valOf [] []) Level_zero	0
+Level_eval (valOf ["w"; "u"] [3]) Level_zero	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "v")	2
+Level_eval (valOf [] []) (Level_param "v")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "v")	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_succ (Level_param "v"))	3
+Level_eval (valOf [] []) (Level_succ (Level_param "v"))	1
+Level_eval (valOf ["w"; "u"] [3]) (Level_succ (Level_param "v"))	1
+Level_eval (valOf ["u"; "v"] [1; 2]) Level_zero	0
+Level_eval (valOf [] []) Level_zero	0
+Level_eval (valOf ["w"; "u"] [3]) Level_zero	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_imax (Level_param "w") (Level_param "w"))	0
+Level_eval (valOf [] []) (Level_imax (Level_param "w") (Level_param "w"))	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_imax (Level_param "w") (Level_param "w"))	3
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "u")	1
+Level_eval (valOf [] []) (Level_param "u")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "u")	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "u")	1
+Level_eval (valOf [] []) (Level_param "u")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "u")	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_max (Level_max (Level_succ Level_zero) Level_zero) (Level_param "v"))	2
+Level_eval (valOf [] []) (Level_max (Level_max (Level_succ Level_zero) Level_zero) (Level_param "v"))	1
+Level_eval (valOf ["w"; "u"] [3]) (Level_max (Level_max (Level_succ Level_zero) Level_zero) (Level_param "v"))	1
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "u")	1
+Level_eval (valOf [] []) (Level_param "u")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "u")	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_succ Level_zero)	1
+Level_eval (valOf [] []) (Level_succ Level_zero)	1
+Level_eval (valOf ["w"; "u"] [3]) (Level_succ Level_zero)	1
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_max (Level_param "w") (Level_param "u"))	1
+Level_eval (valOf [] []) (Level_max (Level_param "w") (Level_param "u"))	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_max (Level_param "w") (Level_param "u"))	3
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "v")	2
+Level_eval (valOf [] []) (Level_param "v")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "v")	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_max (Level_imax Level_zero (Level_param "u")) (Level_param "v"))	2
+Level_eval (valOf [] []) (Level_max (Level_imax Level_zero (Level_param "u")) (Level_param "v"))	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_max (Level_imax Level_zero (Level_param "u")) (Level_param "v"))	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "u")	1
+Level_eval (valOf [] []) (Level_param "u")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "u")	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_imax (Level_succ Level_zero) (Level_param "u"))	1
+Level_eval (valOf [] []) (Level_imax (Level_succ Level_zero) (Level_param "u"))	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_imax (Level_succ Level_zero) (Level_param "u"))	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_max (Level_succ (Level_param "u")) (Level_succ Level_zero))	2
+Level_eval (valOf [] []) (Level_max (Level_succ (Level_param "u")) (Level_succ Level_zero))	1
+Level_eval (valOf ["w"; "u"] [3]) (Level_max (Level_succ (Level_param "u")) (Level_succ Level_zero))	1
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_succ Level_zero)	1
+Level_eval (valOf [] []) (Level_succ Level_zero)	1
+Level_eval (valOf ["w"; "u"] [3]) (Level_succ Level_zero)	1
+Level_eval (valOf ["u"; "v"] [1; 2]) Level_zero	0
+Level_eval (valOf [] []) Level_zero	0
+Level_eval (valOf ["w"; "u"] [3]) Level_zero	0
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_succ Level_zero)	1
+Level_eval (valOf [] []) (Level_succ Level_zero)	1
+Level_eval (valOf ["w"; "u"] [3]) (Level_succ Level_zero)	1
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_param "w")	0
+Level_eval (valOf [] []) (Level_param "w")	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_param "w")	3
+Level_eval (valOf ["u"; "v"] [1; 2]) (Level_max (Level_param "u") (Level_param "w"))	1
+Level_eval (valOf [] []) (Level_max (Level_param "u") (Level_param "w"))	0
+Level_eval (valOf ["w"; "u"] [3]) (Level_max (Level_param "u") (Level_param "w"))	3

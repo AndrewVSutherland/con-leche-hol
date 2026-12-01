@@ -1,0 +1,49 @@
+Std.HashMap.isEmpty@Name	(inserts [])	T
+Std.HashMap.isEmpty@Name	(inserts [(pair anonymous 0)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair anonymous 0) (pair anonymous 1)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair anonymous 0) (pair (str anonymous "a") 1)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "a") 0) (pair anonymous 1)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair anonymous 0) (pair anonymous 1) (pair anonymous 2)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair anonymous 0) (pair (str anonymous "a") 1) (pair anonymous 2)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "a") 0) (pair (str anonymous "a") 1) (pair anonymous 2) (pair anonymous 3)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "b") 0) (pair (str anonymous "a") 1) (pair anonymous 2) (pair (str anonymous "b") 3) (pair (str anonymous "a") 4) (pair anonymous 5)])	F
+Std.HashMap.isEmpty@Name	(inserts [])	T
+Std.HashMap.isEmpty@Name	(inserts [(pair (num anonymous 3) 0)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "0") 0) (pair (num (str anonymous "a") 4) 1)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "a.b") 0) (pair (str anonymous "a.b") 1) (pair (num (str anonymous "a") 4) 2)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "0") 0) (pair anonymous 1) (pair anonymous 2) (pair (num anonymous 3) 3)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "b") 0) (pair (str anonymous "0") 1) (pair (str anonymous "a.b") 2) (pair (str anonymous "3") 3) (pair (num anonymous 3) 4)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "") 0) (pair (str anonymous "b") 1) (pair (str anonymous "3") 2) (pair anonymous 3) (pair (str (str anonymous "a") "b") 4) (pair (str (num (str anonymous "a") 3) "b") 5)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num (str anonymous "a") 3) 0) (pair (num (str anonymous "a") 3) 1) (pair (str (str anonymous "a") "b") 2) (pair (str anonymous "0") 3) (pair (str anonymous (s 955)) 4) (pair (str (str anonymous "a") "b") 5) (pair (num anonymous 0) 6)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str (num (str anonymous "a") 3) "b") 0) (pair (str (num (str anonymous "a") 3) "b") 1) (pair (str (num (str anonymous "a") 3) "b") 2) (pair (num anonymous 0) 3) (pair (str (str anonymous "a") "b") 4) (pair (num (str anonymous "a") 4) 5) (pair (str anonymous "") 6) (pair (str anonymous "") 7)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "0") 0) (pair anonymous 1) (pair (str (num (str anonymous "a") 3) "b") 2) (pair (str anonymous "0") 3) (pair (str anonymous "0") 4) (pair (str (str anonymous "a") "b") 5) (pair (str anonymous "a") 6) (pair (str (num (str anonymous "a") 3) "b") 7) (pair (str anonymous (s 955)) 8)])	F
+Std.HashMap.isEmpty@Name	(inserts [])	T
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "a.b") 0)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num (str anonymous "a") 4) 0) (pair (num anonymous 3) 1)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous (s 955)) 0) (pair (num (str anonymous "a") 4) 1) (pair (num (str anonymous "a") 3) 2)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num anonymous 0) 0) (pair (str anonymous "") 1) (pair (str anonymous "0") 2) (pair (str anonymous "b") 3)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "b") 0) (pair (str anonymous (s 955)) 1) (pair (str anonymous "a") 2) (pair (str anonymous "") 3) (pair (str anonymous "0") 4)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num anonymous 3) 0) (pair (num (str anonymous "a") 4) 1) (pair (str anonymous "a.b") 2) (pair (num (str anonymous "a") 4) 3) (pair (num (str anonymous "a") 3) 4) (pair (str anonymous "0") 5)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "a") 0) (pair (num anonymous 0) 1) (pair (str anonymous "") 2) (pair (str anonymous "") 3) (pair (str (num (str anonymous "a") 3) "b") 4) (pair (str anonymous (s 955)) 5) (pair (num (str anonymous "a") 4) 6)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num (str anonymous "a") 4) 0) (pair (str anonymous "b") 1) (pair (str (str anonymous "a") "b") 2) (pair (str anonymous (s 955)) 3) (pair (str anonymous "3") 4) (pair (num anonymous 0) 5) (pair (num (str anonymous "a") 3) 6) (pair anonymous 7)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num anonymous 3) 0) (pair (str (num (str anonymous "a") 3) "b") 1) (pair (str anonymous "b") 2) (pair (str anonymous "") 3) (pair (str anonymous "0") 4) (pair (str anonymous (s 955)) 5) (pair (str anonymous "b") 6) (pair (str anonymous "0") 7) (pair (str anonymous "3") 8)])	F
+Std.HashMap.isEmpty@Name	(inserts [])	T
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "a.b") 0)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "") 0) (pair (str anonymous "b") 1)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num (str anonymous "a") 4) 0) (pair (num anonymous 3) 1) (pair (str anonymous "a.b") 2)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str (num (str anonymous "a") 3) "b") 0) (pair (str anonymous "b") 1) (pair (str anonymous (s 955)) 2) (pair (str anonymous "a.b") 3)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num (str anonymous "a") 4) 0) (pair (num (str anonymous "a") 4) 1) (pair anonymous 2) (pair (str anonymous "a.b") 3) (pair anonymous 4)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num anonymous 3) 0) (pair (num (str anonymous "a") 4) 1) (pair (num (str anonymous "a") 3) 2) (pair (str anonymous "3") 3) (pair (str anonymous "a.b") 4) (pair (str anonymous "a") 5)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "b") 0) (pair (num anonymous 3) 1) (pair (num anonymous 0) 2) (pair (str anonymous "0") 3) (pair anonymous 4) (pair (str anonymous "3") 5) (pair (num (str anonymous "a") 4) 6)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num (str anonymous "a") 3) 0) (pair (str anonymous "a.b") 1) (pair (num (str anonymous "a") 3) 2) (pair (str anonymous "a.b") 3) (pair (str anonymous "3") 4) (pair (str anonymous "0") 5) (pair (num anonymous 0) 6) (pair (str anonymous "a") 7)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "b") 0) (pair (str anonymous "3") 1) (pair (str anonymous "3") 2) (pair (str anonymous "b") 3) (pair (num (str anonymous "a") 4) 4) (pair anonymous 5) (pair (num (str anonymous "a") 4) 6) (pair (str (str anonymous "a") "b") 7) (pair (str anonymous "") 8)])	F
+Std.HashMap.isEmpty@Name	(inserts [])	T
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "3") 0)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous (s 955)) 0) (pair anonymous 1)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "b") 0) (pair (num anonymous 0) 1) (pair anonymous 2)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous "") 0) (pair (str (str anonymous "a") "b") 1) (pair (num anonymous 0) 2) (pair (str anonymous "") 3)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str anonymous (s 955)) 0) (pair (str anonymous "0") 1) (pair (str anonymous "a") 2) (pair (num anonymous 3) 3) (pair (str anonymous "b") 4)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num (str anonymous "a") 4) 0) (pair (num anonymous 0) 1) (pair (num anonymous 3) 2) (pair (num anonymous 0) 3) (pair (num (str anonymous "a") 3) 4) (pair (str anonymous "0") 5)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (str (str anonymous "a") "b") 0) (pair (str anonymous "a") 1) (pair (num (str anonymous "a") 4) 2) (pair (str anonymous (s 955)) 3) (pair (num anonymous 0) 4) (pair (str anonymous (s 955)) 5) (pair anonymous 6)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num (str anonymous "a") 4) 0) (pair (str anonymous "a.b") 1) (pair (str (str anonymous "a") "b") 2) (pair (num (str anonymous "a") 4) 3) (pair (str anonymous "0") 4) (pair (num (str anonymous "a") 4) 5) (pair (num (str anonymous "a") 3) 6) (pair (num anonymous 0) 7)])	F
+Std.HashMap.isEmpty@Name	(inserts [(pair (num anonymous 0) 0) (pair (str anonymous "b") 1) (pair (str (num (str anonymous "a") 3) "b") 2) (pair (str anonymous "a") 3) (pair (str (num (str anonymous "a") 3) "b") 4) (pair anonymous 5) (pair (num (str anonymous "a") 3) 6) (pair (num anonymous 3) 7) (pair (num (str anonymous "a") 3) 8)])	F

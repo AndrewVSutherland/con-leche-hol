@@ -1,0 +1,660 @@
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S0@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S0@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S0@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S0@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S0@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S0@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S1@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S1@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S1@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S1@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S1@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S1@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S2@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S2@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S2@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S2@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S2@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S2@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S3@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S3@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S3@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S3@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S3@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S3@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S4@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S4@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S4@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S4@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S4@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S4@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S5@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S5@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S5@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S5@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S5@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S5@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S6@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S6@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S6@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S6@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S6@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S6@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S7@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S7@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S7@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S7@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S7@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S7@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S8@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S8@ (Level_succ Level_zero))	F
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S8@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S8@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S8@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S8@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S9@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S9@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S9@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S9@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S9@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S9@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S10@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S10@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S10@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S10@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S10@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S10@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S11@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S11@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S11@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S11@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S11@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S11@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S12@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S12@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S12@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S12@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S12@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S12@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S13@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S13@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S13@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S13@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S13@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S13@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S14@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S14@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S14@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S14@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S14@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S14@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S15@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S15@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S15@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S15@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S15@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S15@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S16@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S16@ (Level_succ Level_zero))	F
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S16@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S16@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S16@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S16@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S17@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S17@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S17@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S17@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S17@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S17@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S18@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S18@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S18@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S18@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S18@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S18@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S19@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S19@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S19@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S19@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S19@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S19@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S20@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S20@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S20@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S20@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S20@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S20@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S21@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S21@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S21@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S21@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S21@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S21@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S22@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S22@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S22@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S22@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S22@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S22@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S23@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S23@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S23@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S23@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S23@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S23@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S24@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S24@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S24@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S24@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S24@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S24@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S25@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S25@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S25@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S25@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S25@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S25@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S26@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S26@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S26@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S26@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S26@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S26@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S27@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S27@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S27@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S27@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S27@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S27@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S28@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S28@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S28@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S28@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S28@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S28@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S29@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S29@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S29@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S29@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S29@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S29@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S30@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S30@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S30@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S30@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S30@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S30@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S31@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S31@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S31@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S31@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S31@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S31@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S32@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S32@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S32@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S32@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S32@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S32@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S33@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S33@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S33@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S33@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S33@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S33@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S34@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S34@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S34@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S34@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S34@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S34@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S35@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S35@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S35@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S35@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S35@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S35@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S36@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S36@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S36@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S36@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S36@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S36@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S37@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S37@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S37@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S37@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S37@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S37@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S38@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S38@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S38@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S38@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S38@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S38@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S39@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S39@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S39@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S39@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S39@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S39@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S40@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S40@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S40@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S40@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S40@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S40@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S41@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S41@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S41@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S41@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S41@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S41@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S42@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S42@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S42@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S42@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S42@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S42@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S43@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S43@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S43@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S43@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S43@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S43@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S44@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S44@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S44@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S44@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S44@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S44@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S45@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S45@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S45@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S45@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S45@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S45@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S46@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S46@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S46@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S46@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S46@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S46@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S47@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S47@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S47@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S47@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S47@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S47@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S48@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S48@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S48@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S48@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S48@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S48@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S49@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S49@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S49@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S49@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S49@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S49@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S50@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S50@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S50@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S50@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S50@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S50@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S51@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S51@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S51@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S51@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S51@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S51@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S52@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S52@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S52@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S52@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S52@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S52@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S53@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S53@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S53@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S53@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S53@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S53@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S54@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S54@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S54@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S54@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S54@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S54@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S55@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S55@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S55@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S55@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S55@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S55@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S56@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S56@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S56@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S56@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S56@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S56@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S57@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S57@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S57@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S57@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S57@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S57@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S58@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S58@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S58@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S58@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S58@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S58@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S59@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S59@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S59@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S59@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S59@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S59@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S60@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S60@ (Level_succ Level_zero))	F
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S60@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S60@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S60@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S60@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S61@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S61@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S61@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S61@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S61@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S61@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S62@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S62@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S62@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S62@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S62@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S62@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S63@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S63@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S63@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S63@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S63@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S63@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S64@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S64@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S64@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S64@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S64@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S64@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S65@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S65@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S65@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S65@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S65@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S65@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S66@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S66@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S66@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S66@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S66@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S66@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S67@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S67@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S67@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S67@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S67@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S67@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S68@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S68@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S68@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S68@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S68@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S68@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S69@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S69@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S69@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S69@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S69@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S69@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S70@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S70@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S70@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S70@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S70@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S70@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S71@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S71@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S71@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S71@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S71@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S71@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S72@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S72@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S72@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S72@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S72@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S72@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S73@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S73@ (Level_succ Level_zero))	F
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S73@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S73@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S73@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S73@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S74@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S74@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S74@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S74@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S74@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S74@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S75@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S75@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S75@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S75@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S75@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S75@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S76@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S76@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S76@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S76@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S76@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S76@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S77@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S77@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S77@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S77@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S77@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S77@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S78@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S78@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S78@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S78@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S78@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S78@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S79@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S79@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S79@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S79@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S79@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S79@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S80@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S80@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S80@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S80@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S80@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S80@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S81@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S81@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S81@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S81@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S81@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S81@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S82@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S82@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S82@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S82@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S82@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S82@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S83@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S83@ (Level_succ Level_zero))	F
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S83@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S83@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S83@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S83@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S84@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S84@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S84@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S84@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S84@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S84@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S85@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S85@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S85@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S85@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S85@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S85@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S86@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S86@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S86@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S86@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S86@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S86@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S87@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S87@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S87@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S87@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S87@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S87@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S88@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S88@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S88@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S88@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S88@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S88@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S89@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S89@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S89@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S89@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S89@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S89@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S90@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S90@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S90@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S90@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S90@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S90@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S91@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S91@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S91@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S91@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S91@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S91@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S92@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S92@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S92@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S92@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S92@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S92@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S93@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S93@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S93@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S93@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S93@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S93@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S94@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S94@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S94@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S94@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S94@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S94@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S95@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S95@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S95@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S95@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S95@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S95@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S96@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S96@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S96@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S96@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S96@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S96@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S97@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S97@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S97@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S97@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S97@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S97@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S98@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S98@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S98@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S98@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S98@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S98@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S99@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S99@ (Level_succ Level_zero))	F
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S99@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S99@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S99@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S99@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S100@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S100@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S100@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S100@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S100@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S100@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S101@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S101@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S101@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S101@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S101@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S101@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S102@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S102@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S102@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S102@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S102@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S102@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S103@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S103@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S103@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S103@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S103@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S103@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S104@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S104@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S104@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S104@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S104@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S104@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S105@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S105@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S105@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S105@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S105@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S105@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S106@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S106@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S106@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S106@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S106@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S106@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S107@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S107@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S107@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S107@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S107@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S107@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S108@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S108@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S108@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S108@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S108@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S108@ (Level_imax Level_zero (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S109@ Level_zero)	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S109@ (Level_succ Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S109@ (Level_param "u"))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S109@ (Level_max (Level_param "u") (Level_param "v")))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S109@ (Level_imax (Level_param "u") Level_zero))	T
+(IndSpec_FieldBound <| le := (\a b. Level_eval (\n. 0) a <= Level_eval (\n. 0) b); eq := (\a b. a = b) |> @S109@ (Level_imax Level_zero (Level_param "v")))	T

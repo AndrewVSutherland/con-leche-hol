@@ -1,0 +1,1 @@
+CL_natRecA	(recInfo (rec (str (str anonymous "Nat") "rec") [(str anonymous "u")] @E270) 3 3 F [(rec (str (str anonymous "Nat") "zero") 0 plain @E247) (rec (str (str anonymous "Nat") "succ") 1 plain @E249)])

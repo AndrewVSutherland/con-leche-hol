@@ -1,0 +1,1 @@
+CL_quotA	(indInfo (rec (str anonymous "Quot") [(str anonymous "u")] (forallE @E275 (forallE (forallE @E95 (forallE (bvar 1) @E238)) @E275))) (rec F [] 0 0 [] F))

@@ -1,0 +1,12 @@
+PROBE	OPTION_MAP (\x. x + 1) (oEL 1 [])	none
+PROBE	IS_SOME (oEL 2 [])	F
+PROBE	OPTION_MAP (\x. x + 1) (oEL 1 [1])	none
+PROBE	IS_SOME (oEL 2 [1])	F
+PROBE	OPTION_MAP (\x. x + 1) (oEL 1 [1; 2; 3])	(some 3)
+PROBE	IS_SOME (oEL 2 [1; 2; 3])	T
+PROBE	OPTION_MAP (\x. x + 1) (oEL 1 [5; 0; 7; 2])	(some 1)
+PROBE	IS_SOME (oEL 2 [5; 0; 7; 2])	T
+PROBE	OPTION_MAP (\x. x + 1) (oEL 1 [9; 9; 9; 9; 9; 9])	(some 10)
+PROBE	IS_SOME (oEL 2 [9; 9; 9; 9; 9; 9])	T
+PROBE	FST (3, 4)	3
+PROBE	SND (3, 4)	4

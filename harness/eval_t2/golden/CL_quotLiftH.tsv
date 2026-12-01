@@ -1,0 +1,1 @@
+CL_quotLiftH	(forallE @E188 (forallE @E203 (forallE (app (app @E203 (bvar 1)) @E95) (app (app (app (const (str anonymous "Eq") [(param (str anonymous "v"))]) @E203) (app @E188 @E205)) (app @E188 (bvar 1))))))

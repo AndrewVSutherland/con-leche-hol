@@ -1,0 +1,4 @@
+(Option_getD NONE 0)	0
+(Option_getD NONE 9)	9
+(Option_getD (SOME 3) 0)	3
+(Option_getD (SOME 3) 9)	3

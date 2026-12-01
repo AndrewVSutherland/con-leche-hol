@@ -1,0 +1,32 @@
+Option.getD	none	0	0
+Option.getD	none	1	1
+Option.getD	none	42	42
+Option.getD	none	18446744073709551616	18446744073709551616
+Option.getD	(some 0)	0	0
+Option.getD	(some 0)	1	0
+Option.getD	(some 0)	42	0
+Option.getD	(some 0)	18446744073709551616	0
+Option.getD	(some 1)	0	1
+Option.getD	(some 1)	1	1
+Option.getD	(some 1)	42	1
+Option.getD	(some 1)	18446744073709551616	1
+Option.getD	(some 2)	0	2
+Option.getD	(some 2)	1	2
+Option.getD	(some 2)	42	2
+Option.getD	(some 2)	18446744073709551616	2
+Option.getD	(some 3)	0	3
+Option.getD	(some 3)	1	3
+Option.getD	(some 3)	42	3
+Option.getD	(some 3)	18446744073709551616	3
+Option.getD	(some 5)	0	5
+Option.getD	(some 5)	1	5
+Option.getD	(some 5)	42	5
+Option.getD	(some 5)	18446744073709551616	5
+Option.getD	(some 7)	0	7
+Option.getD	(some 7)	1	7
+Option.getD	(some 7)	42	7
+Option.getD	(some 7)	18446744073709551616	7
+Option.getD	(some 18446744073709551616)	0	18446744073709551616
+Option.getD	(some 18446744073709551616)	1	18446744073709551616
+Option.getD	(some 18446744073709551616)	42	18446744073709551616
+Option.getD	(some 18446744073709551616)	18446744073709551616	18446744073709551616

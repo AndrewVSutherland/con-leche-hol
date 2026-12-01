@@ -1,0 +1,36 @@
+CL_PropWhen_holds	(tbl [] 0)	never	F
+CL_PropWhen_holds	(tbl [] 0)	(ifAllZero [])	T
+CL_PropWhen_holds	(tbl [] 0)	(ifAllZero [(str anonymous "u")])	T
+CL_PropWhen_holds	(tbl [] 0)	(ifAllZero [(str anonymous "u") (str anonymous "v")])	T
+CL_PropWhen_holds	(tbl [] 0)	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	T
+CL_PropWhen_holds	(tbl [] 0)	(ifAllZero [(str anonymous "w")])	T
+CL_PropWhen_holds	(tbl [] 3)	never	F
+CL_PropWhen_holds	(tbl [] 3)	(ifAllZero [])	T
+CL_PropWhen_holds	(tbl [] 3)	(ifAllZero [(str anonymous "u")])	F
+CL_PropWhen_holds	(tbl [] 3)	(ifAllZero [(str anonymous "u") (str anonymous "v")])	F
+CL_PropWhen_holds	(tbl [] 3)	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	F
+CL_PropWhen_holds	(tbl [] 3)	(ifAllZero [(str anonymous "w")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0)] 1)	never	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0)] 1)	(ifAllZero [])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0)] 1)	(ifAllZero [(str anonymous "u")])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0)] 1)	(ifAllZero [(str anonymous "u") (str anonymous "v")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0)] 1)	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0)] 1)	(ifAllZero [(str anonymous "w")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	never	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(ifAllZero [])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(ifAllZero [(str anonymous "u")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(ifAllZero [(str anonymous "u") (str anonymous "v")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(ifAllZero [(str anonymous "w")])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	never	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(ifAllZero [])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(ifAllZero [(str anonymous "u")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(ifAllZero [(str anonymous "u") (str anonymous "v")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(ifAllZero [(str anonymous "w")])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	never	F
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(ifAllZero [])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(ifAllZero [(str anonymous "u")])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(ifAllZero [(str anonymous "u") (str anonymous "v")])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(ifAllZero [(str anonymous "v") (str anonymous "u") (str anonymous "w")])	T
+CL_PropWhen_holds	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(ifAllZero [(str anonymous "w")])	T

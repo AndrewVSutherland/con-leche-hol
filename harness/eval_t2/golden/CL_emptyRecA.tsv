@@ -1,0 +1,1 @@
+CL_emptyRecA	(recInfo (rec (str (str anonymous "Empty") "rec") [(str anonymous "u")] (forallE (forallE (const (str anonymous "Empty") []) @E275) (forallE (const (str anonymous "Empty") []) (app (bvar 1) @E95)))) 1 1 F [])

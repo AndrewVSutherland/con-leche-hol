@@ -1,0 +1,124 @@
+theorem ConLeche.Expr.mentionsAnyConstC.eq_erased :
+  ∀ (names : List ConLeche.Name) (e : ConLeche.Expr),
+  ConLeche.Expr.mentionsAnyConstC names e = ConLeche.Expr.mentionsAnyConstP names e
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.instLevelParams.eq_erased :
+  ∀ (ks : List ConLeche.Name) (us : List ConLeche.Level) (e : ConLeche.Expr),
+  ConLeche.Expr.instLevelParams ks us e =
+    if hcut : (!e.hasLP) = true then e else ConLeche.Expr.instLevelParamsP ks us e
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Cached.constsResolveFC.eq_erased :
+  ∀ (fe : ConLeche.FEnv) (e : ConLeche.Expr),
+  ConLeche.Cached.constsResolveFC fe e = ConLeche.Cached.constsResolveFP fe e
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.allLevelParamsDefinedC.eq_erased :
+  ∀ (params : List ConLeche.Name) (e : ConLeche.Expr),
+  ConLeche.Expr.allLevelParamsDefinedC params e =
+    if hcut : e.hasLP = true then ConLeche.Expr.allLevelParamsDefinedP params e else true
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.substConstAllC.eq_erased :
+  ∀ (n : ConLeche.Name) (r e : ConLeche.Expr),
+  ConLeche.Expr.substConstAllC n r e = ConLeche.Expr.substConstAll n r e
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.instantiateRevRange.eq_erased :
+  ∀ (e : ConLeche.Expr) (vs : Array ConLeche.Expr) (s n d : Nat),
+  e.instantiateRevRange vs s n d =
+    let n := min n vs.size;
+    if hk : n - s = 0 then e
+    else if hcut : e.bvarB ≤ d then e else (fun e d => ConLeche.Expr.instantiateRevP vs n e (n - s) d) e d
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.instantiate1C.eq_erased :
+  ∀ (e v : ConLeche.Expr) (d : Nat), e.instantiate1C v d = if hcut : e.bvarB ≤ d then e else v.instantiate1P e d
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.instantiateListC.eq_erased :
+  ∀ (e : ConLeche.Expr) (vs : List ConLeche.Expr) (d : Nat),
+  e.instantiateListC vs d =
+    match vs with
+    | [] => e
+    | v :: vs' =>
+      let a := (v :: vs').toArray;
+      if hcut : e.bvarB ≤ d then e else (fun e d => ConLeche.Expr.instantiateListP a e a.size d) e d
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.wscopedBC.eq_erased :
+  ∀ (d : Nat) (e : ConLeche.Expr),
+  ConLeche.Expr.wscopedBC d e =
+    match hcut : e.fvarB == 0 with
+    | true => true
+    | false => e.wscopedBP d
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.leavesSubC.eq_erased :
+  ∀ (bl : List (Nat × ConLeche.Expr)) (e : ConLeche.Expr),
+  ConLeche.Expr.leavesSubC bl e =
+    match hcut : e.fvarB == 0 with
+    | true => true
+    | false => ConLeche.Expr.leavesSubP bl e
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.abstractRangeC.eq_erased :
+  ∀ (e : ConLeche.Expr) (d k c : Nat),
+  e.abstractRangeC d k c =
+    match k with
+    | 0 => e
+    | n.succ => if hcut : e.fvarB ≤ d then e else ConLeche.Expr.abstractRangeP d k e c
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.hasLooseBVarInC.eq_erased :
+  ∀ (d w : Nat) (e : ConLeche.Expr),
+  ConLeche.Expr.hasLooseBVarInC d w e =
+    if w = 0 then false else if hcut : e.bvarB ≤ d then false else ConLeche.Expr.hasLooseBVarInP w e d
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.hasLooseBVarBC.eq_erased :
+  ∀ (i : Nat) (e : ConLeche.Expr),
+  ConLeche.Expr.hasLooseBVarBC i e = if hcut : e.bvarB ≤ i then false else e.hasLooseBVarBP i
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.abstract1C.eq_erased :
+  ∀ (e : ConLeche.Expr) (d k : Nat),
+  e.abstract1C d k = if hcut : e.fvarB ≤ d then e else ConLeche.Expr.abstract1P d e k
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.liftLooseBVarsC.eq_erased :
+  ∀ (amount : Nat) (e : ConLeche.Expr) (c : Nat),
+  ConLeche.Expr.liftLooseBVarsC amount e c =
+    if hcut : e.bvarB ≤ c then e else ConLeche.Expr.liftLooseBVarsP amount e c
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.targetAbsC.eq_erased :
+  ∀ (names : List ConLeche.Name) (lvls : List ConLeche.Level) (holes : List ConLeche.Expr) (e : ConLeche.Expr),
+  ConLeche.Expr.targetAbsC names lvls holes e = ConLeche.Expr.targetAbsP names lvls holes e
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.replaceFVarsC.eq_erased :
+  ∀ (f : Nat → Option ConLeche.Expr) (e : ConLeche.Expr),
+  ConLeche.Expr.replaceFVarsC f e = if hcut : e.fvarB = 0 then e else ConLeche.Expr.replaceFVarsP f e
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.nestOccC.eq_erased :
+  ∀ (names : List ConLeche.Name) (lo hi : Nat) (e : ConLeche.Expr),
+  ConLeche.Expr.nestOccC names lo hi e = ConLeche.Expr.nestOccP names lo hi e
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.instantiateLiftC.eq_erased :
+  ∀ (e : ConLeche.Expr) (vs : List ConLeche.Expr) (d : Nat),
+  e.instantiateLiftC vs d = if hcut : e.bvarB ≤ d then e else ConLeche.Expr.instantiateLiftP vs.toArray e d
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.replaceAppsC.eq_erased :
+  ∀ (f : ConLeche.Name → List ConLeche.Level → Option ConLeche.Expr) (b n : Nat) (e : ConLeche.Expr),
+  ConLeche.Expr.replaceAppsC f b n e = ConLeche.Expr.replaceAppsP f b n e
+-- axioms: [propext, Classical.choice, Quot.sound]
+
+theorem ConLeche.Expr.depthC.eq_erased :
+  ∀ (e : ConLeche.Expr), e.depthC = e.depthP
+-- axioms: [propext, Classical.choice, Quot.sound]
+

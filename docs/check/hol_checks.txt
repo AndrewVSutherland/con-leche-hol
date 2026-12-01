@@ -1,0 +1,35 @@
+theories: Frag_Prelude FragT_Level FragT_Lib FragT_Univ FragT_IndLib FragT_Syntax FragT_Scope FragT_Spec FragT_Env FragT_Rules FragT_Interp FragT_EnvModel FragT_IsModel FragT_Decl FragT_Modular
+stored theorems+definitions: 594; with oracle/axiom tags: 0; axioms declared: 0
+TOP_STATEMENT model_exists: parses, closed, type bool
+!L lo ds. IndLib L /\ LevelOracle lo /\ Checks lo Env_empty ds ==> ?M. IsModel L M (constantsOf ds)
+TOP_STATEMENT IsModel_no_false: parses, closed, type bool
+!L M CC name recName elim t ci.
+  IndLib L /\ IsModel L M CC /\
+  CC recName
+    (IndSpec_recInfo
+       <|toIndBase :=
+           <|name := name; lparams := []; params := []; indices := []; sort := Level_zero;
+             ctors := []; recName := recName; large := T; elim := elim|>; nest := NONE|>) /\
+  CC t ci /\ ci.type = Expr_const name [] ==>
+  F
+TOP_STATEMENT no_false_constant: parses, closed, type bool
+!L lo ds name recName elim t ci.
+  IndLib L /\ LevelOracle lo /\ Checks lo Env_empty ds /\
+  constantsOf ds recName
+    (IndSpec_recInfo
+       <|toIndBase :=
+           <|name := name; lparams := []; params := []; indices := []; sort := Level_zero;
+             ctors := []; recName := recName; large := T; elim := elim|>; nest := NONE|>) /\
+  constantsOf ds t ci /\ ci.type = Expr_const name [] ==>
+  F
+TOP_STATEMENT no_empty_prop_inhabitant: parses, closed, type bool
+!L lo ds name recName elim e.
+  IndLib L /\ LevelOracle lo /\ Checks lo Env_empty ds /\
+  Env_findQ (FOLDL (\E d. Decl_apply d E) Env_empty ds) recName =
+  SOME
+    (IndSpec_recInfo
+       <|toIndBase :=
+           <|name := name; lparams := []; params := []; indices := []; sort := Level_zero;
+             ctors := []; recName := recName; large := T; elim := elim|>; nest := NONE|>) ==>
+  ~Infer lo (FOLDL (\E d. Decl_apply d E) Env_empty ds) [] e (Expr_const name [])
+HOL CHECKS OK

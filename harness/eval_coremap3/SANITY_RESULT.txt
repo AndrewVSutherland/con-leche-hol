@@ -1,0 +1,38 @@
+probe	wrong translation	wrong HOL term	cases noticing / cases	of which by a different VALUE	noticed
+Array.set!	index off by one	LUPDATE a3 (a2 + 1) a1	234 / 1244	234	yes
+Array.set!	naive splice: TAKE i ++ [v] ++ DROP (i+1) (appends when i >= size)	TAKE a2 a1 ++ [a3] ++ DROP (a2 + 1) a1	990 / 1244	990	yes
+Array.push	cons instead of snoc	a2 :: a1	442 / 446	442	yes
+Array.range	one element too many	COUNT_LIST (a0 + 1)	46 / 46	46	yes
+Array.replicate	one element too many	REPLICATE (a1 + 1) a2	66 / 66	66	yes
+List.replicate@Char	one element too few	REPLICATE (a1 - 1) a2	36 / 40	36	yes
+Array.foldl	elements folded in reverse order	FOLDL a2 a3 (REVERSE a4)	199 / 302	199	yes
+GetElem.getElem@Array	index counted from the end	EL (LENGTH a5 - 1 - a6) a5	740 / 1083	740	yes
+GetElem.getElem@List	index off by one (with a default)	CL_List_getD a5 (a6 + 1) 424242	910 / 1083	910	yes
+Char.ofNat	no validity check (surrogates and values >= 0x110000 kept)	CL_Char_ofNatAux a0	95 / 1168	95	yes
+Char.ofNat	argument truncated to 32 bits first	CL_Char_ofNat (a0 MOD 4294967296)	22 / 1168	22	yes
+Char.ofNat	invalid code points become U+FFFD instead of U+0000	if a0 < 55296 \/ 57343 < a0 /\ a0 < 1114112 then CL_Char_ofNatAux a0 else CL_Char_ofNatAux 65533	95 / 1168	95	yes
+Char.ofNat	bound of the range above the surrogates off by one (0xE000 rejected)	if a0 < 55296 \/ 57344 < a0 /\ a0 < 1114112 then CL_Char_ofNatAux a0 else CL_Char_ofNatAux 0	1 / 1168	1	yes
+String.length	UTF-8 byte length instead of the number of characters	SUM (MAP (\c. if CL_Char_toNat c < 128 then 1 else if CL_Char_toNat c < 2048 then 2 else if CL_Char_toNat c < 65536 then 3 else 4) a0)	1220 / 1773	1220	yes
+String.startsWith	arguments swapped (s is a prefix of the pattern)	a1 <<= a2	182 / 2500	182	yes
+String.foldl	characters folded in reverse order	FOLDL a1 a2 (REVERSE a3)	190 / 300	190	yes
+HAppend.hAppend@String	operands swapped	a5 ++ a4	862 / 961	862	yes
+LE.le@UInt32	signed comparison	word_le a2 a3	160 / 576	160	yes
+LT.lt@UInt32	signed comparison	word_lt a2 a3	160 / 576	160	yes
+LE.le@UInt64	signed comparison	word_le a2 a3	80 / 196	80	yes
+LE.le@Nat	strict instead of non-strict	a2 < a3	24 / 576	24	yes
+LT.lt@Int	comparison of absolute values	ABS a2 < ABS a3	192 / 441	192	yes
+Std.HashMap.getD@Nat	key and default swapped	CL_HashMap_getD a4 a6 a5	421 / 489	421	yes
+Std.HashMap.size@Nat	largest key + 1 instead of the number of keys	if a4 = FEMPTY then 0 else MAX_SET (FDOM a4) + 1	165 / 253	165	yes
+Std.HashMap.isEmpty@Nat	at most one key	CARD (FDOM a4) <= 1	7 / 49	7	yes
+Std.HashSet.insert@Nat	insertion dropped	a3	293 / 441	293	yes
+Std.HashSet.contains@Expr	non-emptiness of the set instead of membership	~(a3 = FEMPTY)	463 / 730	463	yes
+List.mapIdx	index and element swapped	MAPi (\i x. a2 x i) a3	294 / 302	294	yes
+List.any	all instead of any	EVERY a2 a1	142 / 302	142	yes
+List.flatMap	results in reverse order	FLAT (REVERSE (MAP a2 a3))	156 / 302	156	yes
+List.zipIdx	indices start one too high	CL_List_zipIdx a1 (a2 + 1)	444 / 446	444	yes
+Nat.toDigits	base and number swapped	CL_Nat_toDigits a1 a0	239 / 245	239	yes
+Option.getD	the default is always returned	a2	25 / 32	25	yes
+Char.val	16-bit truncation	(w2w (n2w (CL_Char_toNat a0) : word16) : word32)	152 / 620	152	yes
+ToString.toString@Nat	hexadecimal	CL_Nat_toDigits 16 a2	292 / 302	292	yes
+Bind.bind@Option.const	the function is applied when the option is none	a5 7	21 / 240	21	yes
+guard@Option	branches swapped	if a2 then NONE else SOME ()	2 / 2	2	yes

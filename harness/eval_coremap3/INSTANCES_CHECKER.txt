@@ -1,0 +1,79 @@
+# occurrences	Lean constant	instance argument(s)
+4	Array.contains	(instBEqOfDecidableEq NestKey instDecidableEqNestKey)
+1	Array.foldlM	(Except.instMonad (Prod CheckError Nat))
+11	Bind.bind	(Monad.toBind $m $inst)
+1	Bind.bind	(Monad.toBind (Except (Prod CheckError Nat)) (Except.instMonad (Prod CheckError Nat)))
+698	Bind.bind	(Monad.toBind Cached.CheckCM (StateT.instMonad Cached.CState CheckM (Except.instMonad CheckError)))
+44	Bind.bind	(Monad.toBind Option instMonadOption)
+4	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection (Prod Expr (Prod (List Expr) Nat)) Expr (instBEqProd Expr (Prod (List Expr) Nat) Expr.instBEq (instBEqProd (List Expr) Nat (List.instBEq Expr Expr.instBEq) (instBEqOfDecidableEq Nat instDecidableEqNat))) (instHashableProd Expr (Prod (List Expr) Nat) instHashableExpr (instHashableProd (List Expr) Nat (instHashableList Expr instHashableExpr) instHashableNat)))
+6	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection (Prod Expr Expr) Bool (instBEqProd Expr Expr Expr.instBEq Expr.instBEq) (instHashableProd Expr Expr instHashableExpr instHashableExpr))
+2	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection (Prod Level Level) Bool (instBEqProd Level Level instBEqLevel instBEqLevel) (instHashableProd Level Level instHashableLevel instHashableLevel))
+6	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection (Prod Name (List Level)) Expr (instBEqProd Name (List Level) instBEqName (List.instBEq Level instBEqLevel)) (instHashableProd Name (List Level) instHashableName (instHashableList Level instHashableLevel)))
+3	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection (Prod Name (Prod Name (List Level))) Expr (instBEqProd Name (Prod Name (List Level)) instBEqName (instBEqProd Name (List Level) instBEqName (List.instBEq Level instBEqLevel))) (instHashableProd Name (Prod Name (List Level)) instHashableName (instHashableProd Name (List Level) instHashableName (instHashableList Level instHashableLevel))))
+28	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Expr Expr Expr.instBEq instHashableExpr)
+1	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Expr Nat Expr.instBEq instHashableExpr)
+1	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Expr Unit Expr.instBEq instHashableExpr)
+1	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Level Bool instBEqLevel instHashableLevel)
+2	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Level Level instBEqLevel instHashableLevel)
+1	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Name (Array Name) instBEqName instHashableName)
+1	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Name (Prod Nat ConstantInfo) instBEqName instHashableName)
+1	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Name (Prod Nat ProjTable) instBEqName instHashableName)
+1	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Name ConstantInfo instBEqName instHashableName)
+1	EmptyCollection.emptyCollection	(Std.HashMap.instEmptyCollection Name ProjTable instBEqName instHashableName)
+4	EmptyCollection.emptyCollection	(Std.HashSet.instEmptyCollection Expr Expr.instBEq instHashableExpr)
+1	EmptyCollection.emptyCollection	(Std.HashSet.instEmptyCollection Name instBEqName instHashableName)
+1	Functor.map	instFunctorOption
+7	GetElem.getElem	(Array.instGetElemNatLtSize Expr)
+1	GetElem.getElem	(List.instGetElemNatLtLength Expr)
+2	HAppend.hAppend	(Array.instHAppendList Name)
+1	HAppend.hAppend	(instHAppendOfAppend (Array Name) (Array.instAppend Name))
+1	HAppend.hAppend	(instHAppendOfAppend (List (Prod ConstantVal Nat)) (List.instAppend (Prod ConstantVal Nat)))
+1	HAppend.hAppend	(instHAppendOfAppend (List (Prod Name Expr)) (List.instAppend (Prod Name Expr)))
+1	HAppend.hAppend	(instHAppendOfAppend (List Char) (List.instAppend Char))
+4	HAppend.hAppend	(instHAppendOfAppend (List ConstantInfo) (List.instAppend ConstantInfo))
+21	HAppend.hAppend	(instHAppendOfAppend (List Expr) (List.instAppend Expr))
+5	HAppend.hAppend	(instHAppendOfAppend (List Name) (List.instAppend Name))
+1	HAppend.hAppend	(instHAppendOfAppend (List Nat) (List.instAppend Nat))
+2	HAppend.hAppend	(instHAppendOfAppend (List NestHole) (List.instAppend NestHole))
+1	HAppend.hAppend	(instHAppendOfAppend (List NestKey) (List.instAppend NestKey))
+2	HAppend.hAppend	(instHAppendOfAppend (List String) (List.instAppend String))
+255	HAppend.hAppend	(instHAppendOfAppend String instAppendString)
+81	LE.le	instLENat
+24	LE.le	instLEUInt32
+115	LT.lt	instLTNat
+1	LT.lt	instLTUInt32
+1	List.eraseDups	instBEqName
+1	List.filterMapM	instMonadOption
+2	List.forM	(Except.instMonad CheckError)
+2	List.mapM	(StateT.instMonad Cached.CState CheckM (Except.instMonad CheckError))
+4	List.mapM	instMonadOption
+2	List.sum	instAddNat | (Zero.ofOfNat0 Nat (instOfNatNat 0))
+15	MonadExcept.throw	(instMonadExceptOfMonadExceptOf CheckError $m $inst)
+1	MonadExcept.throw	(instMonadExceptOfMonadExceptOf CheckError (Except CheckError) (instMonadExceptOfExcept CheckError))
+195	MonadExcept.throw	(instMonadExceptOfMonadExceptOf CheckError Cached.CheckCM (StateT.instMonadExceptOf Cached.CState CheckM (Except.instMonad CheckError) CheckError (instMonadExceptOfExcept CheckError)))
+4	MonadState.get	(instMonadStateOfMonadStateOf Cached.CState Cached.CheckCM (instMonadStateOfStateTOfMonad Cached.CState CheckM (Except.instMonad CheckError)))
+6	MonadState.modifyGet	(instMonadStateOfMonadStateOf Cached.CState Cached.CheckCM (instMonadStateOfStateTOfMonad Cached.CState CheckM (Except.instMonad CheckError)))
+12	Pure.pure	(Applicative.toPure $m (Monad.toApplicative $m $inst))
+1	Pure.pure	(Applicative.toPure (Except (Prod CheckError Nat)) (Monad.toApplicative (Except (Prod CheckError Nat)) (Except.instMonad (Prod CheckError Nat))))
+2	Pure.pure	(Applicative.toPure (Except CheckError) (Monad.toApplicative (Except CheckError) (Except.instMonad CheckError)))
+479	Pure.pure	(Applicative.toPure Cached.CheckCM (Monad.toApplicative Cached.CheckCM (StateT.instMonad Cached.CState CheckM (Except.instMonad CheckError))))
+18	Pure.pure	(Applicative.toPure Option (Alternative.toApplicative Option instAlternativeOption))
+2	Std.HashMap.getD	instBEqName | instHashableName
+2	Std.HashMap.isEmpty	instBEqName | instHashableName
+2	Std.HashMap.size	(instBEqProd Expr (Prod (List Expr) Nat) Expr.instBEq (instBEqProd (List Expr) Nat (List.instBEq Expr Expr.instBEq) (instBEqOfDecidableEq Nat instDecidableEqNat))) | (instHashableProd Expr (Prod (List Expr) Nat) instHashableExpr (instHashableProd (List Expr) Nat (instHashableList Expr instHashableExpr) instHashableNat))
+1	Std.HashMap.size	instBEqName | instHashableName
+2	Std.HashSet.contains	Expr.instBEq | instHashableExpr
+2	Std.HashSet.contains	instBEqName | instHashableName
+1	Std.HashSet.insert	Expr.instBEq | instHashableExpr
+1	Std.HashSet.insert	instBEqName | instHashableName
+2	String.startsWith	(String.Slice.Pattern.ForwardSliceSearcher.instForwardPattern_1 "ax")
+4	ToString.toString	(instToStringList Name Name.instToString)
+121	ToString.toString	Name.instToString
+1	ToString.toString	instToStringBool
+20	ToString.toString	instToStringNat
+225	ToString.toString	instToStringString
+1	guard	instAlternativeOption
+8	modify	(instMonadStateOfMonadStateOf Cached.CState Cached.CheckCM (instMonadStateOfStateTOfMonad Cached.CState CheckM (Except.instMonad CheckError)))
+# the 10 definitions generic in the monad ({m} [Monad m] [MonadExceptOf CheckError m]): instance arguments at their call sites outside these definitions
+1	(call of a monad-generic definition)	(StateT.instMonad Cached.CState CheckM (Except.instMonad CheckError))
+58	(call of a monad-generic definition)	(StateT.instMonad Cached.CState CheckM (Except.instMonad CheckError)) | (StateT.instMonadExceptOf Cached.CState CheckM (Except.instMonad CheckError) CheckError (instMonadExceptOfExcept CheckError))

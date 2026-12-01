@@ -1,0 +1,19 @@
+/-! Template used by harness/regen_check.sh (the imports of the tier's Export.lean are prepended and the output path filled in).
+Rebuilds the declaration-range file that harness/t2/gen.py and harness/t3/gen3.py read (/root/graph/T2.jsonl, /root/graph/T3.jsonl in
+the original run; those files are not in the repository): one JSON object {name, file, line_start, line_end} per declaration of a
+ConLeche module, from Lean's own declaration ranges.  The generators use it for the theory of a declaration (its file), the order
+inside a theory (line_start) and the `(* Lean: name  file:a-b *)` pointers. -/
+open Lean Meta Elab Command
+
+run_cmd do
+  let env ← getEnv
+  let mut out : Array String := #[]
+  for (n, _) in env.constants.toList do
+    let some idx := env.getModuleIdxFor? n | continue
+    let m := env.header.moduleNames[idx.toNat]!
+    unless (`ConLeche).isPrefixOf m do continue
+    let some r ← findDeclarationRanges? n | continue
+    let file := "/".intercalate (m.components.map (·.toString)) ++ ".lean"
+    out := out.push (Json.compress (Json.mkObj [("name", Json.str (n.toString (escape := false))), ("file", Json.str file),
+      ("line_start", Json.num r.range.pos.line), ("line_end", Json.num r.range.endPos.line)]))
+  IO.FS.writeFile "@OUT@" ("\n".intercalate out.toList ++ "\n")

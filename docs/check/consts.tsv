@@ -1,0 +1,319 @@
+Frag_Prelude	List_filterMap	:('b -> 'a option) -> 'b list -> 'a list
+Frag_Prelude	List_getD	:'a list -> num -> 'a -> 'a
+Frag_Prelude	Option_getD	:'a option -> 'a -> 'a
+FragT_Level	LevelOracle	:oracle -> bool
+FragT_Level	Level_CASE	:Level -> 'a -> (Level -> 'a) -> (Level -> Level -> 'a) -> (Level -> Level -> 'a) -> (string -> 'a) -> 'a
+FragT_Level	Level_eqList	:oracle -> Level list -> Level list -> bool
+FragT_Level	Level_eval	:(string -> num) -> Level -> num
+FragT_Level	Level_imax	:Level -> Level -> Level
+FragT_Level	Level_imaxNat	:num -> num -> num
+FragT_Level	Level_lookupLevel	:string list -> Level list -> string -> Level
+FragT_Level	Level_max	:Level -> Level -> Level
+FragT_Level	Level_param	:string -> Level
+FragT_Level	Level_size	:Level -> num
+FragT_Level	Level_subst	:string list -> Level list -> Level -> Level
+FragT_Level	Level_succ	:Level -> Level
+FragT_Level	Level_zero	:Level
+FragT_Level	oracle_CASE	:oracle -> ((Level -> Level -> bool) -> (Level -> Level -> bool) -> 'a) -> 'a
+FragT_Level	oracle_size	:oracle -> num
+FragT_Level	recordtype.oracle	:(Level -> Level -> bool) -> (Level -> Level -> bool) -> oracle
+FragT_Level	recordtype.oracle.seldef.eq	:oracle -> Level -> Level -> bool
+FragT_Level	recordtype.oracle.seldef.eq_fupd	:((Level -> Level -> bool) -> Level -> Level -> bool) -> oracle -> oracle
+FragT_Level	recordtype.oracle.seldef.le	:oracle -> Level -> Level -> bool
+FragT_Level	recordtype.oracle.seldef.le_fupd	:((Level -> Level -> bool) -> Level -> Level -> bool) -> oracle -> oracle
+FragT_Lib	SetLib	:'V lib -> bool
+FragT_Lib	SetLib_IsTy	:'V lib -> 'V -> bool
+FragT_Lib	SetLib_Strict	:'V lib -> 'V -> bool
+FragT_Lib	SetLib_lamR	:'V lib -> bool -> 'V -> ('V -> 'V) -> 'V
+FragT_Lib	SetLib_lamV	:'V lib -> 'V -> ('V -> 'V) -> 'V
+FragT_Lib	SetLib_piProp	:'V lib -> 'V -> ('V -> 'V) -> 'V
+FragT_Lib	SetLib_piR	:'V lib -> bool -> 'V -> ('V -> 'V) -> 'V
+FragT_Lib	SetLib_piV	:'V lib -> 'V -> ('V -> 'V) -> 'V
+FragT_Lib	SetLib_propB	:'V lib -> 'V -> ('V -> 'V) -> bool
+FragT_Lib	SetLib_ptB	:'V lib -> 'V -> ('V -> 'V) -> bool
+FragT_Lib	SetLib_truthVal	:'V lib -> bool -> 'V
+FragT_Lib	SetLib_typeU	:'V lib -> num -> 'V
+FragT_Lib	lib_CASE	:'V lib -> (('V -> 'V -> bool) -> ('V -> ('V -> bool) -> 'V) -> 'V -> 'V -> (num -> 'V) -> (('V -> 'V) -> 'V -> 'V) -> ('V -> ('V -> 'V) -> 'V) -> ('V -> 'V -> 'V) -> ('V -> 'V -> 'V) -> ('V -> 'V) -> ('V -> 'V) -> (('V -> 'V) -> 'V -> 'V) -> (num -> 'V) -> 'V -> ('V list -> 'V) -> (num -> 'V -> 'V) -> 'a) -> 'a
+FragT_Lib	lib_size	:('V -> num) -> 'V lib -> num
+FragT_Lib	recordtype.lib	:('V -> 'V -> bool) -> ('V -> ('V -> bool) -> 'V) -> 'V -> 'V -> (num -> 'V) -> (('V -> 'V) -> 'V -> 'V) -> ('V -> ('V -> 'V) -> 'V) -> ('V -> 'V -> 'V) -> ('V -> 'V -> 'V) -> ('V -> 'V) -> ('V -> 'V) -> (('V -> 'V) -> 'V -> 'V) -> (num -> 'V) -> 'V -> ('V list -> 'V) -> (num -> 'V -> 'V) -> 'V lib
+FragT_Lib	recordtype.lib.seldef.Mem	:'V lib -> 'V -> 'V -> bool
+FragT_Lib	recordtype.lib.seldef.Mem_fupd	:(('V -> 'V -> bool) -> 'V -> 'V -> bool) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.app	:'V lib -> 'V -> 'V -> 'V
+FragT_Lib	recordtype.lib.seldef.app_fupd	:(('V -> 'V -> 'V) -> 'V -> 'V -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.graph	:'V lib -> ('V -> 'V) -> 'V -> 'V
+FragT_Lib	recordtype.lib.seldef.graph_fupd	:((('V -> 'V) -> 'V -> 'V) -> ('V -> 'V) -> 'V -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.image	:'V lib -> ('V -> 'V) -> 'V -> 'V
+FragT_Lib	recordtype.lib.seldef.image_fupd	:((('V -> 'V) -> 'V -> 'V) -> ('V -> 'V) -> 'V -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.nat	:'V lib -> num -> 'V
+FragT_Lib	recordtype.lib.seldef.nat_fupd	:((num -> 'V) -> num -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.omega	:'V lib -> 'V
+FragT_Lib	recordtype.lib.seldef.omega_fupd	:('V -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.one	:'V lib -> 'V
+FragT_Lib	recordtype.lib.seldef.one_fupd	:('V -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.piSet	:'V lib -> 'V -> ('V -> 'V) -> 'V
+FragT_Lib	recordtype.lib.seldef.piSet_fupd	:(('V -> ('V -> 'V) -> 'V) -> 'V -> ('V -> 'V) -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.power	:'V lib -> 'V -> 'V
+FragT_Lib	recordtype.lib.seldef.power_fupd	:(('V -> 'V) -> 'V -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.pt	:'V lib -> 'V
+FragT_Lib	recordtype.lib.seldef.pt_fupd	:('V -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.sUnion	:'V lib -> 'V -> 'V
+FragT_Lib	recordtype.lib.seldef.sUnion_fupd	:(('V -> 'V) -> 'V -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.sep	:'V lib -> 'V -> ('V -> bool) -> 'V
+FragT_Lib	recordtype.lib.seldef.sep_fupd	:(('V -> ('V -> bool) -> 'V) -> 'V -> ('V -> bool) -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.tag	:'V lib -> num -> 'V -> 'V
+FragT_Lib	recordtype.lib.seldef.tag_fupd	:((num -> 'V -> 'V) -> num -> 'V -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.tuple	:'V lib -> 'V list -> 'V
+FragT_Lib	recordtype.lib.seldef.tuple_fupd	:(('V list -> 'V) -> 'V list -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.univv	:'V lib -> num -> 'V
+FragT_Lib	recordtype.lib.seldef.univv_fupd	:((num -> 'V) -> num -> 'V) -> 'V lib -> 'V lib
+FragT_Lib	recordtype.lib.seldef.upair	:'V lib -> 'V -> 'V -> 'V
+FragT_Lib	recordtype.lib.seldef.upair_fupd	:(('V -> 'V -> 'V) -> 'V -> 'V -> 'V) -> 'V lib -> 'V lib
+FragT_Univ	UnivLib	:'V lib -> bool
+FragT_IndLib	IndLib	:'V lib -> bool
+FragT_Syntax	Expr_CASE	:Expr -> (num -> 'a) -> (Level -> 'a) -> (string -> Level list -> 'a) -> (Expr -> Expr -> 'a) -> (Expr -> Expr -> 'a) -> (Expr -> Expr -> 'a) -> (Expr -> Expr -> Expr -> 'a) -> 'a
+FragT_Syntax	Expr_app	:Expr -> Expr -> Expr
+FragT_Syntax	Expr_bvar	:num -> Expr
+FragT_Syntax	Expr_const	:string -> Level list -> Expr
+FragT_Syntax	Expr_hasPis	:Expr -> num -> bool
+FragT_Syntax	Expr_inst	:Expr -> Expr -> num -> Expr
+FragT_Syntax	Expr_instChain	:Expr -> Expr list -> Expr
+FragT_Syntax	Expr_instChainAt	:Expr -> Expr list -> num -> Expr
+FragT_Syntax	Expr_instL	:string list -> Level list -> Expr -> Expr
+FragT_Syntax	Expr_lam	:Expr -> Expr -> Expr
+FragT_Syntax	Expr_letE	:Expr -> Expr -> Expr -> Expr
+FragT_Syntax	Expr_liftN	:num -> Expr -> num -> Expr
+FragT_Syntax	Expr_mkAppN	:Expr -> Expr list -> Expr
+FragT_Syntax	Expr_pi	:Expr -> Expr -> Expr
+FragT_Syntax	Expr_piDomains	:Expr -> Expr list -> Expr list option
+FragT_Syntax	Expr_piResidual	:Expr -> Expr list -> Expr option
+FragT_Syntax	Expr_size	:Expr -> num
+FragT_Syntax	Expr_sort	:Level -> Expr
+FragT_Scope	Expr_closedAt	:num -> Expr -> bool
+FragT_Scope	Expr_consts	:Expr -> string list
+FragT_Scope	Expr_lparamsIn	:string list -> Expr -> bool
+FragT_Scope	Expr_usesVar	:num -> Expr -> bool
+FragT_Scope	Level_paramsIn	:string list -> Level -> bool
+FragT_Spec	CtorSpec_CASE	:CtorSpec -> (string -> Field list -> Expr list -> 'a) -> 'a
+FragT_Spec	CtorSpec_size	:CtorSpec -> num
+FragT_Spec	Field_CASE	:Field -> (Expr -> 'a) -> (Expr list -> Expr list -> 'a) -> 'a -> 'a
+FragT_Spec	Field_container	:Field
+FragT_Spec	Field_isRec	:Field -> bool
+FragT_Spec	Field_ordinary	:Expr -> Field
+FragT_Spec	Field_reflexive	:Expr list -> Expr list -> Field
+FragT_Spec	Field_size	:Field -> num
+FragT_Spec	IndBase_CASE	:IndBase -> (string -> string list -> Expr list -> Expr list -> Level -> CtorSpec list -> string -> bool -> string -> 'a) -> 'a
+FragT_Spec	IndBase_size	:IndBase -> num
+FragT_Spec	IndBase_spec	:IndBase -> IndSpec
+FragT_Spec	IndSpec_CASE	:IndSpec -> (IndBase -> NestInfo option -> 'a) -> 'a
+FragT_Spec	IndSpec_size	:IndSpec -> num
+FragT_Spec	NestInfo_CASE	:NestInfo -> (IndBase -> Level list -> Expr list -> num -> Expr list -> string -> 'a) -> 'a
+FragT_Spec	NestInfo_KS	:NestInfo -> IndSpec
+FragT_Spec	NestInfo_Positive	:NestInfo -> bool
+FragT_Spec	NestInfo_isMember	:NestInfo -> num -> Field -> bool
+FragT_Spec	NestInfo_memberLevel	:NestInfo -> Level
+FragT_Spec	NestInfo_memberVar	:NestInfo -> num -> num
+FragT_Spec	NestInfo_nK	:NestInfo -> num
+FragT_Spec	NestInfo_nPK	:NestInfo -> num
+FragT_Spec	NestInfo_size	:NestInfo -> num
+FragT_Spec	recordtype.CtorSpec	:string -> Field list -> Expr list -> CtorSpec
+FragT_Spec	recordtype.CtorSpec.seldef.fields	:CtorSpec -> Field list
+FragT_Spec	recordtype.CtorSpec.seldef.fields_fupd	:(Field list -> Field list) -> CtorSpec -> CtorSpec
+FragT_Spec	recordtype.CtorSpec.seldef.idx	:CtorSpec -> Expr list
+FragT_Spec	recordtype.CtorSpec.seldef.idx_fupd	:(Expr list -> Expr list) -> CtorSpec -> CtorSpec
+FragT_Spec	recordtype.CtorSpec.seldef.name	:CtorSpec -> string
+FragT_Spec	recordtype.CtorSpec.seldef.name_fupd	:(string -> string) -> CtorSpec -> CtorSpec
+FragT_Spec	recordtype.IndBase	:string -> string list -> Expr list -> Expr list -> Level -> CtorSpec list -> string -> bool -> string -> IndBase
+FragT_Spec	recordtype.IndBase.seldef.ctors	:IndBase -> CtorSpec list
+FragT_Spec	recordtype.IndBase.seldef.ctors_fupd	:(CtorSpec list -> CtorSpec list) -> IndBase -> IndBase
+FragT_Spec	recordtype.IndBase.seldef.elim	:IndBase -> string
+FragT_Spec	recordtype.IndBase.seldef.elim_fupd	:(string -> string) -> IndBase -> IndBase
+FragT_Spec	recordtype.IndBase.seldef.indices	:IndBase -> Expr list
+FragT_Spec	recordtype.IndBase.seldef.indices_fupd	:(Expr list -> Expr list) -> IndBase -> IndBase
+FragT_Spec	recordtype.IndBase.seldef.large	:IndBase -> bool
+FragT_Spec	recordtype.IndBase.seldef.large_fupd	:(bool -> bool) -> IndBase -> IndBase
+FragT_Spec	recordtype.IndBase.seldef.lparams	:IndBase -> string list
+FragT_Spec	recordtype.IndBase.seldef.lparams_fupd	:(string list -> string list) -> IndBase -> IndBase
+FragT_Spec	recordtype.IndBase.seldef.name	:IndBase -> string
+FragT_Spec	recordtype.IndBase.seldef.name_fupd	:(string -> string) -> IndBase -> IndBase
+FragT_Spec	recordtype.IndBase.seldef.params	:IndBase -> Expr list
+FragT_Spec	recordtype.IndBase.seldef.params_fupd	:(Expr list -> Expr list) -> IndBase -> IndBase
+FragT_Spec	recordtype.IndBase.seldef.recName	:IndBase -> string
+FragT_Spec	recordtype.IndBase.seldef.recName_fupd	:(string -> string) -> IndBase -> IndBase
+FragT_Spec	recordtype.IndBase.seldef.sort	:IndBase -> Level
+FragT_Spec	recordtype.IndBase.seldef.sort_fupd	:(Level -> Level) -> IndBase -> IndBase
+FragT_Spec	recordtype.IndSpec	:IndBase -> NestInfo option -> IndSpec
+FragT_Spec	recordtype.IndSpec.seldef.nest	:IndSpec -> NestInfo option
+FragT_Spec	recordtype.IndSpec.seldef.nest_fupd	:(NestInfo option -> NestInfo option) -> IndSpec -> IndSpec
+FragT_Spec	recordtype.IndSpec.seldef.toIndBase	:IndSpec -> IndBase
+FragT_Spec	recordtype.IndSpec.seldef.toIndBase_fupd	:(IndBase -> IndBase) -> IndSpec -> IndSpec
+FragT_Spec	recordtype.NestInfo	:IndBase -> Level list -> Expr list -> num -> Expr list -> string -> NestInfo
+FragT_Spec	recordtype.NestInfo.seldef.K	:NestInfo -> IndBase
+FragT_Spec	recordtype.NestInfo.seldef.K_fupd	:(IndBase -> IndBase) -> NestInfo -> NestInfo
+FragT_Spec	recordtype.NestInfo.seldef.args	:NestInfo -> Expr list
+FragT_Spec	recordtype.NestInfo.seldef.args_fupd	:(Expr list -> Expr list) -> NestInfo -> NestInfo
+FragT_Spec	recordtype.NestInfo.seldef.aux	:NestInfo -> string
+FragT_Spec	recordtype.NestInfo.seldef.aux_fupd	:(string -> string) -> NestInfo -> NestInfo
+FragT_Spec	recordtype.NestInfo.seldef.idx	:NestInfo -> Expr list
+FragT_Spec	recordtype.NestInfo.seldef.idx_fupd	:(Expr list -> Expr list) -> NestInfo -> NestInfo
+FragT_Spec	recordtype.NestInfo.seldef.lsK	:NestInfo -> Level list
+FragT_Spec	recordtype.NestInfo.seldef.lsK_fupd	:(Level list -> Level list) -> NestInfo -> NestInfo
+FragT_Spec	recordtype.NestInfo.seldef.p	:NestInfo -> num
+FragT_Spec	recordtype.NestInfo.seldef.p_fupd	:(num -> num) -> NestInfo -> NestInfo
+FragT_Env	ConstInfo_CASE	:ConstInfo -> (string list -> Expr -> ConstKind -> 'a) -> 'a
+FragT_Env	ConstInfo_size	:ConstInfo -> num
+FragT_Env	ConstInfo_valueQ	:ConstInfo -> Expr option
+FragT_Env	ConstKind_CASE	:ConstKind -> (Expr -> 'a) -> (num -> num -> string list -> IndSpec -> 'a) -> (string -> num -> num -> 'a) -> (num -> num -> num -> num -> RecRule list -> 'a) -> 'a -> 'a
+FragT_Env	ConstKind_assumed	:ConstKind
+FragT_Env	ConstKind_ctor	:string -> num -> num -> ConstKind
+FragT_Env	ConstKind_defn	:Expr -> ConstKind
+FragT_Env	ConstKind_induct	:num -> num -> string list -> IndSpec -> ConstKind
+FragT_Env	ConstKind_recursor	:num -> num -> num -> num -> RecRule list -> ConstKind
+FragT_Env	ConstKind_size	:ConstKind -> num
+FragT_Env	ConstKind_valueQ	:ConstKind -> Expr option
+FragT_Env	Env_CASE	:Env -> ((string # ConstInfo) list -> 'a) -> 'a
+FragT_Env	Env_add	:Env -> string -> ConstInfo -> Env
+FragT_Env	Env_empty	:Env
+FragT_Env	Env_findQ	:Env -> string -> ConstInfo option
+FragT_Env	Env_size	:Env -> num
+FragT_Env	RecRule_CASE	:RecRule -> (string -> num -> Expr -> (Level list # Expr list) option -> bool -> 'a) -> 'a
+FragT_Env	RecRule_size	:RecRule -> num
+FragT_Env	recordtype.ConstInfo	:string list -> Expr -> ConstKind -> ConstInfo
+FragT_Env	recordtype.ConstInfo.seldef.kind	:ConstInfo -> ConstKind
+FragT_Env	recordtype.ConstInfo.seldef.kind_fupd	:(ConstKind -> ConstKind) -> ConstInfo -> ConstInfo
+FragT_Env	recordtype.ConstInfo.seldef.lparams	:ConstInfo -> string list
+FragT_Env	recordtype.ConstInfo.seldef.lparams_fupd	:(string list -> string list) -> ConstInfo -> ConstInfo
+FragT_Env	recordtype.ConstInfo.seldef.type	:ConstInfo -> Expr
+FragT_Env	recordtype.ConstInfo.seldef.type_fupd	:(Expr -> Expr) -> ConstInfo -> ConstInfo
+FragT_Env	recordtype.Env	:(string # ConstInfo) list -> Env
+FragT_Env	recordtype.Env.seldef.consts	:Env -> (string # ConstInfo) list
+FragT_Env	recordtype.Env.seldef.consts_fupd	:((string # ConstInfo) list -> (string # ConstInfo) list) -> Env -> Env
+FragT_Env	recordtype.RecRule	:string -> num -> Expr -> (Level list # Expr list) option -> bool -> RecRule
+FragT_Env	recordtype.RecRule.seldef.ctor	:RecRule -> string
+FragT_Env	recordtype.RecRule.seldef.ctor_fupd	:(string -> string) -> RecRule -> RecRule
+FragT_Env	recordtype.RecRule.seldef.inst	:RecRule -> (Level list # Expr list) option
+FragT_Env	recordtype.RecRule.seldef.inst_fupd	:((Level list # Expr list) option -> (Level list # Expr list) option) -> RecRule -> RecRule
+FragT_Env	recordtype.RecRule.seldef.k	:RecRule -> bool
+FragT_Env	recordtype.RecRule.seldef.k_fupd	:(bool -> bool) -> RecRule -> RecRule
+FragT_Env	recordtype.RecRule.seldef.nfields	:RecRule -> num
+FragT_Env	recordtype.RecRule.seldef.nfields_fupd	:(num -> num) -> RecRule -> RecRule
+FragT_Env	recordtype.RecRule.seldef.rhs	:RecRule -> Expr
+FragT_Env	recordtype.RecRule.seldef.rhs_fupd	:(Expr -> Expr) -> RecRule -> RecRule
+FragT_Rules	DefEq	:oracle -> Env -> Expr list -> Expr -> Expr -> bool
+FragT_Rules	DefEqIn	:oracle -> Env -> Expr list -> Expr -> Expr -> Expr -> bool
+FragT_Rules	DefEqLams	:oracle -> Env -> Expr list -> Expr -> Expr -> bool
+FragT_Rules	Infer	:oracle -> Env -> Expr list -> Expr -> Expr -> bool
+FragT_Rules	Red	:oracle -> Env -> Expr list -> Expr -> Expr -> bool
+FragT_Interp	cons	:'V -> (num -> 'V) -> num -> 'V
+FragT_Interp	interp	:'V lib -> (string -> num list -> 'V) -> (string -> num) -> (num -> 'V) -> Expr -> 'V
+FragT_EnvModel	TeleFit	:'V lib -> (string -> num list -> 'V) -> (string -> num) -> (num -> 'V) -> Expr -> Expr list -> bool
+FragT_EnvModel	TeleFitV	:'V lib -> (string -> num list -> 'V) -> (string -> num) -> (num -> 'V) -> Expr -> 'V list -> bool
+FragT_EnvModel	appList	:'V lib -> 'V -> 'V list -> 'V
+FragT_EnvModel	piBodyV	:(num -> 'V) -> Expr -> 'V list -> (Expr # (num -> 'V)) option
+FragT_IsModel	Expr_args	:Expr -> Expr list
+FragT_IsModel	Expr_head	:Expr -> Expr
+FragT_IsModel	Expr_headVarQ	:Expr -> num option
+FragT_IsModel	Expr_motivePos	:Expr -> num option
+FragT_IsModel	Expr_piConcl	:Expr -> Expr
+FragT_IsModel	Expr_piCount	:Expr -> num
+FragT_IsModel	Expr_piDomQ	:Expr -> num -> Expr option
+FragT_IsModel	IsModel	:'V lib -> (string -> num list -> 'V) -> (string -> ConstInfo -> bool) -> bool
+FragT_IsModel	ModelOf	:'V lib -> (string -> num list -> 'V) -> string -> ConstInfo -> bool
+FragT_IsModel	RuleHolds	:'V lib -> (string -> num list -> 'V) -> (string -> num) -> 'V -> Expr -> num -> num -> RecRule -> bool
+FragT_IsModel	base	:'V lib -> num -> 'V
+FragT_IsModel	conclV	:'V lib -> (num -> 'V) -> Expr -> Expr # (num -> 'V)
+FragT_IsModel	minorsOf	:Expr -> num -> num -> num list
+FragT_IsModel	valOf	:string list -> num list -> string -> num
+FragT_Decl	CtorSpec_recFields	:CtorSpec -> (num # Field) list
+FragT_Decl	DefOk	:oracle -> Env -> string -> ConstInfo -> bool
+FragT_Decl	Expr_Scoped	:Env -> string list -> num -> Expr -> bool
+FragT_Decl	Expr_atCtx	:num -> num -> num -> num -> num -> Expr -> Expr
+FragT_Decl	Expr_liftCtx	:(num -> Expr -> Expr) -> Expr list -> Expr list
+FragT_Decl	Expr_mkLams	:Expr list -> Expr -> Expr
+FragT_Decl	Expr_mkPis	:Expr list -> Expr -> Expr
+FragT_Decl	Expr_varsAt	:num -> num -> Expr list
+FragT_Decl	IndOk	:oracle -> Env -> IndSpec -> bool
+FragT_Decl	IndSpec_FieldBound	:oracle -> IndSpec -> Level -> bool
+FragT_Decl	IndSpec_NestScoped	:IndSpec -> Env -> bool
+FragT_Decl	IndSpec_NeverProp	:oracle -> IndSpec -> bool
+FragT_Decl	IndSpec_Ok	:oracle -> IndSpec -> Env -> bool
+FragT_Decl	IndSpec_OkN	:oracle -> IndSpec -> NestInfo -> Env -> bool
+FragT_Decl	IndSpec_Scoped	:IndSpec -> Env -> bool
+FragT_Decl	IndSpec_SubsingletonField	:oracle -> IndSpec -> Level -> num -> Expr list -> bool
+FragT_Decl	IndSpec_classArgs	:IndSpec -> NestInfo -> num -> Expr list
+FragT_Decl	IndSpec_classCtor	:IndSpec -> NestInfo -> CtorSpec -> CtorSpec
+FragT_Decl	IndSpec_classField	:IndSpec -> NestInfo -> num -> Field -> Field
+FragT_Decl	IndSpec_classFields	:IndSpec -> NestInfo -> Field list -> Field list
+FragT_Decl	IndSpec_classTy	:IndSpec -> NestInfo -> num -> Expr
+FragT_Decl	IndSpec_ctorInfo	:IndSpec -> CtorSpec -> ConstInfo
+FragT_Decl	IndSpec_ctorType	:IndSpec -> CtorSpec -> Expr
+FragT_Decl	IndSpec_ell	:IndSpec -> Level
+FragT_Decl	IndSpec_envCtors	:IndSpec -> Env -> Env
+FragT_Decl	IndSpec_envInd	:IndSpec -> Env -> Env
+FragT_Decl	IndSpec_extrasN	:IndSpec -> NestInfo -> Expr list
+FragT_Decl	IndSpec_famAt	:IndSpec -> num -> Expr list -> Expr
+FragT_Decl	IndSpec_famVars	:IndSpec -> num -> Expr
+FragT_Decl	IndSpec_fieldCtx	:IndSpec -> Field list -> Expr list
+FragT_Decl	IndSpec_fieldCtxAt	:IndSpec -> CtorSpec -> num -> Expr list
+FragT_Decl	IndSpec_fieldDom	:IndSpec -> num -> Field -> Expr
+FragT_Decl	IndSpec_fieldNoRecDep	:Field list -> Field -> bool
+FragT_Decl	IndSpec_fieldScoped	:IndSpec -> Env -> num -> Field -> bool
+FragT_Decl	IndSpec_ihCtx	:CtorSpec -> num -> Expr list
+FragT_Decl	IndSpec_ihCtxAt	:CtorSpec -> num -> Expr list
+FragT_Decl	IndSpec_ihTy	:num -> num -> num -> num -> Field -> Expr
+FragT_Decl	IndSpec_ihVal	:IndSpec -> num -> num -> Field -> Expr
+FragT_Decl	IndSpec_ihValN	:IndSpec -> NestInfo -> num -> num -> Field -> Expr
+FragT_Decl	IndSpec_indInfo	:IndSpec -> ConstInfo
+FragT_Decl	IndSpec_indType	:IndSpec -> Expr
+FragT_Decl	IndSpec_indicesAt	:IndSpec -> num -> Expr list
+FragT_Decl	IndSpec_install	:IndSpec -> Env -> Env
+FragT_Decl	IndSpec_installN	:IndSpec -> NestInfo -> Env -> Env
+FragT_Decl	IndSpec_isK	:IndSpec -> bool
+FragT_Decl	IndSpec_lvls	:IndSpec -> Level list
+FragT_Decl	IndSpec_minorTy	:IndSpec -> CtorSpec -> num -> Expr
+FragT_Decl	IndSpec_minorTyK	:IndSpec -> NestInfo -> CtorSpec -> num -> Expr
+FragT_Decl	IndSpec_minorTyN	:IndSpec -> CtorSpec -> num -> Expr
+FragT_Decl	IndSpec_minorsCtx	:IndSpec -> Expr list
+FragT_Decl	IndSpec_minorsCtxK	:IndSpec -> NestInfo -> Expr list
+FragT_Decl	IndSpec_minorsCtxN	:IndSpec -> Expr list
+FragT_Decl	IndSpec_motiveTy	:IndSpec -> Expr
+FragT_Decl	IndSpec_motiveTy1	:IndSpec -> NestInfo -> Expr
+FragT_Decl	IndSpec_n	:IndSpec -> num
+FragT_Decl	IndSpec_nI	:IndSpec -> num
+FragT_Decl	IndSpec_nP	:IndSpec -> num
+FragT_Decl	IndSpec_oN	:IndSpec -> NestInfo -> num
+FragT_Decl	IndSpec_rec1Ctx	:IndSpec -> NestInfo -> Expr list
+FragT_Decl	IndSpec_rec1Info	:IndSpec -> NestInfo -> ConstInfo
+FragT_Decl	IndSpec_rec1Type	:IndSpec -> NestInfo -> Expr
+FragT_Decl	IndSpec_recCtxN	:IndSpec -> NestInfo -> Expr list
+FragT_Decl	IndSpec_recInfo	:IndSpec -> ConstInfo
+FragT_Decl	IndSpec_recInfoN	:IndSpec -> NestInfo -> ConstInfo
+FragT_Decl	IndSpec_recLparams	:IndSpec -> string list
+FragT_Decl	IndSpec_recLvls	:IndSpec -> Level list
+FragT_Decl	IndSpec_recType	:IndSpec -> Expr
+FragT_Decl	IndSpec_recTypeN	:IndSpec -> NestInfo -> Expr
+FragT_Decl	IndSpec_rule1BodyTy	:IndSpec -> NestInfo -> CtorSpec -> Expr
+FragT_Decl	IndSpec_rule1Rhs	:IndSpec -> NestInfo -> CtorSpec -> num -> Expr
+FragT_Decl	IndSpec_rule1Type	:IndSpec -> NestInfo -> CtorSpec -> Expr
+FragT_Decl	IndSpec_ruleBodyTy	:IndSpec -> CtorSpec -> Expr
+FragT_Decl	IndSpec_ruleBodyTyN	:IndSpec -> NestInfo -> CtorSpec -> Expr
+FragT_Decl	IndSpec_ruleCtx	:IndSpec -> CtorSpec -> Expr list
+FragT_Decl	IndSpec_ruleCtxN	:IndSpec -> NestInfo -> CtorSpec -> Expr list
+FragT_Decl	IndSpec_ruleRhs	:IndSpec -> CtorSpec -> num -> Expr
+FragT_Decl	IndSpec_ruleRhsN	:IndSpec -> NestInfo -> CtorSpec -> num -> Expr
+FragT_Decl	IndSpec_ruleType	:IndSpec -> CtorSpec -> Expr
+FragT_Decl	IndSpec_ruleTypeN	:IndSpec -> NestInfo -> CtorSpec -> Expr
+FragT_Decl	IndSpec_rules	:IndSpec -> RecRule list
+FragT_Decl	IndSpec_rules1	:IndSpec -> NestInfo -> RecRule list
+FragT_Decl	IndSpec_rulesN	:IndSpec -> NestInfo -> RecRule list
+FragT_Decl	ThmOk	:oracle -> Env -> string -> ConstInfo -> Expr -> bool
+FragT_Modular	Checks	:oracle -> Env -> Decl list -> bool
+FragT_Modular	Decl_CASE	:Decl -> (string -> ConstInfo -> 'a) -> (string -> ConstInfo -> Expr -> 'a) -> (IndSpec -> 'a) -> (string -> string list -> Expr -> 'a) -> 'a
+FragT_Modular	Decl_Ok	:oracle -> Env -> Decl -> bool
+FragT_Modular	Decl_apply	:Decl -> Env -> Env
+FragT_Modular	Decl_defn	:string -> ConstInfo -> Decl
+FragT_Modular	Decl_hole	:string -> string list -> Expr -> Decl
+FragT_Modular	Decl_ind	:IndSpec -> Decl
+FragT_Modular	Decl_size	:Decl -> num
+FragT_Modular	Decl_stores	:Decl -> (string # ConstInfo) list
+FragT_Modular	Decl_thm	:string -> ConstInfo -> Expr -> Decl
+FragT_Modular	constantsOf	:Decl list -> string -> ConstInfo -> bool

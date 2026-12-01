@@ -1,0 +1,132 @@
+CL_Level_eval	(tbl [] 0)	zero	0
+CL_Level_eval	(tbl [] 0)	(succ zero)	1
+CL_Level_eval	(tbl [] 0)	(succ (succ zero))	2
+CL_Level_eval	(tbl [] 0)	(param (str anonymous "v"))	0
+CL_Level_eval	(tbl [] 0)	(succ (param (str anonymous "u")))	1
+CL_Level_eval	(tbl [] 0)	(max (param (str anonymous "u")) (param (str anonymous "v")))	0
+CL_Level_eval	(tbl [] 0)	(max (param (str anonymous "v")) (param (str anonymous "u")))	0
+CL_Level_eval	(tbl [] 0)	(max zero (param (str anonymous "u")))	0
+CL_Level_eval	(tbl [] 0)	(max (succ (param (str anonymous "u"))) (param (str anonymous "u")))	1
+CL_Level_eval	(tbl [] 0)	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0
+CL_Level_eval	(tbl [] 0)	(imax (param (str anonymous "u")) zero)	0
+CL_Level_eval	(tbl [] 0)	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	1
+CL_Level_eval	(tbl [] 0)	(imax (succ (param (str anonymous "u"))) zero)	0
+CL_Level_eval	(tbl [] 0)	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0
+CL_Level_eval	(tbl [] 0)	(imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w"))))	0
+CL_Level_eval	(tbl [] 0)	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0
+CL_Level_eval	(tbl [] 0)	(max (succ zero) (succ (param (str anonymous "u"))))	1
+CL_Level_eval	(tbl [] 0)	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0
+CL_Level_eval	(tbl [] 0)	(param (str anonymous (s 945)))	0
+CL_Level_eval	(tbl [] 0)	(max (param (str anonymous "w")) (succ (succ zero)))	2
+CL_Level_eval	(tbl [] 0)	(param (str anonymous "u_1"))	0
+CL_Level_eval	(tbl [] 0)	(param (str anonymous "w"))	0
+CL_Level_eval	(tbl [] 3)	zero	0
+CL_Level_eval	(tbl [] 3)	(succ zero)	1
+CL_Level_eval	(tbl [] 3)	(succ (succ zero))	2
+CL_Level_eval	(tbl [] 3)	(param (str anonymous "v"))	3
+CL_Level_eval	(tbl [] 3)	(succ (param (str anonymous "u")))	4
+CL_Level_eval	(tbl [] 3)	(max (param (str anonymous "u")) (param (str anonymous "v")))	3
+CL_Level_eval	(tbl [] 3)	(max (param (str anonymous "v")) (param (str anonymous "u")))	3
+CL_Level_eval	(tbl [] 3)	(max zero (param (str anonymous "u")))	3
+CL_Level_eval	(tbl [] 3)	(max (succ (param (str anonymous "u"))) (param (str anonymous "u")))	4
+CL_Level_eval	(tbl [] 3)	(imax (param (str anonymous "u")) (param (str anonymous "v")))	3
+CL_Level_eval	(tbl [] 3)	(imax (param (str anonymous "u")) zero)	0
+CL_Level_eval	(tbl [] 3)	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	4
+CL_Level_eval	(tbl [] 3)	(imax (succ (param (str anonymous "u"))) zero)	0
+CL_Level_eval	(tbl [] 3)	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	3
+CL_Level_eval	(tbl [] 3)	(imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w"))))	3
+CL_Level_eval	(tbl [] 3)	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	3
+CL_Level_eval	(tbl [] 3)	(max (succ zero) (succ (param (str anonymous "u"))))	4
+CL_Level_eval	(tbl [] 3)	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	3
+CL_Level_eval	(tbl [] 3)	(param (str anonymous (s 945)))	3
+CL_Level_eval	(tbl [] 3)	(max (param (str anonymous "w")) (succ (succ zero)))	3
+CL_Level_eval	(tbl [] 3)	(param (str anonymous "u_1"))	3
+CL_Level_eval	(tbl [] 3)	(param (str anonymous "w"))	3
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	zero	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(succ zero)	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(succ (succ zero))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(param (str anonymous "v"))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(succ (param (str anonymous "u")))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(max (param (str anonymous "u")) (param (str anonymous "v")))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(max (param (str anonymous "v")) (param (str anonymous "u")))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(max zero (param (str anonymous "u")))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(max (succ (param (str anonymous "u"))) (param (str anonymous "u")))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(imax (param (str anonymous "u")) (param (str anonymous "v")))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(imax (param (str anonymous "u")) zero)	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(imax (succ (param (str anonymous "u"))) zero)	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w"))))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(max (succ zero) (succ (param (str anonymous "u"))))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(param (str anonymous (s 945)))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(max (param (str anonymous "w")) (succ (succ zero)))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(param (str anonymous "u_1"))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0)] 1)	(param (str anonymous "w"))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	zero	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(succ zero)	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(succ (succ zero))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(param (str anonymous "v"))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(succ (param (str anonymous "u")))	3
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(max (param (str anonymous "u")) (param (str anonymous "v")))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(max (param (str anonymous "v")) (param (str anonymous "u")))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(max zero (param (str anonymous "u")))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(max (succ (param (str anonymous "u"))) (param (str anonymous "u")))	3
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(imax (param (str anonymous "u")) zero)	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(imax (succ (param (str anonymous "u"))) zero)	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w"))))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(max (succ zero) (succ (param (str anonymous "u"))))	3
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(param (str anonymous (s 945)))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(max (param (str anonymous "w")) (succ (succ zero)))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(param (str anonymous "u_1"))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(param (str anonymous "w"))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	zero	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(succ zero)	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(succ (succ zero))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(param (str anonymous "v"))	5
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(succ (param (str anonymous "u")))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(max (param (str anonymous "u")) (param (str anonymous "v")))	5
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(max (param (str anonymous "v")) (param (str anonymous "u")))	5
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(max zero (param (str anonymous "u")))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(max (succ (param (str anonymous "u"))) (param (str anonymous "u")))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(imax (param (str anonymous "u")) (param (str anonymous "v")))	5
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(imax (param (str anonymous "u")) zero)	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	6
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(imax (succ (param (str anonymous "u"))) zero)	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	5
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w"))))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	5
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(max (succ zero) (succ (param (str anonymous "u"))))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	5
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(param (str anonymous (s 945)))	7
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(max (param (str anonymous "w")) (succ (succ zero)))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(param (str anonymous "u_1"))	7
+CL_Level_eval	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(param (str anonymous "w"))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	zero	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(succ zero)	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(succ (succ zero))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(param (str anonymous "v"))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(succ (param (str anonymous "u")))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(max (param (str anonymous "u")) (param (str anonymous "v")))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(max (param (str anonymous "v")) (param (str anonymous "u")))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(max zero (param (str anonymous "u")))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(max (succ (param (str anonymous "u"))) (param (str anonymous "u")))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(imax (param (str anonymous "u")) (param (str anonymous "v")))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(imax (param (str anonymous "u")) zero)	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(imax (param (str anonymous "u")) (succ (param (str anonymous "v"))))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(imax (succ (param (str anonymous "u"))) zero)	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(imax (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(imax (param (str anonymous "u")) (imax (param (str anonymous "v")) (param (str anonymous "w"))))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(max (imax (param (str anonymous "u")) (param (str anonymous "v"))) (imax (param (str anonymous "v")) (param (str anonymous "u"))))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(max (succ zero) (succ (param (str anonymous "u"))))	1
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(max (param (str anonymous "u")) (max (param (str anonymous "v")) (param (str anonymous "w"))))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(param (str anonymous (s 945)))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(max (param (str anonymous "w")) (succ (succ zero)))	2
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(param (str anonymous "u_1"))	0
+CL_Level_eval	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(param (str anonymous "w"))	0

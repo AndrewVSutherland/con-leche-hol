@@ -1,0 +1,6 @@
+(List_getD [] 0 9)	9
+(List_getD [] 2 9)	9
+(List_getD [] 3 9)	9
+(List_getD [4; 5; 6] 0 9)	4
+(List_getD [4; 5; 6] 2 9)	6
+(List_getD [4; 5; 6] 3 9)	9

@@ -1,0 +1,2 @@
+ToString.toString@Bool	T	"true"
+ToString.toString@Bool	F	"false"

@@ -1,0 +1,132 @@
+CL_Term_Term_bvarsBelow	0	(bvar 0)	F
+CL_Term_Term_bvarsBelow	0	(sort 0)	T
+CL_Term_Term_bvarsBelow	0	prf	T
+CL_Term_Term_bvarsBelow	0	(const nat [])	T
+CL_Term_Term_bvarsBelow	0	(app (bvar 0) (bvar 2))	F
+CL_Term_Term_bvarsBelow	0	(lam (sort 1) (bvar 0))	T
+CL_Term_Term_bvarsBelow	0	(bvar 40000)	F
+CL_Term_Term_bvarsBelow	0	(bvar 2)	F
+CL_Term_Term_bvarsBelow	0	(sort 1)	T
+CL_Term_Term_bvarsBelow	0	(const nat [1 1])	T
+CL_Term_Term_bvarsBelow	0	(app (sort 2) (eqE (app (const punit [2 1]) (lam (bvar 0) (sort 1))) (app (eqE (sort 1) prf) (eqE (sort 2) prf))))	F
+CL_Term_Term_bvarsBelow	0	(app (bvar 3) (sort 1))	F
+CL_Term_Term_bvarsBelow	0	(eqE (const nat [2 1]) (eqE (bvar 0) prf))	F
+CL_Term_Term_bvarsBelow	0	(snd (bvar 0))	F
+CL_Term_Term_bvarsBelow	0	(lam (bvar 0) (bvar 1))	F
+CL_Term_Term_bvarsBelow	0	(app (sort 2) prf)	T
+CL_Term_Term_bvarsBelow	0	(bvar 4)	F
+CL_Term_Term_bvarsBelow	0	(fst (sort 2))	T
+CL_Term_Term_bvarsBelow	0	(sort 2)	T
+CL_Term_Term_bvarsBelow	0	(snd prf)	T
+CL_Term_Term_bvarsBelow	0	(eqE (letE (sort 0) prf) (app (bvar 0) (sort 0)))	F
+CL_Term_Term_bvarsBelow	0	(pi (eqE (pi prf (sort 0)) (letE prf (sort 2))) (eqE (bvar 4) (letE prf (sort 2))))	F
+CL_Term_Term_bvarsBelow	0	(app (sort 3) (eqE (lam (app (sort 1) (bvar 2)) (app (sort 1) (sort 1))) (letE (app (sort 2) (bvar 3)) (fst (bvar 0)))))	F
+CL_Term_Term_bvarsBelow	0	(pi prf (sort 1))	T
+CL_Term_Term_bvarsBelow	0	(pi (letE (sort 2) (bvar 0)) (fst (bvar 1)))	F
+CL_Term_Term_bvarsBelow	0	(sort 3)	T
+CL_Term_Term_bvarsBelow	0	(snd (letE (snd (fst (sort 1))) (lam (letE (bvar 1) (bvar 3)) (const natZero [0 1]))))	F
+CL_Term_Term_bvarsBelow	0	(lam (sort 1) (sort 1))	T
+CL_Term_Term_bvarsBelow	0	(app (eqE prf (bvar 1)) (snd (bvar 0)))	F
+CL_Term_Term_bvarsBelow	0	(pi (app (fst prf) (app (bvar 2) (sort 2))) (snd (eqE prf prf)))	F
+CL_Term_Term_bvarsBelow	0	(sort 0)	T
+CL_Term_Term_bvarsBelow	0	(app prf (sort 0))	T
+CL_Term_Term_bvarsBelow	0	(app (const natRec [1 1]) (app (sort 2) prf))	T
+CL_Term_Term_bvarsBelow	1	(bvar 0)	T
+CL_Term_Term_bvarsBelow	1	(sort 0)	T
+CL_Term_Term_bvarsBelow	1	prf	T
+CL_Term_Term_bvarsBelow	1	(const nat [])	T
+CL_Term_Term_bvarsBelow	1	(app (bvar 0) (bvar 2))	F
+CL_Term_Term_bvarsBelow	1	(lam (sort 1) (bvar 0))	T
+CL_Term_Term_bvarsBelow	1	(bvar 40000)	F
+CL_Term_Term_bvarsBelow	1	(bvar 2)	F
+CL_Term_Term_bvarsBelow	1	(sort 1)	T
+CL_Term_Term_bvarsBelow	1	(const nat [1 1])	T
+CL_Term_Term_bvarsBelow	1	(app (sort 2) (eqE (app (const punit [2 1]) (lam (bvar 0) (sort 1))) (app (eqE (sort 1) prf) (eqE (sort 2) prf))))	T
+CL_Term_Term_bvarsBelow	1	(app (bvar 3) (sort 1))	F
+CL_Term_Term_bvarsBelow	1	(eqE (const nat [2 1]) (eqE (bvar 0) prf))	T
+CL_Term_Term_bvarsBelow	1	(snd (bvar 0))	T
+CL_Term_Term_bvarsBelow	1	(lam (bvar 0) (bvar 1))	T
+CL_Term_Term_bvarsBelow	1	(app (sort 2) prf)	T
+CL_Term_Term_bvarsBelow	1	(bvar 4)	F
+CL_Term_Term_bvarsBelow	1	(fst (sort 2))	T
+CL_Term_Term_bvarsBelow	1	(sort 2)	T
+CL_Term_Term_bvarsBelow	1	(snd prf)	T
+CL_Term_Term_bvarsBelow	1	(eqE (letE (sort 0) prf) (app (bvar 0) (sort 0)))	T
+CL_Term_Term_bvarsBelow	1	(pi (eqE (pi prf (sort 0)) (letE prf (sort 2))) (eqE (bvar 4) (letE prf (sort 2))))	F
+CL_Term_Term_bvarsBelow	1	(app (sort 3) (eqE (lam (app (sort 1) (bvar 2)) (app (sort 1) (sort 1))) (letE (app (sort 2) (bvar 3)) (fst (bvar 0)))))	F
+CL_Term_Term_bvarsBelow	1	(pi prf (sort 1))	T
+CL_Term_Term_bvarsBelow	1	(pi (letE (sort 2) (bvar 0)) (fst (bvar 1)))	T
+CL_Term_Term_bvarsBelow	1	(sort 3)	T
+CL_Term_Term_bvarsBelow	1	(snd (letE (snd (fst (sort 1))) (lam (letE (bvar 1) (bvar 3)) (const natZero [0 1]))))	F
+CL_Term_Term_bvarsBelow	1	(lam (sort 1) (sort 1))	T
+CL_Term_Term_bvarsBelow	1	(app (eqE prf (bvar 1)) (snd (bvar 0)))	F
+CL_Term_Term_bvarsBelow	1	(pi (app (fst prf) (app (bvar 2) (sort 2))) (snd (eqE prf prf)))	F
+CL_Term_Term_bvarsBelow	1	(sort 0)	T
+CL_Term_Term_bvarsBelow	1	(app prf (sort 0))	T
+CL_Term_Term_bvarsBelow	1	(app (const natRec [1 1]) (app (sort 2) prf))	T
+CL_Term_Term_bvarsBelow	2	(bvar 0)	T
+CL_Term_Term_bvarsBelow	2	(sort 0)	T
+CL_Term_Term_bvarsBelow	2	prf	T
+CL_Term_Term_bvarsBelow	2	(const nat [])	T
+CL_Term_Term_bvarsBelow	2	(app (bvar 0) (bvar 2))	F
+CL_Term_Term_bvarsBelow	2	(lam (sort 1) (bvar 0))	T
+CL_Term_Term_bvarsBelow	2	(bvar 40000)	F
+CL_Term_Term_bvarsBelow	2	(bvar 2)	F
+CL_Term_Term_bvarsBelow	2	(sort 1)	T
+CL_Term_Term_bvarsBelow	2	(const nat [1 1])	T
+CL_Term_Term_bvarsBelow	2	(app (sort 2) (eqE (app (const punit [2 1]) (lam (bvar 0) (sort 1))) (app (eqE (sort 1) prf) (eqE (sort 2) prf))))	T
+CL_Term_Term_bvarsBelow	2	(app (bvar 3) (sort 1))	F
+CL_Term_Term_bvarsBelow	2	(eqE (const nat [2 1]) (eqE (bvar 0) prf))	T
+CL_Term_Term_bvarsBelow	2	(snd (bvar 0))	T
+CL_Term_Term_bvarsBelow	2	(lam (bvar 0) (bvar 1))	T
+CL_Term_Term_bvarsBelow	2	(app (sort 2) prf)	T
+CL_Term_Term_bvarsBelow	2	(bvar 4)	F
+CL_Term_Term_bvarsBelow	2	(fst (sort 2))	T
+CL_Term_Term_bvarsBelow	2	(sort 2)	T
+CL_Term_Term_bvarsBelow	2	(snd prf)	T
+CL_Term_Term_bvarsBelow	2	(eqE (letE (sort 0) prf) (app (bvar 0) (sort 0)))	T
+CL_Term_Term_bvarsBelow	2	(pi (eqE (pi prf (sort 0)) (letE prf (sort 2))) (eqE (bvar 4) (letE prf (sort 2))))	F
+CL_Term_Term_bvarsBelow	2	(app (sort 3) (eqE (lam (app (sort 1) (bvar 2)) (app (sort 1) (sort 1))) (letE (app (sort 2) (bvar 3)) (fst (bvar 0)))))	F
+CL_Term_Term_bvarsBelow	2	(pi prf (sort 1))	T
+CL_Term_Term_bvarsBelow	2	(pi (letE (sort 2) (bvar 0)) (fst (bvar 1)))	T
+CL_Term_Term_bvarsBelow	2	(sort 3)	T
+CL_Term_Term_bvarsBelow	2	(snd (letE (snd (fst (sort 1))) (lam (letE (bvar 1) (bvar 3)) (const natZero [0 1]))))	T
+CL_Term_Term_bvarsBelow	2	(lam (sort 1) (sort 1))	T
+CL_Term_Term_bvarsBelow	2	(app (eqE prf (bvar 1)) (snd (bvar 0)))	T
+CL_Term_Term_bvarsBelow	2	(pi (app (fst prf) (app (bvar 2) (sort 2))) (snd (eqE prf prf)))	F
+CL_Term_Term_bvarsBelow	2	(sort 0)	T
+CL_Term_Term_bvarsBelow	2	(app prf (sort 0))	T
+CL_Term_Term_bvarsBelow	2	(app (const natRec [1 1]) (app (sort 2) prf))	T
+CL_Term_Term_bvarsBelow	5	(bvar 0)	T
+CL_Term_Term_bvarsBelow	5	(sort 0)	T
+CL_Term_Term_bvarsBelow	5	prf	T
+CL_Term_Term_bvarsBelow	5	(const nat [])	T
+CL_Term_Term_bvarsBelow	5	(app (bvar 0) (bvar 2))	T
+CL_Term_Term_bvarsBelow	5	(lam (sort 1) (bvar 0))	T
+CL_Term_Term_bvarsBelow	5	(bvar 40000)	F
+CL_Term_Term_bvarsBelow	5	(bvar 2)	T
+CL_Term_Term_bvarsBelow	5	(sort 1)	T
+CL_Term_Term_bvarsBelow	5	(const nat [1 1])	T
+CL_Term_Term_bvarsBelow	5	(app (sort 2) (eqE (app (const punit [2 1]) (lam (bvar 0) (sort 1))) (app (eqE (sort 1) prf) (eqE (sort 2) prf))))	T
+CL_Term_Term_bvarsBelow	5	(app (bvar 3) (sort 1))	T
+CL_Term_Term_bvarsBelow	5	(eqE (const nat [2 1]) (eqE (bvar 0) prf))	T
+CL_Term_Term_bvarsBelow	5	(snd (bvar 0))	T
+CL_Term_Term_bvarsBelow	5	(lam (bvar 0) (bvar 1))	T
+CL_Term_Term_bvarsBelow	5	(app (sort 2) prf)	T
+CL_Term_Term_bvarsBelow	5	(bvar 4)	T
+CL_Term_Term_bvarsBelow	5	(fst (sort 2))	T
+CL_Term_Term_bvarsBelow	5	(sort 2)	T
+CL_Term_Term_bvarsBelow	5	(snd prf)	T
+CL_Term_Term_bvarsBelow	5	(eqE (letE (sort 0) prf) (app (bvar 0) (sort 0)))	T
+CL_Term_Term_bvarsBelow	5	(pi (eqE (pi prf (sort 0)) (letE prf (sort 2))) (eqE (bvar 4) (letE prf (sort 2))))	T
+CL_Term_Term_bvarsBelow	5	(app (sort 3) (eqE (lam (app (sort 1) (bvar 2)) (app (sort 1) (sort 1))) (letE (app (sort 2) (bvar 3)) (fst (bvar 0)))))	T
+CL_Term_Term_bvarsBelow	5	(pi prf (sort 1))	T
+CL_Term_Term_bvarsBelow	5	(pi (letE (sort 2) (bvar 0)) (fst (bvar 1)))	T
+CL_Term_Term_bvarsBelow	5	(sort 3)	T
+CL_Term_Term_bvarsBelow	5	(snd (letE (snd (fst (sort 1))) (lam (letE (bvar 1) (bvar 3)) (const natZero [0 1]))))	T
+CL_Term_Term_bvarsBelow	5	(lam (sort 1) (sort 1))	T
+CL_Term_Term_bvarsBelow	5	(app (eqE prf (bvar 1)) (snd (bvar 0)))	T
+CL_Term_Term_bvarsBelow	5	(pi (app (fst prf) (app (bvar 2) (sort 2))) (snd (eqE prf prf)))	T
+CL_Term_Term_bvarsBelow	5	(sort 0)	T
+CL_Term_Term_bvarsBelow	5	(app prf (sort 0))	T
+CL_Term_Term_bvarsBelow	5	(app (const natRec [1 1]) (app (sort 2) prf))	T

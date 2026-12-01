@@ -1,0 +1,36 @@
+Std.HashSet α is encoded as the finite map (α |-> unit), not as the predicate type (α -> bool) (STATEMENT_MAP_T3.md). The 9 constants
+of trusted_t3 whose type involves Std.HashSet, with their HOL type and the type the predicate encoding would give:
+
+CLT3_Kernel_CheckerBase$CL_Expr_hasStrLitGo
+  as a predicate (not used): :(CL_Expr -> bool) -> CL_Expr -> bool # (CL_Expr -> bool)
+  HOL type:                  :(CL_Expr |-> unit) -> CL_Expr -> bool # (CL_Expr |-> unit)
+CLT3_Cached_Needs$CL_Cached_NeedsSt_const
+  as a predicate (not used): :(CL_Expr -> bool) # CL_Name list -> CL_ConstantInfo -> (CL_Expr -> bool) # CL_Name list
+  HOL type:                  :(CL_Expr |-> unit) # CL_Name list -> CL_ConstantInfo -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs$CL_Cached_NeedsSt_expr
+  as a predicate (not used): :(CL_Expr -> bool) # CL_Name list -> CL_Expr -> (CL_Expr -> bool) # CL_Name list
+  HOL type:                  :(CL_Expr |-> unit) # CL_Name list -> CL_Expr -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs$CL_Cached_NeedsSt_names
+  as a predicate (not used): :(CL_Expr -> bool) # CL_Name list -> CL_Name list -> (CL_Expr -> bool) # CL_Name list
+  HOL type:                  :(CL_Expr |-> unit) # CL_Name list -> CL_Name list -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs$CL_Cached_NeedsSt_rule
+  as a predicate (not used): :(CL_Expr -> bool) # CL_Name list -> CL_RecRule -> (CL_Expr -> bool) # CL_Name list
+  HOL type:                  :(CL_Expr |-> unit) # CL_Name list -> CL_RecRule -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs$CL_Cached_NeedsSt_table
+  as a predicate (not used): :(CL_Expr -> bool) # CL_Name list -> CL_ProjTable -> (CL_Expr -> bool) # CL_Name list
+  HOL type:                  :(CL_Expr |-> unit) # CL_Name list -> CL_ProjTable -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs$CL_Cached_needsGo
+  as a predicate (not used): :(CL_Expr -> bool) -> CL_Name list -> CL_Expr -> (CL_Expr -> bool) # CL_Name list
+  HOL type:                  :(CL_Expr |-> unit) -> CL_Name list -> CL_Expr -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Needs$CL_Cached_needsGo_def_tupled_aux
+  as a predicate (not used): :((CL_Expr -> bool) # CL_Name list # CL_Expr -> (CL_Expr -> bool) # CL_Name list # CL_Expr -> bool) -> (CL_Expr -> bool) # CL_Name list # CL_Expr -> (CL_Expr -> bool) # CL_Name list
+  HOL type:                  :((CL_Expr |-> unit) # CL_Name list # CL_Expr -> (CL_Expr |-> unit) # CL_Name list # CL_Expr -> bool) -> (CL_Expr |-> unit) # CL_Name list # CL_Expr -> (CL_Expr |-> unit) # CL_Name list
+CLT3_Cached_Justify$CL_Cached_coneGo
+  as a predicate (not used): :CL_Cached_Solution -> (CL_Name -> CL_ConstantInfo option) -> (CL_Name -> CL_ProjTable option) -> num -> (CL_Name -> bool) -> CL_Name list -> CL_Name option
+  HOL type:                  :CL_Cached_Solution -> (CL_Name -> CL_ConstantInfo option) -> (CL_Name -> CL_ProjTable option) -> num -> (CL_Name |-> unit) -> CL_Name list -> CL_Name option
+
+Definitions whose text changed (git diff d05b1d0 -- trusted_t3): CL_Cached_unresolvedConstsErrorLC (EMPTY -> FEMPTY), CL_Cached_needsGo,
+CL_Cached_NeedsSt_names (type annotation), CL_Cached_entryNeeds (EMPTY -> FEMPTY), CL_Cached_coneGo, CL_Cached_justifyWhy (EMPTY -> FEMPTY twice);
+declaration CL_Expr_hasStrLitGo (type given to new_constant). CL_Cached_NeedsSt_expr/_rule/_const/_table: same text, new kernel type.
+No operation on predicate sets (INSERT, EMPTY, UNIV, IN other than `IN FDOM`) is left in trusted_t3.
+(CL_Expr_fvarLeavesGoC already had `CL_Expr |-> unit`: there Lean itself writes `Std.HashMap Expr Unit`; unchanged.)

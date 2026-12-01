@@ -1,0 +1,162 @@
+CL_Verify_pinVal	[]	[]	(tbl [] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[]	[]	(tbl [] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[]	[]	(tbl [] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[]	(tbl [] 3)	(str anonymous "u")	3
+CL_Verify_pinVal	[]	[]	(tbl [] 3)	(str anonymous "v")	3
+CL_Verify_pinVal	[]	[]	(tbl [] 3)	(str anonymous "w")	3
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "u")	0
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "v")	1
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "w")	1
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "u")	2
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "u")	1
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "v")	5
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[]	[]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [] 3)	(str anonymous "u")	3
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [] 3)	(str anonymous "v")	3
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [] 3)	(str anonymous "w")	3
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "u")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "v")	1
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "w")	1
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "u")	2
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "u")	1
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "v")	5
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 3)	(str anonymous "u")	3
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 3)	(str anonymous "v")	3
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 3)	(str anonymous "w")	3
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "u")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "v")	1
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "w")	1
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "u")	2
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "u")	1
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "v")	5
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "w")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [] 3)	(str anonymous "u")	3
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [] 3)	(str anonymous "v")	3
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [] 3)	(str anonymous "w")	3
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "v")	1
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "w")	1
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "u")	2
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "u")	1
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "v")	5
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [] 3)	(str anonymous "u")	3
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [] 3)	(str anonymous "v")	3
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [] 3)	(str anonymous "w")	3
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "u")	1
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "v")	1
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "w")	1
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "v")	5
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 3)	(str anonymous "u")	3
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 3)	(str anonymous "v")	3
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 3)	(str anonymous "w")	3
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "u")	1
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "v")	1
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "w")	1
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "u")	5
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "v")	5
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [] 3)	(str anonymous "u")	3
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [] 3)	(str anonymous "v")	3
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [] 3)	(str anonymous "w")	3
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "v")	1
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "w")	1
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "u")	2
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "u")	1
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "v")	5
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [] 3)	(str anonymous "u")	3
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [] 3)	(str anonymous "v")	3
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [] 3)	(str anonymous "w")	3
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "u")	1
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "v")	1
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "w")	1
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "v")	5
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 3)	(str anonymous "u")	3
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 3)	(str anonymous "v")	3
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [] 3)	(str anonymous "w")	3
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "u")	1
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0)] 1)	(str anonymous "w")	1
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "v")	2
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 2) (pair (str anonymous "v") 0)] 0)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "u")	5
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "v")	1
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 1) (pair (str anonymous "v") 5) (pair (str anonymous "w") 0)] 7)	(str anonymous "w")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "u")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "v")	0
+CL_Verify_pinVal	[(str anonymous "u") (str anonymous "v")]	[(str anonymous "v") (str anonymous "u") (str anonymous "w")]	(tbl [(pair (str anonymous "u") 0) (pair (str anonymous "v") 0) (pair (str anonymous "w") 0)] 0)	(str anonymous "w")	0

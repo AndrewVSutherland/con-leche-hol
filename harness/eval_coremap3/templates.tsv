@@ -1,0 +1,114 @@
+id	lean	branch	source	template	binders	restype	occ	users
+Bind.bind@Option	Bind.bind	monad = Option (function argument: a variable)	Cached.classGenRecTyC	case a4 of NONE => NONE | SOME v => a5 v	a4:num option ; a5:num -> num option	-	44	Cached.classGenRecTyC, ClassGen.majorC, Cached.classGenRuleC ..+12
+Bind.bind@Option.lam	Bind.bind	monad = Option (function argument: fun y => a5 y)	Cached.classGenRecTyC	case a4 of NONE => NONE | SOME y => a5 y	a4:num option ; a5:num -> num option	-	44	Cached.classGenRecTyC, ClassGen.majorC, Cached.classGenRuleC ..+12
+Bind.bind@Option.const	Bind.bind	monad = Option (function argument: fun _ => a5 7)	Cached.classGenRecTyC	case a4 of NONE => NONE | SOME _ => a5 7	a4:num option ; a5:num -> num option	-	44	Cached.classGenRecTyC, ClassGen.majorC, Cached.classGenRuleC ..+12
+Bind.bind@Except	Bind.bind	monad = Except e	Cached.checkDeclsWith	CL_Except_bind a4 a5	a4:(num, num) CL_Except ; a5:num -> (num, num) CL_Except	-	1	Cached.checkDeclsWith
+Bind.bind@CheckCM	Bind.bind	monad = CheckCM = StateT s (Except e)	Cached.checkRecordC	CL_StateT_bind a4 a5	a4:num -> (num, num # num) CL_Except ; a5:num -> num -> (num, num # num) CL_Except	-	698	Cached.checkRecordC, Cached.checkDeclStepC, Cached.checkDeclC ..+158
+Bind.bind@m	Bind.bind	monad = a monad parameter m (instantiated at CheckCM)	certifyNatEqs	CL_StateT_bind a4 a5	a4:num -> (num, num # num) CL_Except ; a5:num -> num -> (num, num # num) CL_Except	-	11	certifyNatEqs, streamKCheck, targetRecPins ..+2
+Pure.pure@Option	Pure.pure	monad = Option	Cached.classGenRecTyC	SOME a3	a3:num	-	18	Cached.classGenRecTyC, ClassGen.majorC, Cached.classGenRuleC ..+12
+Pure.pure@Except	Pure.pure	monad = Except e	Cached.checkDeclsWith	CL_Except_ok a3	a3:num	(num, num) CL_Except	3	Cached.checkDeclsWith, Cached.recReadsOkC
+Pure.pure@CheckCM	Pure.pure	monad = CheckCM	Cached.checkRecordC	CL_StateT_pure a3	a3:num	num -> (num, num # num) CL_Except	479	Cached.checkRecordC, Cached.checkDeclC, Cached.checkDeclKindC ..+167
+Pure.pure@m	Pure.pure	monad = a monad parameter m	certifyNatEqs	CL_StateT_pure a3	a3:num	num -> (num, num # num) CL_Except	12	certifyNatEqs, liftFueled, ruleBinds ..+7
+MonadExcept.throw@Except	MonadExcept.throw	monad = Except e	Cached.recReadsOkC	CL_Except_error a4	a4:num	(num, num) CL_Except	1	Cached.recReadsOkC
+MonadExcept.throw@CheckCM	MonadExcept.throw	monad = CheckCM	Cached.checkRecordC	CL_StateT_throw a4	a4:num	num -> (num, num # num) CL_Except	195	Cached.checkRecordC, Cached.checkDeclC, Cached.checkDeclKindC ..+79
+MonadExcept.throw@m	MonadExcept.throw	monad = a monad parameter m	liftFueled	CL_StateT_throw a4	a4:num	num -> (num, num # num) CL_Except	15	liftFueled, ruleBinds, unwrapOr ..+6
+MonadState.get	MonadState.get	monad = CheckCM (asserted)	Cached.memoEI	CL_StateT_get	-	num -> (num, num # num) CL_Except	4	Cached.memoEI, Cached.maxNatSizeM, Cached.whnfCoreLookupI ..+1
+MonadState.modifyGet	MonadState.modifyGet	monad = CheckCM (asserted)	Cached.instListM	CL_StateT_modifyGet a4	a4:num -> num # num	num -> (num, num # num) CL_Except	6	Cached.instListM, Cached.isEquivLM, Cached.constValAtM ..+3
+modify	modify	monad = CheckCM (asserted)	Cached.memoEI	CL_StateT_modify a3	a3:num -> num	num -> (num, unit # num) CL_Except	8	Cached.memoEI, Cached.memoBI, Cached.constValAtM ..+5
+Functor.map@Option	Functor.map	functor = Option (asserted)	Expr.targetPiDomsWithC	OPTION_MAP a4 a5	a4:num -> num ; a5:num option	-	1	Expr.targetPiDomsWithC
+guard@Option	guard	Option (asserted)	Cached.iotaPartsAtC	if a2 then SOME () else NONE	a2:bool	-	1	Cached.iotaPartsAtC
+Except.ok	Except.ok	-	Cached.declStep	CL_Except_ok a2	a2:num	(num, num) CL_Except	7	Cached.declStep, readBlock, blockMemberCounts ..+1
+Except.error	Except.error	-	Cached.declStep	CL_Except_error a2	a2:num	(num, num) CL_Except	14	Cached.declStep, readBlock, blockMemberCounts ..+1
+Except.isOk	Except.isOk	-	model_exists	CL_Except_isOk a2	a2:(num, num) CL_Except	-	1	model_exists
+Except.map	Except.map	-	blockMemberCounts	CL_Except_map a3 a4	a3:num -> num ; a4:(num, num) CL_Except	-	1	blockMemberCounts
+List.mapM@Option	List.mapM	monad = Option	ClassGen.prefixBindersC	CL_List_mapM_opt a4 a5	a4:num -> num option ; a5:num list	-	4	ClassGen.prefixBindersC, ClassGen.minorTyC, Cached.nestHolesC ..+1
+List.mapM@CheckCM	List.mapM	monad = CheckCM	Cached.genRecCheckC	CL_List_mapM_st a4 a5	a4:num -> num -> (num, num # num) CL_Except ; a5:num list	-	2	Cached.genRecCheckC, Cached.checkBlockClassesC
+List.forM@Except	List.forM	monad = Except e	Cached.blockReadsOkC	CL_List_forM_exc a3 a4	a3:num list ; a4:num -> (num, unit) CL_Except	-	2	Cached.blockReadsOkC, Cached.recReadsOkC
+List.filterMapM@Option	List.filterMapM	monad = Option	Cached.classGenRuleC	CL_List_filterMapM_opt a4 a5	a4:num -> num option option ; a5:num list	-	1	Cached.classGenRuleC
+Array.foldlM@Except	Array.foldlM	monad = Except e (asserted); start = 0, stop = size (asserted)	Cached.checkDeclsWith	CL_List_foldlM_exc a4 a5 a6	a4:num -> num -> (num, num) CL_Except ; a5:num ; a6:num list	-	1	Cached.checkDeclsWith
+Array.all	Array.all	start = 0, stop = size (asserted)	Cached.checkStructProjTableC	EVERY a2 a1	a1:num list ; a2:num -> bool	-	3	Cached.checkStructProjTableC
+Array.foldl	Array.foldl	start = 0, stop = size (asserted)	Cached.recordMates	FOLDL a2 a3 a4	a2:num -> num -> num ; a3:num ; a4:num list	-	1	Cached.recordMates
+Array.contains@Nat	Array.contains	-	Cached.nestContKeyC	MEM a3 a2	a2:num list ; a3:num	-	4	Cached.nestContKeyC, nestAcceptGroup
+Array.contains@NestKey	Array.contains	-	Cached.nestContKeyC	MEM a3 a2	a2:CL_NestKey list ; a3:CL_NestKey	-	4	Cached.nestContKeyC, nestAcceptGroup
+Array.emptyWithCapacity	Array.emptyWithCapacity	-	Cached.iotaVals	[]	a1:num	num list	1	Cached.iotaVals
+Array.map	Array.map	-	Cached.sideRecords	MAP a2 a3	a2:num -> num ; a3:num list	-	2	Cached.sideRecords, Expr.bvarPool
+Array.push	Array.push	-	Cached.needsGo	SNOC a2 a1	a1:num list ; a2:num	-	11	Cached.needsGo, Cached.pushRange, Cached.defeqBindersI ..+7
+Array.range	Array.range	-	Expr.bvarPool	COUNT_LIST a0	a0:num	-	1	Expr.bvarPool
+Array.replicate	Array.replicate	-	Cached.getAppArgsArr	REPLICATE a1 a2	a1:num ; a2:num	-	1	Cached.getAppArgsArr
+Array.set!	Array.set!	-	Cached.getAppArgsArrGo	LUPDATE a3 a2 a1	a1:num list ; a2:num ; a3:num	-	1	Cached.getAppArgsArrGo
+Array.toList	Array.toList	-	model_exists	a1	a1:num list	-	8	model_exists, Cached.justifyWhy, Cached.coneGo ..+4
+List.toArray	List.toArray	-	Cached.justifyWhy	a1	a1:num list	-	24	Cached.justifyWhy, Cached.entryNeeds, Cached.inferBodyI ..+13
+GetElem.getElem@Array	GetElem.getElem	instance = Array.instGetElemNatLtSize	Cached.mkAppRange	EL a6 a5	a5:num list ; a6:num	-	7	Cached.mkAppRange, Expr.instantiateRevP, Expr.mkBvar ..+4
+GetElem.getElem@List	GetElem.getElem	instance = List.instGetElemNatLtLength	Expr.instantiateLift	EL a6 a5	a5:num list ; a6:num	-	1	Expr.instantiateLift
+Bool.not	Bool.not	-	Cached.sideRecord	~a0	a0:bool	-	111	Cached.sideRecord, andPinOk, Cached.justifyWhy ..+43
+Char.ofNat	Char.ofNat	-	Display.Acc.component	CL_Char_ofNat a0	a0:num	-	4	Display.Acc.component, Display.Acc.escaped, Display.codeEscape
+Char.toString	Char.toString	-	Display.Acc.chars	[a0]	a0:CL_Char	-	2	Display.Acc.chars, Display.Acc.escaped
+Char.toUpper	Char.toUpper	-	Display.codeEscape (applied to 0 of 1 arguments)	\x. CL_Char_toUpper x	-	-	1	Display.codeEscape
+Char.val	Char.val	-	Display.unsafeChar	(n2w (CL_Char_toNat a0) : word32)	a0:CL_Char	-	2	Display.unsafeChar, Display.codeEscape
+UInt32.toNat	UInt32.toNat	-	Display.codeEscape	w2n a0	a0:word32	-	1	Display.codeEscape
+Lean.isIdFirst	Lean.isIdFirst	-	Display.idShaped	CL_Lean_isIdFirst a0	a0:CL_Char	-	1	Display.idShaped
+Lean.isIdRest	Lean.isIdRest	-	Display.idShaped (applied to 0 of 1 arguments)	\x. CL_Lean_isIdRest x	-	-	1	Display.idShaped
+List.any	List.any	-	andPinOk	EXISTS a2 a1	a1:num list ; a2:num -> bool	-	14	andPinOk, blockNestedBit, Cached.genRecCheckC ..+5
+List.eraseDups@Nat	List.eraseDups	-	nestFrameMates	CL_List_eraseDups a2	a2:num list	-	1	nestFrameMates
+List.eraseDups@Name	List.eraseDups	-	nestFrameMates	CL_List_eraseDups a2	a2:CL_Name list	-	1	nestFrameMates
+List.filter	List.filter	-	blockGroups	FILTER a1 a2	a1:num -> bool ; a2:num list	-	14	blockGroups, Cached.genRecCheckC, ClassRead.motiveSlot ..+8
+List.filterMap	List.filterMap	-	classMinorSlot	CL_List_filterMap a2 a3	a2:num -> num option ; a3:num list	-	6	classMinorSlot, ClassGen.minorTyC, nestContainer ..+3
+List.findIdx?	List.findIdx?	-	canonNameMap	CL_List_findIdxQ a1 a2	a1:num -> bool ; a2:num list	-	7	canonNameMap, memberIdxAt?, recTargetOf ..+4
+List.findSome?	List.findSome?	-	Cached.nestUniformC	CL_List_findSomeQ a2 a3	a2:num -> num option ; a3:num list	-	1	Cached.nestUniformC
+List.flatMap	List.flatMap	-	blockCtors	FLAT (MAP a2 a3)	a2:num -> num list ; a3:num list	-	2	blockCtors, constantsOf
+List.flatten	List.flatten	-	BlockShape.allCtors	FLAT a1	a1:num list list	-	1	BlockShape.allCtors
+List.getLast?	List.getLast?	-	Cached.classReadSlotsC	CL_List_getLastQ a1	a1:num list	-	3	Cached.classReadSlotsC, Cached.classReadMinorC
+List.head?	List.head?	-	readBlock	CL_List_headQ a1	a1:num list	-	9	readBlock, BlockShape.lps, Cached.classCtorOfC ..+6
+List.headD	List.headD	-	readBlock	CL_List_headD a1 a2	a1:num list ; a2:num	-	1	readBlock
+List.mapIdx	List.mapIdx	-	NestCtx.rootHoles	MAPi a2 a3	a2:num -> num -> num ; a3:num list	-	5	NestCtx.rootHoles, Cached.nestFrameC, Cached.iotaPartsOfC ..+1
+List.replicate@Nat	List.replicate	-	Display.codeEscape	REPLICATE a1 a2	a1:num ; a2:num	-	1	Display.codeEscape
+List.replicate@Char	List.replicate	-	Display.codeEscape	REPLICATE a1 a2	a1:num ; a2:CL_Char	-	1	Display.codeEscape
+List.sum@Nat	List.sum	type = Nat (asserted)	Cached.genRecCheckC	SUM a3	a3:num list	-	2	Cached.genRecCheckC
+List.zipIdx	List.zipIdx	-	blockFormers	CL_List_zipIdx a1 a2	a1:num list ; a2:num	-	2	blockFormers, Cached.recReadsOkC
+Option.bind	Option.bind	function argument: a variable	Cached.blockTablesC	case a2 of NONE => NONE | SOME v => a3 v	a2:num option ; a3:num -> num option	-	3	Cached.blockTablesC, nestContainer, Expr.appHoleAt?
+Option.bind.lam	Option.bind	function argument: fun y => a3 y	Cached.blockTablesC	case a2 of NONE => NONE | SOME y => a3 y	a2:num option ; a3:num -> num option	-	3	Cached.blockTablesC, nestContainer, Expr.appHoleAt?
+Option.bind.const	Option.bind	function argument: fun _ => a3 7	Cached.blockTablesC	case a2 of NONE => NONE | SOME _ => a3 7	a2:num option ; a3:num -> num option	-	3	Cached.blockTablesC, nestContainer, Expr.appHoleAt?
+Option.getD	Option.getD	-	readBlock	CL_Option_getD a1 a2	a1:num option ; a2:num	-	14	readBlock, recTargetOf, Expr.replaceFVarsP ..+9
+Option.isNone	Option.isNone	-	formerDefHeaded	IS_NONE a1	a1:num option	-	11	formerDefHeaded, Cached.genRecCheckC, Cached.checkStructProjTableC ..+3
+Std.HashMap.getD@Nat	Std.HashMap.getD	-	Cached.entryNeeds	CL_HashMap_getD a4 a5 a6	a4:(num |-> num) ; a5:num ; a6:num	-	2	Cached.entryNeeds, Cached.recordMates
+Std.HashMap.getD@Name	Std.HashMap.getD	-	Cached.entryNeeds	CL_HashMap_getD a4 a5 a6	a4:(CL_Name |-> CL_Name list) ; a5:CL_Name ; a6:CL_Name list	-	2	Cached.entryNeeds, Cached.recordMates
+Std.HashMap.isEmpty@Nat	Std.HashMap.isEmpty	-	lookupIn	a4 = FEMPTY	a4:(num |-> num)	-	2	lookupIn
+Std.HashMap.isEmpty@Name	Std.HashMap.isEmpty	-	lookupIn	a4 = FEMPTY	a4:(CL_Name |-> num)	-	2	lookupIn
+Std.HashMap.size@Nat	Std.HashMap.size	-	Cached.justifyWhy	CARD (FDOM a4)	a4:(num |-> num)	-	3	Cached.justifyWhy, Cached.instListM
+Std.HashMap.size@Name	Std.HashMap.size	-	Cached.justifyWhy	CARD (FDOM a4)	a4:(CL_Name |-> num)	-	3	Cached.justifyWhy, Cached.instListM
+Std.HashMap.size@ExprListNat	Std.HashMap.size	-	Cached.justifyWhy	CARD (FDOM a4)	a4:((CL_Expr # CL_Expr list # num) |-> num)	-	3	Cached.justifyWhy, Cached.instListM
+Std.HashSet.contains@Nat	Std.HashSet.contains	-	Cached.needsGo	a4 IN FDOM a3	a3:(num |-> unit) ; a4:num	-	4	Cached.needsGo, Cached.coneGo
+Std.HashSet.contains@Name	Std.HashSet.contains	-	Cached.needsGo	a4 IN FDOM a3	a3:(CL_Name |-> unit) ; a4:CL_Name	-	4	Cached.needsGo, Cached.coneGo
+Std.HashSet.contains@Expr	Std.HashSet.contains	-	Cached.needsGo	a4 IN FDOM a3	a3:(CL_Expr |-> unit) ; a4:CL_Expr	-	4	Cached.needsGo, Cached.coneGo
+Std.HashSet.insert@Nat	Std.HashSet.insert	-	Cached.needsGo	a3 |+ (a4, ())	a3:(num |-> unit) ; a4:num	-	2	Cached.needsGo, Cached.coneGo
+Std.HashSet.insert@Name	Std.HashSet.insert	-	Cached.needsGo	a3 |+ (a4, ())	a3:(CL_Name |-> unit) ; a4:CL_Name	-	2	Cached.needsGo, Cached.coneGo
+Std.HashSet.insert@Expr	Std.HashSet.insert	-	Cached.needsGo	a3 |+ (a4, ())	a3:(CL_Expr |-> unit) ; a4:CL_Expr	-	2	Cached.needsGo, Cached.coneGo
+EmptyCollection.emptyCollection@HashMap	EmptyCollection.emptyCollection	instance = Std.HashMap.instEmptyCollection	Cached.declStep	FEMPTY	-	(num |-> num)	59	Cached.declStep, Cached.memoEI, Cached.instListM ..+14
+EmptyCollection.emptyCollection@HashSet	EmptyCollection.emptyCollection	instance = Std.HashSet.instEmptyCollection	Cached.justifyWhy	FEMPTY	-	(CL_Name |-> unit)	5	Cached.justifyWhy, Cached.entryNeeds, Cached.unresolvedConstsErrorLC
+String.foldl	String.foldl	-	Display.Acc.chars	FOLDL a1 a2 a3	a1:num -> CL_Char -> num ; a2:num ; a3:CL_Char list	-	2	Display.Acc.chars, Display.Acc.escaped
+String.intercalate	String.intercalate	-	Cached.checkDivModPinLoopC	CL_String_intercalate a0 a1	a0:CL_Char list ; a1:CL_Char list list	-	1	Cached.checkDivModPinLoopC
+String.length	String.length	-	Display.Acc.piece	LENGTH a0	a0:CL_Char list	-	5	Display.Acc.piece
+String.ofList	String.ofList	-	Display.codeEscape	a0	a0:CL_Char list	-	1	Display.codeEscape
+String.startsWith	String.startsWith	pattern type = String (asserted)	nativeAxiomTactic?	a2 <<= a1	a1:CL_Char list ; a2:CL_Char list	-	2	nativeAxiomTactic?
+Sum.inl	Sum.inl	-	Name.componentList	INL a2	a2:CL_Char list	CL_Char list + num	1	Name.componentList
+Sum.inr	Sum.inr	-	Name.componentList	INR a2	a2:num	CL_Char list + num	1	Name.componentList
+ToString.toString@Nat	ToString.toString	instance = instToStringNat	Name.render	CL_Nat_repr a2	a2:num	-	20	Name.render, Display.Acc.finish, readBlock ..+9
+ToString.toString@String	ToString.toString	instance = instToStringString	Cached.checkRecordC	I a2	a2:CL_Char list	-	225	Cached.checkRecordC, Cached.justifyWhy, Display.Acc.finish ..+43
+ToString.toString@Bool	ToString.toString	instance = instToStringBool	streamKCheck	CL_Bool_toString a2	a2:bool	-	1	streamKCheck
+ToString.toString@Name	ToString.toString	instance = ConLeche.Name.instToString (a project instance: its generated definition)	Cached.justifyWhy	CL_Name_render a2	a2:CL_Name	-	121	Cached.justifyWhy, Cached.checkDeclKindC, Cached.checkDivModPinC ..+36
+ToString.toString@ListName	ToString.toString	instance = instToStringList (of Name.instToString)	readBlock	CL_List_toString CL_Name_render a2	a2:CL_Name list	-	4	readBlock
+Nat.toDigits	Nat.toDigits	-	Display.codeEscape	CL_Nat_toDigits a0 a1	a0:num ; a1:num	-	1	Display.codeEscape
+Nat.log2	Nat.log2	-	Cached.natSizeBytes	CL_Nat_log2 a0	a0:num	-	1	Cached.natSizeBytes
+PUnit.unit	PUnit.unit	-	hand-built	()	-	-	0	
+HAppend.hAppend@List	HAppend.hAppend	type = List	Cached.coneGo	a4 ++ a5	a4:num list ; a5:num list	-	39	Cached.coneGo, Cached.entryNeeds, pinFootprint ..+18
+HAppend.hAppend@Array	HAppend.hAppend	type = Array (Array ++ Array)	Cached.recordMates	a4 ++ a5	a4:num list ; a5:num list	-	1	Cached.recordMates
+HAppend.hAppend@ArrayList	HAppend.hAppend	type = Array (Array ++ List: Array.instHAppendList)	Cached.needsGo	a4 ++ a5	a4:num list ; a5:num list	-	2	Cached.needsGo, Cached.NeedsSt.names
+HAppend.hAppend@String	HAppend.hAppend	type = String	Cached.checkRecordC	a4 ++ a5	a4:CL_Char list ; a5:CL_Char list	-	255	Cached.checkRecordC, Cached.justifyWhy, Display.Acc.piece ..+45
+LE.le@Nat	LE.le	type = Nat	Cached.whnfStuckI	a2 <= a3	a2:num ; a3:num	-	81	Cached.whnfStuckI, Expr.instantiateRevRange, Expr.instantiateRevP ..+33
+LT.lt@Nat	LT.lt	type = Nat	FBase.find?	a2 < a3	a2:num ; a3:num	-	115	FBase.find?, FBase.findTable?, Cached.inferBodyI ..+46
+LE.le@Int	LE.le	type = Int	hand-built	a2 <= a3	a2:int ; a3:int	-	0	
+LT.lt@Int	LT.lt	type = Int	Level.leqCore (T2 export)	a2 < a3	a2:int ; a3:int	-	0	
+LE.le@UInt32	LE.le	type = UInt32	Display.unsafeChar	word_ls a2 a3	a2:word32 ; a3:word32	-	24	Display.unsafeChar
+LT.lt@UInt32	LT.lt	type = UInt32	Display.unsafeChar	word_lo a2 a3	a2:word32 ; a3:word32	-	1	Display.unsafeChar
+LE.le@UInt64	LE.le	type = UInt64	hand-built	word_ls a2 a3	a2:word64 ; a3:word64	-	0	
+LT.lt@UInt64	LT.lt	type = UInt64	hand-built	word_lo a2 a3	a2:word64 ; a3:word64	-	0	

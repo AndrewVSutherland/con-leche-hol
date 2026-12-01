@@ -1,0 +1,420 @@
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "PropPair") "intro")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Bool") "false")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Nat") "succ")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "OfNat") "mk")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Even") "zero")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "VecB") "nil")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Chain") "mk")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Mul") "mk")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "V") "v")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Bar") "mk")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "T") "mk")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "List'") "nil")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Lam'") "loop")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Lam'") "write")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "CofixA'") "intro")	none
+CL_ctorFamily	(envfind @V0)	(str (str (str (str anonymous "Nat") "le") "below") "step")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Add") "mk")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Term'") "var")	none
+CL_ctorFamily	(envfind @V0)	(str (str (str anonymous "Nat") "le") "refl")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "TL") "node")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "List") "nil")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Sum'") "inr")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Opt") "none")	none
+CL_ctorFamily	(envfind @V0)	anonymous	none
+CL_ctorFamily	(envfind @V0)	(str anonymous "rfl")	none
+CL_ctorFamily	(envfind @V0)	(str anonymous "W")	none
+CL_ctorFamily	(envfind @V0)	(str (str anonymous "Dec") "decide_false")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Bool") "false")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Quot") "mk")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Eq") "refl")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Even") "plus2")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "VecB") "nil")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Dep") "mk")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "PUnit") "unit")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "S") "mk")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "W") "mk")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "T") "mk")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "List'") "cons")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Nat'") "zero")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Lam'") "read")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "CofixA'") "intro")	none
+CL_ctorFamily	(envfind @V1)	(str (str (str (str anonymous "Nat") "le") "below") "step")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "LE") "mk")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Term'") "func")	none
+CL_ctorFamily	(envfind @V1)	(str (str (str anonymous "Nat") "le") "step")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "TL") "node")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "List") "cons")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Dec") "isFalse")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Opt") "some")	none
+CL_ctorFamily	(envfind @V1)	anonymous	none
+CL_ctorFamily	(envfind @V1)	(str anonymous "rfl")	none
+CL_ctorFamily	(envfind @V1)	(str anonymous "t2")	none
+CL_ctorFamily	(envfind @V1)	(str (str anonymous "Lam'") "elim_halt")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Bool") "true")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Quot") "mk")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Nat") "zero")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "True") "intro")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "VecB") "cons")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Dep") "mk")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "PUnit") "unit")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "HMul") "mk")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "U") "mk")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Q") "mk")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "List'") "cons")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Nat'") "succ")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Lam'") "branch")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Lam'") "halt")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "HEq") "refl")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "LE") "mk")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "HAdd") "mk")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Fin") "mk")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "LT") "mk")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "List") "cons")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Dec") "isFalse")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "Sum'") "inl")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "MyEq") "refl")	none
+CL_ctorFamily	(envfind @V2)	(str anonymous "Mod")	none
+CL_ctorFamily	(envfind @V2)	(str anonymous "t2")	none
+CL_ctorFamily	(envfind @V2)	(str (str anonymous "List'") "map_cons")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "PropPair") "intro")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "And") "intro")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Nat") "zero")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "True") "intro")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Even") "zero")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "PChain") "mk")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "PProd") "mk")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "HMul") "mk")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "V") "v")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Bar") "mk")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "P") "mk")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Nat'") "succ")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Lam'") "branch")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Lam'") "write")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "CofixA'") "continue")	none
+CL_ctorFamily	(envfind @V3)	(str (str (str (str anonymous "Nat") "le") "below") "refl")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "HAdd") "mk")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Term'") "var")	none
+CL_ctorFamily	(envfind @V3)	(str (str (str anonymous "Nat") "le") "refl")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "RL") "node")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Dec") "isTrue")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Sum'") "inl")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "Opt") "none")	none
+CL_ctorFamily	(envfind @V3)	(str (num (str anonymous "A") 7) "m")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "PChain") "use")	none
+CL_ctorFamily	(envfind @V3)	(str (str anonymous "List'") "map_cons")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "PropPair") "intro")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Bool") "false")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Nat") "succ")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "OfNat") "mk")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Even") "zero")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "VecB") "nil")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Chain") "mk")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Mul") "mk")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "V") "v")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Bar") "mk")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "T") "mk")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "List'") "nil")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Lam'") "loop")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Lam'") "write")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "CofixA'") "intro")	none
+CL_ctorFamily	(envfind @V4)	(str (str (str (str anonymous "Nat") "le") "below") "step")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Add") "mk")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Term'") "var")	none
+CL_ctorFamily	(envfind @V4)	(str (str (str anonymous "Nat") "le") "refl")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "TL") "node")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "List") "nil")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Sum'") "inr")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Opt") "none")	none
+CL_ctorFamily	(envfind @V4)	anonymous	none
+CL_ctorFamily	(envfind @V4)	(str anonymous "rfl")	none
+CL_ctorFamily	(envfind @V4)	(str anonymous "W")	none
+CL_ctorFamily	(envfind @V4)	(str (str anonymous "Dec") "decide_false")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Bool") "false")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Quot") "mk")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Eq") "refl")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Even") "plus2")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "VecB") "nil")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Dep") "mk")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "PUnit") "unit")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "S") "mk")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "W") "mk")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "T") "mk")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "List'") "cons")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Nat'") "zero")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Lam'") "read")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "CofixA'") "intro")	none
+CL_ctorFamily	(envfind @V5)	(str (str (str (str anonymous "Nat") "le") "below") "step")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "LE") "mk")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Term'") "func")	none
+CL_ctorFamily	(envfind @V5)	(str (str (str anonymous "Nat") "le") "step")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "TL") "node")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "List") "cons")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Dec") "isFalse")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Opt") "some")	none
+CL_ctorFamily	(envfind @V5)	anonymous	none
+CL_ctorFamily	(envfind @V5)	(str anonymous "rfl")	none
+CL_ctorFamily	(envfind @V5)	(str anonymous "t2")	none
+CL_ctorFamily	(envfind @V5)	(str (str anonymous "Lam'") "elim_halt")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Bool") "true")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Quot") "mk")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Nat") "zero")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "True") "intro")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "VecB") "cons")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Dep") "mk")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "PUnit") "unit")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "HMul") "mk")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "U") "mk")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Q") "mk")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "List'") "cons")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Nat'") "succ")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Lam'") "branch")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Lam'") "halt")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "HEq") "refl")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "LE") "mk")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "HAdd") "mk")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Fin") "mk")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "LT") "mk")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "List") "cons")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Dec") "isFalse")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "Sum'") "inl")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "MyEq") "refl")	none
+CL_ctorFamily	(envfind @V6)	(str anonymous "Mod")	none
+CL_ctorFamily	(envfind @V6)	(str anonymous "t2")	none
+CL_ctorFamily	(envfind @V6)	(str (str anonymous "List'") "map_cons")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "PropPair") "intro")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "And") "intro")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Nat") "zero")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "True") "intro")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Even") "zero")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "PChain") "mk")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "PProd") "mk")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "HMul") "mk")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "V") "v")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Bar") "mk")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "P") "mk")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Nat'") "succ")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Lam'") "branch")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Lam'") "write")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "CofixA'") "continue")	none
+CL_ctorFamily	(envfind @V7)	(str (str (str (str anonymous "Nat") "le") "below") "refl")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "HAdd") "mk")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Term'") "var")	none
+CL_ctorFamily	(envfind @V7)	(str (str (str anonymous "Nat") "le") "refl")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "RL") "node")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Dec") "isTrue")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Sum'") "inl")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "Opt") "none")	none
+CL_ctorFamily	(envfind @V7)	(str (num (str anonymous "A") 7) "m")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "PChain") "use")	none
+CL_ctorFamily	(envfind @V7)	(str (str anonymous "List'") "map_cons")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "PropPair") "intro")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Bool") "false")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Nat") "succ")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "OfNat") "mk")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Even") "zero")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "VecB") "nil")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Chain") "mk")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Mul") "mk")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "V") "v")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Bar") "mk")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "T") "mk")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "List'") "nil")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Lam'") "loop")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Lam'") "write")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "CofixA'") "intro")	none
+CL_ctorFamily	(envfind @V8)	(str (str (str (str anonymous "Nat") "le") "below") "step")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Add") "mk")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Term'") "var")	none
+CL_ctorFamily	(envfind @V8)	(str (str (str anonymous "Nat") "le") "refl")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "TL") "node")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "List") "nil")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Sum'") "inr")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Opt") "none")	none
+CL_ctorFamily	(envfind @V8)	anonymous	none
+CL_ctorFamily	(envfind @V8)	(str anonymous "rfl")	none
+CL_ctorFamily	(envfind @V8)	(str anonymous "W")	none
+CL_ctorFamily	(envfind @V8)	(str (str anonymous "Dec") "decide_false")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Bool") "false")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Quot") "mk")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Eq") "refl")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Even") "plus2")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "VecB") "nil")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Dep") "mk")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "PUnit") "unit")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "S") "mk")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "W") "mk")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "T") "mk")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "List'") "cons")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Nat'") "zero")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Lam'") "read")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "CofixA'") "intro")	none
+CL_ctorFamily	(envfind @V9)	(str (str (str (str anonymous "Nat") "le") "below") "step")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "LE") "mk")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Term'") "func")	none
+CL_ctorFamily	(envfind @V9)	(str (str (str anonymous "Nat") "le") "step")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "TL") "node")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "List") "cons")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Dec") "isFalse")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Opt") "some")	none
+CL_ctorFamily	(envfind @V9)	anonymous	none
+CL_ctorFamily	(envfind @V9)	(str anonymous "rfl")	none
+CL_ctorFamily	(envfind @V9)	(str anonymous "t2")	none
+CL_ctorFamily	(envfind @V9)	(str (str anonymous "Lam'") "elim_halt")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Bool") "true")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Quot") "mk")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Nat") "zero")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "True") "intro")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "VecB") "cons")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Dep") "mk")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "PUnit") "unit")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "HMul") "mk")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "U") "mk")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Q") "mk")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "List'") "cons")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Nat'") "succ")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Lam'") "branch")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Lam'") "halt")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "HEq") "refl")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "LE") "mk")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "HAdd") "mk")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Fin") "mk")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "LT") "mk")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "List") "cons")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Dec") "isFalse")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "Sum'") "inl")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "MyEq") "refl")	none
+CL_ctorFamily	(envfind @V10)	(str anonymous "Mod")	none
+CL_ctorFamily	(envfind @V10)	(str anonymous "t2")	none
+CL_ctorFamily	(envfind @V10)	(str (str anonymous "List'") "map_cons")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "PropPair") "intro")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "And") "intro")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Nat") "zero")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "True") "intro")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Even") "zero")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "PChain") "mk")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "PProd") "mk")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "HMul") "mk")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "V") "v")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Bar") "mk")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "P") "mk")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Nat'") "succ")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Lam'") "branch")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Lam'") "write")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "CofixA'") "continue")	none
+CL_ctorFamily	(envfind @V11)	(str (str (str (str anonymous "Nat") "le") "below") "refl")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "HAdd") "mk")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Term'") "var")	none
+CL_ctorFamily	(envfind @V11)	(str (str (str anonymous "Nat") "le") "refl")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "RL") "node")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Dec") "isTrue")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Sum'") "inl")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "Opt") "none")	none
+CL_ctorFamily	(envfind @V11)	(str (num (str anonymous "A") 7) "m")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "PChain") "use")	none
+CL_ctorFamily	(envfind @V11)	(str (str anonymous "List'") "map_cons")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "PropPair") "intro")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Bool") "false")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Nat") "succ")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "OfNat") "mk")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Even") "zero")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "VecB") "nil")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Chain") "mk")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Mul") "mk")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "V") "v")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Bar") "mk")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "T") "mk")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "List'") "nil")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Lam'") "loop")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Lam'") "write")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "CofixA'") "intro")	none
+CL_ctorFamily	(envfind @V12)	(str (str (str (str anonymous "Nat") "le") "below") "step")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Add") "mk")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Term'") "var")	none
+CL_ctorFamily	(envfind @V12)	(str (str (str anonymous "Nat") "le") "refl")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "TL") "node")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "List") "nil")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Sum'") "inr")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Opt") "none")	none
+CL_ctorFamily	(envfind @V12)	anonymous	none
+CL_ctorFamily	(envfind @V12)	(str anonymous "rfl")	none
+CL_ctorFamily	(envfind @V12)	(str anonymous "W")	none
+CL_ctorFamily	(envfind @V12)	(str (str anonymous "Dec") "decide_false")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Bool") "false")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Quot") "mk")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Eq") "refl")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Even") "plus2")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "VecB") "nil")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Dep") "mk")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "PUnit") "unit")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "S") "mk")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "W") "mk")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "T") "mk")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "List'") "cons")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Nat'") "zero")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Lam'") "read")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "CofixA'") "intro")	none
+CL_ctorFamily	(envfind @V13)	(str (str (str (str anonymous "Nat") "le") "below") "step")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "LE") "mk")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Term'") "func")	none
+CL_ctorFamily	(envfind @V13)	(str (str (str anonymous "Nat") "le") "step")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "TL") "node")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "List") "cons")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Dec") "isFalse")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Opt") "some")	none
+CL_ctorFamily	(envfind @V13)	anonymous	none
+CL_ctorFamily	(envfind @V13)	(str anonymous "rfl")	none
+CL_ctorFamily	(envfind @V13)	(str anonymous "t2")	none
+CL_ctorFamily	(envfind @V13)	(str (str anonymous "Lam'") "elim_halt")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Bool") "true")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Quot") "mk")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Nat") "zero")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "True") "intro")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "VecB") "cons")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Dep") "mk")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "PUnit") "unit")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "HMul") "mk")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "U") "mk")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Q") "mk")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "List'") "cons")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Nat'") "succ")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Lam'") "branch")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Lam'") "halt")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "HEq") "refl")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "LE") "mk")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "HAdd") "mk")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Fin") "mk")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "LT") "mk")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "List") "cons")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Dec") "isFalse")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "Sum'") "inl")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "MyEq") "refl")	none
+CL_ctorFamily	(envfind @V14)	(str anonymous "Mod")	none
+CL_ctorFamily	(envfind @V14)	(str anonymous "t2")	none
+CL_ctorFamily	(envfind @V14)	(str (str anonymous "List'") "map_cons")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "PropPair") "intro")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "And") "intro")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Nat") "zero")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "True") "intro")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Even") "zero")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "PChain") "mk")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "PProd") "mk")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "HMul") "mk")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "V") "v")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Bar") "mk")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "P") "mk")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Nat'") "succ")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Lam'") "branch")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Lam'") "write")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "CofixA'") "continue")	none
+CL_ctorFamily	(envfind @V15)	(str (str (str (str anonymous "Nat") "le") "below") "refl")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "HAdd") "mk")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Term'") "var")	none
+CL_ctorFamily	(envfind @V15)	(str (str (str anonymous "Nat") "le") "refl")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "RL") "node")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Dec") "isTrue")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Sum'") "inl")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "Opt") "none")	none
+CL_ctorFamily	(envfind @V15)	(str (num (str anonymous "A") 7) "m")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "PChain") "use")	none
+CL_ctorFamily	(envfind @V15)	(str (str anonymous "List'") "map_cons")	none

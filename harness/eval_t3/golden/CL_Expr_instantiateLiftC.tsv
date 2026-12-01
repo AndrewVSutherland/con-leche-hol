@@ -1,0 +1,420 @@
+CL_Expr_instantiateLiftC	@E0	[]	0	@E0
+CL_Expr_instantiateLiftC	@E0	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E0
+CL_Expr_instantiateLiftC	@E1	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E1
+CL_Expr_instantiateLiftC	@E2	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E2
+CL_Expr_instantiateLiftC	@E3	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E3
+CL_Expr_instantiateLiftC	@E4	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E4
+CL_Expr_instantiateLiftC	@E5	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E5
+CL_Expr_instantiateLiftC	@E6	[@E238]	1	@E6
+CL_Expr_instantiateLiftC	@E7	[@E238]	1	@E7
+CL_Expr_instantiateLiftC	@E8	[@E238]	0	@E8
+CL_Expr_instantiateLiftC	@E9	[@E238]	0	@E9
+CL_Expr_instantiateLiftC	@E10	[]	1	@E10
+CL_Expr_instantiateLiftC	@E11	[]	0	@E11
+CL_Expr_instantiateLiftC	@E12	[]	0	@E12
+CL_Expr_instantiateLiftC	@E12	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E12
+CL_Expr_instantiateLiftC	@E13	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E13
+CL_Expr_instantiateLiftC	@E14	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E14
+CL_Expr_instantiateLiftC	@E15	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E15
+CL_Expr_instantiateLiftC	@E16	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E16
+CL_Expr_instantiateLiftC	@E17	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E17
+CL_Expr_instantiateLiftC	@E18	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E18
+CL_Expr_instantiateLiftC	@E19	[@E238]	1	@E19
+CL_Expr_instantiateLiftC	@E20	[@E238]	1	@E20
+CL_Expr_instantiateLiftC	@E21	[@E238]	0	@E21
+CL_Expr_instantiateLiftC	@E22	[]	1	@E22
+CL_Expr_instantiateLiftC	@E23	[]	1	@E23
+CL_Expr_instantiateLiftC	@E24	[]	0	@E24
+CL_Expr_instantiateLiftC	@E25	[]	0	@E25
+CL_Expr_instantiateLiftC	@E25	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E25
+CL_Expr_instantiateLiftC	@E26	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E26
+CL_Expr_instantiateLiftC	@E27	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E27
+CL_Expr_instantiateLiftC	@E28	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E28
+CL_Expr_instantiateLiftC	@E29	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E29
+CL_Expr_instantiateLiftC	@E30	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E30
+CL_Expr_instantiateLiftC	@E31	[@E238]	1	@E31
+CL_Expr_instantiateLiftC	@E32	[@E238]	1	@E32
+CL_Expr_instantiateLiftC	@E33	[@E238]	0	@E33
+CL_Expr_instantiateLiftC	@E34	[@E238]	0	@E34
+CL_Expr_instantiateLiftC	@E35	[]	1	@E35
+CL_Expr_instantiateLiftC	@E36	[]	0	@E36
+CL_Expr_instantiateLiftC	@E37	[]	0	@E37
+CL_Expr_instantiateLiftC	@E37	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E37
+CL_Expr_instantiateLiftC	@E38	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E38
+CL_Expr_instantiateLiftC	@E39	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E39
+CL_Expr_instantiateLiftC	@E40	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E40
+CL_Expr_instantiateLiftC	@E41	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E41
+CL_Expr_instantiateLiftC	@E42	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E42
+CL_Expr_instantiateLiftC	@E43	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E43
+CL_Expr_instantiateLiftC	@E44	[@E238]	1	@E44
+CL_Expr_instantiateLiftC	@E45	[@E238]	1	@E45
+CL_Expr_instantiateLiftC	@E46	[@E238]	0	@E46
+CL_Expr_instantiateLiftC	@E47	[]	1	@E47
+CL_Expr_instantiateLiftC	@E48	[]	1	@E48
+CL_Expr_instantiateLiftC	@E49	[]	0	@E49
+CL_Expr_instantiateLiftC	@E50	[]	0	@E50
+CL_Expr_instantiateLiftC	@E50	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E50
+CL_Expr_instantiateLiftC	@E51	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E51
+CL_Expr_instantiateLiftC	@E52	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E52
+CL_Expr_instantiateLiftC	@E53	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E53
+CL_Expr_instantiateLiftC	@E54	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E54
+CL_Expr_instantiateLiftC	@E55	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E55
+CL_Expr_instantiateLiftC	@E56	[@E238]	1	@E56
+CL_Expr_instantiateLiftC	@E57	[@E238]	1	@E57
+CL_Expr_instantiateLiftC	@E58	[@E238]	0	@E58
+CL_Expr_instantiateLiftC	@E59	[@E238]	0	@E59
+CL_Expr_instantiateLiftC	@E60	[]	1	@E60
+CL_Expr_instantiateLiftC	@E61	[]	1	@E61
+CL_Expr_instantiateLiftC	@E62	[]	0	@E62
+CL_Expr_instantiateLiftC	@E62	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E62
+CL_Expr_instantiateLiftC	@E63	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E63
+CL_Expr_instantiateLiftC	@E64	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E64
+CL_Expr_instantiateLiftC	@E65	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E65
+CL_Expr_instantiateLiftC	@E66	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E66
+CL_Expr_instantiateLiftC	@E67	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E67
+CL_Expr_instantiateLiftC	@E68	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E68
+CL_Expr_instantiateLiftC	@E69	[@E238]	1	@E69
+CL_Expr_instantiateLiftC	@E70	[@E238]	1	@E70
+CL_Expr_instantiateLiftC	@E71	[@E238]	0	@E71
+CL_Expr_instantiateLiftC	@E72	[]	1	@E72
+CL_Expr_instantiateLiftC	@E73	[]	1	@E73
+CL_Expr_instantiateLiftC	@E74	[]	0	@E74
+CL_Expr_instantiateLiftC	@E75	[]	0	@E75
+CL_Expr_instantiateLiftC	@E75	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E75
+CL_Expr_instantiateLiftC	@E76	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E76
+CL_Expr_instantiateLiftC	@E77	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E77
+CL_Expr_instantiateLiftC	@E78	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E78
+CL_Expr_instantiateLiftC	@E79	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E79
+CL_Expr_instantiateLiftC	@E80	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E80
+CL_Expr_instantiateLiftC	@E81	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E81
+CL_Expr_instantiateLiftC	@E82	[@E238]	1	@E82
+CL_Expr_instantiateLiftC	@E83	[@E238]	0	@E83
+CL_Expr_instantiateLiftC	@E84	[@E238]	0	@E84
+CL_Expr_instantiateLiftC	@E85	[]	1	@E85
+CL_Expr_instantiateLiftC	@E86	[]	1	@E86
+CL_Expr_instantiateLiftC	@E87	[]	0	@E87
+CL_Expr_instantiateLiftC	@E87	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E87
+CL_Expr_instantiateLiftC	@E88	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E88
+CL_Expr_instantiateLiftC	@E89	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E89
+CL_Expr_instantiateLiftC	@E90	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E90
+CL_Expr_instantiateLiftC	@E91	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E91
+CL_Expr_instantiateLiftC	@E92	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E92
+CL_Expr_instantiateLiftC	@E93	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E93
+CL_Expr_instantiateLiftC	@E94	[@E238]	1	@E94
+CL_Expr_instantiateLiftC	@E95	[@E238]	1	@E95
+CL_Expr_instantiateLiftC	@E96	[@E238]	0	(lam (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) @E238) (sort (param (str anonymous "u_1")))) (lam (app @E95 (app (const (str (str anonymous "List") "nil") [(param (str anonymous "u"))]) @E238)) (lam (forallE @E238 (forallE (app (const (str anonymous "List") [(param (str anonymous "u"))]) @E238) (forallE (app @E188 @E95) (app @E203 (app (app (app (const (str (str anonymous "List") "cons") [(param (str anonymous "u"))]) @E238) @E205) (bvar 1)))))) (bvar 1))))
+CL_Expr_instantiateLiftC	@E97	[@E238]	0	@E97
+CL_Expr_instantiateLiftC	@E98	[]	1	@E98
+CL_Expr_instantiateLiftC	@E99	[]	0	@E99
+CL_Expr_instantiateLiftC	@E100	[]	0	@E100
+CL_Expr_instantiateLiftC	@E100	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E100
+CL_Expr_instantiateLiftC	@E101	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E101
+CL_Expr_instantiateLiftC	@E102	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	(app (app (const (str anonymous "R") []) (app (app (const (str anonymous "P") []) @E292) (lam @E238 @E95))) (app (app (const (str anonymous "id") [zero]) (app (app (const (str anonymous "P") []) @E292) (bvar 1))) @E238))
+CL_Expr_instantiateLiftC	@E103	[@E238 (bvar 1) (lam @E238 @E95)]	1	(app (app (app (const (str anonymous "MyEq") [(succ zero)]) @E238) @E238) @E95)
+CL_Expr_instantiateLiftC	@E104	[@E238 (bvar 1) (lam @E238 @E95)]	1	(app (app (app (const (str anonymous "absurd") [zero]) (bvar 1)) (lam @E238 @E95)) @E95)
+CL_Expr_instantiateLiftC	@E105	[@E238 (bvar 1) (lam @E238 @E95)]	0	(lam @E262 (app (app (app (app (const (str (str anonymous "Int") "rec") [(succ zero)]) (lam (const (str anonymous "Int") []) @E251)) (lam @E262 (const (str (str anonymous "Bool") "false") []))) (lam @E262 (app (app (const (str (str anonymous "Nat") "beq") []) (bvar 1)) @E95))) @E238))
+CL_Expr_instantiateLiftC	@E106	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E106
+CL_Expr_instantiateLiftC	@E107	[@E238]	1	@E107
+CL_Expr_instantiateLiftC	@E108	[@E238]	0	@E108
+CL_Expr_instantiateLiftC	@E109	[@E238]	0	(app (const (str (str anonymous "L") "nil") [(param (str anonymous "u"))]) @E95)
+CL_Expr_instantiateLiftC	@E110	[]	1	@E110
+CL_Expr_instantiateLiftC	@E111	[]	1	@E111
+CL_Expr_instantiateLiftC	@E112	[]	0	@E112
+CL_Expr_instantiateLiftC	@E112	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	(app (app (app (const (str (str (str anonymous "Lean") "SourceInfo") "synthetic") []) @E205) @E238) @E95)
+CL_Expr_instantiateLiftC	@E113	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	(app (const (str anonymous "Acc'") []) (lit (natVal 5)))
+CL_Expr_instantiateLiftC	@E114	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	(app (const (str (str anonymous "Nat") "ble") []) (app (const (str anonymous "f") []) @E95))
+CL_Expr_instantiateLiftC	@E115	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E115
+CL_Expr_instantiateLiftC	@E116	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E116
+CL_Expr_instantiateLiftC	@E117	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E117
+CL_Expr_instantiateLiftC	@E118	[@E238 (bvar 1) (lam @E238 @E95)]	0	(app (app (app (app (const (str (str anonymous "R") "rec_1") [(param (str anonymous "u"))]) (bvar 6)) (bvar 5)) @E203) @E188)
+CL_Expr_instantiateLiftC	@E119	[@E238]	1	(app (bvar 6) @E238)
+CL_Expr_instantiateLiftC	@E120	[@E238]	1	(app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str anonymous "RR") []) (bvar 7))) @E205) (bvar 1))
+CL_Expr_instantiateLiftC	@E121	[@E238]	0	@E121
+CL_Expr_instantiateLiftC	@E122	[@E238]	0	@E122
+CL_Expr_instantiateLiftC	@E123	[]	1	@E123
+CL_Expr_instantiateLiftC	@E124	[]	0	@E124
+CL_Expr_instantiateLiftC	@E125	[]	0	@E125
+CL_Expr_instantiateLiftC	@E125	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	(forallE (const (str anonymous "Lam'") []) (forallE (const (str anonymous "Lam'") []) (forallE (app (lit (natVal 5)) (bvar 1)) (forallE (app (lit (natVal 5)) (bvar 1)) (app (lit (natVal 5)) (app (app (app (const (str (str anonymous "Lam'") "branch") []) @E203) @E188) @E205))))))
+CL_Expr_instantiateLiftC	@E126	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E126
+CL_Expr_instantiateLiftC	@E127	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	(app (const (str (str anonymous "T") "rec") [(param (str anonymous "u"))]) (const (str anonymous "Nat") [(param (str anonymous "u"))]))
+CL_Expr_instantiateLiftC	@E128	[@E238 (bvar 1) (lam @E238 @E95)]	1	(forallE (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelGroups") "TT") []) (app (const (str anonymous "List") [zero]) (const (str (str anonymous "InModelGroups") "H") [])))) (forallE @E119 (forallE (app (bvar 6) (bvar 1)) (app (bvar 7) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (app (const (str (str anonymous "InModelGroups") "TT") []) (app (const (str anonymous "List") [zero]) (const (str (str anonymous "InModelGroups") "H") [])))) @E188) @E205)))))
+CL_Expr_instantiateLiftC	@E129	[@E238 (bvar 1) (lam @E238 @E95)]	1	(app (app (app (const (str (str (str anonymous "InModelNested") "Tree") "rec") [(param (str anonymous "u"))]) (lam @E238 @E95)) @E205) (lam (app (const (str anonymous "List") [zero]) (app (const (str (str anonymous "InModelNested") "Tree") []) (lam @E238 @E95))) @E318))
+CL_Expr_instantiateLiftC	@E130	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E130
+CL_Expr_instantiateLiftC	@E131	[@E238 (bvar 1) (lam @E238 @E95)]	0	(app (app (const (str (str anonymous "Nat") "decLe") []) (bvar 8)) (bvar 1))
+CL_Expr_instantiateLiftC	@E132	[@E238]	1	(lam (app (const (str anonymous "Not") []) (const (str anonymous "False") [])) (app (app (const (str (str anonymous "Eq") "refl") [(param (str anonymous "u"))]) (bvar 5)) @E238))
+CL_Expr_instantiateLiftC	@E133	[@E238]	0	(app (app (const (str anonymous "Eq") [(param (str anonymous "u"))]) @E203) @E95)
+CL_Expr_instantiateLiftC	@E134	[@E238]	0	(app (bvar 8) (app (app (app (const (str (str anonymous "List") "cons") [zero]) (const (str anonymous "P3") [])) @E205) (bvar 1)))
+CL_Expr_instantiateLiftC	@E135	[]	1	@E135
+CL_Expr_instantiateLiftC	@E136	[]	1	@E136
+CL_Expr_instantiateLiftC	@E137	[]	0	@E137
+CL_Expr_instantiateLiftC	@E138	[]	0	@E138
+CL_Expr_instantiateLiftC	@E138	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	(app (const (num (str (str (str (str anonymous "J") "_model") "_impl") "tag") 2) []) (const (str anonymous "Nat") [(param (str anonymous "u"))]))
+CL_Expr_instantiateLiftC	@E139	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E139
+CL_Expr_instantiateLiftC	@E140	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	(app (const (str (str anonymous "T") "rec_1") [(param (str anonymous "u"))]) @E205)
+CL_Expr_instantiateLiftC	@E141	[@E238 (bvar 1) (lam @E238 @E95)]	1	(app (app (app (app (const (str (str anonymous "Vec") "cons") []) (app (const (str anonymous "T") []) (bvar 6))) (bvar 1)) (lam @E238 @E95)) @E205)
+CL_Expr_instantiateLiftC	@E142	[@E238 (bvar 1) (lam @E238 @E95)]	1	(app @E188 (app (app (app (app (const (str (str anonymous "Prod") "mk") [zero zero]) (bvar 6)) (app (const (str anonymous "T") []) (bvar 6))) @E205) @E238))
+CL_Expr_instantiateLiftC	@E143	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E143
+CL_Expr_instantiateLiftC	@E144	[@E238]	1	@E144
+CL_Expr_instantiateLiftC	@E145	[@E238]	1	@E145
+CL_Expr_instantiateLiftC	@E146	[@E238]	0	@E146
+CL_Expr_instantiateLiftC	@E147	[@E238]	0	@E147
+CL_Expr_instantiateLiftC	@E148	[]	1	@E148
+CL_Expr_instantiateLiftC	@E149	[]	0	@E149
+CL_Expr_instantiateLiftC	@E150	[]	0	@E150
+CL_Expr_instantiateLiftC	@E150	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E150
+CL_Expr_instantiateLiftC	@E151	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E151
+CL_Expr_instantiateLiftC	@E152	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E152
+CL_Expr_instantiateLiftC	@E153	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E153
+CL_Expr_instantiateLiftC	@E154	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E154
+CL_Expr_instantiateLiftC	@E155	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E155
+CL_Expr_instantiateLiftC	@E156	[@E238 (bvar 1) (lam @E238 @E95)]	0	(app (letE @E95 (sort (max (succ (succ (succ zero))) (param (str anonymous "u")))) (lam @E238 @E95)) (forallE (const (str anonymous "f") []) @E205))
+CL_Expr_instantiateLiftC	@E157	[@E238]	1	@E157
+CL_Expr_instantiateLiftC	@E158	[@E238]	1	(forallE (forallE (sort (succ (imax (param (str anonymous "v")) (succ (succ (succ zero)))))) (app (forallE (sort (max (imax (param (str anonymous "v")) zero) (param (str anonymous "u")))) (const (str anonymous "f") [])) (lam @E188 (sort (succ (succ (max zero (param (str anonymous "u"))))))))) @E188)
+CL_Expr_instantiateLiftC	@E159	[@E238]	0	(letE (lam (app @E205 (const (str (str anonymous "A") "b") [(imax (param (str anonymous "v")) (succ (succ zero))) zero])) (app (app (proj (str (str anonymous "A") "b") 2 (const (str anonymous "f") [])) @E154) (app (lam (const (str anonymous "f") []) (const (str (str anonymous "A") "b") [])) (forallE @E205 (const (num (str anonymous "x") 3) []))))) (proj (str anonymous "f") 1 (const (str (str anonymous "A") "b") [(imax (param (str anonymous "v")) zero) zero])) (const (num (str anonymous "x") 3) [zero zero]))
+CL_Expr_instantiateLiftC	@E160	[]	1	@E160
+CL_Expr_instantiateLiftC	@E161	[]	1	@E161
+CL_Expr_instantiateLiftC	@E162	[]	0	@E162
+CL_Expr_instantiateLiftC	@E163	[]	0	@E163
+CL_Expr_instantiateLiftC	@E163	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	(letE @E238 (app (const (str anonymous "Nat") [(max zero (param (str anonymous "u"))) zero]) (forallE (letE (lit (natVal 5)) (app (const (str anonymous "f") []) (const (str (str anonymous "A") "b") [])) (forallE (sort (imax (param (str anonymous "v")) zero)) (const (num (str anonymous "x") 3) []))) (forallE @E154 (forallE (const (num (str anonymous "x") 3) []) @E188)))) (lam (letE (fvar 2 @E238) (proj (str anonymous "f") 2 (sort (imax (param (str anonymous "v")) zero))) (forallE (fvar 0 (sort (imax (param (str anonymous "v")) zero))) (lam @E95 @E95))) @E154))
+CL_Expr_instantiateLiftC	@E164	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E164
+CL_Expr_instantiateLiftC	@E165	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E165
+CL_Expr_instantiateLiftC	@E166	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E166
+CL_Expr_instantiateLiftC	@E167	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E167
+CL_Expr_instantiateLiftC	@E168	[@E238 (bvar 1) (lam @E238 @E95)]	0	(lam (app (lam @E238 @E95) (const (str anonymous "f") [])) (app (const (num (str anonymous "x") 3) []) @E192))
+CL_Expr_instantiateLiftC	@E169	[@E238]	1	@E169
+CL_Expr_instantiateLiftC	@E170	[@E238]	1	@E170
+CL_Expr_instantiateLiftC	@E171	[@E238]	0	@E171
+CL_Expr_instantiateLiftC	@E172	[@E238]	0	@E172
+CL_Expr_instantiateLiftC	@E173	[]	1	@E173
+CL_Expr_instantiateLiftC	@E174	[]	0	@E174
+CL_Expr_instantiateLiftC	@E175	[]	0	@E175
+CL_Expr_instantiateLiftC	@E175	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E175
+CL_Expr_instantiateLiftC	@E176	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E176
+CL_Expr_instantiateLiftC	@E177	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E177
+CL_Expr_instantiateLiftC	@E178	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E178
+CL_Expr_instantiateLiftC	@E179	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E179
+CL_Expr_instantiateLiftC	@E180	[@E238 (bvar 1) (lam @E238 @E95)]	0	(proj (str (str anonymous "A") "b") 2 (letE (app (proj (str anonymous "Nat") 2 @E239) (lam (const (str anonymous "f") []) @E262)) (bvar 1) (forallE (app (const (str anonymous "f") []) @E95) (lam (lam @E238 @E95) @E238))))
+CL_Expr_instantiateLiftC	@E181	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E181
+CL_Expr_instantiateLiftC	@E182	[@E238]	1	(letE (app @E188 @E205) (app (sort (succ (succ (max (max (succ (succ zero)) (param (str anonymous "u"))) (param (str anonymous "u")))))) (bvar 1)) (proj (num (str anonymous "x") 3) 2 @E95))
+CL_Expr_instantiateLiftC	@E183	[@E238]	1	(app (app (app @E262 (const (str (str anonymous "A") "b") [])) (forallE (sort (imax (param (str anonymous "v")) (imax (param (str anonymous "v")) zero))) @E262)) (letE (fvar 2 @E95) (forallE @E205 @E238) (lam (const (str (str anonymous "A") "b") []) @E95)))
+CL_Expr_instantiateLiftC	@E184	[@E238]	0	@E184
+CL_Expr_instantiateLiftC	@E185	[]	1	@E185
+CL_Expr_instantiateLiftC	@E186	[]	1	@E186
+CL_Expr_instantiateLiftC	@E187	[]	0	@E187
+CL_Expr_instantiateLiftC	@E188	[]	0	@E188
+CL_Expr_instantiateLiftC	@E188	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	(lam @E238 @E95)
+CL_Expr_instantiateLiftC	@E189	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E189
+CL_Expr_instantiateLiftC	@E190	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E190
+CL_Expr_instantiateLiftC	@E191	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E191
+CL_Expr_instantiateLiftC	@E192	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E192
+CL_Expr_instantiateLiftC	@E193	[@E238 (bvar 1) (lam @E238 @E95)]	0	(forallE (app (app (proj (num (str anonymous "x") 3) 2 (fvar 0 (const (num (str anonymous "x") 3) []))) (sort (imax (param (str anonymous "v")) (imax (param (str anonymous "v")) zero)))) (forallE (forallE (lam (bvar 1) (sort (succ (succ zero)))) (fvar 0 @E192)) (app (sort (succ (succ (succ (succ (succ (succ zero))))))) (const (str (str anonymous "A") "b") [zero zero])))) (lam (forallE (lam (lam @E238 (sort (max (imax (param (str anonymous "v")) (succ zero)) (param (str anonymous "u"))))) (forallE (const (str anonymous "f") []) @E238)) (proj (num (str anonymous "x") 3) 0 (app (const (str (str anonymous "A") "b") []) (sort (imax (param (str anonymous "v")) (succ (succ (imax (param (str anonymous "v")) zero)))))))) (forallE @E186 (fvar 1 (sort (imax (param (str anonymous "v")) (imax (param (str anonymous "v")) (succ (succ zero)))))))))
+CL_Expr_instantiateLiftC	@E194	[@E238 (bvar 1) (lam @E238 @E95)]	0	(app (forallE (const (str (str anonymous "A") "b") []) @E239) (forallE (lam @E238 @E95) (bvar 1)))
+CL_Expr_instantiateLiftC	@E195	[@E238]	1	@E195
+CL_Expr_instantiateLiftC	@E196	[@E238]	0	(app (proj (str anonymous "Nat") 2 (proj (str anonymous "Nat") 2 (lam (sort (imax (param (str anonymous "v")) zero)) (const (num (str anonymous "x") 3) [])))) (lam @E205 (lam @E238 (letE @E238 (const (str anonymous "f") []) @E95))))
+CL_Expr_instantiateLiftC	@E197	[@E238]	0	(forallE (letE (forallE (const (str anonymous "Nat") [(imax (param (str anonymous "v")) (max zero (param (str anonymous "u")))) zero]) (app (lam @E238 (sort (max (imax (param (str anonymous "v")) (succ (succ zero))) (param (str anonymous "u"))))) (forallE (sort (imax (param (str anonymous "v")) (imax (param (str anonymous "v")) zero))) @E238))) (app (lam (app (sort (succ (succ (imax (param (str anonymous "v")) (succ (succ zero)))))) @E262) (letE @E238 (const (str (str anonymous "A") "b") []) @E188)) (letE (const (str anonymous "Nat") [(imax (param (str anonymous "v")) (succ (succ zero))) zero]) (fvar 0 @E205) (const (str anonymous "f") [(imax (param (str anonymous "v")) (imax (param (str anonymous "v")) zero)) zero]))) (app (proj (str anonymous "f") 2 (lam @E205 (sort (imax (param (str anonymous "v")) zero)))) (lam (app @E95 @E262) (lam (const (str anonymous "f") []) @E205)))) (fvar 2 (sort (succ (succ (succ (succ (succ (succ (succ zero))))))))))
+CL_Expr_instantiateLiftC	@E198	[]	1	@E198
+CL_Expr_instantiateLiftC	@E199	[]	1	@E199
+CL_Expr_instantiateLiftC	@E200	[]	0	@E200
+CL_Expr_instantiateLiftC	@E200	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E200
+CL_Expr_instantiateLiftC	@E201	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E201
+CL_Expr_instantiateLiftC	@E202	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	(forallE (app (lam (fvar 1 (const (str (str anonymous "A") "b") [])) (app @E262 (sort (max (max (succ zero) (param (str anonymous "u"))) (param (str anonymous "u")))))) (app (app (app (const (str anonymous "f") []) @E95) (lam @E238 @E95)) (app (const (str anonymous "f") []) @E95))) (letE (lam (lam (const (str (str anonymous "A") "b") []) (const (str (str anonymous "A") "b") [])) (lam (const (str anonymous "f") []) (bvar 1))) (app (app @E262 @E238) (proj (num (str anonymous "x") 3) 1 @E95)) (app (forallE (const (num (str anonymous "x") 3) []) (bvar 1)) (app @E238 (sort (imax (param (str anonymous "v")) (max zero (param (str anonymous "u")))))))))
+CL_Expr_instantiateLiftC	@E203	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	(app (const (str anonymous "f") []) @E95)
+CL_Expr_instantiateLiftC	@E204	[@E238 (bvar 1) (lam @E238 @E95)]	1	(forallE (lam (forallE (letE (const (str (str anonymous "A") "b") []) (lam @E238 @E95) @E188) (fvar 0 (const (num (str anonymous "x") 3) []))) (forallE @E238 (letE @E184 (const (num (str anonymous "x") 3) []) @E238))) (forallE (sort (imax (param (str anonymous "v")) (max zero (param (str anonymous "u"))))) (forallE (lam (const (str anonymous "f") []) @E262) (forallE (const (num (str anonymous "x") 3) []) (sort (imax (param (str anonymous "v")) (max (imax (param (str anonymous "v")) (max zero (param (str anonymous "u")))) (param (str anonymous "u")))))))))
+CL_Expr_instantiateLiftC	@E205	[@E238 (bvar 1) (lam @E238 @E95)]	0	(lam @E238 @E95)
+CL_Expr_instantiateLiftC	@E206	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E206
+CL_Expr_instantiateLiftC	@E207	[@E238]	1	@E207
+CL_Expr_instantiateLiftC	@E208	[@E238]	1	(app (proj (str (str anonymous "A") "b") 2 (app (app (lam @E95 (bvar 1)) (proj (str anonymous "Nat") 2 (const (str anonymous "f") []))) (lit (natVal 18446744073709551621)))) (app @E188 (forallE (proj (num (str anonymous "x") 3) 0 (lam @E238 @E205)) (app (fvar 0 (sort (max (succ (succ zero)) (param (str anonymous "u"))))) (app (const (num (str anonymous "x") 3) []) (sort (imax (param (str anonymous "v")) (imax (param (str anonymous "v")) zero))))))))
+CL_Expr_instantiateLiftC	@E209	[@E238]	0	(bvar 39999)
+CL_Expr_instantiateLiftC	@E210	[]	1	@E210
+CL_Expr_instantiateLiftC	@E211	[]	1	@E211
+CL_Expr_instantiateLiftC	@E212	[]	0	@E212
+CL_Expr_instantiateLiftC	@E213	[]	0	@E213
+CL_Expr_instantiateLiftC	@E213	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E213
+CL_Expr_instantiateLiftC	@E214	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E214
+CL_Expr_instantiateLiftC	@E215	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E215
+CL_Expr_instantiateLiftC	@E216	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E216
+CL_Expr_instantiateLiftC	@E217	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E217
+CL_Expr_instantiateLiftC	@E218	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E218
+CL_Expr_instantiateLiftC	@E219	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E219
+CL_Expr_instantiateLiftC	@E220	[@E238]	1	@E220
+CL_Expr_instantiateLiftC	@E221	[@E238]	0	@E221
+CL_Expr_instantiateLiftC	@E222	[@E238]	0	@E222
+CL_Expr_instantiateLiftC	@E223	[]	1	@E223
+CL_Expr_instantiateLiftC	@E224	[]	1	@E224
+CL_Expr_instantiateLiftC	@E225	[]	0	@E225
+CL_Expr_instantiateLiftC	@E225	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E225
+CL_Expr_instantiateLiftC	@E226	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E226
+CL_Expr_instantiateLiftC	@E227	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E227
+CL_Expr_instantiateLiftC	@E228	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E228
+CL_Expr_instantiateLiftC	@E229	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E229
+CL_Expr_instantiateLiftC	@E230	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E230
+CL_Expr_instantiateLiftC	@E231	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E231
+CL_Expr_instantiateLiftC	@E232	[@E238]	1	@E232
+CL_Expr_instantiateLiftC	@E233	[@E238]	1	@E233
+CL_Expr_instantiateLiftC	@E234	[@E238]	0	@E234
+CL_Expr_instantiateLiftC	@E235	[@E238]	0	@E235
+CL_Expr_instantiateLiftC	@E236	[]	1	@E236
+CL_Expr_instantiateLiftC	@E237	[]	0	@E237
+CL_Expr_instantiateLiftC	@E238	[]	0	@E238
+CL_Expr_instantiateLiftC	@E238	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E238
+CL_Expr_instantiateLiftC	@E239	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E239
+CL_Expr_instantiateLiftC	@E240	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E240
+CL_Expr_instantiateLiftC	@E241	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E241
+CL_Expr_instantiateLiftC	@E242	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E242
+CL_Expr_instantiateLiftC	@E243	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E243
+CL_Expr_instantiateLiftC	@E244	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E244
+CL_Expr_instantiateLiftC	@E245	[@E238]	1	@E245
+CL_Expr_instantiateLiftC	@E246	[@E238]	0	@E246
+CL_Expr_instantiateLiftC	@E247	[@E238]	0	@E247
+CL_Expr_instantiateLiftC	@E248	[]	1	@E248
+CL_Expr_instantiateLiftC	@E249	[]	1	@E249
+CL_Expr_instantiateLiftC	@E250	[]	0	@E250
+CL_Expr_instantiateLiftC	@E250	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E250
+CL_Expr_instantiateLiftC	@E251	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E251
+CL_Expr_instantiateLiftC	@E252	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E252
+CL_Expr_instantiateLiftC	@E253	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E253
+CL_Expr_instantiateLiftC	@E254	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E254
+CL_Expr_instantiateLiftC	@E255	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E255
+CL_Expr_instantiateLiftC	@E256	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E256
+CL_Expr_instantiateLiftC	@E257	[@E238]	1	@E257
+CL_Expr_instantiateLiftC	@E258	[@E238]	1	@E258
+CL_Expr_instantiateLiftC	@E259	[@E238]	0	@E259
+CL_Expr_instantiateLiftC	@E260	[@E238]	0	@E260
+CL_Expr_instantiateLiftC	@E261	[]	1	@E261
+CL_Expr_instantiateLiftC	@E262	[]	0	@E262
+CL_Expr_instantiateLiftC	@E263	[]	0	@E263
+CL_Expr_instantiateLiftC	@E263	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E263
+CL_Expr_instantiateLiftC	@E264	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E264
+CL_Expr_instantiateLiftC	@E265	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E265
+CL_Expr_instantiateLiftC	@E266	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E266
+CL_Expr_instantiateLiftC	@E267	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E267
+CL_Expr_instantiateLiftC	@E268	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E268
+CL_Expr_instantiateLiftC	@E269	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E269
+CL_Expr_instantiateLiftC	@E270	[@E238]	1	@E270
+CL_Expr_instantiateLiftC	@E271	[@E238]	0	@E271
+CL_Expr_instantiateLiftC	@E272	[@E238]	0	@E272
+CL_Expr_instantiateLiftC	@E273	[]	1	@E273
+CL_Expr_instantiateLiftC	@E274	[]	1	@E274
+CL_Expr_instantiateLiftC	@E275	[]	0	@E275
+CL_Expr_instantiateLiftC	@E276	[]	0	@E276
+CL_Expr_instantiateLiftC	@E276	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E276
+CL_Expr_instantiateLiftC	@E277	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E277
+CL_Expr_instantiateLiftC	@E278	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E278
+CL_Expr_instantiateLiftC	@E279	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E279
+CL_Expr_instantiateLiftC	@E280	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E280
+CL_Expr_instantiateLiftC	@E281	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E281
+CL_Expr_instantiateLiftC	@E282	[@E238]	1	@E282
+CL_Expr_instantiateLiftC	@E283	[@E238]	1	@E283
+CL_Expr_instantiateLiftC	@E284	[@E238]	0	@E284
+CL_Expr_instantiateLiftC	@E285	[@E238]	0	@E285
+CL_Expr_instantiateLiftC	@E286	[]	1	@E286
+CL_Expr_instantiateLiftC	@E287	[]	0	@E287
+CL_Expr_instantiateLiftC	@E288	[]	0	@E288
+CL_Expr_instantiateLiftC	@E288	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E288
+CL_Expr_instantiateLiftC	@E289	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E289
+CL_Expr_instantiateLiftC	@E290	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E290
+CL_Expr_instantiateLiftC	@E291	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E291
+CL_Expr_instantiateLiftC	@E292	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E292
+CL_Expr_instantiateLiftC	@E293	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E293
+CL_Expr_instantiateLiftC	@E294	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E294
+CL_Expr_instantiateLiftC	@E295	[@E238]	1	@E295
+CL_Expr_instantiateLiftC	@E296	[@E238]	1	@E296
+CL_Expr_instantiateLiftC	@E297	[@E238]	0	@E297
+CL_Expr_instantiateLiftC	@E298	[]	1	@E298
+CL_Expr_instantiateLiftC	@E299	[]	1	@E299
+CL_Expr_instantiateLiftC	@E300	[]	0	@E300
+CL_Expr_instantiateLiftC	@E301	[]	0	@E301
+CL_Expr_instantiateLiftC	@E301	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E301
+CL_Expr_instantiateLiftC	@E302	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E302
+CL_Expr_instantiateLiftC	@E303	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E303
+CL_Expr_instantiateLiftC	@E304	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E304
+CL_Expr_instantiateLiftC	@E305	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E305
+CL_Expr_instantiateLiftC	@E306	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E306
+CL_Expr_instantiateLiftC	@E307	[@E238]	1	@E307
+CL_Expr_instantiateLiftC	@E308	[@E238]	1	@E308
+CL_Expr_instantiateLiftC	@E309	[@E238]	0	@E309
+CL_Expr_instantiateLiftC	@E310	[@E238]	0	@E310
+CL_Expr_instantiateLiftC	@E311	[]	1	@E311
+CL_Expr_instantiateLiftC	@E312	[]	1	@E312
+CL_Expr_instantiateLiftC	@E313	[]	0	@E313
+CL_Expr_instantiateLiftC	@E313	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E313
+CL_Expr_instantiateLiftC	@E314	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E314
+CL_Expr_instantiateLiftC	@E315	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E315
+CL_Expr_instantiateLiftC	@E316	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E316
+CL_Expr_instantiateLiftC	@E317	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E317
+CL_Expr_instantiateLiftC	@E318	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E318
+CL_Expr_instantiateLiftC	@E319	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E319
+CL_Expr_instantiateLiftC	@E320	[@E238]	1	@E320
+CL_Expr_instantiateLiftC	@E321	[@E238]	1	@E321
+CL_Expr_instantiateLiftC	@E322	[@E238]	0	@E322
+CL_Expr_instantiateLiftC	@E323	[]	1	@E323
+CL_Expr_instantiateLiftC	@E324	[]	1	@E324
+CL_Expr_instantiateLiftC	@E325	[]	0	@E325
+CL_Expr_instantiateLiftC	@E326	[]	0	@E326
+CL_Expr_instantiateLiftC	@E326	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E326
+CL_Expr_instantiateLiftC	@E327	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E327
+CL_Expr_instantiateLiftC	@E328	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E328
+CL_Expr_instantiateLiftC	@E329	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E329
+CL_Expr_instantiateLiftC	@E330	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E330
+CL_Expr_instantiateLiftC	@E331	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E331
+CL_Expr_instantiateLiftC	@E332	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E332
+CL_Expr_instantiateLiftC	@E333	[@E238]	1	@E333
+CL_Expr_instantiateLiftC	@E334	[@E238]	0	@E334
+CL_Expr_instantiateLiftC	@E335	[@E238]	0	@E335
+CL_Expr_instantiateLiftC	@E336	[]	1	@E336
+CL_Expr_instantiateLiftC	@E337	[]	1	@E337
+CL_Expr_instantiateLiftC	@E338	[]	0	@E338
+CL_Expr_instantiateLiftC	@E338	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E338
+CL_Expr_instantiateLiftC	@E339	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E339
+CL_Expr_instantiateLiftC	@E340	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E340
+CL_Expr_instantiateLiftC	@E341	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E341
+CL_Expr_instantiateLiftC	@E342	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E342
+CL_Expr_instantiateLiftC	@E343	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E343
+CL_Expr_instantiateLiftC	@E344	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E344
+CL_Expr_instantiateLiftC	@E345	[@E238]	1	@E345
+CL_Expr_instantiateLiftC	@E346	[@E238]	1	@E346
+CL_Expr_instantiateLiftC	@E347	[@E238]	0	@E347
+CL_Expr_instantiateLiftC	@E348	[]	1	@E348
+CL_Expr_instantiateLiftC	@E349	[]	1	@E349
+CL_Expr_instantiateLiftC	@E350	[]	0	@E350
+CL_Expr_instantiateLiftC	@E351	[]	0	@E351
+CL_Expr_instantiateLiftC	@E351	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E351
+CL_Expr_instantiateLiftC	@E352	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E352
+CL_Expr_instantiateLiftC	@E353	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E353
+CL_Expr_instantiateLiftC	@E354	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E354
+CL_Expr_instantiateLiftC	@E355	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E355
+CL_Expr_instantiateLiftC	@E356	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E356
+CL_Expr_instantiateLiftC	@E357	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E357
+CL_Expr_instantiateLiftC	@E358	[@E238]	1	@E358
+CL_Expr_instantiateLiftC	@E359	[@E238]	0	@E359
+CL_Expr_instantiateLiftC	@E360	[@E238]	0	@E360
+CL_Expr_instantiateLiftC	@E361	[]	1	@E361
+CL_Expr_instantiateLiftC	@E362	[]	1	@E362
+CL_Expr_instantiateLiftC	@E363	[]	0	@E363
+CL_Expr_instantiateLiftC	@E363	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E363
+CL_Expr_instantiateLiftC	@E364	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E364
+CL_Expr_instantiateLiftC	@E365	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E365
+CL_Expr_instantiateLiftC	@E366	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E366
+CL_Expr_instantiateLiftC	@E367	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E367
+CL_Expr_instantiateLiftC	@E368	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E368
+CL_Expr_instantiateLiftC	@E369	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E369
+CL_Expr_instantiateLiftC	@E370	[@E238]	1	@E370
+CL_Expr_instantiateLiftC	@E371	[@E238]	1	@E371
+CL_Expr_instantiateLiftC	@E372	[@E238]	0	@E372
+CL_Expr_instantiateLiftC	@E373	[@E238]	0	@E373
+CL_Expr_instantiateLiftC	@E374	[]	1	@E374
+CL_Expr_instantiateLiftC	@E375	[]	0	@E375
+CL_Expr_instantiateLiftC	@E376	[]	0	@E376
+CL_Expr_instantiateLiftC	@E376	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E376
+CL_Expr_instantiateLiftC	@E377	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	1	@E377
+CL_Expr_instantiateLiftC	@E378	[@E238 (bvar 1) (lam @E238 @E95) (lit (natVal 5)) (app (const (str anonymous "f") []) @E95) (const (str anonymous "Nat") [(param (str anonymous "u"))])]	0	@E378
+CL_Expr_instantiateLiftC	@E379	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E379
+CL_Expr_instantiateLiftC	@E380	[@E238 (bvar 1) (lam @E238 @E95)]	1	@E380
+CL_Expr_instantiateLiftC	@E381	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E381
+CL_Expr_instantiateLiftC	@E382	[@E238 (bvar 1) (lam @E238 @E95)]	0	@E382
+CL_Expr_instantiateLiftC	@E383	[@E238]	1	@E383
+CL_Expr_instantiateLiftC	@E384	[@E238]	0	@E384
+CL_Expr_instantiateLiftC	@E385	[@E238]	0	@E385
+CL_Expr_instantiateLiftC	@E386	[]	1	@E386
+CL_Expr_instantiateLiftC	@E387	[]	1	@E387
+CL_Expr_instantiateLiftC	@E388	[]	0	@E388

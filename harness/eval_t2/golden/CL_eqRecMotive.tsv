@@ -1,0 +1,1 @@
+CL_eqRecMotive	(forallE (bvar 1) (forallE (app (app (app (const (str anonymous "Eq") [(param (str anonymous "u"))]) @E205) (bvar 1)) @E95) (sort (param (str anonymous "u_1")))))

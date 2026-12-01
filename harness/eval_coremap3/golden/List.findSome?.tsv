@@ -1,0 +1,161 @@
+List.findSome?	(tbl [(pair 1 none) (pair 2 none)] none)	[]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 26))	[1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none)] none)	[2]	none
+List.findSome?	(tbl [] none)	[0 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none)] (some 33))	[1 0]	none
+List.findSome?	(tbl [] none)	[2 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 9)) (pair 2 (some 17))] none)	[0 1]	(some 9)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 1]	none
+List.findSome?	(tbl [(pair 1 (some 17)) (pair 2 none)] none)	[2 1]	(some 17)
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 35)) (pair 2 (some 11))] (some 54))	[0 2]	(some 11)
+List.findSome?	(tbl [(pair 0 (some 6)) (pair 2 none)] none)	[1 2]	none
+List.findSome?	(tbl [(pair 1 none) (pair 2 (some 30))] none)	[2 2]	(some 30)
+List.findSome?	(tbl [(pair 2 none)] none)	[0 0 0]	none
+List.findSome?	(tbl [(pair 0 (some 7)) (pair 1 none)] (some 44))	[1 0 0]	(some 7)
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 34))] (some 47))	[2 0 0]	(some 47)
+List.findSome?	(tbl [(pair 0 none) (pair 2 (some 43))] none)	[0 1 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 6))	[1 1 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 4))] none)	[2 1 0]	(some 4)
+List.findSome?	(tbl [(pair 0 none)] none)	[0 2 0]	none
+List.findSome?	(tbl [(pair 1 (some 35)) (pair 2 (some 23))] none)	[1 2 0]	(some 35)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none)] none)	[2 2 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 3))	[0 0 1]	none
+List.findSome?	(tbl [(pair 0 (some 22)) (pair 1 none)] (some 0))	[1 0 1]	(some 22)
+List.findSome?	(tbl [(pair 2 (some 32))] none)	[2 0 1]	(some 32)
+List.findSome?	(tbl [(pair 1 (some 51)) (pair 2 none)] none)	[0 1 1]	(some 51)
+List.findSome?	(tbl [(pair 0 none) (pair 2 (some 35))] none)	[1 1 1]	none
+List.findSome?	(tbl [(pair 2 (some 14))] (some 12))	[2 1 1]	(some 14)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 2 1]	none
+List.findSome?	(tbl [(pair 1 (some 21)) (pair 2 none)] none)	[1 2 1]	(some 21)
+List.findSome?	(tbl [(pair 1 (some 17)) (pair 2 (some 34))] (some 33))	[2 2 1]	(some 34)
+List.findSome?	(tbl [(pair 0 (some 45)) (pair 1 none) (pair 2 none)] (some 4))	[0 0 2]	(some 45)
+List.findSome?	(tbl [(pair 0 none) (pair 2 none)] none)	[1 0 2]	none
+List.findSome?	(tbl [(pair 1 (some 44))] none)	[2 0 2]	none
+List.findSome?	(tbl [(pair 2 none)] none)	[0 1 2]	none
+List.findSome?	(tbl [(pair 1 (some 38)) (pair 2 (some 48))] none)	[1 1 2]	(some 38)
+List.findSome?	(tbl [(pair 0 (some 46))] (some 25))	[2 1 2]	(some 25)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 2 2]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 20)) (pair 2 none)] (some 26))	[1 2 2]	(some 20)
+List.findSome?	(tbl [(pair 0 (some 39)) (pair 1 (some 50)) (pair 2 (some 44))] none)	[2 2 2]	(some 44)
+List.findSome?	(tbl [(pair 1 none) (pair 2 (some 1))] none)	[0 0 0 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 8)) (pair 2 none)] (some 45))	[1 0 0 0]	(some 8)
+List.findSome?	(tbl [(pair 0 (some 17)) (pair 1 none) (pair 2 none)] none)	[2 0 0 0]	(some 17)
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 45)) (pair 2 none)] (some 10))	[0 1 0 0]	(some 45)
+List.findSome?	(tbl [(pair 0 (some 10)) (pair 1 (some 19)) (pair 2 (some 27))] none)	[1 1 0 0]	(some 19)
+List.findSome?	(tbl [(pair 0 (some 46)) (pair 2 (some 36))] none)	[2 1 0 0]	(some 36)
+List.findSome?	(tbl [(pair 0 (some 25))] none)	[0 2 0 0]	(some 25)
+List.findSome?	(tbl [(pair 1 none) (pair 2 (some 46))] none)	[1 2 0 0]	(some 46)
+List.findSome?	(tbl [(pair 0 (some 21)) (pair 1 none) (pair 2 (some 44))] none)	[2 2 0 0]	(some 44)
+List.findSome?	(tbl [(pair 1 (some 59)) (pair 2 none)] none)	[0 0 1 0]	(some 59)
+List.findSome?	(tbl [(pair 0 (some 24)) (pair 2 (some 29))] none)	[1 0 1 0]	(some 24)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 0 1 0]	none
+List.findSome?	(tbl [(pair 1 none)] none)	[0 1 1 0]	none
+List.findSome?	(tbl [(pair 1 none) (pair 2 none)] none)	[1 1 1 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 23)) (pair 2 none)] none)	[2 1 1 0]	(some 23)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 2 1 0]	none
+List.findSome?	(tbl [(pair 0 (some 40)) (pair 1 (some 26)) (pair 2 none)] none)	[1 2 1 0]	(some 26)
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 42)) (pair 2 none)] none)	[2 2 1 0]	(some 42)
+List.findSome?	(tbl [(pair 0 (some 52)) (pair 1 (some 31))] none)	[0 0 2 0]	(some 52)
+List.findSome?	(tbl [(pair 0 (some 24)) (pair 1 none)] (some 50))	[1 0 2 0]	(some 24)
+List.findSome?	(tbl [(pair 0 (some 39)) (pair 1 (some 2))] (some 12))	[2 0 2 0]	(some 12)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 16))] none)	[0 1 2 0]	(some 16)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 45))] none)	[1 1 2 0]	(some 45)
+List.findSome?	(tbl [] none)	[2 1 2 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 46))] none)	[0 2 2 0]	(some 46)
+List.findSome?	(tbl [(pair 1 none) (pair 2 (some 39))] none)	[1 2 2 0]	(some 39)
+List.findSome?	(tbl [(pair 0 none) (pair 2 (some 47))] none)	[2 2 2 0]	(some 47)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 0 0 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 14))] (some 30))	[1 0 0 1]	(some 14)
+List.findSome?	(tbl [(pair 1 none)] none)	[2 0 0 1]	none
+List.findSome?	(tbl [(pair 2 (some 16))] none)	[0 1 0 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 40)) (pair 2 none)] none)	[1 1 0 1]	(some 40)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 39))] none)	[2 1 0 1]	(some 39)
+List.findSome?	(tbl [(pair 1 (some 37))] (some 52))	[0 2 0 1]	(some 52)
+List.findSome?	(tbl [(pair 0 (some 46)) (pair 1 (some 30)) (pair 2 (some 58))] none)	[1 2 0 1]	(some 30)
+List.findSome?	(tbl [(pair 0 none) (pair 2 none)] none)	[2 2 0 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 2 none)] (some 12))	[0 0 1 1]	(some 12)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] (some 7))	[1 0 1 1]	none
+List.findSome?	(tbl [] none)	[2 0 1 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none)] (some 21))	[0 1 1 1]	none
+List.findSome?	(tbl [(pair 0 (some 12)) (pair 1 none) (pair 2 none)] (some 41))	[1 1 1 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none)] (some 31))	[2 1 1 1]	(some 31)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[0 2 1 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 2 none)] none)	[1 2 1 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 38))] none)	[2 2 1 1]	(some 38)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none)] none)	[0 0 2 1]	none
+List.findSome?	(tbl [(pair 1 (some 41)) (pair 2 none)] (some 14))	[1 0 2 1]	(some 41)
+List.findSome?	(tbl [(pair 0 (some 9)) (pair 1 (some 28)) (pair 2 none)] (some 1))	[2 0 2 1]	(some 9)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 6))] (some 41))	[0 1 2 1]	(some 6)
+List.findSome?	(tbl [(pair 0 none)] (some 16))	[1 1 2 1]	(some 16)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 1 2 1]	none
+List.findSome?	(tbl [(pair 0 (some 34)) (pair 1 none) (pair 2 none)] none)	[0 2 2 1]	(some 34)
+List.findSome?	(tbl [(pair 1 none) (pair 2 (some 14))] none)	[1 2 2 1]	(some 14)
+List.findSome?	(tbl [(pair 0 none) (pair 2 (some 11))] none)	[2 2 2 1]	(some 11)
+List.findSome?	(tbl [(pair 1 none) (pair 2 (some 21))] (some 1))	[0 0 0 2]	(some 1)
+List.findSome?	(tbl [(pair 0 (some 53)) (pair 1 none) (pair 2 none)] (some 58))	[1 0 0 2]	(some 53)
+List.findSome?	(tbl [(pair 2 none)] (some 39))	[2 0 0 2]	(some 39)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none)] none)	[0 1 0 2]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 36)) (pair 2 (some 54))] none)	[1 1 0 2]	(some 36)
+List.findSome?	(tbl [(pair 0 (some 0)) (pair 1 none)] none)	[2 1 0 2]	(some 0)
+List.findSome?	(tbl [(pair 0 none) (pair 2 none)] (some 58))	[0 2 0 2]	none
+List.findSome?	(tbl [(pair 1 none) (pair 2 none)] (some 16))	[1 2 0 2]	(some 16)
+List.findSome?	(tbl [(pair 0 (some 28)) (pair 1 none) (pair 2 none)] none)	[2 2 0 2]	(some 28)
+List.findSome?	(tbl [(pair 0 (some 30)) (pair 1 none) (pair 2 none)] none)	[0 0 1 2]	(some 30)
+List.findSome?	(tbl [(pair 0 (some 32)) (pair 1 none)] none)	[1 0 1 2]	(some 32)
+List.findSome?	(tbl [(pair 1 (some 5)) (pair 2 (some 0))] (some 44))	[2 0 1 2]	(some 0)
+List.findSome?	(tbl [(pair 1 none) (pair 2 none)] (some 53))	[0 1 1 2]	(some 53)
+List.findSome?	(tbl [(pair 0 (some 54)) (pair 1 none) (pair 2 (some 21))] (some 7))	[1 1 1 2]	(some 21)
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 49)) (pair 2 none)] none)	[2 1 1 2]	(some 49)
+List.findSome?	(tbl [(pair 0 none)] none)	[0 2 1 2]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 2 1 2]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[2 2 1 2]	none
+List.findSome?	(tbl [(pair 1 none) (pair 2 none)] none)	[0 0 2 2]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 (some 40)) (pair 2 none)] none)	[1 0 2 2]	(some 40)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none)] none)	[2 0 2 2]	none
+List.findSome?	(tbl [(pair 0 (some 8)) (pair 1 none) (pair 2 none)] (some 26))	[0 1 2 2]	(some 8)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none)] none)	[1 1 2 2]	none
+List.findSome?	(tbl [(pair 1 none) (pair 2 none)] none)	[2 1 2 2]	none
+List.findSome?	(tbl [(pair 1 none) (pair 2 none)] none)	[0 2 2 2]	none
+List.findSome?	(tbl [(pair 1 none) (pair 2 none)] none)	[1 2 2 2]	none
+List.findSome?	(tbl [(pair 0 none) (pair 2 none)] none)	[2 2 2 2]	none
+List.findSome?	(tbl [(pair 0 none) (pair 2 (some 18)) (pair 3 none)] none)	[0 3 3 4 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] (some 52))	[2 4 2 2 3 2]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[1 4 1 2 1 1 3]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 3 none) (pair 4 none)] none)	[2 2 0 0 0 1 4 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 39)) (pair 3 (some 43)) (pair 4 none)] (some 1))	[2 0 2 3 2 0 3 2 3]	(some 39)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 (some 47)) (pair 4 (some 22))] none)	[1 1 0 0 1 3 1 3 4 1]	(some 47)
+List.findSome?	(tbl [(pair 0 none) (pair 2 (some 18)) (pair 4 none)] none)	[2 2 0 1 3 2 1 3 3 2 0]	(some 18)
+List.findSome?	(tbl [(pair 1 none) (pair 2 none) (pair 3 none)] none)	[0 4 0 4 3 4 0 4 2 2 0 0]	none
+List.findSome?	(tbl [(pair 1 (some 28)) (pair 3 none)] none)	[1 1 0 1 0]	(some 28)
+List.findSome?	(tbl [(pair 1 none) (pair 3 none)] none)	[2 3 0 1 0 2]	none
+List.findSome?	(tbl [(pair 2 none) (pair 3 none) (pair 4 none)] none)	[3 2 4 0 4 2 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 3 none) (pair 4 none)] none)	[0 1 4 3 4 0 0 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 3 none) (pair 4 none)] none)	[2 1 0 2 0 0 1 0 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 3 none) (pair 4 none)] (some 8))	[2 1 2 1 1 0 1 2 0 4]	(some 8)
+List.findSome?	(tbl [(pair 0 none) (pair 3 (some 15)) (pair 4 none)] none)	[2 2 1 4 2 4 2 4 3 4 4]	(some 15)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 (some 14))] none)	[1 1 4 4 1 1 3 1 2 1 0 3]	(some 14)
+List.findSome?	(tbl [(pair 0 (some 5)) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 (some 59))] (some 0))	[0 1 4 3 1]	(some 5)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none)] none)	[0 3 0 2 0 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 (some 25))] none)	[4 1 0 3 1 1 3]	(some 25)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[2 4 0 4 1 4 2 1]	none
+List.findSome?	(tbl [(pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[1 4 3 1 1 4 4 3 0]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[2 2 3 0 2 2 1 1 0 0]	none
+List.findSome?	(tbl [(pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[1 4 1 2 0 4 1 3 1 2 3]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 25)) (pair 3 none) (pair 4 none)] none)	[1 4 3 3 2 1 2 2 4 0 2 1]	(some 25)
+List.findSome?	(tbl [(pair 2 (some 54)) (pair 3 none) (pair 4 (some 49))] none)	[0 4 1 2 3]	(some 49)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 3)) (pair 4 none)] none)	[0 4 0 0 4 3]	none
+List.findSome?	(tbl [] none)	[1 3 4 4 1 4 2]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 3 none) (pair 4 none)] (some 36))	[3 0 1 2 2 0 4 1]	(some 36)
+List.findSome?	(tbl [(pair 0 none) (pair 2 none) (pair 3 (some 27)) (pair 4 none)] (some 0))	[2 0 2 1 3 4 0 3 4]	(some 0)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 1)) (pair 4 none)] none)	[2 2 3 2 2 2 0 0 0 0]	(some 1)
+List.findSome?	(tbl [(pair 0 none) (pair 1 none) (pair 2 (some 1)) (pair 3 none) (pair 4 none)] none)	[4 0 2 2 2 0 4 2 1 4 1]	(some 1)
+List.findSome?	(tbl [(pair 1 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[2 4 4 0 2 0 4 2 1 1 2 1]	none
+List.findSome?	(tbl [(pair 0 none) (pair 1 none)] (some 0))	[2 4 0 0 2]	(some 0)
+List.findSome?	(tbl [(pair 0 (some 26)) (pair 1 none) (pair 2 (some 16)) (pair 3 none)] none)	[3 4 4 2 2 4]	(some 16)
+List.findSome?	(tbl [(pair 0 (some 41)) (pair 1 (some 48)) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[3 3 2 4 1 0 2]	(some 48)
+List.findSome?	(tbl [(pair 0 none) (pair 2 none) (pair 4 none)] none)	[2 0 4 0 0 0 0 3]	none
+List.findSome?	(tbl [(pair 0 none) (pair 2 none) (pair 3 none) (pair 4 none)] none)	[2 0 2 3 3 1 3 0 2]	none
+List.findSome?	(tbl [(pair 1 (some 4)) (pair 2 (some 32)) (pair 3 none)] none)	[2 1 1 2 1 0 4 0 2 3]	(some 32)
+List.findSome?	(tbl [(pair 1 (some 5)) (pair 2 (some 27)) (pair 3 (some 38)) (pair 4 none)] (some 15))	[1 4 1 4 1 3 2 2 1 0 2]	(some 5)
+List.findSome?	(tbl [(pair 0 none) (pair 2 none) (pair 3 none) (pair 4 (some 55))] none)	[4 2 4 0 4 4 1 3 3 0 3 0]	(some 55)

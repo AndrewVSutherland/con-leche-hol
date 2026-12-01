@@ -1,0 +1,160 @@
+(Level_paramsIn [] Level_zero)	T
+(Level_paramsIn ["u"] Level_zero)	T
+(Level_paramsIn ["u"; "v"] Level_zero)	T
+(Level_paramsIn ["v"; "u"; "w"] Level_zero)	T
+(Level_paramsIn ["u"; "u"] Level_zero)	T
+(Level_paramsIn [] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"; "v"] (Level_succ Level_zero))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"; "u"] (Level_succ Level_zero))	T
+(Level_paramsIn [] (Level_param "u"))	F
+(Level_paramsIn ["u"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "v"] (Level_param "u"))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "u"))	T
+(Level_paramsIn [] (Level_max (Level_param "u") (Level_param "v")))	F
+(Level_paramsIn ["u"] (Level_max (Level_param "u") (Level_param "v")))	F
+(Level_paramsIn ["u"; "v"] (Level_max (Level_param "u") (Level_param "v")))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_max (Level_param "u") (Level_param "v")))	T
+(Level_paramsIn ["u"; "u"] (Level_max (Level_param "u") (Level_param "v")))	F
+(Level_paramsIn [] (Level_imax (Level_param "u") Level_zero))	F
+(Level_paramsIn ["u"] (Level_imax (Level_param "u") Level_zero))	T
+(Level_paramsIn ["u"; "v"] (Level_imax (Level_param "u") Level_zero))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_imax (Level_param "u") Level_zero))	T
+(Level_paramsIn ["u"; "u"] (Level_imax (Level_param "u") Level_zero))	T
+(Level_paramsIn [] (Level_imax Level_zero (Level_param "v")))	F
+(Level_paramsIn ["u"] (Level_imax Level_zero (Level_param "v")))	F
+(Level_paramsIn ["u"; "v"] (Level_imax Level_zero (Level_param "v")))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_imax Level_zero (Level_param "v")))	T
+(Level_paramsIn ["u"; "u"] (Level_imax Level_zero (Level_param "v")))	F
+(Level_paramsIn [] (Level_succ (Level_max (Level_succ Level_zero) (Level_param "w"))))	F
+(Level_paramsIn ["u"] (Level_succ (Level_max (Level_succ Level_zero) (Level_param "w"))))	F
+(Level_paramsIn ["u"; "v"] (Level_succ (Level_max (Level_succ Level_zero) (Level_param "w"))))	F
+(Level_paramsIn ["v"; "u"; "w"] (Level_succ (Level_max (Level_succ Level_zero) (Level_param "w"))))	T
+(Level_paramsIn ["u"; "u"] (Level_succ (Level_max (Level_succ Level_zero) (Level_param "w"))))	F
+(Level_paramsIn [] (Level_imax (Level_param "u") (Level_succ (Level_param "v"))))	F
+(Level_paramsIn ["u"] (Level_imax (Level_param "u") (Level_succ (Level_param "v"))))	F
+(Level_paramsIn ["u"; "v"] (Level_imax (Level_param "u") (Level_succ (Level_param "v"))))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_imax (Level_param "u") (Level_succ (Level_param "v"))))	T
+(Level_paramsIn ["u"; "u"] (Level_imax (Level_param "u") (Level_succ (Level_param "v"))))	F
+(Level_paramsIn [] (Level_param "w"))	F
+(Level_paramsIn ["u"] (Level_param "w"))	F
+(Level_paramsIn ["u"; "v"] (Level_param "w"))	F
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "w"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "w"))	F
+(Level_paramsIn [] (Level_param "w"))	F
+(Level_paramsIn ["u"] (Level_param "w"))	F
+(Level_paramsIn ["u"; "v"] (Level_param "w"))	F
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "w"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "w"))	F
+(Level_paramsIn [] (Level_imax (Level_param "w") (Level_succ Level_zero)))	F
+(Level_paramsIn ["u"] (Level_imax (Level_param "w") (Level_succ Level_zero)))	F
+(Level_paramsIn ["u"; "v"] (Level_imax (Level_param "w") (Level_succ Level_zero)))	F
+(Level_paramsIn ["v"; "u"; "w"] (Level_imax (Level_param "w") (Level_succ Level_zero)))	T
+(Level_paramsIn ["u"; "u"] (Level_imax (Level_param "w") (Level_succ Level_zero)))	F
+(Level_paramsIn [] Level_zero)	T
+(Level_paramsIn ["u"] Level_zero)	T
+(Level_paramsIn ["u"; "v"] Level_zero)	T
+(Level_paramsIn ["v"; "u"; "w"] Level_zero)	T
+(Level_paramsIn ["u"; "u"] Level_zero)	T
+(Level_paramsIn [] (Level_param "v"))	F
+(Level_paramsIn ["u"] (Level_param "v"))	F
+(Level_paramsIn ["u"; "v"] (Level_param "v"))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "v"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "v"))	F
+(Level_paramsIn [] (Level_succ (Level_param "v")))	F
+(Level_paramsIn ["u"] (Level_succ (Level_param "v")))	F
+(Level_paramsIn ["u"; "v"] (Level_succ (Level_param "v")))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_succ (Level_param "v")))	T
+(Level_paramsIn ["u"; "u"] (Level_succ (Level_param "v")))	F
+(Level_paramsIn [] Level_zero)	T
+(Level_paramsIn ["u"] Level_zero)	T
+(Level_paramsIn ["u"; "v"] Level_zero)	T
+(Level_paramsIn ["v"; "u"; "w"] Level_zero)	T
+(Level_paramsIn ["u"; "u"] Level_zero)	T
+(Level_paramsIn [] (Level_imax (Level_param "w") (Level_param "w")))	F
+(Level_paramsIn ["u"] (Level_imax (Level_param "w") (Level_param "w")))	F
+(Level_paramsIn ["u"; "v"] (Level_imax (Level_param "w") (Level_param "w")))	F
+(Level_paramsIn ["v"; "u"; "w"] (Level_imax (Level_param "w") (Level_param "w")))	T
+(Level_paramsIn ["u"; "u"] (Level_imax (Level_param "w") (Level_param "w")))	F
+(Level_paramsIn [] (Level_param "u"))	F
+(Level_paramsIn ["u"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "v"] (Level_param "u"))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "u"))	T
+(Level_paramsIn [] (Level_param "u"))	F
+(Level_paramsIn ["u"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "v"] (Level_param "u"))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "u"))	T
+(Level_paramsIn [] (Level_max (Level_max (Level_succ Level_zero) Level_zero) (Level_param "v")))	F
+(Level_paramsIn ["u"] (Level_max (Level_max (Level_succ Level_zero) Level_zero) (Level_param "v")))	F
+(Level_paramsIn ["u"; "v"] (Level_max (Level_max (Level_succ Level_zero) Level_zero) (Level_param "v")))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_max (Level_max (Level_succ Level_zero) Level_zero) (Level_param "v")))	T
+(Level_paramsIn ["u"; "u"] (Level_max (Level_max (Level_succ Level_zero) Level_zero) (Level_param "v")))	F
+(Level_paramsIn [] (Level_param "u"))	F
+(Level_paramsIn ["u"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "v"] (Level_param "u"))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "u"))	T
+(Level_paramsIn [] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"; "v"] (Level_succ Level_zero))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"; "u"] (Level_succ Level_zero))	T
+(Level_paramsIn [] (Level_max (Level_param "w") (Level_param "u")))	F
+(Level_paramsIn ["u"] (Level_max (Level_param "w") (Level_param "u")))	F
+(Level_paramsIn ["u"; "v"] (Level_max (Level_param "w") (Level_param "u")))	F
+(Level_paramsIn ["v"; "u"; "w"] (Level_max (Level_param "w") (Level_param "u")))	T
+(Level_paramsIn ["u"; "u"] (Level_max (Level_param "w") (Level_param "u")))	F
+(Level_paramsIn [] (Level_param "v"))	F
+(Level_paramsIn ["u"] (Level_param "v"))	F
+(Level_paramsIn ["u"; "v"] (Level_param "v"))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "v"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "v"))	F
+(Level_paramsIn [] (Level_max (Level_imax Level_zero (Level_param "u")) (Level_param "v")))	F
+(Level_paramsIn ["u"] (Level_max (Level_imax Level_zero (Level_param "u")) (Level_param "v")))	F
+(Level_paramsIn ["u"; "v"] (Level_max (Level_imax Level_zero (Level_param "u")) (Level_param "v")))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_max (Level_imax Level_zero (Level_param "u")) (Level_param "v")))	T
+(Level_paramsIn ["u"; "u"] (Level_max (Level_imax Level_zero (Level_param "u")) (Level_param "v")))	F
+(Level_paramsIn [] (Level_param "u"))	F
+(Level_paramsIn ["u"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "v"] (Level_param "u"))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "u"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "u"))	T
+(Level_paramsIn [] (Level_imax (Level_succ Level_zero) (Level_param "u")))	F
+(Level_paramsIn ["u"] (Level_imax (Level_succ Level_zero) (Level_param "u")))	T
+(Level_paramsIn ["u"; "v"] (Level_imax (Level_succ Level_zero) (Level_param "u")))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_imax (Level_succ Level_zero) (Level_param "u")))	T
+(Level_paramsIn ["u"; "u"] (Level_imax (Level_succ Level_zero) (Level_param "u")))	T
+(Level_paramsIn [] (Level_max (Level_succ (Level_param "u")) (Level_succ Level_zero)))	F
+(Level_paramsIn ["u"] (Level_max (Level_succ (Level_param "u")) (Level_succ Level_zero)))	T
+(Level_paramsIn ["u"; "v"] (Level_max (Level_succ (Level_param "u")) (Level_succ Level_zero)))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_max (Level_succ (Level_param "u")) (Level_succ Level_zero)))	T
+(Level_paramsIn ["u"; "u"] (Level_max (Level_succ (Level_param "u")) (Level_succ Level_zero)))	T
+(Level_paramsIn [] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"; "v"] (Level_succ Level_zero))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"; "u"] (Level_succ Level_zero))	T
+(Level_paramsIn [] Level_zero)	T
+(Level_paramsIn ["u"] Level_zero)	T
+(Level_paramsIn ["u"; "v"] Level_zero)	T
+(Level_paramsIn ["v"; "u"; "w"] Level_zero)	T
+(Level_paramsIn ["u"; "u"] Level_zero)	T
+(Level_paramsIn [] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"; "v"] (Level_succ Level_zero))	T
+(Level_paramsIn ["v"; "u"; "w"] (Level_succ Level_zero))	T
+(Level_paramsIn ["u"; "u"] (Level_succ Level_zero))	T
+(Level_paramsIn [] (Level_param "w"))	F
+(Level_paramsIn ["u"] (Level_param "w"))	F
+(Level_paramsIn ["u"; "v"] (Level_param "w"))	F
+(Level_paramsIn ["v"; "u"; "w"] (Level_param "w"))	T
+(Level_paramsIn ["u"; "u"] (Level_param "w"))	F
+(Level_paramsIn [] (Level_max (Level_param "u") (Level_param "w")))	F
+(Level_paramsIn ["u"] (Level_max (Level_param "u") (Level_param "w")))	F
+(Level_paramsIn ["u"; "v"] (Level_max (Level_param "u") (Level_param "w")))	F
+(Level_paramsIn ["v"; "u"; "w"] (Level_max (Level_param "u") (Level_param "w")))	T
+(Level_paramsIn ["u"; "u"] (Level_max (Level_param "u") (Level_param "w")))	F
