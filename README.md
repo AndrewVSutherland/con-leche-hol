@@ -1,4 +1,4 @@
- con-leche-hol
+# con-leche-hol
 
 A machine-checked proof, in **HOL4**, that the Lean 4 kernel checker [con-leche](https://github.com/leanprover/con-leche) is
 consistent: every stream of declarations it accepts has a model in set theory, and no stream it accepts contains a constant of type
@@ -92,11 +92,12 @@ ca-certificates curl` (it installs them with `sudo apt-get` if they are missing)
    and runs the evaluation tests against Lean's results.
 
 It ends with one line per tier, `VERIFY T1: PASS` to `VERIFY T4: PASS`, and exits 0 if every check passed; the evidence (every top
-theorem in full, build logs) is copied to `verify-logs-<date>/`. Time: 3 to 3½ hours on a 16-core machine with 64 GB of memory,
-mostly the T3 build, which proceeds along a long chain of dependent theories and so gains little from more cores (each parallel job
-needs about 4 GiB; `--jobs N` sets the number). T1 and T2 alone take about 20 minutes after the tools are built.
+theorem in full, build logs) is copied to `verify-logs-<date>/`. Time: 3 to 4 hours (3½ hours on a 16-core desktop machine, 4 hours
+on a 192-core cloud server), mostly the T3 build, which proceeds along a long chain of dependent theories, so the speed of one core
+matters more than the number of cores; 64 GB of memory is enough (each parallel job needs about 4 GiB; `--jobs N` sets the number).
+T1 and T2 alone take about 20 minutes after the tools are built.
 
-A record of a run on this tree is in `VERIFICATION.md`.
+A record of two runs on this tree, one of them on a freshly installed Ubuntu system, is in `VERIFICATION.md`.
 
 Further checks, each optional and each runnable from a clean clone (details in `harness/README.md`):
 

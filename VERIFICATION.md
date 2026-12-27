@@ -1,13 +1,23 @@
 # Verification record
 
-A run of `./verify.sh` on this tree, and of the optional checks. What `PASS` means and what it rests on: `docs/TRUST_MODEL.md`.
+Two runs of `./verify.sh` on this tree, and of the optional checks. What `PASS` means and what it rests on: `docs/TRUST_MODEL.md`.
+
+Since the runs, `README.md`, this file and `docs/verify/` have been written, and `verify.sh` now sorts the dumps it hashes for the
+`trusted-objects` check bytewise (see the end of the first section; the self-test, rerun with it, still gives 27 of 27); nothing else
+changed.
 
 ## `./verify.sh`, all tiers
 
-On a 16-core machine (AMD Ryzen AI Max+ 395, 125 GiB of memory, Pop!_OS 24.04), `--jobs 20`, from a copy of this tree in an empty
-directory and with an empty tool prefix, so that Poly/ML and HOL4 were cloned from their upstream repositories at the pinned commits
-and built in the same run (`README.md`, this file and `docs/verify/` were written after the run; nothing else changed).
-Started 2026-12-01 12:15 UTC, finished 15:50 UTC (3 h 35 min; other jobs shared the machine for part of it), exit status 0.
+**First run.** On a 16-core machine (AMD Ryzen AI Max+ 395, 125 GiB of memory, Pop!_OS 24.04), `--jobs 20`, from a copy of this
+tree in an empty directory and with an empty tool prefix, so that Poly/ML and HOL4 were cloned from their upstream repositories at the
+pinned commits and built in the same run. Started 2026-12-01 12:15 UTC, finished 15:50 UTC (3 h 35 min; other jobs shared the
+machine for part of it), exit status 0.
+
+**Second run, on a fresh system.** In a new `ubuntu:24.04` container (LXD, Ubuntu 24.04.5) on an AWS `c7a.48xlarge` (192 cores,
+369 GiB of memory), as the image's default user: the release tarball of this tree unpacked in an empty home directory and
+`./verify.sh` run with no options. The image had `git`, `python3`, `curl` and `ca-certificates` but not `build-essential` or
+`libgmp-dev`, which `verify.sh` installed with `sudo apt-get`; it then cloned and built Poly/ML and HOL4. Started 2026-12-01 21:41
+UTC, finished 2026-12-02 01:43 UTC (4 h 03 min), exit status 0. Every number in the table below is the same in both runs.
 
 ```
 VERIFY T1: PASS
@@ -27,20 +37,26 @@ VERIFY T4: PASS
 | trusted theories compared with a fresh rebuild (entries) | 15 (594) | 68 (1,027) | 126 (3,169) | 127 (3,178) |
 | evaluation against Lean: cases, mismatches | 50,505, 0 | 43,247, 0 | 12,161 + 16 streams, 0 | — |
 
-The build of `checker/` (1,804 theories) took 9,480 s. `docs/verify/` holds the summary of the run
-(`verify.summary.txt`) and, for each tier, the evidence of every top theorem: its statement in full (pretty-printed and with every
-constant qualified by its theory), each check, the defining theories of its constants, the axioms of its ancestry and the kernel
-version (`verify.top-T1.txt` … `verify.top-T4.txt`).
+The build of `checker/` (1,804 theories) took 9,480 s in the first run and 10,203 s in the second. `docs/verify/` holds the summary
+of each run (`verify.summary.txt`, `fresh-vm.summary.txt`) and, for each tier of the first run, the evidence of every top theorem:
+its statement in full (pretty-printed and with every constant qualified by its theory), each check, the defining theories of its
+constants, the axioms of its ancestry and the kernel version (`verify.top-T1.txt` … `verify.top-T4.txt`).
 
-To compare a run of your own with this one: the line `trusted-objects` of the summary gives the sha256 of the sorted raw dump of
-every axiom, definition and theorem of the trusted theories. Four separate builds gave the same values. In this run:
+To compare a run of your own with these: the line `trusted-objects` of the summary gives the sha256 of the raw dump of every axiom,
+definition and theorem of the trusted theories, sorted bytewise. Five builds, on two different machines, gave the same dumps:
 
 | tier | sha256 |
 |---|---|
-| T1 | `6d3dd4ea1c8dcac259d5a14bc4162f7239e051cdf3f472016841b9e83760731a` |
-| T2 | `7fa55de9748400228e13df635a6f93d8969f8102eac7c73bd017e903db960951` |
-| T3 | `d6f5c49a3fb4bc207ccd7ad11c152ead0787f75e2f2efa84c80bb5ab2370cfaa` |
-| T4 | `807ca470478ef9f9b0f181175312928004f25efb3407d1ab535e86f397ab16da` |
+| T1 | `c09daa331fdd3b0bd4baf64d07291c930a68320b1d978d803a183475540e6841` |
+| T2 | `df2606fd2d148c3b06910602e140131d629caf1a4c72451b25c08e077bdbb104` |
+| T3 | `5a078378f7b6fa5bddf7f539a894a565681dde602279237354596664269f4b2c` |
+| T4 | `ef184634b7def174f24fae794aac5558b27212ff20d92ed4cdae6a41c85ba0cc` |
+
+Both runs used an earlier `verify.sh` that sorted the dumps in the order of the machine's locale. The second run (locale `C.UTF-8`)
+printed the values above; the first (`en_US.UTF-8`) printed other values for the same dumps (T1 `6d3dd4ea…`, T2 `7fa55de9…`, T3
+`d6f5c49a…`, T4 `807ca470…`, in `verify.summary.txt`), which bytewise sorting of its dumps turns into the values above.
+With the present `verify.sh`, a run of tiers T1 and T2 on the first machine on 2026-12-27 (locale `en_US.UTF-8`; both `PASS`)
+printed the T1 and T2 values above, and the self-test gave 27 of 27.
 
 ## Optional checks
 

@@ -304,12 +304,13 @@ $(echo "$allowed" | grep '^ALLOWED' | cut -c9-)"
     (cd "$S/$lastdir" && TD_TRUSTED_FILE="$LOGDIR/trusted_thys-$tier.txt" TD_OUT="$LOGDIR/tdump-$tier.session.tsv" TD_HLIB="$ROOT/harness/hlib.sml" hol < "$ROOT/harness/trusted_dump.sml") > "$LOGDIR/tdump-$tier.session.log" 2>&1
     (cd "$S/_rebuild/$lastf" && TD_TRUSTED_FILE="$LOGDIR/trusted_thys-$tier.txt" TD_OUT="$LOGDIR/tdump-$tier.rebuild.tsv" TD_HLIB="$ROOT/harness/hlib.sml" hol < "$ROOT/harness/trusted_dump.sml") > "$LOGDIR/tdump-$tier.rebuild.log" 2>&1
     td1=$(grep -a -o 'TDDONE.*' "$LOGDIR/tdump-$tier.session.log" | head -1); td2=$(grep -a -o 'TDDONE.*' "$LOGDIR/tdump-$tier.rebuild.log" | head -1)
-    h1=$(sort "$LOGDIR/tdump-$tier.session.tsv" 2>/dev/null | sha256sum | cut -d' ' -f1); h2=$(sort "$LOGDIR/tdump-$tier.rebuild.tsv" 2>/dev/null | sha256sum | cut -d' ' -f1)
+    # bytewise order (LC_ALL=C), so that the sha256 does not depend on the locale and runs on different machines can be compared
+    h1=$(LC_ALL=C sort "$LOGDIR/tdump-$tier.session.tsv" 2>/dev/null | sha256sum | cut -d' ' -f1); h2=$(LC_ALL=C sort "$LOGDIR/tdump-$tier.rebuild.tsv" 2>/dev/null | sha256sum | cut -d' ' -f1)
     if [ -n "$td1" ] && [ "$td1" = "$td2" ] && [ -s "$LOGDIR/tdump-$tier.session.tsv" ] && [ "$h1" = "$h2" ]; then
       rec PASS "trusted-objects" "$(echo "$td1" | cut -f2,3 | tr '\t' ' ') (axioms, definitions, theorems) of the trusted theories: session dump = fresh rebuild of the frozen sources (sha256 $h1)"
       rm -f "$LOGDIR/tdump-$tier.session.tsv" "$LOGDIR/tdump-$tier.rebuild.tsv"
     else
-      dn=$(diff <(sort "$LOGDIR/tdump-$tier.session.tsv" 2>/dev/null | cut -f1-3) <(sort "$LOGDIR/tdump-$tier.rebuild.tsv" 2>/dev/null | cut -f1-3) | grep '^[<>]' | head -3 | tr '\t\n' ' ;')
+      dn=$(diff <(LC_ALL=C sort "$LOGDIR/tdump-$tier.session.tsv" 2>/dev/null | cut -f1-3) <(LC_ALL=C sort "$LOGDIR/tdump-$tier.rebuild.tsv" 2>/dev/null | cut -f1-3) | grep '^[<>]' | head -3 | tr '\t\n' ' ;')
       rec FAIL "trusted-objects" "session [${td1:-dump did not finish}] vs rebuild [${td2:-dump did not finish}]; first differing entries: ${dn:-same names, different statements} (dumps kept in the logs dir)"
     fi
   fi

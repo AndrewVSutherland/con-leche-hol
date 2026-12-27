@@ -1,0 +1,62 @@
+# Summary section of the output of ./verify.sh (all tiers, no options) on this tree, run from the release tarball in a new
+# ubuntu:24.04 container (AWS c7a.48xlarge, 192 cores); see VERIFICATION.md. Started 2026-12-01T21:41:00Z, finished 2026-12-02T01:43:42Z.
+# sha256 of the complete output: b369b414415d6f5ff7b9e162e13b575241af1d449b555267f8a15827d513a8ed
+==================== VERIFY SUMMARY ====================
+  evidence logs (top-<tier>.txt: every top theorem, tags, VDEFTHYS, axioms, version; build and eval logs): /home/ubuntu/con-leche-hol/verify-logs-20261201T215326Z
+  [PASS] tools                  HOL4 trindemossen-2 bdc6917eeafd45f1067c08b6061c2243c1b1edb0 at /home/ubuntu/clh-tools/HOL; Poly/ML 5.9.2 Release (git v5.9.2) at /home/ubuntu/clh-tools/polyml/bin/poly; pinned Poly/ML commit 4557554077078decce4ce5f90da00a713cfc32e4 (tag v5.9.2; the binary only reports the tag)
+--- T1 ---
+  [PASS] tree                   tree OK: 183 scripts in 2 dirs, one theory each, names unique, only expected files, no hook/config files
+  [PASS] frozen:trusted         sha256sum -c: 16 files OK, no unlisted *Script.sml
+  [PASS] statements-frozen      trusted/TOP_STATEMENTS.txt is covered by FROZEN.sha256
+  [PASS] cheat-scan             184 files (183 scripts) in:  trusted fragment; no forbidden construct
+  [PASS] clean-build            Holmake: trusted[j=192 rc=0 cheated_lines=0 built=15/15 22s] fragment[j=192 rc=0 cheated_lines=0 built=168/168 434s]
+  [PASS] no-CHEATED             no CHEAT line in the Holmake output
+  [PASS] top-theorems           Frag_Top: model_exists IsModel_no_false no_false_constant no_empty_prop_inhabitant: no hypotheses, conclusion aconv statements-file term parsed with a trusted-only grammar, constants/types only from trusted or non-repository theories, tags exactly DISK_THM (29 checks)
+  [PASS] axioms                 allow-list [bool:BOOL_CASES_AX bool:ETA_AX bool:INFINITY_AX bool:SELECT_AX]: 4 axioms in 227 theories; unexpected: []
+  [PASS] trusted-objects        15 theories 594 entries (axioms, definitions, theorems) of the trusted theories: session dump = fresh rebuild of the frozen sources (sha256 c09daa331fdd3b0bd4baf64d07291c930a68320b1d978d803a183475540e6841)
+  [PASS] eval                   TOTAL 50505 0 (143 functions) -> ALL EQUAL (eval step took 114s)
+  [PASS] sources-unchanged      3112 source files of the scratch tree are byte-identical before the build and after the checks
+--- T2 ---
+  [PASS] tree                   tree OK: 228 scripts in 2 dirs, one theory each, names unique, only expected files, no hook/config files
+  [PASS] frozen:trusted_t2      sha256sum -c: 69 files OK, no unlisted *Script.sml
+  [PASS] statements-frozen      trusted_t2/TOP_STATEMENTS.txt is covered by FROZEN.sha256
+  [PASS] cheat-scan             229 files (228 scripts) in:  trusted_t2 rules; no forbidden construct; allowed new_constant (frozen dirs only): CL_String_hash CL_mixHash CL_natBigHash
+  [PASS] clean-build            Holmake: trusted_t2[j=192 rc=0 cheated_lines=0 built=68/68 117s] rules[j=192 rc=0 cheated_lines=0 built=160/160 497s]
+  [PASS] no-CHEATED             no CHEAT line in the Holmake output
+  [PASS] top-theorems           CL_Top: CL_Model_Rules_iotaNoCert_sem CL_Model_Rules_InferSemFull_global CL_Model_Rules_red_sound CL_Model_Rules_defeq_sound CL_Model_Rules_defEqExpand_sound CL_Model_Rules_unitLike_sound CL_Model_Rules_unitFields_sound CL_Model_Rules_defEqLams_sound CL_Model_Rules_infer_sound CL_Model_Rules_prop_pt_io CL_Model_Rules_formerSort_sound CL_Model_Rules_iotaCase_sound CL_Model_Rules_iotaCaseS_sound CL_Model_Rules_projGuard_sound CL_Model_Rules_guardRows_sound CL_Model_Rules_certsF_sound CL_Model_Rules_defEqList_sound CL_Model_Rules_red_sound_ty: no hypotheses, conclusion aconv statements-file term parsed with a trusted-only grammar, constants/types only from trusted or non-repository theories, tags exactly DISK_THM (97 checks)
+  [PASS] axioms                 allow-list [bool:BOOL_CASES_AX bool:ETA_AX bool:INFINITY_AX bool:SELECT_AX]: 4 axioms in 281 theories; unexpected: []
+  [PASS] trusted-objects        68 theories 1027 entries (axioms, definitions, theorems) of the trusted theories: session dump = fresh rebuild of the frozen sources (sha256 df2606fd2d148c3b06910602e140131d629caf1a4c72451b25c08e077bdbb104)
+  [PASS] eval                   TOTAL 43247 0 (286 functions) -> ALL EQUAL (eval step took 240s)
+  [PASS] sources-unchanged      3112 source files of the scratch tree are byte-identical before the build and after the checks
+--- T3 ---
+  [PASS] tree                   tree OK: 2090 scripts in 4 dirs, one theory each, names unique, only expected files, no hook/config files
+  [PASS] frozen:trusted_t2      sha256sum -c: 69 files OK, no unlisted *Script.sml
+  [PASS] frozen:trusted_t3      sha256sum -c: 59 files OK, no unlisted *Script.sml
+  [PASS] statements-frozen      trusted_t3/TOP_STATEMENTS.txt is covered by FROZEN.sha256
+  [PASS] cheat-scan             2093 files (2090 scripts) in: trusted_t2 rules trusted_t3 checker; no forbidden construct; baseheap Holmakefile OK: 285 theories (rules 159, trusted_t2 68, trusted_t3 58); allowed new_constant (frozen dirs only): CL_Expr_hasStrLitGo CL_String_hash CL_mixHash CL_natBigHash
+  [PASS] clean-build            Holmake: trusted_t2[j=192 rc=0 cheated_lines=0 built=68/68 117s] rules[j=192 rc=0 cheated_lines=0 built=160/160 497s] trusted_t3[j=92 rc=0 cheated_lines=0 built=58/58 230s] checker[j=92 rc=0 cheated_lines=0 built=1804/1804 10203s heap(rc=0,built)]
+  [PASS] no-CHEATED             no CHEAT line in the Holmake output
+  [PASS] top-theorems           CL3_Top: CL_model_exists CL_Cached_block_unique: no hypotheses, conclusion aconv statements-file term parsed with a trusted-only grammar, constants/types only from trusted or non-repository theories, tags exactly DISK_THM (19 checks)
+  [PASS] axioms                 allow-list [bool:BOOL_CASES_AX bool:ETA_AX bool:INFINITY_AX bool:SELECT_AX]: 4 axioms in 2142 theories; unexpected: []
+  [PASS] trusted-objects        126 theories 3169 entries (axioms, definitions, theorems) of the trusted theories: session dump = fresh rebuild of the frozen sources (sha256 5a078378f7b6fa5bddf7f539a894a565681dde602279237354596664269f4b2c)
+  [PASS] eval                   TOTAL 12161 0 (27 functions)
+TOTAL_E2E 16 0 (whole streams through CL_Cached_checkDecls) -> ALL EQUAL (eval step took 619s)
+  [PASS] sources-unchanged      3112 source files of the scratch tree are byte-identical before the build and after the checks
+--- T4 ---
+  [PASS] tree                   tree OK: 2100 scripts in 6 dirs, one theory each, names unique, only expected files, no hook/config files
+  [PASS] frozen:trusted_t2      sha256sum -c: 69 files OK, no unlisted *Script.sml
+  [PASS] frozen:trusted_t3      sha256sum -c: 59 files OK, no unlisted *Script.sml
+  [PASS] frozen:trusted_t4      sha256sum -c: 2 files OK, no unlisted *Script.sml
+  [PASS] statements-frozen      trusted_t4/TOP_STATEMENTS.txt is covered by FROZEN.sha256
+  [PASS] cheat-scan             2105 files (2100 scripts) in: trusted_t2 rules trusted_t3 checker trusted_t4 consistency; no forbidden construct; baseheap Holmakefile OK: 285 theories (rules 159, trusted_t2 68, trusted_t3 58); allowed new_constant (frozen dirs only): CL_Expr_hasStrLitGo CL_String_hash CL_mixHash CL_natBigHash
+  [PASS] clean-build            Holmake: trusted_t2[j=192 rc=0 cheated_lines=0 built=68/68 117s] rules[j=192 rc=0 cheated_lines=0 built=160/160 497s] trusted_t3[j=92 rc=0 cheated_lines=0 built=58/58 230s] checker[j=92 rc=0 cheated_lines=0 built=1804/1804 10203s heap(rc=0,built)] trusted_t4[j=92 rc=0 cheated_lines=0 built=1/1 12s] consistency[j=92 rc=0 cheated_lines=0 built=9/9 415s]
+  [PASS] no-CHEATED             no CHEAT line in the Holmake output
+  [PASS] top-theorems           CL4_Top: CL_IsModel_false_empty CL_IsModel_eq_eqv CL_IsModel_no_false_record CL_IsModel_no_False_constant CL_checkDecls_declaresFalse_of_constant CL_no_False_of_declaresFalse CL_no_False: no hypotheses, conclusion aconv statements-file term parsed with a trusted-only grammar, constants/types only from trusted or non-repository theories, tags exactly DISK_THM (45 checks)
+  [PASS] axioms                 allow-list [bool:BOOL_CASES_AX bool:ETA_AX bool:INFINITY_AX bool:SELECT_AX]: 4 axioms in 2150 theories; unexpected: []
+  [PASS] trusted-objects        127 theories 3178 entries (axioms, definitions, theorems) of the trusted theories: session dump = fresh rebuild of the frozen sources (sha256 ef184634b7def174f24fae794aac5558b27212ff20d92ed4cdae6a41c85ba0cc)
+  [PASS] eval                   none configured for T4
+  [PASS] sources-unchanged      3112 source files of the scratch tree are byte-identical before the build and after the checks
+VERIFY T1: PASS
+VERIFY T2: PASS
+VERIFY T3: PASS
+VERIFY T4: PASS
